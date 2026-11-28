@@ -1,0 +1,80 @@
+{
+  "id": 9895094931,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"52.82364,36.57914,52.82364,36.57914",
+    "geom:latitude":36.57914,
+    "geom:longitude":52.82364,
+    "gn:population":19376,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11962672 (Simorgh County): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11962672"
+        },
+        {
+            "citation":"GeoNames division 11962672 (Simorgh County): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11962672"
+        },
+        {
+            "citation":"GeoNames division 11962672 (Simorgh County): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962672"
+        },
+        {
+            "citation":"GeoNames division 11962672 (Simorgh County): a level 2 division under GeoNames division 124544 (Mazandaran Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11962672"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Simorgh"
+    ],
+    "name:eng_x_variant":[
+        "Simorgh County"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672303,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11962672
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"c56c4c4ae55c861204e6adb68d05cc54",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094931,
+            "region_id":85672303
+        }
+    ],
+    "wof:id":9895094931,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Simorgh",
+    "wof:parent_id":85672303,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    52.82364,
+    36.57914,
+    52.82364,
+    36.57914
+],
+  "geometry": {"coordinates":[52.82364,36.57914],"type":"Point"}
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9895094930,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"47.48995,33.2796,47.48995,33.2796",
+    "geom:latitude":33.2796,
+    "geom:longitude":47.48995,
+    "gn:population":39058,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11962671 (Rumeshkhan County): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11962671"
+        },
+        {
+            "citation":"GeoNames division 11962671 (Rumeshkhan County): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11962671"
+        },
+        {
+            "citation":"GeoNames division 11962671 (Rumeshkhan County): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962671"
+        },
+        {
+            "citation":"GeoNames division 11962671 (Rumeshkhan County): a level 2 division under GeoNames division 125605 (Lorestan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11962671"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Rumeshkhan"
+    ],
+    "name:eng_x_variant":[
+        "Rumeshkhan County"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672329,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11962671
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"0bedfb4235d71c8a51e8ea6be2060595",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094930,
+            "region_id":85672329
+        }
+    ],
+    "wof:id":9895094930,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Rumeshkhan",
+    "wof:parent_id":85672329,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    47.48995,
+    33.2796,
+    47.48995,
+    33.2796
+],
+  "geometry": {"coordinates":[47.48995,33.2796],"type":"Point"}
+}

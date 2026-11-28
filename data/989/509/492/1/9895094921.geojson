@@ -1,0 +1,80 @@
+{
+  "id": 9895094921,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"50.76667,32,50.76667,32",
+    "geom:latitude":32.0,
+    "geom:longitude":50.76667,
+    "gn:population":50976,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9519976 (Shahrest\u0101n-e K\u012b\u0101r): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9519976"
+        },
+        {
+            "citation":"GeoNames division 9519976 (Shahrest\u0101n-e K\u012b\u0101r): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9519976"
+        },
+        {
+            "citation":"GeoNames division 9519976 (Shahrest\u0101n-e K\u012b\u0101r): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9519976"
+        },
+        {
+            "citation":"GeoNames division 9519976 (Shahrest\u0101n-e K\u012b\u0101r): a level 2 division under GeoNames division 139677 (Chaharmahal and Bakhtiari Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9519976"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "K\u012b\u0101r"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e K\u012b\u0101r"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672319,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9519976
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"51aeb3c577845d91ebd68d902a43e6f2",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094921,
+            "region_id":85672319
+        }
+    ],
+    "wof:id":9895094921,
+    "wof:lastmodified":1795895594,
+    "wof:name":"K\u012b\u0101r",
+    "wof:parent_id":85672319,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    50.76667,
+    32.0,
+    50.76667,
+    32.0
+],
+  "geometry": {"coordinates":[50.76667,32],"type":"Point"}
+}

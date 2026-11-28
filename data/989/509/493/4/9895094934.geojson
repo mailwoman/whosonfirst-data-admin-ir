@@ -1,0 +1,76 @@
+{
+  "id": 9895094934,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"61.10974,30.50784,61.10974,30.50784",
+    "geom:latitude":30.50784,
+    "geom:longitude":61.10974,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 13452432 (H\u0101m\u016bn): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/13452432"
+        },
+        {
+            "citation":"GeoNames division 13452432 (H\u0101m\u016bn): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/13452432"
+        },
+        {
+            "citation":"GeoNames division 13452432 (H\u0101m\u016bn): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13452432"
+        },
+        {
+            "citation":"GeoNames division 13452432 (H\u0101m\u016bn): a level 2 division under GeoNames division 1159456 (Sistan and Baluchestan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13452432"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "H\u0101m\u016bn"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672405,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":13452432
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"96e5245c9edd301c3d95e95654a4566f",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094934,
+            "region_id":85672405
+        }
+    ],
+    "wof:id":9895094934,
+    "wof:lastmodified":1795895594,
+    "wof:name":"H\u0101m\u016bn",
+    "wof:parent_id":85672405,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    61.10974,
+    30.50784,
+    61.10974,
+    30.50784
+],
+  "geometry": {"coordinates":[61.10974,30.50784],"type":"Point"}
+}

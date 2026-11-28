@@ -1,0 +1,80 @@
+{
+  "id": 9895094922,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"58.14973,26.44004,58.14973,26.44004",
+    "geom:latitude":26.44004,
+    "geom:longitude":58.14973,
+    "gn:population":35085,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9523757 (Shahrest\u0101n-e Bash\u0101gard): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9523757"
+        },
+        {
+            "citation":"GeoNames division 9523757 (Shahrest\u0101n-e Bash\u0101gard): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9523757"
+        },
+        {
+            "citation":"GeoNames division 9523757 (Shahrest\u0101n-e Bash\u0101gard): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9523757"
+        },
+        {
+            "citation":"GeoNames division 9523757 (Shahrest\u0101n-e Bash\u0101gard): a level 2 division under GeoNames division 131222 (Hormozgan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9523757"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Bash\u0101gard"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Bash\u0101gard"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672337,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9523757
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"3105ff2c7a52bda6348e19bdf5db8fc8",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094922,
+            "region_id":85672337
+        }
+    ],
+    "wof:id":9895094922,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Bash\u0101gard",
+    "wof:parent_id":85672337,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    58.14973,
+    26.44004,
+    58.14973,
+    26.44004
+],
+  "geometry": {"coordinates":[58.14973,26.44004],"type":"Point"}
+}

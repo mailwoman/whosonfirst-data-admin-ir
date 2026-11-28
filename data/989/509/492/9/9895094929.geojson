@@ -1,0 +1,80 @@
+{
+  "id": 9895094929,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"60.18,33.54333,60.18,33.54333",
+    "geom:latitude":33.54333,
+    "geom:longitude":60.18,
+    "gn:population":40155,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9534260 (Shahrest\u0101n-e Z\u012brk\u016bh): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9534260"
+        },
+        {
+            "citation":"GeoNames division 9534260 (Shahrest\u0101n-e Z\u012brk\u016bh): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9534260"
+        },
+        {
+            "citation":"GeoNames division 9534260 (Shahrest\u0101n-e Z\u012brk\u016bh): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9534260"
+        },
+        {
+            "citation":"GeoNames division 9534260 (Shahrest\u0101n-e Z\u012brk\u016bh): a level 2 division under GeoNames division 6201374 (South Khorasan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9534260"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Z\u012brk\u016bh"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Z\u012brk\u016bh"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672391,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9534260
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"57cc5df23d4cd6cc6418ce9bdb277585",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094929,
+            "region_id":85672391
+        }
+    ],
+    "wof:id":9895094929,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Z\u012brk\u016bh",
+    "wof:parent_id":85672391,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    60.18,
+    33.54333,
+    60.18,
+    33.54333
+],
+  "geometry": {"coordinates":[60.18,33.54333],"type":"Point"}
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9895094926,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"49.63617,34.63332,49.63617,34.63332",
+    "geom:latitude":34.63332,
+    "geom:longitude":49.63617,
+    "gn:population":28994,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9533005 (Shahrest\u0101n-e Farah\u0101n): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9533005"
+        },
+        {
+            "citation":"GeoNames division 9533005 (Shahrest\u0101n-e Farah\u0101n): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9533005"
+        },
+        {
+            "citation":"GeoNames division 9533005 (Shahrest\u0101n-e Farah\u0101n): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9533005"
+        },
+        {
+            "citation":"GeoNames division 9533005 (Shahrest\u0101n-e Farah\u0101n): a level 2 division under GeoNames division 124763 (Markazi Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9533005"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Farah\u0101n"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Farah\u0101n"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672347,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9533005
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"ee3f5fcd7aff47fca0252eb384632b65",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094926,
+            "region_id":85672347
+        }
+    ],
+    "wof:id":9895094926,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Farah\u0101n",
+    "wof:parent_id":85672347,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    49.63617,
+    34.63332,
+    49.63617,
+    34.63332
+],
+  "geometry": {"coordinates":[49.63617,34.63332],"type":"Point"}
+}
