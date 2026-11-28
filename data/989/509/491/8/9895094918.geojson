@@ -1,0 +1,80 @@
+{
+  "id": 9895094918,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"51.76762,33.01096,51.76762,33.01096",
+    "geom:latitude":33.01096,
+    "geom:longitude":51.76762,
+    "gn:population":122419,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 449477 (Shahrest\u0101n-e Borkhv\u0101r): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/449477"
+        },
+        {
+            "citation":"GeoNames division 449477 (Shahrest\u0101n-e Borkhv\u0101r): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/449477"
+        },
+        {
+            "citation":"GeoNames division 449477 (Shahrest\u0101n-e Borkhv\u0101r): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/449477"
+        },
+        {
+            "citation":"GeoNames division 449477 (Shahrest\u0101n-e Borkhv\u0101r): a level 2 division under GeoNames division 418862 (Isfahan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/449477"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Borkhv\u0101r"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Borkhv\u0101r"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672291,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":449477
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"090871fe4ca24585a5fa7fee1543db93",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094918,
+            "region_id":85672291
+        }
+    ],
+    "wof:id":9895094918,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Borkhv\u0101r",
+    "wof:parent_id":85672291,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    51.76762,
+    33.01096,
+    51.76762,
+    33.01096
+],
+  "geometry": {"coordinates":[51.76762,33.01096],"type":"Point"}
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9895094924,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"50.08333,31.05,50.08333,31.05",
+    "geom:latitude":31.05,
+    "geom:longitude":50.08333,
+    "gn:population":38136,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9532946 (Shahrest\u0101n-e Bahma\u2019\u012b): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9532946"
+        },
+        {
+            "citation":"GeoNames division 9532946 (Shahrest\u0101n-e Bahma\u2019\u012b): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9532946"
+        },
+        {
+            "citation":"GeoNames division 9532946 (Shahrest\u0101n-e Bahma\u2019\u012b): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9532946"
+        },
+        {
+            "citation":"GeoNames division 9532946 (Shahrest\u0101n-e Bahma\u2019\u012b): a level 2 division under GeoNames division 126878 (Kohgiluyeh and Boyer-Ahmad Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9532946"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Bahma\u2019\u012b"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Bahma\u2019\u012b"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672283,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9532946
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"265fac03f903dd3e834369b0c1abee87",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094924,
+            "region_id":85672283
+        }
+    ],
+    "wof:id":9895094924,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Bahma\u2019\u012b",
+    "wof:parent_id":85672283,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    50.08333,
+    31.05,
+    50.08333,
+    31.05
+],
+  "geometry": {"coordinates":[50.08333,31.05],"type":"Point"}
+}

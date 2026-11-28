@@ -1,0 +1,80 @@
+{
+  "id": 9895094928,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"58.635,32.29444,58.635,32.29444",
+    "geom:latitude":32.29444,
+    "geom:longitude":58.635,
+    "gn:population":27600,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9534259 (Shahrest\u0101n-e Kh\u016bsf): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9534259"
+        },
+        {
+            "citation":"GeoNames division 9534259 (Shahrest\u0101n-e Kh\u016bsf): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9534259"
+        },
+        {
+            "citation":"GeoNames division 9534259 (Shahrest\u0101n-e Kh\u016bsf): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9534259"
+        },
+        {
+            "citation":"GeoNames division 9534259 (Shahrest\u0101n-e Kh\u016bsf): a level 2 division under GeoNames division 6201374 (South Khorasan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9534259"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kh\u016bsf"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Kh\u016bsf"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672391,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9534259
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"cbaa702d4f9ceb11930ab3c91998c9d6",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094928,
+            "region_id":85672391
+        }
+    ],
+    "wof:id":9895094928,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Kh\u016bsf",
+    "wof:parent_id":85672391,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    58.635,
+    32.29444,
+    58.635,
+    32.29444
+],
+  "geometry": {"coordinates":[58.635,32.29444],"type":"Point"}
+}

@@ -1,0 +1,77 @@
+{
+  "id": 9895094927,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"53.14802,34.9214,53.14802,34.9214",
+    "geom:latitude":34.9214,
+    "geom:longitude":53.14802,
+    "gn:population":15523,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9533334 (Sorkheh): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9533334"
+        },
+        {
+            "citation":"GeoNames division 9533334 (Sorkheh): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9533334"
+        },
+        {
+            "citation":"GeoNames division 9533334 (Sorkheh): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9533334"
+        },
+        {
+            "citation":"GeoNames division 9533334 (Sorkheh): a level 2 division under GeoNames division 116401 (Semnan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9533334"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Sorkheh"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672309,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9533334
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"0c4334a72c9e5b46bb0a8b47b15d1c32",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094927,
+            "region_id":85672309
+        }
+    ],
+    "wof:id":9895094927,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Sorkheh",
+    "wof:parent_id":85672309,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    53.14802,
+    34.9214,
+    53.14802,
+    34.9214
+],
+  "geometry": {"coordinates":[53.14802,34.9214],"type":"Point"}
+}

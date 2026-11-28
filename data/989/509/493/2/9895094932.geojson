@@ -1,0 +1,77 @@
+{
+  "id": 9895094932,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"48.64174,31.27618,48.64174,31.27618",
+    "geom:latitude":31.27618,
+    "geom:longitude":48.64174,
+    "gn:population":105872,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11963434 (Karun): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11963434"
+        },
+        {
+            "citation":"GeoNames division 11963434 (Karun): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11963434"
+        },
+        {
+            "citation":"GeoNames division 11963434 (Karun): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11963434"
+        },
+        {
+            "citation":"GeoNames division 11963434 (Karun): a level 2 division under GeoNames division 127082 (Khuzestan Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11963434"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Karun"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672325,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11963434
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"14d5c984fc824b391b8fba9804b0dd7c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094932,
+            "region_id":85672325
+        }
+    ],
+    "wof:id":9895094932,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Karun",
+    "wof:parent_id":85672325,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    48.64174,
+    31.27618,
+    48.64174,
+    31.27618
+],
+  "geometry": {"coordinates":[48.64174,31.27618],"type":"Point"}
+}

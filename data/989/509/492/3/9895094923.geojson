@@ -1,0 +1,80 @@
+{
+  "id": 9895094923,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"58.37823,27.14558,58.37823,27.14558",
+    "geom:latitude":27.14558,
+    "geom:longitude":58.37823,
+    "gn:population":76495,
+    "iso:country":"IR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9524455 (Shahrest\u0101n-e Qal\u2018eh Ganj): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9524455"
+        },
+        {
+            "citation":"GeoNames division 9524455 (Shahrest\u0101n-e Qal\u2018eh Ganj): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9524455"
+        },
+        {
+            "citation":"GeoNames division 9524455 (Shahrest\u0101n-e Qal\u2018eh Ganj): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9524455"
+        },
+        {
+            "citation":"GeoNames division 9524455 (Shahrest\u0101n-e Qal\u2018eh Ganj): a level 2 division under GeoNames division 128231 (Kerman Province).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9524455"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Qal\u2018eh Ganj"
+    ],
+    "name:eng_x_variant":[
+        "Shahrest\u0101n-e Qal\u2018eh Ganj"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632361,
+        85672409,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9524455
+    },
+    "wof:country":"IR",
+    "wof:geomhash":"baf2e38af0d2af89a7da534562388e0e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632361,
+            "county_id":9895094923,
+            "region_id":85672409
+        }
+    ],
+    "wof:id":9895094923,
+    "wof:lastmodified":1795895594,
+    "wof:name":"Qal\u2018eh Ganj",
+    "wof:parent_id":85672409,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-ir",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    58.37823,
+    27.14558,
+    58.37823,
+    27.14558
+],
+  "geometry": {"coordinates":[58.37823,27.14558],"type":"Point"}
+}
