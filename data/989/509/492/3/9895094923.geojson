@@ -9,7 +9,20 @@
     "geom:bbox":"58.37823,27.14558,58.37823,27.14558",
     "geom:latitude":27.14558,
     "geom:longitude":58.37823,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"9524455",
+    "gn:asciiname":"Shahrestan-e Qal'eh Ganj",
+    "gn:country_code":"IR",
+    "gn:dem":457,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9524455,
+    "gn:latitude":27.14558,
+    "gn:longitude":58.37823,
+    "gn:modification_date":"2023-07-12",
+    "gn:name":"Shahrest\u0101n-e Qal\u2018eh Ganj",
     "gn:population":76495,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9524455 (Shahrest\u0101n-e Qal\u2018eh Ganj): a level 2 division under GeoNames division 128231 (Kerman Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9524455"
+        },
+        {
+            "citation":"GeoNames row 9524455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9524455"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094923,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Qal\u2018eh Ganj",
     "wof:parent_id":85672409,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"53.14802,34.9214,53.14802,34.9214",
     "geom:latitude":34.9214,
     "geom:longitude":53.14802,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"9533334",
+    "gn:asciiname":"Sorkheh",
+    "gn:country_code":"IR",
+    "gn:dem":1207,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9533334,
+    "gn:latitude":34.9214,
+    "gn:longitude":53.14802,
+    "gn:modification_date":"2023-07-12",
+    "gn:name":"Sorkheh",
     "gn:population":15523,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9533334 (Sorkheh): a level 2 division under GeoNames division 116401 (Semnan Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9533334"
+        },
+        {
+            "citation":"GeoNames row 9533334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9533334"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094927,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Sorkheh",
     "wof:parent_id":85672309,
     "wof:placetype":"county",

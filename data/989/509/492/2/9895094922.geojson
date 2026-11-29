@@ -9,7 +9,20 @@
     "geom:bbox":"58.14973,26.44004,58.14973,26.44004",
     "geom:latitude":26.44004,
     "geom:longitude":58.14973,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"9523757",
+    "gn:asciiname":"Shahrestan-e Bashagard",
+    "gn:country_code":"IR",
+    "gn:dem":870,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9523757,
+    "gn:latitude":26.44004,
+    "gn:longitude":58.14973,
+    "gn:modification_date":"2023-07-12",
+    "gn:name":"Shahrest\u0101n-e Bash\u0101gard",
     "gn:population":35085,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9523757 (Shahrest\u0101n-e Bash\u0101gard): a level 2 division under GeoNames division 131222 (Hormozgan Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9523757"
+        },
+        {
+            "citation":"GeoNames row 9523757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9523757"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094922,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Bash\u0101gard",
     "wof:parent_id":85672337,
     "wof:placetype":"county",

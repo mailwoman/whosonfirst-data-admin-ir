@@ -9,6 +9,19 @@
     "geom:bbox":"60.78461,30.99869,60.78461,30.99869",
     "geom:latitude":30.99869,
     "geom:longitude":60.78461,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"13452433",
+    "gn:asciiname":"Shahrestan-e Nimruz",
+    "gn:country_code":"IR",
+    "gn:dem":638,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13452433,
+    "gn:latitude":30.99869,
+    "gn:longitude":60.78461,
+    "gn:modification_date":"2025-08-14",
+    "gn:name":"Shahrest\u0101n-e N\u012bmr\u016bz",
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13452433 (Shahrest\u0101n-e N\u012bmr\u016bz): a level 2 division under GeoNames division 1159456 (Sistan and Baluchestan Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13452433"
+        },
+        {
+            "citation":"GeoNames row 13452433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13452433"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895094935,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"N\u012bmr\u016bz",
     "wof:parent_id":85672405,
     "wof:placetype":"county",

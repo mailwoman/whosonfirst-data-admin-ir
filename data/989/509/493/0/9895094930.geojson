@@ -9,7 +9,20 @@
     "geom:bbox":"47.48995,33.2796,47.48995,33.2796",
     "geom:latitude":33.2796,
     "geom:longitude":47.48995,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11962671",
+    "gn:asciiname":"Rumeshkhan County",
+    "gn:country_code":"IR",
+    "gn:dem":1091,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11962671,
+    "gn:latitude":33.2796,
+    "gn:longitude":47.48995,
+    "gn:modification_date":"2024-07-25",
+    "gn:name":"Rumeshkhan County",
     "gn:population":39058,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 11962671 (Rumeshkhan County): a level 2 division under GeoNames division 125605 (Lorestan Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11962671"
+        },
+        {
+            "citation":"GeoNames row 11962671: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11962671"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094930,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Rumeshkhan",
     "wof:parent_id":85672329,
     "wof:placetype":"county",
