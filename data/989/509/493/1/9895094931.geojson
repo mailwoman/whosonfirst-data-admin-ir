@@ -9,7 +9,20 @@
     "geom:bbox":"52.82364,36.57914,52.82364,36.57914",
     "geom:latitude":36.57914,
     "geom:longitude":52.82364,
+    "gn:admin1_code":"35",
+    "gn:admin2_code":"11962672",
+    "gn:asciiname":"Simorgh County",
+    "gn:country_code":"IR",
+    "gn:dem":-7,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11962672,
+    "gn:latitude":36.57914,
+    "gn:longitude":52.82364,
+    "gn:modification_date":"2024-07-25",
+    "gn:name":"Simorgh County",
     "gn:population":19376,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 11962672 (Simorgh County): a level 2 division under GeoNames division 124544 (Mazandaran Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11962672"
+        },
+        {
+            "citation":"GeoNames row 11962672: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11962672"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094931,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Simorgh",
     "wof:parent_id":85672303,
     "wof:placetype":"county",

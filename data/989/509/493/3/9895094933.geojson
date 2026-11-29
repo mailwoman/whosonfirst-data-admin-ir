@@ -9,6 +9,19 @@
     "geom:bbox":"46.89901,33.67952,46.89901,33.67952",
     "geom:latitude":33.67952,
     "geom:longitude":46.89901,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"12543583",
+    "gn:asciiname":"Chardaval",
+    "gn:country_code":"IR",
+    "gn:dem":1178,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12543583,
+    "gn:latitude":33.67952,
+    "gn:longitude":46.89901,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Chard\u0101val",
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12543583 (Chard\u0101val): a level 2 division under GeoNames division 130801 (Ilam Province).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12543583"
+        },
+        {
+            "citation":"GeoNames row 12543583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12543583"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094933,
-    "wof:lastmodified":1795895594,
+    "wof:lastmodified":1795932633,
     "wof:name":"Chard\u0101val",
     "wof:parent_id":85672333,
     "wof:placetype":"county",
