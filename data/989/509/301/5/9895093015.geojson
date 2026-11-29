@@ -9,7 +9,19 @@
     "geom:bbox":"51.03457,35.60709,51.03457,35.60709",
     "geom:latitude":35.60709,
     "geom:longitude":51.03457,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"Vahidiyeh",
+    "gn:country_code":"IR",
+    "gn:dem":1118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":8420881,
+    "gn:latitude":35.60709,
+    "gn:longitude":51.03457,
+    "gn:modification_date":"2026-06-01",
+    "gn:name":"Va\u1e29\u012bd\u012byeh",
     "gn:population":33249,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720439 (Shahriar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8420881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8420881"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093015,
-    "wof:lastmodified":1795747209,
+    "wof:lastmodified":1795932633,
     "wof:name":"Va\u1e29\u012bd\u012byeh",
     "wof:parent_id":1108720439,
     "wof:placetype":"locality",

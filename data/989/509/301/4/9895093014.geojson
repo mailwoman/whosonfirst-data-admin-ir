@@ -9,7 +9,19 @@
     "geom:bbox":"51.3787,32.3564,51.3787,32.3564",
     "geom:latitude":32.3564,
     "geom:longitude":51.3787,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Varnamkhvast",
+    "gn:country_code":"IR",
+    "gn:dem":1702,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":418444,
+    "gn:latitude":32.3564,
+    "gn:longitude":51.3787,
+    "gn:modification_date":"2026-03-02",
+    "gn:name":"Varn\u0101mkhv\u0101st",
     "gn:population":18700,
+    "gn:timezone":"Asia/Tehran",
     "iso:country":"IR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720187 (Lenjan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 418444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/418444"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093014,
-    "wof:lastmodified":1795747209,
+    "wof:lastmodified":1795932633,
     "wof:name":"Varn\u0101mkhv\u0101st",
     "wof:parent_id":1108720187,
     "wof:placetype":"locality",
