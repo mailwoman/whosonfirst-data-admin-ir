@@ -26,6 +26,12 @@
     "lbl:bbox":"61.793,31.0003,61.833,31.0403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431226723859: \"610a8cc7-0641-46aa-b306-52f8404f19b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113098
+        "gn:id":1113098,
+        "ovtr:id":"610a8cc7-0641-46aa-b306-52f8404f19b8"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbd828f46fe6055a4fa31b7b0ebc3e8a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226539955,
-    "wof:lastmodified":1566720415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pukak",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

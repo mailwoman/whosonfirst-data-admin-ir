@@ -26,6 +26,12 @@
     "lbl:bbox":"59.05324,32.78923,59.09324,32.82923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998487947903: \"18127da1-45f4-4f9b-9fa8-15339eb3ccc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118606
+        "gn:id":118606,
+        "ovtr:id":"18127da1-45f4-4f9b-9fa8-15339eb3ccc2"
     },
     "wof:country":"IR",
     "wof:geomhash":"d457436cb2fee821a0e78c8f5d606f16",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276793961,
-    "wof:lastmodified":1566717474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rekat-e `Olya",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

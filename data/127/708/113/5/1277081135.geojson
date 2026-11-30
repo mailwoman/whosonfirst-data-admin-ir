@@ -26,6 +26,12 @@
     "lbl:bbox":"50.37944,31.49944,50.41944,31.53944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864692294855: \"d1fad219-8027-4f75-b2e3-9ff9e695bd94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":15067,
+        "ovtr:id":"d1fad219-8027-4f75-b2e3-9ff9e695bd94",
         "wk:page":"Deh_Now-ye_Barez"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1277081135,
-    "wof:lastmodified":1566717131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Now-ye Barez",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

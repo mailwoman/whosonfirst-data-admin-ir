@@ -26,6 +26,12 @@
     "lbl:bbox":"52.97022,35.95222,53.01022,35.99222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698407539549: \"a7d235f1-6e2b-4054-b96c-056414ccb78c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":33477,
+        "ovtr:id":"a7d235f1-6e2b-4054-b96c-056414ccb78c",
         "wk:page":"Ziarat_Sar"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243507921,
-    "wof:lastmodified":1566719621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziarat Sar",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

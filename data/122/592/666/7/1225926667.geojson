@@ -26,6 +26,12 @@
     "lbl:bbox":"50.20419,31.66078,50.24419,31.70078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580444246055: \"5bf35d56-44bc-4f47-8cbe-8e4d57f8db6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14734,
+        "ovtr:id":"5bf35d56-44bc-4f47-8cbe-8e4d57f8db6e",
         "wk:page":"Sheykh_Madi"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1225926667,
-    "wof:lastmodified":1566720062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Mehdi",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

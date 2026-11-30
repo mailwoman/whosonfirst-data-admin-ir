@@ -26,6 +26,12 @@
     "lbl:bbox":"50.79232,36.78148,50.83232,36.82148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862214795811: \"3855ab6a-d328-480b-8261-9a52a94a246e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7786779,
+        "ovtr:id":"3855ab6a-d328-480b-8261-9a52a94a246e",
         "wk:page":"Aqa_Moqim_Mahalleh"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293936877,
-    "wof:lastmodified":1566716935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqa Moqim Mahalleh",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

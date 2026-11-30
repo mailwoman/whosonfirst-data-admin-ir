@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64667,36.48,52.68667,36.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349185212088: \"81366440-ae9c-4739-96fe-67aa5202a0ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11190,
+        "ovtr:id":"81366440-ae9c-4739-96fe-67aa5202a0ef",
         "wk:page":"Yursiah-e_Kola_Mahalleh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326670113,
-    "wof:lastmodified":1566715620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yursiah-e Kola Mahalleh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

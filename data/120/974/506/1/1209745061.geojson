@@ -26,6 +26,12 @@
     "lbl:bbox":"57.66091,37.33714,57.70091,37.37714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401953757365: \"42eea91f-4291-4782-861f-3a379bb82fdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119325
+        "gn:id":119325,
+        "ovtr:id":"42eea91f-4291-4782-861f-3a379bb82fdf"
     },
     "wof:country":"IR",
     "wof:geomhash":"82cad9bc556ade07b9682d1039b35185",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209745061,
-    "wof:lastmodified":1566718062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qezel Hesar",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

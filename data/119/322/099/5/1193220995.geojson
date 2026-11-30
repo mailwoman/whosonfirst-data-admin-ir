@@ -26,6 +26,12 @@
     "lbl:bbox":"54.76706,36.9964,54.80706,37.0364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816906975040: \"1863c320-8b4a-4078-bd4e-12c917579005\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40094,
+        "ovtr:id":"1863c320-8b4a-4078-bd4e-12c917579005",
         "wk:page":"Hasan_Tabib"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1193220995,
-    "wof:lastmodified":1566718260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasan Tabib",
     "wof:parent_id":1108719799,
     "wof:placetype":"locality",

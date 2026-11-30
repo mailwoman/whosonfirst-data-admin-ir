@@ -26,6 +26,12 @@
     "lbl:bbox":"48.58237,36.67144,48.62237,36.71144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393520138261: \"7eda3d24-0978-4404-900f-a4e158c4d103\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":10729,
+        "ovtr:id":"7eda3d24-0978-4404-900f-a4e158c4d103",
         "wk:page":"Qiasabad,_Zanjan"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327272965,
-    "wof:lastmodified":1566716023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghiasabad",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

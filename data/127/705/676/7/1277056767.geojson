@@ -26,6 +26,12 @@
     "lbl:bbox":"55.5867,27.4394,55.6267,27.4794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263188272164: \"2d1c177f-c086-4aa8-993a-b71e9cfce551\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":47916,
+        "ovtr:id":"2d1c177f-c086-4aa8-993a-b71e9cfce551",
         "wk:page":"Parkan-e_Al-e_Musa"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1277056767,
-    "wof:lastmodified":1566717375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parkan-e Al-e Musa",
     "wof:parent_id":1108720127,
     "wof:placetype":"locality",

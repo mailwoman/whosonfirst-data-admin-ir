@@ -26,6 +26,12 @@
     "lbl:bbox":"59.09611,33.67847,59.13611,33.71847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646488330971: \"ccaf5f5a-0507-4b16-9e80-a3ab2464fc34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129353
+        "gn:id":129353,
+        "ovtr:id":"ccaf5f5a-0507-4b16-9e80-a3ab2464fc34"
     },
     "wof:country":"IR",
     "wof:geomhash":"450db71ec659060e33b54fdcce9cb4c5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292933633,
-    "wof:lastmodified":1566716721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akbariyeh",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2841,28.8881,61.3241,28.9281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858306476554: \"9a5a6bac-99ae-44b8-9c16-5cca7e501525\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7010050
+        "gn:id":7010050,
+        "ovtr:id":"9a5a6bac-99ae-44b8-9c16-5cca7e501525"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226456867,
-    "wof:lastmodified":1706239887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mand Ali",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

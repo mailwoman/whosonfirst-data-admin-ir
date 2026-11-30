@@ -26,6 +26,12 @@
     "lbl:bbox":"55.60289,37.44162,55.64289,37.48162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563478010311: \"6b09f75e-58ad-4f47-8f5a-d9f9a172d711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9434
+        "gn:id":9434,
+        "ovtr:id":"6b09f75e-58ad-4f47-8f5a-d9f9a172d711"
     },
     "wof:country":"IR",
     "wof:geomhash":"c12fe98e175d28f24e0a8e34c6f4f3eb",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209758575,
-    "wof:lastmodified":1566718142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekkeh Quz-e Sofla",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

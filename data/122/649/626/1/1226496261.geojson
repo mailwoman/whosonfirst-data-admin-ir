@@ -26,6 +26,12 @@
     "lbl:bbox":"49.14551,34.76002,49.18551,34.80002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273331697314: \"67eb98c6-53ad-456a-8813-29697d61b90b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":112282
+        "gn:id":112282,
+        "ovtr:id":"67eb98c6-53ad-456a-8813-29697d61b90b"
     },
     "wof:country":"IR",
     "wof:geomhash":"5fbbc62e30b73d4073e03262aadeb28b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226496261,
-    "wof:lastmodified":1566720302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Validabad",
     "wof:parent_id":1108720159,
     "wof:placetype":"locality",

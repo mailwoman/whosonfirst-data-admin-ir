@@ -26,6 +26,12 @@
     "lbl:bbox":"49.12061,34.4601,49.16061,34.5001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053089309912: \"a44ce8a2-c433-4468-89f6-840ca5f0691a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14293
+        "gn:id":14293,
+        "ovtr:id":"a44ce8a2-c433-4468-89f6-840ca5f0691a"
     },
     "wof:country":"IR",
     "wof:geomhash":"55ba232095edff56f4e6a94dcd299801",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276705231,
-    "wof:lastmodified":1566717489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahpurabad",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

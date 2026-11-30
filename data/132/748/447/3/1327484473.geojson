@@ -26,6 +26,12 @@
     "lbl:bbox":"51.75536,30.84837,51.79536,30.88837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081270067260: \"dc09cf13-6b59-44ec-890f-165c25f94b8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47327
+        "gn:id":47327,
+        "ovtr:id":"dc09cf13-6b59-44ec-890f-165c25f94b8f"
     },
     "wof:country":"IR",
     "wof:geomhash":"100d2ff3e125d69835c62d62751db60c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327484473,
-    "wof:lastmodified":1566715725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad-e Pa'in",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

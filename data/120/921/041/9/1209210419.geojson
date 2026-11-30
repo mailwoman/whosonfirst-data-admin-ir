@@ -26,6 +26,12 @@
     "lbl:bbox":"48.85105,37.67667,48.89105,37.71667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502163011703: \"e42adb8b-b328-425c-b959-42faa8b73578\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11171934
+        "gn:id":11171934,
+        "ovtr:id":"e42adb8b-b328-425c-b959-42faa8b73578"
     },
     "wof:country":"IR",
     "wof:geomhash":"8db203a9be0b2cdf449e4e763ed2a578",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209210419,
-    "wof:lastmodified":1566718098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gijav",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

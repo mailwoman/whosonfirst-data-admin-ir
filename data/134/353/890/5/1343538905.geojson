@@ -26,6 +26,12 @@
     "lbl:bbox":"54.34502,26.63367,54.38502,26.67367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407257069156: \"f7703c4c-ea11-43d0-a0c8-5f7cd5856f0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7612343
+        "gn:id":7612343,
+        "ovtr:id":"f7703c4c-ea11-43d0-a0c8-5f7cd5856f0f"
     },
     "wof:country":"IR",
     "wof:geomhash":"573f1aa3ad1f023485ac5416d911994f",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343538905,
-    "wof:lastmodified":1566716090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandar-e Hoseyniyeh",
     "wof:parent_id":1108719869,
     "wof:placetype":"locality",

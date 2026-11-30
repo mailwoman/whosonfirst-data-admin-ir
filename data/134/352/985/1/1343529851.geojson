@@ -26,6 +26,12 @@
     "lbl:bbox":"48.78359,33.52464,48.82359,33.56464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360105486202: \"bd4b4f73-ee77-469b-b6f6-2777b8340a8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118791
+        "gn:id":118791,
+        "ovtr:id":"bd4b4f73-ee77-469b-b6f6-2777b8340a8d"
     },
     "wof:country":"IR",
     "wof:geomhash":"98f0eb93fb127bf400375526da744313",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343529851,
-    "wof:lastmodified":1566716111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangrazan-e `Olya",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

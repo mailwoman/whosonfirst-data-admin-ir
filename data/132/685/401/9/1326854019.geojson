@@ -26,6 +26,12 @@
     "lbl:bbox":"61.72799,31.08189,61.76799,31.12189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505551592376: \"3891ef1b-fa2c-4ffe-8702-d4704de5883b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113193,
+        "ovtr:id":"3891ef1b-fa2c-4ffe-8702-d4704de5883b",
         "wk:page":"Deh-e_Hoseyn_Ali_Khan"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326854019,
-    "wof:lastmodified":1566715804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Hoseyn`ali Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

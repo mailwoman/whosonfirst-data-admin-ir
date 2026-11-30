@@ -26,6 +26,12 @@
     "lbl:bbox":"49.28145,33.67985,49.32145,33.71985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885761470593: \"1774b2d2-7562-47cd-b9d4-197bc73ab43b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125581,
+        "ovtr:id":"1774b2d2-7562-47cd-b9d4-197bc73ab43b",
         "wk:page":"Lowzdar-e_Vosta"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1360129425,
-    "wof:lastmodified":1566718988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lowzdar-e Vasat",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

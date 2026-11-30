@@ -26,6 +26,12 @@
     "lbl:bbox":"51.28582,30.61309,51.32582,30.65309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502147028956: \"51bf53c5-7e81-4a68-b3be-6929307f05f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7490674,
+        "ovtr:id":"51bf53c5-7e81-4a68-b3be-6929307f05f6",
         "wk:page":"Qasemabad-e_Jalil"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276154485,
-    "wof:lastmodified":1566717466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasemabad-e Jalil",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

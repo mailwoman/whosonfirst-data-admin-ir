@@ -26,6 +26,12 @@
     "lbl:bbox":"59.72778,36.0625,59.76778,36.1025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180522730258: \"5227cc5c-6024-4c46-9c76-57f29f638afa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141003
+        "gn:id":141003,
+        "ovtr:id":"5227cc5c-6024-4c46-9c76-57f29f638afa"
     },
     "wof:country":"IR",
     "wof:geomhash":"db9c9bc41e20e0542b9850d18061ec54",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259611915,
-    "wof:lastmodified":1566719948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baz Howz-e Pa'in",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

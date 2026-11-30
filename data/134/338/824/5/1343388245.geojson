@@ -26,6 +26,12 @@
     "lbl:bbox":"59.45898,32.51433,59.49898,32.55433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725080425543: \"a4df2c28-3565-4392-bec3-349142f7f2c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129269,
+        "ovtr:id":"a4df2c28-3565-4392-bec3-349142f7f2c5",
         "wk:page":"Kalateh-ye_Soleyman"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343388245,
-    "wof:lastmodified":1566716039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Soleyman",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.5406,27.0996,59.5806,27.1396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601509208746: \"8c9bf8a7-b494-421a-86a2-38bb3b143f17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125000,
+        "ovtr:id":"8c9bf8a7-b494-421a-86a2-38bb3b143f17",
         "wk:page":"Mand-e_Bala"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259483115,
-    "wof:lastmodified":1566719877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mand-e Bala",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

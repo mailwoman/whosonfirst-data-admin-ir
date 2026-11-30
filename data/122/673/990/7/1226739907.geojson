@@ -26,6 +26,12 @@
     "lbl:bbox":"48.71594,37.75946,48.75594,37.79946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555952998809: \"103d0e16-5f2f-4cf5-b709-8155de897dd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11597177
+        "gn:id":11597177,
+        "ovtr:id":"103d0e16-5f2f-4cf5-b709-8155de897dd8"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfb0c384f7f3f0fbc6671510e6965f2d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226739907,
-    "wof:lastmodified":1566720127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varam Heram",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

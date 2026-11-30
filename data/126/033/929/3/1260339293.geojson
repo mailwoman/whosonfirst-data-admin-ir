@@ -26,6 +26,12 @@
     "lbl:bbox":"51.44589,31.63052,51.48589,31.67052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285062893051: \"ebc719d8-6cb6-465f-a206-4eaaf4362b80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131125
+        "gn:id":131125,
+        "ovtr:id":"ebc719d8-6cb6-465f-a206-4eaaf4362b80"
     },
     "wof:country":"IR",
     "wof:geomhash":"1500187ef6fa234ad7a72747f22d132e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260339293,
-    "wof:lastmodified":1566718564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad-e Vardasht",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

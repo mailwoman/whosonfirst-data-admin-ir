@@ -26,6 +26,12 @@
     "lbl:bbox":"47.53,34.26333,47.57,34.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637789677906: \"d3300028-b69d-4f55-bb06-1f1535bbc7af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24358
+        "gn:id":24358,
+        "ovtr:id":"d3300028-b69d-4f55-bb06-1f1535bbc7af"
     },
     "wof:country":"IR",
     "wof:geomhash":"0a634f122a580fabad63c31e0b611861",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309977471,
-    "wof:lastmodified":1566719146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarab `Aliabad",
     "wof:parent_id":1108720051,
     "wof:placetype":"locality",

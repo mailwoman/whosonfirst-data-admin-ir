@@ -26,6 +26,12 @@
     "lbl:bbox":"50.5152,34.2592,50.5552,34.2992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011577014854: \"1cd79fe0-ff6c-4c80-8b63-60e6a25b658f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":403722
+        "gn:id":403722,
+        "ovtr:id":"1cd79fe0-ff6c-4c80-8b63-60e6a25b658f"
     },
     "wof:country":"IR",
     "wof:geomhash":"f0fd4b866b1eed7b47fb6c545d5c80cb",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243582959,
-    "wof:lastmodified":1566719643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajjiabad-e Neyzar",
     "wof:parent_id":1108720321,
     "wof:placetype":"locality",

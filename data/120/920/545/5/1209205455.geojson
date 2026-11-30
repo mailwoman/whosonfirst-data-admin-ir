@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8574,29.5964,52.8974,29.6364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115359720906: \"da628282-ccd1-4e92-9dfc-3936cdb2f82f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":113173,
+        "ovtr:id":"da628282-ccd1-4e92-9dfc-3936cdb2f82f",
         "wk:page":"Tarbor-e_Sadat"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209205455,
-    "wof:lastmodified":1566718035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarbor-e Sadat",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

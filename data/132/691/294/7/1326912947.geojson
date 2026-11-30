@@ -26,6 +26,12 @@
     "lbl:bbox":"48.731,31.4103,48.771,31.4503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413945915609: \"ec62e36a-ba05-4926-9e1a-47917538b333\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648623
+        "gn:id":6648623,
+        "ovtr:id":"ec62e36a-ba05-4926-9e1a-47917538b333"
     },
     "wof:country":"IR",
     "wof:geomhash":"1816e0c8b3b7b430155535fca561d36f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326912947,
-    "wof:lastmodified":1566715914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabi Akram",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

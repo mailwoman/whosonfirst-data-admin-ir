@@ -26,6 +26,12 @@
     "lbl:bbox":"49.32931,37.20885,49.36931,37.24885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705786178096: \"f3dccadd-c4a3-4112-974b-7ca2c3715cac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132162
+        "gn:id":132162,
+        "ovtr:id":"f3dccadd-c4a3-4112-974b-7ca2c3715cac"
     },
     "wof:country":"IR",
     "wof:geomhash":"e840aa6b8ec766ad13bdb24367615b41",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225841745,
-    "wof:lastmodified":1566720464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halqeh Sar",
     "wof:parent_id":1108720013,
     "wof:placetype":"locality",

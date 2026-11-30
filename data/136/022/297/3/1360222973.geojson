@@ -26,6 +26,12 @@
     "lbl:bbox":"55.95033,31.8197,55.99033,31.8597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524127883129: \"8fbcf500-d411-4b86-8b2e-64ae47434a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141711
+        "gn:id":141711,
+        "ovtr:id":"8fbcf500-d411-4b86-8b2e-64ae47434a0a"
     },
     "wof:country":"IR",
     "wof:geomhash":"1b6c12b9ed3002cbb1337c3aeff5a11f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360222973,
-    "wof:lastmodified":1566719007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamuyeh",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

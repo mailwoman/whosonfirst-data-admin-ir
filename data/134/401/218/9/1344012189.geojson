@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4363,39.3613,47.4763,39.4013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807789459822: \"e11818ae-451f-485d-a86a-6a5f78e50ddb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17448
+        "gn:id":17448,
+        "ovtr:id":"e11818ae-451f-485d-a86a-6a5f78e50ddb"
     },
     "wof:country":"IR",
     "wof:geomhash":"60a6e25dd60e7f647d2b3f84e10e885c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344012189,
-    "wof:lastmodified":1566716184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buju-ye Vasat",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

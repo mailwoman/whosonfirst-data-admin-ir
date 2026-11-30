@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5881,30.7918,61.6281,30.8318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944262499996: \"7b16cedf-1041-4112-841c-532748eaff1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114162
+        "gn:id":1114162,
+        "ovtr:id":"7b16cedf-1041-4112-841c-532748eaff1e"
     },
     "wof:country":"IR",
     "wof:geomhash":"468214c9796da01a5090855dcf654cd2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209621029,
-    "wof:lastmodified":1566717687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Hashem Zahi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

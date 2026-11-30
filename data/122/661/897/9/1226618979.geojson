@@ -26,6 +26,12 @@
     "lbl:bbox":"48.58019,30.58414,48.62019,30.62414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877388384041: \"fc10b39d-5b07-4ee1-b768-7128d9608629\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":12661,
+        "ovtr:id":"fc10b39d-5b07-4ee1-b768-7128d9608629",
         "wk:page":"Shaverdi"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226618979,
-    "wof:lastmodified":1566720225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaverdi",
     "wof:parent_id":1108720425,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7622,37.5114,47.8022,37.5514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040721398990: \"2337b1e5-d786-4090-a884-f3c08e6d7da7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22839,
+        "ovtr:id":"2337b1e5-d786-4090-a884-f3c08e6d7da7",
         "wk:page":"Baranliq-e_Madad_Khan"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259436871,
-    "wof:lastmodified":1566720029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baranlaq-e Madad Khan",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.60967,36.80241,47.64967,36.84241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602834686331: \"c8f8c036-e72c-4ea7-b389-62cd57f1b2e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26401
+        "gn:id":26401,
+        "ovtr:id":"c8f8c036-e72c-4ea7-b389-62cd57f1b2e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"74d9d0ab1a317abeb53335f94f3eefc4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310144675,
-    "wof:lastmodified":1566718664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saraqol",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

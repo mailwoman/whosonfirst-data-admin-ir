@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0725,37.6131,45.1125,37.6531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369366564477: \"71cf5f00-a67c-4cb7-9de3-47e16be1247a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18576
+        "gn:id":18576,
+        "ovtr:id":"71cf5f00-a67c-4cb7-9de3-47e16be1247a"
     },
     "wof:country":"IR",
     "wof:geomhash":"018497cd167838c0dca3927d1c1b8cc4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360198221,
-    "wof:lastmodified":1566719099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marangalu-ye Kuchek",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

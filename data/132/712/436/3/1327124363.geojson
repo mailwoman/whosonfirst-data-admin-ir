@@ -26,6 +26,12 @@
     "lbl:bbox":"49.79122,37.20477,49.83122,37.24477",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003266411998: \"55839415-27f5-4dfc-9ed0-235a97457f5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139695,
+        "ovtr:id":"55839415-27f5-4dfc-9ed0-235a97457f5c",
         "wk:page":"Chahar_Deh,_Gilan"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1327124363,
-    "wof:lastmodified":1566715711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Deh",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

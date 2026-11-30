@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3063,33.355,52.3463,33.395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566691473700: \"e1299040-7f20-4a66-a5b8-e7066dde6b99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6899814,
+        "ovtr:id":"e1299040-7f20-4a66-a5b8-e7066dde6b99",
         "wk:page":"Aliabad,_Olya"
     },
     "wof:country":"IR",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209057315,
-    "wof:lastmodified":1566717998,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

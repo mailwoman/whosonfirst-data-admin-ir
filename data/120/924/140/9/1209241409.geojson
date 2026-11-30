@@ -26,6 +26,12 @@
     "lbl:bbox":"57.53025,37.53931,57.57025,37.57931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616045670809: \"6fcfa11b-ca6c-4819-b8d4-6499a532967d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115208
+        "gn:id":115208,
+        "ovtr:id":"6fcfa11b-ca6c-4819-b8d4-6499a532967d"
     },
     "wof:country":"IR",
     "wof:geomhash":"ff0314bc4fe1534cde8172b8026efd7b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209241409,
-    "wof:lastmodified":1566717820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Sheykh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

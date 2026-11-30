@@ -26,6 +26,12 @@
     "lbl:bbox":"49.6921,30.4149,49.7321,30.4549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639675692057: \"7eb3502a-94a8-47df-b496-c348fbe15524\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117946
+        "gn:id":117946,
+        "ovtr:id":"7eb3502a-94a8-47df-b496-c348fbe15524"
     },
     "wof:country":"IR",
     "wof:geomhash":"4a751c62bb18fbce73b19e279bfc494d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226412403,
-    "wof:lastmodified":1566720340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarkhareh-ye `Olya",
     "wof:parent_id":1108720057,
     "wof:placetype":"locality",

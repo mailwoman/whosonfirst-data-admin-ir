@@ -26,6 +26,12 @@
     "lbl:bbox":"52.42824,36.4855,52.46824,36.5255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477884537917: \"32995833-879b-4c69-ac4d-d15bdfed5787\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8056
+        "gn:id":8056,
+        "ovtr:id":"32995833-879b-4c69-ac4d-d15bdfed5787"
     },
     "wof:country":"IR",
     "wof:geomhash":"946e92fc49c03c611da7d8438cd74c4b",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1310159003,
-    "wof:lastmodified":1566718628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davud Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

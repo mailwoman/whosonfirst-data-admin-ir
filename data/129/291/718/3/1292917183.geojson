@@ -26,6 +26,12 @@
     "lbl:bbox":"45.37,36.2812,45.41,36.3212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845417588829: \"d6814264-aa4d-4b78-9903-bb54b6f89a54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6676837,
+        "ovtr:id":"d6814264-aa4d-4b78-9903-bb54b6f89a54",
         "wk:page":"Kudaleh"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1292917183,
-    "wof:lastmodified":1566716986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kudaleh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.10138,37.5373,45.14138,37.5773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029559423536: \"49f89f00-d80a-4f17-a651-1915f49710a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18532,
+        "ovtr:id":"49f89f00-d80a-4f17-a651-1915f49710a5",
         "wk:page":"Sadaqeh"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1276557029,
-    "wof:lastmodified":1566717509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadaqeh",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

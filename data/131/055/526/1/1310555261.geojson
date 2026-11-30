@@ -26,6 +26,12 @@
     "lbl:bbox":"49.2833,34.2332,49.3233,34.2732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819318290960: \"0871ae57-57f9-4c91-ad4e-09a7b6753671\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128566
+        "gn:id":128566,
+        "ovtr:id":"0871ae57-57f9-4c91-ad4e-09a7b6753671"
     },
     "wof:country":"IR",
     "wof:geomhash":"f239c9c3975cc09e4ccc4f3b4914f2f7",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310555261,
-    "wof:lastmodified":1566718754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkan",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

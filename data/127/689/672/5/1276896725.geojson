@@ -26,6 +26,12 @@
     "lbl:bbox":"51.41901,30.68367,51.45901,30.72367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701882747444: \"d0726ce7-5b91-430b-afaf-64ffa8171247\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129101
+        "gn:id":129101,
+        "ovtr:id":"d0726ce7-5b91-430b-afaf-64ffa8171247"
     },
     "wof:country":"IR",
     "wof:geomhash":"296a3f519fefd159c708b9767d77f016",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276896725,
-    "wof:lastmodified":1566717205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalus-e Pa'in",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

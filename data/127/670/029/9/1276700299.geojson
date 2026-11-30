@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73821,36.38846,52.77821,36.42846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847415035304: \"8a2e1bc2-3a60-45c2-8628-ed14ceb4448f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7641844,
+        "ovtr:id":"8a2e1bc2-3a60-45c2-8628-ed14ceb4448f",
         "wk:page":"Mi_Kola"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276700299,
-    "wof:lastmodified":1566717486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mi Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

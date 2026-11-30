@@ -26,6 +26,12 @@
     "lbl:bbox":"49.73404,31.93057,49.77404,31.97057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703485508169: \"29042523-2ca4-45ff-8db6-f8cedb9f0368\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14382,
+        "ovtr:id":"29042523-2ca4-45ff-8db6-f8cedb9f0368",
         "wk:page":"Sartang-e_Shab_Kuri"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1327203979,
-    "wof:lastmodified":1566716013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sartang-e Shab Kuri",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

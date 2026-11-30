@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8573,29.0506,50.8973,29.0906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520865233443: \"e1e19222-af70-43bc-939a-9b34fbcebc00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116077
+        "gn:id":116077,
+        "ovtr:id":"e1e19222-af70-43bc-939a-9b34fbcebc00"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ca22319bf59c3968e1fbe9b098ae0fb",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326486761,
-    "wof:lastmodified":1566715862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Ahyara",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

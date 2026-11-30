@@ -26,6 +26,12 @@
     "lbl:bbox":"60.93803,27.58465,60.97803,27.62465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209379242164: \"701b70f3-5f74-47ef-9957-dc8e5fd74a6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161484,
+        "ovtr:id":"701b70f3-5f74-47ef-9957-dc8e5fd74a6f",
         "wk:page":"Dadkan,_Iran"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242583375,
-    "wof:lastmodified":1566719528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadkan-e Sofla",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

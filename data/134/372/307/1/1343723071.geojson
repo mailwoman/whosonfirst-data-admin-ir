@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5702,28.9994,57.6102,29.0394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171234526985: \"f51d778f-f52e-485e-b8f2-2bcd5513bb04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42761
+        "gn:id":42761,
+        "ovtr:id":"f51d778f-f52e-485e-b8f2-2bcd5513bb04"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d3fcd42345f0e9032befc76ce2a3d14",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343723071,
-    "wof:lastmodified":1566716560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darva",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

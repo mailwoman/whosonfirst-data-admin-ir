@@ -26,6 +26,12 @@
     "lbl:bbox":"50.23064,31.59056,50.27064,31.63056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797093848095: \"14a8ffb1-b63c-41ed-a06f-018252a7db47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123903
+        "gn:id":123903,
+        "ovtr:id":"14a8ffb1-b63c-41ed-a06f-018252a7db47"
     },
     "wof:country":"IR",
     "wof:geomhash":"eed42367440db8d568d7fcdcbdbcdb33",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226125155,
-    "wof:lastmodified":1566720336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Ahmad",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

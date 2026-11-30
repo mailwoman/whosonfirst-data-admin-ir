@@ -26,6 +26,12 @@
     "lbl:bbox":"46.51417,34.61972,46.55417,34.65972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534344067762: \"545886ba-a0db-4779-bcc7-1605059d5e89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24473
+        "gn:id":24473,
+        "ovtr:id":"545886ba-a0db-4779-bcc7-1605059d5e89"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a9a1b6718350bf919e8eba41850c9cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310672059,
-    "wof:lastmodified":1566718952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koreh",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

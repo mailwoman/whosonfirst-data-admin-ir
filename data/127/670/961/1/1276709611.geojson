@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2686,38.1153,48.3086,38.1553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173844747160: \"cc819eae-435f-4e32-8174-51e206f42b12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111372,
+        "ovtr:id":"cc819eae-435f-4e32-8174-51e206f42b12",
         "wk:page":"Zardalu%2C_Ardabil"
     },
     "wof:country":"IR",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1276709611,
-    "wof:lastmodified":1566717485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zardalu",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.46278,26.53028,61.50278,26.57028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412414883063: \"93166f13-0245-449f-82ee-2903ab62c69e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114736
+        "gn:id":1114736,
+        "ovtr:id":"93166f13-0245-449f-82ee-2903ab62c69e"
     },
     "wof:country":"IR",
     "wof:geomhash":"3937dd4986dd7892629d5d29450220f5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309838597,
-    "wof:lastmodified":1566719169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darajindan",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

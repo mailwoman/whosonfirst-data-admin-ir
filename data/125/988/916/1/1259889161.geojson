@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3724,37.0369,45.4124,37.0769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173166891647: \"1cc040aa-1f1e-4a0b-ba3f-35cdf7ee117c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17923
+        "gn:id":17923,
+        "ovtr:id":"1cc040aa-1f1e-4a0b-ba3f-35cdf7ee117c"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e613cb7ce13f1c867da73ab4567086a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259889161,
-    "wof:lastmodified":1566720025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahriz-e `Ajam",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

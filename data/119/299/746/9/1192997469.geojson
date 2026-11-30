@@ -27,6 +27,12 @@
     "lbl:bbox":"45.89222,34.46806,45.93222,34.50806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214881969261: \"88f33eae-3e03-4f32-a9d1-9c8dd11a54ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25673
+        "gn:id":25673,
+        "ovtr:id":"88f33eae-3e03-4f32-a9d1-9c8dd11a54ac"
     },
     "wof:country":"IR",
     "wof:geomhash":"f86fa282a0446d0fdd2634b0f02c334a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1192997469,
-    "wof:lastmodified":1566718313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habib Reza Veys",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

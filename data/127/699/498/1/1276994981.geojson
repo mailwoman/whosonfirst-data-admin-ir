@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0173,37.6596,45.0573,37.6996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178590897481: \"f7573690-6fbd-4efd-bec5-8d0732d41800\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18660
+        "gn:id":18660,
+        "ovtr:id":"f7573690-6fbd-4efd-bec5-8d0732d41800"
     },
     "wof:country":"IR",
     "wof:geomhash":"82b7747b88526c730307824415cdaa18",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276994981,
-    "wof:lastmodified":1566717512,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Arablu-ye Darreh",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

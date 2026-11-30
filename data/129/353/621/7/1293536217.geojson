@@ -26,6 +26,12 @@
     "lbl:bbox":"56.63753,30.81609,56.67753,30.85609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071710401187: \"80ed7ead-c71f-40f3-a6f6-eb60be466498\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144954
+        "gn:id":144954,
+        "ovtr:id":"80ed7ead-c71f-40f3-a6f6-eb60be466498"
     },
     "wof:country":"IR",
     "wof:geomhash":"5c3a3b695da7bead748c36922ca177aa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293536217,
-    "wof:lastmodified":1566716649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Panguyeh",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0388,38.9917,45.0788,39.0317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091388918082: \"ae9ecd99-d12d-4cd3-9039-92cddb75b46c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122422
+        "gn:id":122422,
+        "ovtr:id":"ae9ecd99-d12d-4cd3-9039-92cddb75b46c"
     },
     "wof:country":"IR",
     "wof:geomhash":"29a23cbb6114ea0a1e83244464a02b8c",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1193019509,
-    "wof:lastmodified":1566718216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazok-e Bala",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3993,34.368,46.4393,34.408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590021977328: \"894afc54-156a-4441-94d6-e0177a756642\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25194
+        "gn:id":25194,
+        "ovtr:id":"894afc54-156a-4441-94d6-e0177a756642"
     },
     "wof:country":"IR",
     "wof:geomhash":"be14fec006b81790d87e8e8ba9c457b7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327120411,
-    "wof:lastmodified":1566715710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabud Jub",
     "wof:parent_id":1108719933,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5221,29.1162,52.5621,29.1562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306253274477: \"c41f40c9-086f-4a13-825c-af2f91ab1cd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140035
+        "gn:id":140035,
+        "ovtr:id":"c41f40c9-086f-4a13-825c-af2f91ab1cd0"
     },
     "wof:country":"IR",
     "wof:geomhash":"bcfbc68140c7df48dfc4a9fb2a4e29c8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310698253,
-    "wof:lastmodified":1566718945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borzakan",
     "wof:parent_id":1108720009,
     "wof:placetype":"locality",

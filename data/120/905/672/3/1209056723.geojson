@@ -26,6 +26,12 @@
     "lbl:bbox":"55.48814,29.53503,55.52814,29.57503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467272878986: \"d9cf7ca0-40c0-4a58-a8f2-1c3acd36221b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405632
+        "gn:id":405632,
+        "ovtr:id":"d9cf7ca0-40c0-4a58-a8f2-1c3acd36221b"
     },
     "wof:country":"IR",
     "wof:geomhash":"8dcf727f41b51fb8a4ff086df4d7a49f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209056723,
-    "wof:lastmodified":1566717998,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abbasabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

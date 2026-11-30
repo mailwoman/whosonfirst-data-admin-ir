@@ -26,6 +26,12 @@
     "lbl:bbox":"57.40768,29.20432,57.44768,29.24432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683702072672: \"3ae1e94d-a87f-4ced-b719-80c118f50173\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42701,
+        "ovtr:id":"3ae1e94d-a87f-4ced-b719-80c118f50173",
         "wk:page":"Kedreng"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293351451,
-    "wof:lastmodified":1566716904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedreng",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

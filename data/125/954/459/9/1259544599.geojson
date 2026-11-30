@@ -26,6 +26,12 @@
     "lbl:bbox":"55.8285,29.1974,55.8685,29.2374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406747881143: \"956dabe3-1d07-4f37-9f77-ea14ebf8f0c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143657
+        "gn:id":143657,
+        "ovtr:id":"956dabe3-1d07-4f37-9f77-ea14ebf8f0c3"
     },
     "wof:country":"IR",
     "wof:geomhash":"4c642f83fb74b1584bfab84f6d0e1955",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1259544599,
-    "wof:lastmodified":1566719813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amirabad",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

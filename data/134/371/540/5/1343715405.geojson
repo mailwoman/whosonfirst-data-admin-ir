@@ -26,6 +26,12 @@
     "lbl:bbox":"52.37522,36.14418,52.41522,36.18418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319428706746: \"02303f44-95f4-4527-97c0-a85348037485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8116
+        "gn:id":8116,
+        "ovtr:id":"02303f44-95f4-4527-97c0-a85348037485"
     },
     "wof:country":"IR",
     "wof:geomhash":"1f9eef1a0e6f5ce2d15610ce27a5f96d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343715405,
-    "wof:lastmodified":1566716293,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Alamestan",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

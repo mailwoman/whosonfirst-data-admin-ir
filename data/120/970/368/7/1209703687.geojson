@@ -26,6 +26,12 @@
     "lbl:bbox":"56.99492,26.97437,57.03492,27.01437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382450008273: \"fb7297ad-0d2a-4851-aaf3-784d5c9fc136\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48571
+        "gn:id":48571,
+        "ovtr:id":"fb7297ad-0d2a-4851-aaf3-784d5c9fc136"
     },
     "wof:country":"IR",
     "wof:geomhash":"645f2e0db50911e836271e72f6ef2df9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209703687,
-    "wof:lastmodified":1566717779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Gar",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

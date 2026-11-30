@@ -26,6 +26,12 @@
     "lbl:bbox":"50.33731,37.04291,50.37731,37.08291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346656031283: \"c1c83d88-0b28-4f9b-9cc1-4481d3bd80d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28926,
+        "ovtr:id":"c1c83d88-0b28-4f9b-9cc1-4481d3bd80d3",
         "wk:page":"Sayyad_Mahalleh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276323923,
-    "wof:lastmodified":1566717295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sayyad Mahalleh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

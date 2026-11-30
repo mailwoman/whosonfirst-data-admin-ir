@@ -26,6 +26,12 @@
     "lbl:bbox":"58.26129,36.50836,58.30129,36.54836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786170304131: \"09795d0d-fbc0-4b4b-b06e-5cd7007b61aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7249
+        "gn:id":7249,
+        "ovtr:id":"09795d0d-fbc0-4b4b-b06e-5cd7007b61aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"f93779cae19e8be1697cea65c7ee9b80",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1293716353,
-    "wof:lastmodified":1566716797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garmab",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

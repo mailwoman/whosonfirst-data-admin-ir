@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7912,39.0141,47.8312,39.0541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265116711497: \"fe88dbd0-8da6-4a21-b83b-2155ccb7d03f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731086
+        "gn:id":6731086,
+        "ovtr:id":"fe88dbd0-8da6-4a21-b83b-2155ccb7d03f"
     },
     "wof:country":"IR",
     "wof:geomhash":"18682552615013f180c64bc29b779672",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193065287,
-    "wof:lastmodified":1566718220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shur Daraq-e Bala",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

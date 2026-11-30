@@ -26,6 +26,12 @@
     "lbl:bbox":"55.8051,30.4297,55.8451,30.4697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276065903624: \"580465be-a398-4436-ad55-01564dee8f3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405350
+        "gn:id":405350,
+        "ovtr:id":"580465be-a398-4436-ad55-01564dee8f3f"
     },
     "wof:country":"IR",
     "wof:geomhash":"b9fe947d498a9469ffb1194275bc96ad",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326680247,
-    "wof:lastmodified":1566715656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahimabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

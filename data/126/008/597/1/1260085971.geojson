@@ -26,6 +26,12 @@
     "lbl:bbox":"61.37223,27.30353,61.41223,27.34353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739668192038: \"8bf74d12-7651-47c0-b5be-35c99fa33d98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114815
+        "gn:id":1114815,
+        "ovtr:id":"8bf74d12-7651-47c0-b5be-35c99fa33d98"
     },
     "wof:country":"IR",
     "wof:geomhash":"116f32fd431d872fff0967ec5892863c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260085971,
-    "wof:lastmodified":1566718466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naserabad",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

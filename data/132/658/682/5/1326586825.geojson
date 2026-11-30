@@ -26,6 +26,12 @@
     "lbl:bbox":"51.9698,35.2785,52.0098,35.3185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254428019821: \"a8ed5d2b-a7be-4652-b191-4cb26d1964b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138533
+        "gn:id":138533,
+        "ovtr:id":"a8ed5d2b-a7be-4652-b191-4cb26d1964b4"
     },
     "wof:country":"IR",
     "wof:geomhash":"d6f80415780d7a253a7188bd39f6107c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326586825,
-    "wof:lastmodified":1566715612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshm Nadi",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

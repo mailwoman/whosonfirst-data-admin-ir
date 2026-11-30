@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1043,39.0631,48.1443,39.1031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234423960717: \"78b24102-b336-435f-b0bc-abcc0a383a58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38116,
+        "ovtr:id":"78b24102-b336-435f-b0bc-abcc0a383a58",
         "wk:page":"Qezel_Guney"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226491133,
-    "wof:lastmodified":1566720306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qezel Guni",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

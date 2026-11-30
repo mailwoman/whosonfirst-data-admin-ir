@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1045,35.2412,50.1445,35.2812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243882263793: \"ab531c3e-bce7-4e28-b75c-b914fdc40c11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":41907,
+        "ovtr:id":"ab531c3e-bce7-4e28-b75c-b914fdc40c11",
         "wk:page":"Azad_Kin"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326974901,
-    "wof:lastmodified":1566715894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azad Kin",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

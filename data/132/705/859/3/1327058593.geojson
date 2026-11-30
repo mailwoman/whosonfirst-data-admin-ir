@@ -26,6 +26,12 @@
     "lbl:bbox":"60.93006,35.8679,60.97006,35.9079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507694569915: \"7333b21e-0369-45eb-93d2-03b652bf3306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112927,
+        "ovtr:id":"7333b21e-0369-45eb-93d2-03b652bf3306",
         "wk:page":"Cheshmeh-ye_Azad"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327058593,
-    "wof:lastmodified":1566715749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh-ye Azad",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

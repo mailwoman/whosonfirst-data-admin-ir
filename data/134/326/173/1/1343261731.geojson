@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4102,28.8601,61.4502,28.9001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955046711107: \"566bd43a-9f51-4aa9-acd2-cb2af255f441\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159565
+        "gn:id":1159565,
+        "ovtr:id":"566bd43a-9f51-4aa9-acd2-cb2af255f441"
     },
     "wof:country":"IR",
     "wof:geomhash":"bc1e172b78fb97bce1f50e9dcc30fec0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343261731,
-    "wof:lastmodified":1566716542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harbek",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

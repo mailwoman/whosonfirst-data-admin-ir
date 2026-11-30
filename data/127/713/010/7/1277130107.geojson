@@ -26,6 +26,12 @@
     "lbl:bbox":"52.96206,36.07151,53.00206,36.11151",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697302962668: \"a02cc419-8449-47e0-8cce-1167a41eb8ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10958
+        "gn:id":10958,
+        "ovtr:id":"a02cc419-8449-47e0-8cce-1167a41eb8ba"
     },
     "wof:country":"IR",
     "wof:geomhash":"33c8b45904f3ff153032b7b3417cfafb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277130107,
-    "wof:lastmodified":1566717354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shir Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

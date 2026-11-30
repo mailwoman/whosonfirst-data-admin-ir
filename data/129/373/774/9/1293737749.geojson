@@ -26,6 +26,12 @@
     "lbl:bbox":"49.33974,34.1435,49.37974,34.1835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398567179985: \"c72d65d0-8d6c-4bc1-8a91-b0a191fca1da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136487,
+        "ovtr:id":"c72d65d0-8d6c-4bc1-8a91-b0a191fca1da",
         "wk:page":"Deh-e_Shir_Khan"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293737749,
-    "wof:lastmodified":1566717046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Shir Khan",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

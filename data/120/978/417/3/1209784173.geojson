@@ -26,6 +26,12 @@
     "lbl:bbox":"49.16004,33.18795,49.20004,33.22795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712852139129: \"8972eb58-ee9b-4858-b326-340a4275917e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32457
+        "gn:id":32457,
+        "ovtr:id":"8972eb58-ee9b-4858-b326-340a4275917e"
     },
     "wof:country":"IR",
     "wof:geomhash":"2969be6a0fef39ded1447376942482a1",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209784173,
-    "wof:lastmodified":1566717831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Seyyed",
     "wof:parent_id":1108719803,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.5279,35.3207,51.5679,35.3607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746166590923: \"1112cb0e-e7a5-43ac-b179-9fd32019118f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32728,
+        "ovtr:id":"1112cb0e-e7a5-43ac-b179-9fd32019118f",
         "wk:page":"Hoseynabad-e_Kashani"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343925055,
-    "wof:lastmodified":1566716342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108720507,
     "wof:placetype":"locality",

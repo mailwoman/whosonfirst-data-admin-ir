@@ -26,6 +26,12 @@
     "lbl:bbox":"54.2995,31.27284,54.3395,31.31284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151364448918: \"5b56f987-b82e-4f47-934e-6237e190fdf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":43900,
+        "ovtr:id":"5b56f987-b82e-4f47-934e-6237e190fdf0",
         "wk:page":"Abdollahabad,_Yazd"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260325407,
-    "wof:lastmodified":1566718547,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdollahabad",
     "wof:parent_id":1108720235,
     "wof:placetype":"locality",

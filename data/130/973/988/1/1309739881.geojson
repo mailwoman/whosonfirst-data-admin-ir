@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12353,35.62439,59.16353,35.66439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284072472683: \"5d093727-8a25-40f1-8f17-c98ccf9a1b6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":120990,
+        "ovtr:id":"5d093727-8a25-40f1-8f17-c98ccf9a1b6a",
         "wk:page":"Pishakhvor"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1309739881,
-    "wof:lastmodified":1566719271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pishakhvor",
     "wof:parent_id":1108720497,
     "wof:placetype":"locality",

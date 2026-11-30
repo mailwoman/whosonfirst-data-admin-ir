@@ -26,6 +26,12 @@
     "lbl:bbox":"50.20293,37.00076,50.24293,37.04076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626930965465: \"c4f48340-5fce-4c38-b1b2-7b54aa124dc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28693
+        "gn:id":28693,
+        "ovtr:id":"c4f48340-5fce-4c38-b1b2-7b54aa124dc8"
     },
     "wof:country":"IR",
     "wof:geomhash":"541349fb4d6b154b5f5a3385ae87e8ed",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243539411,
-    "wof:lastmodified":1566719371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Var Kuh",
     "wof:parent_id":1108719805,
     "wof:placetype":"locality",

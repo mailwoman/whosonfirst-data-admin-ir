@@ -26,6 +26,12 @@
     "lbl:bbox":"51.70016,36.14015,51.74016,36.18015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807609418980: \"6f5d331c-e40b-400a-b922-7c249d9800fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7972
+        "gn:id":7972,
+        "ovtr:id":"6f5d331c-e40b-400a-b922-7c249d9800fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"56116e813a7c77566ba8767be82968e9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327477985,
-    "wof:lastmodified":1566715696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kom",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

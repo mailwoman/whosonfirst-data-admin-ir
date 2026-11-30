@@ -26,6 +26,12 @@
     "lbl:bbox":"53.06667,36.60232,53.10667,36.64232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036490974850: \"1c776862-7a16-4120-87b4-dcdb2ec904d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11784
+        "gn:id":11784,
+        "ovtr:id":"1c776862-7a16-4120-87b4-dcdb2ec904d3"
     },
     "wof:country":"IR",
     "wof:geomhash":"dde83fb52488d0779f7296302803a53f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209167719,
-    "wof:lastmodified":1566718022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salah od Din Mahalleh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

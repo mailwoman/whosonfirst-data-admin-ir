@@ -26,6 +26,12 @@
     "lbl:bbox":"52.60669,36.46291,52.64669,36.50291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883413060739: \"b485f76b-5d2c-4de4-93f7-c2405c5e5a89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402
+        "gn:id":11402,
+        "ovtr:id":"b485f76b-5d2c-4de4-93f7-c2405c5e5a89"
     },
     "wof:country":"IR",
     "wof:geomhash":"7efb4b8e3c6ffe1c0d12050268b57365",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276822153,
-    "wof:lastmodified":1566717421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neqarehchi",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

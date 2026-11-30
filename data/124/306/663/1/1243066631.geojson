@@ -26,6 +26,12 @@
     "lbl:bbox":"50.71125,30.64459,50.75125,30.68459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526470250731: \"f7bb62df-89a6-495e-93bd-0d8d5e105126\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490363
+        "gn:id":7490363,
+        "ovtr:id":"f7bb62df-89a6-495e-93bd-0d8d5e105126"
     },
     "wof:country":"IR",
     "wof:geomhash":"4ec1bb4ad2fa1940ebdd7a4a230c3095",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243066631,
-    "wof:lastmodified":1566719395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Bashiri",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0113,37.1709,47.0513,37.2109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259406047677: \"2b77942b-1803-4a68-aeaa-7e7a459c100a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22702
+        "gn:id":22702,
+        "ovtr:id":"2b77942b-1803-4a68-aeaa-7e7a459c100a"
     },
     "wof:country":"IR",
     "wof:geomhash":"97a07e87cf208fc4c7fe16681658062a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310151085,
-    "wof:lastmodified":1566718634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Tappeh",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

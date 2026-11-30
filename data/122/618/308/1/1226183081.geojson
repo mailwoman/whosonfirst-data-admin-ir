@@ -26,6 +26,12 @@
     "lbl:bbox":"49.95507,35.41646,49.99507,35.45646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475043116784: \"68c5af9e-c5fe-4351-8e3f-385e200ca41c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129893,
+        "ovtr:id":"68c5af9e-c5fe-4351-8e3f-385e200ca41c",
         "wk:page":"Kabud_Kamar"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226183081,
-    "wof:lastmodified":1566720132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabud Kamar",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

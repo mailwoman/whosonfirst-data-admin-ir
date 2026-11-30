@@ -26,6 +26,12 @@
     "lbl:bbox":"60.36135,28.90278,60.40135,28.94278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061319319477: \"39c13ee9-83d1-4f5c-9108-d152b2e9b321\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160233
+        "gn:id":1160233,
+        "ovtr:id":"39c13ee9-83d1-4f5c-9108-d152b2e9b321"
     },
     "wof:country":"IR",
     "wof:geomhash":"ebe313d31ee378318dff8a5796676c22",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209815381,
-    "wof:lastmodified":1566718138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad-e Kurin",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.6206,36.2005,45.6606,36.2405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787682935325: \"ab41f518-3a4f-4a80-a980-c38f620b4f97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3453
+        "gn:id":3453,
+        "ovtr:id":"ab41f518-3a4f-4a80-a980-c38f620b4f97"
     },
     "wof:country":"IR",
     "wof:geomhash":"a72867293ea547b9034c1914825f0964",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259797307,
-    "wof:lastmodified":1566719893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galleh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

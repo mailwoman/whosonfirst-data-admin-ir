@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1136,32.6983,53.1536,32.7383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157473357479: \"f68c45cf-4bc8-4733-bc0b-51fc54c69283\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131564
+        "gn:id":131564,
+        "ovtr:id":"f68c45cf-4bc8-4733-bc0b-51fc54c69283"
     },
     "wof:country":"IR",
     "wof:geomhash":"9dfab0ce28d44c27c2a3475da5adc7e1",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327284949,
-    "wof:lastmodified":1566715978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hend Chub",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

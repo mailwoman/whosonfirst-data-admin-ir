@@ -26,6 +26,12 @@
     "lbl:bbox":"57.24583,30.29568,57.28583,30.33568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8652062521786: \"94657827-a833-48ef-8e10-1c80594a3a7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42981
+        "gn:id":42981,
+        "ovtr:id":"94657827-a833-48ef-8e10-1c80594a3a7d"
     },
     "wof:country":"IR",
     "wof:geomhash":"590ec33356c62a64748d2354e521508e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293830491,
-    "wof:lastmodified":1566716744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ginekan",
     "wof:parent_id":1108720115,
     "wof:placetype":"locality",

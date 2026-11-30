@@ -13,6 +13,12 @@
     "lbl:bbox":"45.0055,38.8715,45.0455,38.9115",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669522741129: \"bdc49149-209f-4d00-b677-1fb34a2ac4e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -114,6 +120,7 @@
     "wof:concordances":{
         "gn:id":119730,
         "gp:id":2244625,
+        "ovtr:id":"bdc49149-209f-4d00-b677-1fb34a2ac4e6",
         "qs_pg:id":122249,
         "wd:id":"Q862549",
         "wk:page":"Qarah Zia od Din"
@@ -131,7 +138,7 @@
         }
     ],
     "wof:id":421166957,
-    "wof:lastmodified":1690934552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qareh Zia od Din",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

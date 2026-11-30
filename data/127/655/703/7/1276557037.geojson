@@ -26,6 +26,12 @@
     "lbl:bbox":"45.082,36.7658,45.122,36.8058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935638148126: \"11c6d9bb-421c-45bb-a992-963031365dc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677276
+        "gn:id":6677276,
+        "ovtr:id":"11c6d9bb-421c-45bb-a992-963031365dc8"
     },
     "wof:country":"IR",
     "wof:geomhash":"75c13e83adffb86a8971678abc53fa89",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276557037,
-    "wof:lastmodified":1566717510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamzehabad-e Bala",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

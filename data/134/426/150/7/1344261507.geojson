@@ -26,6 +26,12 @@
     "lbl:bbox":"50.64667,30.61333,50.68667,30.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186012926377: \"a2bfc008-16df-4068-9efe-e90cc4c115e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45850
+        "gn:id":45850,
+        "ovtr:id":"a2bfc008-16df-4068-9efe-e90cc4c115e5"
     },
     "wof:country":"IR",
     "wof:geomhash":"c901735b2b3bfb94099ccb7cb1c46d79",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344261507,
-    "wof:lastmodified":1566716433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Neyzeh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1985,34.2999,47.2385,34.3399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567531794453: \"f8b8a0c0-9c30-4c02-b8c9-bfc56f8b68a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134310
+        "gn:id":134310,
+        "ovtr:id":"f8b8a0c0-9c30-4c02-b8c9-bfc56f8b68a5"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d1d866043ee8a9c6fd7e9707c095baf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326616183,
-    "wof:lastmodified":1566715641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gakiyeh",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

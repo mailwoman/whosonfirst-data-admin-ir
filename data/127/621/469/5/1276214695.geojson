@@ -26,6 +26,12 @@
     "lbl:bbox":"56.6573,27.9488,56.6973,27.9888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329704558048: \"1ba21591-5791-4b9b-8ee5-625c92b128af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140148,
+        "ovtr:id":"1ba21591-5791-4b9b-8ee5-625c92b128af",
         "wk:page":"Ban_Gowd-e_Ahmadi"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276214695,
-    "wof:lastmodified":1566717191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Gowd-e Ahmadi",
     "wof:parent_id":1108720045,
     "wof:placetype":"locality",

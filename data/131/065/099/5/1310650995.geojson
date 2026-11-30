@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5126,29.1875,57.5526,29.2275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104022286280: \"152bdd7d-c1f9-4ac0-8105-fa10b9d62842\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127924
+        "gn:id":127924,
+        "ovtr:id":"152bdd7d-c1f9-4ac0-8105-fa10b9d62842"
     },
     "wof:country":"IR",
     "wof:geomhash":"8aa7a3ad30ec632c1b5f4696bfa9f5ed",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310650995,
-    "wof:lastmodified":1566718697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaneh-ye Marghzar",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

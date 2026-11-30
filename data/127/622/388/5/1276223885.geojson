@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1299,28.8122,53.1699,28.8522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376929676696: \"7fb85ec1-1893-4c40-a24a-dcb817326dbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6918359
+        "gn:id":6918359,
+        "ovtr:id":"7fb85ec1-1893-4c40-a24a-dcb817326dbd"
     },
     "wof:country":"IR",
     "wof:geomhash":"1e94f1958f3e72f284eea683210ef526",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276223885,
-    "wof:lastmodified":1566717413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hezargun",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

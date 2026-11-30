@@ -26,6 +26,12 @@
     "lbl:bbox":"50.4058,37.00561,50.4458,37.04561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550460169281: \"9157456c-f294-40e6-a571-76342d390c2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29293
+        "gn:id":29293,
+        "ovtr:id":"9157456c-f294-40e6-a571-76342d390c2c"
     },
     "wof:country":"IR",
     "wof:geomhash":"37f6e991c77530ab1259e7598b754646",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225928705,
-    "wof:lastmodified":1566720063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghdasht",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

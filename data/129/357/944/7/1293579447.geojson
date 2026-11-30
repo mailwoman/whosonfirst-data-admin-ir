@@ -26,6 +26,12 @@
     "lbl:bbox":"50.03448,36.74073,50.07448,36.78073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657569714302: \"950d929d-ba06-4cce-a14a-6e3c9da90b62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7621837
+        "gn:id":7621837,
+        "ovtr:id":"950d929d-ba06-4cce-a14a-6e3c9da90b62"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2944a71b2dbaac0a37eec0d71c5c7b7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293579447,
-    "wof:lastmodified":1566716886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peshgel Jan-e Bala",
     "wof:parent_id":1108720459,
     "wof:placetype":"locality",

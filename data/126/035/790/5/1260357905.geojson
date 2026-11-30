@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5768,33.2402,47.6168,33.2802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232276528852: \"029a9abb-75f4-4a64-8edc-d48469b6f3b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27432
+        "gn:id":27432,
+        "ovtr:id":"029a9abb-75f4-4a64-8edc-d48469b6f3b4"
     },
     "wof:country":"IR",
     "wof:geomhash":"1be52c90ee1a1d4933600891bade0688",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260357905,
-    "wof:lastmodified":1566718548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bazvand Mohammadi",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

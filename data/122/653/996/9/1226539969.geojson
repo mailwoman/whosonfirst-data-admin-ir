@@ -26,6 +26,12 @@
     "lbl:bbox":"61.3877,30.9465,61.4277,30.9865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665827896517: \"46b81db3-a33c-4a9f-ac86-19ae9c9965c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114495
+        "gn:id":1114495,
+        "ovtr:id":"46b81db3-a33c-4a9f-ac86-19ae9c9965c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c899652f11ee6aeb35bb04d69335e8d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226539969,
-    "wof:lastmodified":1566720413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Sheykh",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.69052,27.02426,60.73052,27.06426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000653617283: \"4b51f39d-33fe-47b1-9e31-aa54e2d53ade\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7028274
+        "gn:id":7028274,
+        "ovtr:id":"4b51f39d-33fe-47b1-9e31-aa54e2d53ade"
     },
     "wof:country":"IR",
     "wof:geomhash":"11049661fd7c700c9327d5cebd612cf1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276252571,
-    "wof:lastmodified":1566717402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allahabad-e Naygun",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

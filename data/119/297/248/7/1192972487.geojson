@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9468,37.4823,47.9868,37.5223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674953193305: \"76138397-15b5-495b-8143-af2523ab9b69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6730867
+        "gn:id":6730867,
+        "ovtr:id":"76138397-15b5-495b-8143-af2523ab9b69"
     },
     "wof:country":"IR",
     "wof:geomhash":"9f77d7a6274c71b2ecbc3b1f43933133",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1192972487,
-    "wof:lastmodified":1566718308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Mavi",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

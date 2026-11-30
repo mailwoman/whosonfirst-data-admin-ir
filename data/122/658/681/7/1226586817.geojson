@@ -26,6 +26,12 @@
     "lbl:bbox":"54.51804,37.01373,54.55804,37.05373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534821344986: \"81a28cc2-f63b-4e94-97dc-72b15dcc33f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40088,
+        "ovtr:id":"81a28cc2-f63b-4e94-97dc-72b15dcc33f9",
         "wk:page":"Mirza_Ali-ye_Yelqi"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226586817,
-    "wof:lastmodified":1566720192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirza `Ali-ye Yelqi",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

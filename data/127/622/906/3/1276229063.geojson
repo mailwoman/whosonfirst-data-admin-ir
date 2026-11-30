@@ -26,6 +26,12 @@
     "lbl:bbox":"50.71586,31.68671,50.75586,31.72671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728634784515: \"23e6bee1-4109-4cab-8f01-a210ed42d6f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116784
+        "gn:id":116784,
+        "ovtr:id":"23e6bee1-4109-4cab-8f01-a210ed42d6f4"
     },
     "wof:country":"IR",
     "wof:geomhash":"3120a7108032aa6531586d45bcb1b242",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276229063,
-    "wof:lastmodified":1566717407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Tang",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.83661,31.41758,48.87661,31.45758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264153387156: \"404de302-bb83-434e-8eea-33fd0f5ad227\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144248,
+        "ovtr:id":"404de302-bb83-434e-8eea-33fd0f5ad227",
         "wk:page":"Abu_Fazel"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1326713035,
-    "wof:lastmodified":1566715811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Fazel",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

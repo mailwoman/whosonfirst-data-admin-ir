@@ -26,6 +26,12 @@
     "lbl:bbox":"53.24759,35.39217,53.28759,35.43217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467788797030: \"77ee1fc6-9f16-4495-861e-93f601829de1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8630881
+        "gn:id":8630881,
+        "ovtr:id":"77ee1fc6-9f16-4495-861e-93f601829de1"
     },
     "wof:country":"IR",
     "wof:geomhash":"78b1468b2db9c5dc5dd2f29a5d7a645d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293068735,
-    "wof:lastmodified":1566716673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biabanak",
     "wof:parent_id":1108720419,
     "wof:placetype":"locality",

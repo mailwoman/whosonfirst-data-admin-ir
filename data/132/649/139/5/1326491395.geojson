@@ -26,6 +26,12 @@
     "lbl:bbox":"57.7747,28.4329,57.8147,28.4729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522359869842: \"763daed6-4889-4666-bbdf-e29eada97020\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46160,
+        "ovtr:id":"763daed6-4889-4666-bbdf-e29eada97020",
         "wk:page":"Mahtutabad"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1326491395,
-    "wof:lastmodified":1566715798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahtutabad",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

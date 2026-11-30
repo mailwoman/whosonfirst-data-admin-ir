@@ -26,6 +26,12 @@
     "lbl:bbox":"56.94401,34.3511,56.98401,34.3911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758302807752: \"56de1d83-8a14-46a6-845b-9e1150a45435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30806
+        "gn:id":30806,
+        "ovtr:id":"56de1d83-8a14-46a6-845b-9e1150a45435"
     },
     "wof:country":"IR",
     "wof:geomhash":"de1166e48120a3cadc83c202a2cc8a6b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242911699,
-    "wof:lastmodified":1566719720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Ilkhani",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

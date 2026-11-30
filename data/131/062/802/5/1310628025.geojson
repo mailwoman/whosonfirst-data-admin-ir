@@ -26,6 +26,12 @@
     "lbl:bbox":"60.82461,35.16926,60.86461,35.20926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322559675659: \"e8ee56ed-4275-4a12-ae8e-b106e6447da8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112638
+        "gn:id":1112638,
+        "ovtr:id":"e8ee56ed-4275-4a12-ae8e-b106e6447da8"
     },
     "wof:country":"IR",
     "wof:geomhash":"3a17782be208485458bbcc3c18dc2ec3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310628025,
-    "wof:lastmodified":1566718704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikhak-e Seyyedabad",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

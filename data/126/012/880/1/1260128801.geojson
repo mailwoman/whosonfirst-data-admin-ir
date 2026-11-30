@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1719,37.9905,48.2119,38.0305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071582673073: \"22dfbf64-67b8-4e68-9d9f-15cc938cd2b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37995
+        "gn:id":37995,
+        "ovtr:id":"22dfbf64-67b8-4e68-9d9f-15cc938cd2b1"
     },
     "wof:country":"IR",
     "wof:geomhash":"7f05a6dedb6a6795c3c8e1bf4efb9f3e",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260128801,
-    "wof:lastmodified":1566718399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aminabad",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

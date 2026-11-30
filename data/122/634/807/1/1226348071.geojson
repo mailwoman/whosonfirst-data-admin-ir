@@ -26,6 +26,12 @@
     "lbl:bbox":"60.99912,25.77304,61.03912,25.81304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910177913702: \"0aadc9d9-661a-475b-8373-81bdcf800db6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1341597,
+        "ovtr:id":"0aadc9d9-661a-475b-8373-81bdcf800db6",
         "wk:page":"Lalu_Bazar,_Chabahar"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226348071,
-    "wof:lastmodified":1566720166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lalu Bazar",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

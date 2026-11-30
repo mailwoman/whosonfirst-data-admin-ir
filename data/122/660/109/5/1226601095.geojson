@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1312,29.4543,51.1712,29.4943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022699591629: \"088cf412-7591-4837-ab91-604d3d20f05d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114806,
+        "ovtr:id":"088cf412-7591-4837-ab91-604d3d20f05d",
         "wk:page":"Shul,_Dashtestan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226601095,
-    "wof:lastmodified":1566720189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shul",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

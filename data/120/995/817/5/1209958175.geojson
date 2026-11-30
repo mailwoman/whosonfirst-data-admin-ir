@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2793,39.0824,48.3193,39.1224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222264142099: \"ae1254ef-db5a-4de0-8f8a-2a3a9d112338\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142569,
+        "ovtr:id":"ae1254ef-db5a-4de0-8f8a-2a3a9d112338",
         "wk:page":"Azadlu"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1209958175,
-    "wof:lastmodified":1566717903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azatlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

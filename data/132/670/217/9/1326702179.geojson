@@ -26,6 +26,12 @@
     "lbl:bbox":"46.71333,35.73,46.75333,35.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796512956826: \"c5c48769-93a1-40e7-8195-cb6a0626c1d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4080
+        "gn:id":4080,
+        "ovtr:id":"c5c48769-93a1-40e7-8195-cb6a0626c1d5"
     },
     "wof:country":"IR",
     "wof:geomhash":"55dea6db6c450dec397365f735db3da2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326702179,
-    "wof:lastmodified":1566715837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Bahram",
     "wof:parent_id":1108719971,
     "wof:placetype":"locality",

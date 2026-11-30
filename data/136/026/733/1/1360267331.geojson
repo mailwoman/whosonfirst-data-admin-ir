@@ -26,6 +26,12 @@
     "lbl:bbox":"46.132,36.4353,46.172,36.4753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282269768633: \"4bfda7a3-f004-4121-9fba-ea096ea9eb27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3560
+        "gn:id":3560,
+        "ovtr:id":"4bfda7a3-f004-4121-9fba-ea096ea9eb27"
     },
     "wof:country":"IR",
     "wof:geomhash":"63ef90d600afe4b9a1f76de410a5cd9a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360267331,
-    "wof:lastmodified":1566719094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beyg Ovbast",
     "wof:parent_id":1108720381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.25699,33.87308,49.29699,33.91308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456560399600: \"f8ae2635-7afc-4c26-9bd9-51f44e66e5cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111608
+        "gn:id":111608,
+        "ovtr:id":"f8ae2635-7afc-4c26-9bd9-51f44e66e5cd"
     },
     "wof:country":"IR",
     "wof:geomhash":"1376945502c4d4f1fb57d50a4888a7b2",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327088195,
-    "wof:lastmodified":1566715467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zahirabad",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

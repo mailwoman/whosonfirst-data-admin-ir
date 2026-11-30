@@ -26,6 +26,12 @@
     "lbl:bbox":"49.00211,31.22489,49.04211,31.26489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734113465156: \"81e4f186-3d18-4b39-b2fa-a55d70522b16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648176
+        "gn:id":6648176,
+        "ovtr:id":"81e4f186-3d18-4b39-b2fa-a55d70522b16"
     },
     "wof:country":"IR",
     "wof:geomhash":"6f72ffc1a7d902e280057ee4fa389bf6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310573951,
-    "wof:lastmodified":1566718905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Hashem",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

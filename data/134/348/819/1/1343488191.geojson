@@ -26,6 +26,12 @@
     "lbl:bbox":"59.28604,35.28278,59.32604,35.32278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222240952969: \"3053596b-e0db-4e99-aa82-50509310bf6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -126,7 +132,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144926
+        "gn:id":144926,
+        "ovtr:id":"3053596b-e0db-4e99-aa82-50509310bf6c"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b16c5ccf38495cff3b90e089f3b9e8b",
@@ -140,7 +147,7 @@
         }
     ],
     "wof:id":1343488191,
-    "wof:lastmodified":1566716245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abrud",
     "wof:parent_id":1108720497,
     "wof:placetype":"locality",

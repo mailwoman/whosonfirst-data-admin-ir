@@ -26,6 +26,12 @@
     "lbl:bbox":"49.76434,31.27644,49.80434,31.31644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568108703950: \"1d11211f-3b92-4aca-88ad-debd70f3aed3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7548866
+        "gn:id":7548866,
+        "ovtr:id":"1d11211f-3b92-4aca-88ad-debd70f3aed3"
     },
     "wof:country":"IR",
     "wof:geomhash":"29a14fd146cb9b3b126d9c4edf790c50",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327107383,
-    "wof:lastmodified":1566715984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonbad Laran",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

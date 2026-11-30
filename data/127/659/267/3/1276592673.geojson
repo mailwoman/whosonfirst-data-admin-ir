@@ -26,6 +26,12 @@
     "lbl:bbox":"50.94706,36.55295,50.98706,36.59295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546477180620: \"6dc20d43-ea67-4ad6-8fe2-3b0c378750ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8729975
+        "gn:id":8729975,
+        "ovtr:id":"6dc20d43-ea67-4ad6-8fe2-3b0c378750ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"53f98abdd7c101db5e7a536bb8cc4973",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276592673,
-    "wof:lastmodified":1566717300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Mahalleh",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.60904,31.26216,49.64904,31.30216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280919258017: \"a74af767-d05b-4481-9197-e942f83faa4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116943
+        "gn:id":116943,
+        "ovtr:id":"a74af767-d05b-4481-9197-e942f83faa4c"
     },
     "wof:country":"IR",
     "wof:geomhash":"f2c7d53f32b8308520d8c7d06adfeb4c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327012599,
-    "wof:lastmodified":1566715447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Kohaki",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

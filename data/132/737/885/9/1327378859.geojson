@@ -26,6 +26,12 @@
     "lbl:bbox":"50.159,35.2827,50.199,35.3227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019444591219: \"f99ebe33-f679-42d3-812f-55081f1e27ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126142
+        "gn:id":126142,
+        "ovtr:id":"f99ebe33-f679-42d3-812f-55081f1e27ab"
     },
     "wof:country":"IR",
     "wof:geomhash":"077ca87397185054c184d7765f5e173a",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327378859,
-    "wof:lastmodified":1566715482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kushkak",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

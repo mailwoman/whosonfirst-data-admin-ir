@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9035,36.53667,52.9435,36.57667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147702911322: \"de86808e-3945-4dba-814c-c7bb6cc89312\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11374
+        "gn:id":11374,
+        "ovtr:id":"de86808e-3945-4dba-814c-c7bb6cc89312"
     },
     "wof:country":"IR",
     "wof:geomhash":"95645282c377050370581e05d995ba5a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310554799,
-    "wof:lastmodified":1566718754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Jadeh",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

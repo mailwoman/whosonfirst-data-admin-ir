@@ -26,6 +26,12 @@
     "lbl:bbox":"53.32905,36.82155,53.36905,36.86155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874783981734: \"30b656f4-76dd-4882-8ee7-601659084e83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":386755
+        "gn:id":386755,
+        "ovtr:id":"30b656f4-76dd-4882-8ee7-601659084e83"
     },
     "wof:country":"IR",
     "wof:geomhash":"548f5530994d078715e23038bf7b189e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327070377,
-    "wof:lastmodified":1566715515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ya`qub Lengeh",
     "wof:parent_id":1108719887,
     "wof:placetype":"locality",

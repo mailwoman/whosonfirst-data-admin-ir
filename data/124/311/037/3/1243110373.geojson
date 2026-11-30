@@ -26,6 +26,12 @@
     "lbl:bbox":"48.51651,37.05932,48.55651,37.09932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826617328191: \"f26d53e3-5d24-48bc-a813-0f7bd3fc0b4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":36864
+        "gn:id":36864,
+        "ovtr:id":"f26d53e3-5d24-48bc-a813-0f7bd3fc0b4e"
     },
     "wof:country":"IR",
     "wof:geomhash":"b1e98aed21f49eb19f1f749978a98ee7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243110373,
-    "wof:lastmodified":1566719756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pazaki",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

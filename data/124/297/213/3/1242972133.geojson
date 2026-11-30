@@ -26,6 +26,12 @@
     "lbl:bbox":"51.24209,31.27008,51.28209,31.31008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768469524729: \"5936b79a-16c8-4641-84cc-8c734f7b4638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -78,6 +84,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125077,
+        "ovtr:id":"5936b79a-16c8-4641-84cc-8c734f7b4638",
         "wk:page":"Mal-e_Khalifeh"
     },
     "wof:country":"IR",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1242972133,
-    "wof:lastmodified":1566719738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mal-e Khalifeh",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

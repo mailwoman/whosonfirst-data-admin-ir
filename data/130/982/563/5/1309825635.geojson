@@ -26,6 +26,12 @@
     "lbl:bbox":"49.97521,36.86493,50.01521,36.90493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599911567702: \"e3d36859-67bd-4970-b85d-4ea65c204394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142741,
+        "ovtr:id":"e3d36859-67bd-4970-b85d-4ea65c204394",
         "wk:page":"Ashurabad,_Gilan"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1309825635,
-    "wof:lastmodified":1566719213,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ashurabad",
     "wof:parent_id":1108720459,
     "wof:placetype":"locality",

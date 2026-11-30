@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7918,38.6184,47.8318,38.6584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443541505619: \"18de28d8-7ef8-477d-bfbd-6d393ef4adf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13714,
+        "ovtr:id":"18de28d8-7ef8-477d-bfbd-6d393ef4adf4",
         "wk:page":"Ali_Kahrizi,_Moradlu"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310054435,
-    "wof:lastmodified":1566718933,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Kahrizi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

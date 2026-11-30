@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3096,33.6005,48.3496,33.6405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009676661351: \"291863c9-2cb5-4587-b8b2-f3233b37f5ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":117354,
+        "ovtr:id":"291863c9-2cb5-4587-b8b2-f3233b37f5ea",
         "wk:page":"Sarab-e_Bardin"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1225900411,
-    "wof:lastmodified":1566720268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarab-e Bardin",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4501,39.3177,47.4901,39.3577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182964715560: \"c887fd60-75cc-4e84-8265-d202b190941f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17471
+        "gn:id":17471,
+        "ovtr:id":"c887fd60-75cc-4e84-8265-d202b190941f"
     },
     "wof:country":"IR",
     "wof:geomhash":"55d1a7c62d396d14dd6dca4ee4dfc2be",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327175309,
-    "wof:lastmodified":1566715971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idir-e Bala",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

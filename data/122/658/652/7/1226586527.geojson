@@ -26,6 +26,12 @@
     "lbl:bbox":"49.60519,35.97121,49.64519,36.01121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702667152996: \"a4497116-9766-4e18-abf9-f1837cfbce8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,6 +76,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122369,
+        "ovtr:id":"a4497116-9766-4e18-abf9-f1837cfbce8d",
         "wk:page":"Narjeh"
     },
     "wof:country":"IR",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1226586527,
-    "wof:lastmodified":1566720195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narjeh",
     "wof:parent_id":1108720479,
     "wof:placetype":"locality",

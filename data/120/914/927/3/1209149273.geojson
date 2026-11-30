@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73798,36.48781,52.77798,36.52781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882801653493: \"dad5d8b6-a45f-487b-adf6-3baf008805a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11681,
+        "ovtr:id":"dad5d8b6-a45f-487b-adf6-3baf008805a7",
         "wk:page":"Dari_Kandeh"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209149273,
-    "wof:lastmodified":1566717885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dari Kandeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

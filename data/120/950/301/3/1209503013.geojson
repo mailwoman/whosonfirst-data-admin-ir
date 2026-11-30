@@ -26,6 +26,12 @@
     "lbl:bbox":"56.7382,27.6162,56.7782,27.6562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377594867900: \"fd19e57f-75e9-4717-b817-eb36c4db6c00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135954
+        "gn:id":135954,
+        "ovtr:id":"fd19e57f-75e9-4717-b817-eb36c4db6c00"
     },
     "wof:country":"IR",
     "wof:geomhash":"ce0f46ada08f2135888b156fc95b6dfe",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209503013,
-    "wof:lastmodified":1566717887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tam Bariku-ye Poshtku",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.16333,28.78,59.20333,28.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370861567452: \"0e7fc3ef-28c9-437d-a262-4ab643afa421\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45998
+        "gn:id":45998,
+        "ovtr:id":"0e7fc3ef-28c9-437d-a262-4ab643afa421"
     },
     "wof:country":"IR",
     "wof:geomhash":"51735b2cc617bb934366eccf199262a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276496211,
-    "wof:lastmodified":1566717424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Shahak",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

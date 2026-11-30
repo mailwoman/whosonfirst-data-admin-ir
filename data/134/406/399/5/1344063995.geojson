@@ -26,6 +26,12 @@
     "lbl:bbox":"50.11096,32.43205,50.15096,32.47205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221650218866: \"df8c4d17-d8d2-4473-91b0-4bc5e93d2930\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33427
+        "gn:id":33427,
+        "ovtr:id":"df8c4d17-d8d2-4473-91b0-4bc5e93d2930"
     },
     "wof:country":"IR",
     "wof:geomhash":"c71593dc1542042e77a0848d417aedf9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344063995,
-    "wof:lastmodified":1566716191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malekabad",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

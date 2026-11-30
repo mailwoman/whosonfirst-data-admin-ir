@@ -26,6 +26,12 @@
     "lbl:bbox":"57.1515,28.7673,57.1915,28.8073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773484087773: \"ed918332-c3aa-4cac-b72b-eca836c2eef3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144885
+        "gn:id":144885,
+        "ovtr:id":"ed918332-c3aa-4cac-b72b-eca836c2eef3"
     },
     "wof:country":"IR",
     "wof:geomhash":"24233f0602d7a5f6bb0cf60b7d5ac339",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259444019,
-    "wof:lastmodified":1566720019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Shur",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

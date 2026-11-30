@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0815,37.1452,45.1215,37.1852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948975128927: \"f9fa8d4b-0538-4f9e-b8be-02fbd4fec892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144692
+        "gn:id":144692,
+        "ovtr:id":"f9fa8d4b-0538-4f9e-b8be-02fbd4fec892"
     },
     "wof:country":"IR",
     "wof:geomhash":"71ff8cdc490c9e548e751cf6c66619fe",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276561739,
-    "wof:lastmodified":1566717268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agh Bolaq",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.79067,35.06332,49.83067,35.10332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127537510273: \"229d42b1-794c-4cbd-b54c-634e0ab75515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41742
+        "gn:id":41742,
+        "ovtr:id":"229d42b1-794c-4cbd-b54c-634e0ab75515"
     },
     "wof:country":"IR",
     "wof:geomhash":"aa3764687249f26c06782720cf2009e9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209970587,
-    "wof:lastmodified":1566717731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahak-e Pa'in",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

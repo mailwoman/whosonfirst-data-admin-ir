@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2619,39.13,47.3019,39.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351667531707: \"a427daef-c928-4ae9-81d8-1bdd583a50aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17426
+        "gn:id":17426,
+        "ovtr:id":"a427daef-c928-4ae9-81d8-1bdd583a50aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"84395ae7065fd746551525883f4bc18e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343803267,
-    "wof:lastmodified":1566716529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chat Qayah",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

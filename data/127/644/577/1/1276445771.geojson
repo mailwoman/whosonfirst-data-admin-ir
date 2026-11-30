@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1304,37.7073,45.1704,37.7473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071786382726: \"bd2250cc-5680-44e4-a88a-747b923081e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18657,
+        "ovtr:id":"bd2250cc-5680-44e4-a88a-747b923081e3",
         "wk:page":"Abajalu-ye_Olya"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276445771,
-    "wof:lastmodified":1566717172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abajalu-ye `Olya",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

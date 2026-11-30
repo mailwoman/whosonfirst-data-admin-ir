@@ -26,6 +26,12 @@
     "lbl:bbox":"52.787,36.477,52.827,36.517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031743853455: \"f6674e30-48eb-4991-9119-288441258822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642066
+        "gn:id":7642066,
+        "ovtr:id":"f6674e30-48eb-4991-9119-288441258822"
     },
     "wof:country":"IR",
     "wof:geomhash":"b098b8a5d70caa122229042fd6a20069",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209354845,
-    "wof:lastmodified":1566717931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barfikola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

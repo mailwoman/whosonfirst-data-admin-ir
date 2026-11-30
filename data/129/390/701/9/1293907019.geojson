@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2112,28.193,61.2512,28.233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127498581630: \"73b72f38-8b5d-4e03-8396-20b4e9ee99f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113958
+        "gn:id":1113958,
+        "ovtr:id":"73b72f38-8b5d-4e03-8396-20b4e9ee99f3"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b076151577e9ad1990bc09856d40471",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293907019,
-    "wof:lastmodified":1566716702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abtorsh",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

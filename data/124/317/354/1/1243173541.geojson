@@ -26,6 +26,12 @@
     "lbl:bbox":"50.49318,32.08777,50.53318,32.12777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254663620413: \"4bd8fd52-483a-40ad-977a-b4df8526e7c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120353
+        "gn:id":120353,
+        "ovtr:id":"4bd8fd52-483a-40ad-977a-b4df8526e7c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"0b5f143bfbf5af414edd99d3a8cec2ae",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243173541,
-    "wof:lastmodified":1566719778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Darvish",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

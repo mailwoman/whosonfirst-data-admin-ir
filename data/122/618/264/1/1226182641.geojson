@@ -26,6 +26,12 @@
     "lbl:bbox":"52.39667,36.59667,52.43667,36.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557292657152: \"48d36ce3-cc4f-414f-b276-a205162e4bfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8128
+        "gn:id":8128,
+        "ovtr:id":"48d36ce3-cc4f-414f-b276-a205162e4bfb"
     },
     "wof:country":"IR",
     "wof:geomhash":"11c18e427f9c7db3a8652625a6c3f197",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226182641,
-    "wof:lastmodified":1566720137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad-e Kalich",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

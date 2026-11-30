@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3429,34.9189,46.3829,34.9589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571300198569: \"2ef5676a-01f4-4559-b531-2cda00127b6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25828
+        "gn:id":25828,
+        "ovtr:id":"2ef5676a-01f4-4559-b531-2cda00127b6b"
     },
     "wof:country":"IR",
     "wof:geomhash":"8dd2451160742187ec67b87a981ee4f3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310473151,
-    "wof:lastmodified":1566718689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laran-e `Olya",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

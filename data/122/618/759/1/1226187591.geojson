@@ -26,6 +26,12 @@
     "lbl:bbox":"47.51,39.1951,47.55,39.2351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715272698410: \"711e77b5-4a53-4763-92cd-7acebfaf2a57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17402,
+        "ovtr:id":"711e77b5-4a53-4763-92cd-7acebfaf2a57",
         "wk:page":"Gechi_Qeshlaq-e_Sofla"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226187591,
-    "wof:lastmodified":1566720136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gechi Qeshlaq-e Pa'in",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

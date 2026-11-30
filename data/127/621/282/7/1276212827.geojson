@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6932,34.1004,46.7332,34.1404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273434490483: \"cc8b29e4-44f0-486e-862c-6ca385da2f2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23628
+        "gn:id":23628,
+        "ovtr:id":"cc8b29e4-44f0-486e-862c-6ca385da2f2d"
     },
     "wof:country":"IR",
     "wof:geomhash":"0f140689b0b6ffc166a9b702ee8e41af",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276212827,
-    "wof:lastmodified":1566717190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaleh-ye Mohammad `Ali Khani",
     "wof:parent_id":1108719983,
     "wof:placetype":"locality",

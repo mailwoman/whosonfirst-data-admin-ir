@@ -26,6 +26,12 @@
     "lbl:bbox":"50.4898,30.71638,50.5298,30.75638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124402079895: \"fa848f5a-1dea-4fdc-91de-4ecef591be7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45802
+        "gn:id":45802,
+        "ovtr:id":"fa848f5a-1dea-4fdc-91de-4ecef591be7f"
     },
     "wof:country":"IR",
     "wof:geomhash":"e9bcc8f045226e793bdd2dc52461dacf",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310010439,
-    "wof:lastmodified":1566718783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowpar-e Qabr",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

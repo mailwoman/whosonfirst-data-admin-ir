@@ -27,6 +27,12 @@
     "lbl:bbox":"46.8708,35.1756,46.9108,35.2156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934205446481: \"5baa3c59-d29d-4b51-b4b2-b3ee175fee70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3910
+        "gn:id":3910,
+        "ovtr:id":"5baa3c59-d29d-4b51-b4b2-b3ee175fee70"
     },
     "wof:country":"IR",
     "wof:geomhash":"b3bef6fbbed209cf8eac40a65cbd03ee",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242937049,
-    "wof:lastmodified":1566719525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarsu `Olya",
     "wof:parent_id":1108720379,
     "wof:placetype":"locality",

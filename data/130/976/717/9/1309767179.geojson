@@ -26,6 +26,12 @@
     "lbl:bbox":"55.06765,30.49953,55.10765,30.53953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133962008286: \"3609eec9-7bf9-4029-ae30-8237582f91a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7497409
+        "gn:id":7497409,
+        "ovtr:id":"3609eec9-7bf9-4029-ae30-8237582f91a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"56d12123c1c2828316a5ae3e094b2a46",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309767179,
-    "wof:lastmodified":1566719220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amardu'iyeh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

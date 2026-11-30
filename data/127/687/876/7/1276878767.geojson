@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4801,27.20866,61.5201,27.24866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193348984698: \"dd2d128b-d920-4ab9-b19a-4812d39a5de7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8695763
+        "gn:id":8695763,
+        "ovtr:id":"dd2d128b-d920-4ab9-b19a-4812d39a5de7"
     },
     "wof:country":"IR",
     "wof:geomhash":"078d16ca3c28d4f06bc7f5b42c3c1518",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276878767,
-    "wof:lastmodified":1566717226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barzandan",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

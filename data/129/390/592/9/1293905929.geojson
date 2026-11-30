@@ -26,6 +26,12 @@
     "lbl:bbox":"51.14546,31.07404,51.18546,31.11404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567642115203: \"f3d167a4-9c01-482e-8178-9b849991ae8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136268
+        "gn:id":136268,
+        "ovtr:id":"f3d167a4-9c01-482e-8178-9b849991ae8e"
     },
     "wof:country":"IR",
     "wof:geomhash":"de6a60cd0c33c331df2c6a7dd9fe5737",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293905929,
-    "wof:lastmodified":1566716702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dozak",
     "wof:parent_id":1108719965,
     "wof:placetype":"locality",

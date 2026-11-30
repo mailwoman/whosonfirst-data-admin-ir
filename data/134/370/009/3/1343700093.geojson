@@ -26,6 +26,12 @@
     "lbl:bbox":"55.86432,31.8545,55.90432,31.8945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297931740061: \"d3df8d2b-f414-4236-9fab-bc37308d65bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135321,
+        "ovtr:id":"d3df8d2b-f414-4236-9fab-bc37308d65bc",
         "wk:page":"Esfang"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343700093,
-    "wof:lastmodified":1566716254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esfang",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

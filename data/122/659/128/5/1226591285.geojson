@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8753,32.7198,52.9153,32.7598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892439857276: \"a6de3494-beef-4867-a4d6-3eef1bed3a50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405434
+        "gn:id":405434,
+        "ovtr:id":"a6de3494-beef-4867-a4d6-3eef1bed3a50"
     },
     "wof:country":"IR",
     "wof:geomhash":"556e62e0e72a950e720d026e04aa9c0a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226591285,
-    "wof:lastmodified":1566720218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Badcheh",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

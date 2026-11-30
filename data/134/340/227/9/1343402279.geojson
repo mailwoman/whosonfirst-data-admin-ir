@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6628,38.6058,46.7028,38.6458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696009177952: \"594cf5da-4aaa-4311-baed-cccb3369c792\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139834,
+        "ovtr:id":"594cf5da-4aaa-4311-baed-cccb3369c792",
         "wk:page":"Bur_Malek"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1343402279,
-    "wof:lastmodified":1566716306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bur Malek",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

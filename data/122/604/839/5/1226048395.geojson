@@ -26,6 +26,12 @@
     "lbl:bbox":"60.2988,25.5209,60.3388,25.5609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217785951663: \"43f9ec0e-a415-432b-91a3-cce9b0956545\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161463
+        "gn:id":1161463,
+        "ovtr:id":"43f9ec0e-a415-432b-91a3-cce9b0956545"
     },
     "wof:country":"IR",
     "wof:geomhash":"1de95858a21563fb08d65eaa17d74e36",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226048395,
-    "wof:lastmodified":1566720204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danbi",
     "wof:parent_id":1108720163,
     "wof:placetype":"locality",

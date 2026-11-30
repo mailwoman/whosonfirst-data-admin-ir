@@ -26,6 +26,12 @@
     "lbl:bbox":"57.72424,36.00412,57.76424,36.04412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890718318667: \"1889e702-6718-4898-aaa4-cb2c148270c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7126
+        "gn:id":7126,
+        "ovtr:id":"1889e702-6718-4898-aaa4-cb2c148270c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"fd4bdf1cb1ec74d08ca21a292cb78e9c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293516185,
-    "wof:lastmodified":1566716915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sudabad",
     "wof:parent_id":1108720367,
     "wof:placetype":"locality",

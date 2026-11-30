@@ -26,6 +26,12 @@
     "lbl:bbox":"61.14299,25.5837,61.18299,25.6237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111754967651: \"8b1acbad-a10e-485a-ab7e-03a578555b07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161901
+        "gn:id":1161901,
+        "ovtr:id":"8b1acbad-a10e-485a-ab7e-03a578555b07"
     },
     "wof:country":"IR",
     "wof:geomhash":"71d47cd4327737a346d120e138d07c49",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327035709,
-    "wof:lastmodified":1566715785,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abd Zehi",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

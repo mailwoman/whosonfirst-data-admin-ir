@@ -26,6 +26,12 @@
     "lbl:bbox":"50.52147,31.06047,50.56147,31.10047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126064901429: \"ce2e07a5-d206-4217-8452-56de50439963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14479
+        "gn:id":14479,
+        "ovtr:id":"ce2e07a5-d206-4217-8452-56de50439963"
     },
     "wof:country":"IR",
     "wof:geomhash":"eddf272b294d3487ca10e7d9d781d238",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225942997,
-    "wof:lastmodified":1566720056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Zeyni",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.87954,31.75782,55.91954,31.79782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127085361561: \"00a46e84-e60b-4744-b1eb-44629de252f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38779,
+        "ovtr:id":"00a46e84-e60b-4744-b1eb-44629de252f0",
         "wk:page":"Nagangun"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293143187,
-    "wof:lastmodified":1566716839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagangun",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4274,36.0916,45.4674,36.1316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119849215953: \"a11be7e1-76a4-4aaf-93b5-694fdb9bfaa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677002
+        "gn:id":6677002,
+        "ovtr:id":"a11be7e1-76a4-4aaf-93b5-694fdb9bfaa2"
     },
     "wof:country":"IR",
     "wof:geomhash":"219b447958704991b5266461cd5f9d75",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293793089,
-    "wof:lastmodified":1566716731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banu",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

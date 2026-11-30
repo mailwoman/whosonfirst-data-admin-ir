@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1311,37.30562,50.1711,37.34562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347285738185: \"70941b53-50c8-48c3-abf4-d15dd93e1421\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29219
+        "gn:id":29219,
+        "ovtr:id":"70941b53-50c8-48c3-abf4-d15dd93e1421"
     },
     "wof:country":"IR",
     "wof:geomhash":"cc42e1540795097224306ddd085928d3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276976877,
-    "wof:lastmodified":1566717528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Mahalleh-ye Naser Kiadeh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

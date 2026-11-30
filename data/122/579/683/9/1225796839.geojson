@@ -26,6 +26,12 @@
     "lbl:bbox":"54.95689,37.03974,54.99689,37.07974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206692724329: \"c40b403f-78d9-4dd3-b6bb-7912b383a28c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9985860
+        "gn:id":9985860,
+        "ovtr:id":"c40b403f-78d9-4dd3-b6bb-7912b383a28c"
     },
     "wof:country":"IR",
     "wof:geomhash":"c9379bcbd6357edc6a3e108fcd20ea11",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225796839,
-    "wof:lastmodified":1566720461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Ahmad Khomeyni",
     "wof:parent_id":1108720337,
     "wof:placetype":"locality",

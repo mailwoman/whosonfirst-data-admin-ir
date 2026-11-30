@@ -26,6 +26,12 @@
     "lbl:bbox":"49.80181,36.84356,49.84181,36.88356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408180811557: \"165cad8f-665a-435f-a9bb-0fe5ae1d2360\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141633,
+        "ovtr:id":"165cad8f-665a-435f-a9bb-0fe5ae1d2360",
         "wk:page":"Estalakh_Kian"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1309890577,
-    "wof:lastmodified":1566719283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Band Bon",
     "wof:parent_id":1108720459,
     "wof:placetype":"locality",

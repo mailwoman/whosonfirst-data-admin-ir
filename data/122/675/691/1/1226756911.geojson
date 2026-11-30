@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0716,37.1252,45.1116,37.1652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342446778347: \"c62602e3-0386-4c4a-ac97-315d9d3304bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18002
+        "gn:id":18002,
+        "ovtr:id":"c62602e3-0386-4c4a-ac97-315d9d3304bc"
     },
     "wof:country":"IR",
     "wof:geomhash":"ee101005e16a9313ffe1a693914edd2f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226756911,
-    "wof:lastmodified":1566720076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gond-e Molla `Isa",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

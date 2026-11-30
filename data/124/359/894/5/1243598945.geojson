@@ -26,6 +26,12 @@
     "lbl:bbox":"49.20313,33.91967,49.24313,33.95967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110254861841: \"d752d757-a7c4-4ace-a6fe-65f9228ffeb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128396
+        "gn:id":128396,
+        "ovtr:id":"d752d757-a7c4-4ace-a6fe-65f9228ffeb0"
     },
     "wof:country":"IR",
     "wof:geomhash":"c24a489c5bb55b303a27a763ab15280e",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243598945,
-    "wof:lastmodified":1566719613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katiran-e Sofla",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

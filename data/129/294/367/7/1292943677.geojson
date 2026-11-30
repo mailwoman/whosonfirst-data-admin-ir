@@ -26,6 +26,12 @@
     "lbl:bbox":"54.93137,37.2372,54.97137,37.2772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287719844834: \"d4c50d8c-efd9-4e7c-8927-9563467b9ce3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":400818,
+        "ovtr:id":"d4c50d8c-efd9-4e7c-8927-9563467b9ce3",
         "wk:page":"Dikcheh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1292943677,
-    "wof:lastmodified":1566716719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Digcheh",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

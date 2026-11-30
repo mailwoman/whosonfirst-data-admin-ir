@@ -26,6 +26,12 @@
     "lbl:bbox":"47.704,39.0869,47.744,39.1269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840315784549: \"4e30196f-78d2-4765-ba84-ebec018fb57e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17372,
+        "ovtr:id":"4e30196f-78d2-4765-ba84-ebec018fb57e",
         "wk:page":"Dargahlu"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1226284043,
-    "wof:lastmodified":1566720098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dargahlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

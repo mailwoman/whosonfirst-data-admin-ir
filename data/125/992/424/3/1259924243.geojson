@@ -26,6 +26,12 @@
     "lbl:bbox":"52.81237,36.33574,52.85237,36.37574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519718541651: \"b4ff0c5e-d829-44d9-a47d-90bfadc71d66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11587,
+        "ovtr:id":"b4ff0c5e-d829-44d9-a47d-90bfadc71d66",
         "wk:page":"Hatkehlu"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259924243,
-    "wof:lastmodified":1566719956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hatkehlu",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

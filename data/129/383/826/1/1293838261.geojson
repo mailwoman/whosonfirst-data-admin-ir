@@ -26,6 +26,12 @@
     "lbl:bbox":"50.6546,35.6123,50.6946,35.6523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561819562943: \"a92c7fdf-1eb6-4ab7-abf9-d178021a9ed4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41676
+        "gn:id":41676,
+        "ovtr:id":"a92c7fdf-1eb6-4ab7-abf9-d178021a9ed4"
     },
     "wof:country":"IR",
     "wof:geomhash":"5ba38a6671f0c5b6427c22322d36e612",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293838261,
-    "wof:lastmodified":1566716744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaqu-ye Pa'in",
     "wof:parent_id":1108720439,
     "wof:placetype":"locality",

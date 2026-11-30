@@ -26,6 +26,12 @@
     "lbl:bbox":"57.38649,37.10364,57.42649,37.14364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668811719797: \"e4fdd750-d893-4b8c-8f28-807f1ded3cf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130760
+        "gn:id":130760,
+        "ovtr:id":"e4fdd750-d893-4b8c-8f28-807f1ded3cf7"
     },
     "wof:country":"IR",
     "wof:geomhash":"d319556124c0c81480d46cbd8ceddc05",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1193165799,
-    "wof:lastmodified":1566718350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iraj",
     "wof:parent_id":1108719979,
     "wof:placetype":"locality",

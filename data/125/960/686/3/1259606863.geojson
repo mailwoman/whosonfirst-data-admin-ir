@@ -26,6 +26,12 @@
     "lbl:bbox":"60.356,28.93703,60.396,28.97703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252613345858: \"95a63f50-d486-4489-ad61-7aea9fffc79b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1158595
+        "gn:id":1158595,
+        "ovtr:id":"95a63f50-d486-4489-ad61-7aea9fffc79b"
     },
     "wof:country":"IR",
     "wof:geomhash":"b0411a44555b73f89a6524e6dd0ca1f4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259606863,
-    "wof:lastmodified":1566719977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shur Shadi",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

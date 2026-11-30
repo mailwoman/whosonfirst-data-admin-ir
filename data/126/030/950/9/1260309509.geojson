@@ -26,6 +26,12 @@
     "lbl:bbox":"61.492,25.8864,61.532,25.9264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210406149264: \"7a31b714-8413-42e4-8ca5-67301756a909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6977282
+        "gn:id":6977282,
+        "ovtr:id":"7a31b714-8413-42e4-8ca5-67301756a909"
     },
     "wof:country":"IR",
     "wof:geomhash":"a158ee8ec4bd778b18a6ed3791725b92",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260309509,
-    "wof:lastmodified":1566718463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahir-e Borz",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

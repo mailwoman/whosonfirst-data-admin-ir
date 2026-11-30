@@ -26,6 +26,12 @@
     "lbl:bbox":"59.81434,35.53763,59.85434,35.57763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540324326819: \"ecd35ad9-adfb-4a8c-bb5f-0d1474a51fe7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":34184
+        "gn:id":34184,
+        "ovtr:id":"ecd35ad9-adfb-4a8c-bb5f-0d1474a51fe7"
     },
     "wof:country":"IR",
     "wof:geomhash":"adda4d6a82241da5eb628373b5621fcd",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343690887,
-    "wof:lastmodified":1566716380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Morad",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4257,26.76461,61.4657,26.80461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867632017868: \"a7caeb43-d6f8-4a99-8bd0-844eb6dbacc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1158545
+        "gn:id":1158545,
+        "ovtr:id":"a7caeb43-d6f8-4a99-8bd0-844eb6dbacc1"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ef2c8aa05d1e6ff96f808a9d89f8a07",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260188405,
-    "wof:lastmodified":1566718492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tijnan-e Bala",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

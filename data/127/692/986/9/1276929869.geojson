@@ -26,6 +26,12 @@
     "lbl:bbox":"52.92396,36.67158,52.96396,36.71158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204869658035: \"6970582c-18ee-44f0-9e42-303bc71c4dbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385202
+        "gn:id":385202,
+        "ovtr:id":"6970582c-18ee-44f0-9e42-303bc71c4dbf"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d92566376dd75e6aa5fd3e55a534a20",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276929869,
-    "wof:lastmodified":1566717315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kord Feyl",
     "wof:parent_id":1108720085,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.4876,32.469,60.5276,32.509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533802111483: \"7cce7f24-1d8e-4cb2-b3fd-f9205be42aaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160307,
+        "ovtr:id":"7cce7f24-1d8e-4cb2-b3fd-f9205be42aaf",
         "wk:page":"Markeh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276578619,
-    "wof:lastmodified":1566717335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markeh",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

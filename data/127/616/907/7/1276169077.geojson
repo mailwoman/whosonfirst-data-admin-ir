@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8819,39.0635,46.9219,39.1035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999559077061: \"a99565e0-2c35-4cac-92e1-3df6ce119008\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17389
+        "gn:id":17389,
+        "ovtr:id":"a99565e0-2c35-4cac-92e1-3df6ce119008"
     },
     "wof:country":"IR",
     "wof:geomhash":"aa323e9bf2f479dbdeb338fade0902f2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276169077,
-    "wof:lastmodified":1566717246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heydar Kanlu-ye Sofla",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

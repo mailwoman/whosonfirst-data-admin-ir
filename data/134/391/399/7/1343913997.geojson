@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0371,33.8974,48.0771,33.9374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081077247292: \"7b8bc846-6b9f-45c2-a335-afac16bc5701\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6776680
+        "gn:id":6776680,
+        "ovtr:id":"7b8bc846-6b9f-45c2-a335-afac16bc5701"
     },
     "wof:country":"IR",
     "wof:geomhash":"9def0b986cb909fe621ca254ae4f3a1f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343913997,
-    "wof:lastmodified":1566716055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zirtang-e Khayyat",
     "wof:parent_id":1108720411,
     "wof:placetype":"locality",

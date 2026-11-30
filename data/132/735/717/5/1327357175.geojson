@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12648,27.67043,59.16648,27.71043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281169968162: \"0a827a22-7c3a-458b-9b24-b33d077cd6ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132955,
+        "ovtr:id":"0a827a22-7c3a-458b-9b24-b33d077cd6ce",
         "wk:page":"Gonbad-e_Alavi"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327357175,
-    "wof:lastmodified":1566715780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonbad-e `Alavi",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

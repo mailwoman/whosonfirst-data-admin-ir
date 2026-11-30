@@ -26,6 +26,12 @@
     "lbl:bbox":"60.05706,31.7078,60.09706,31.7478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733113524056: \"f9be3651-d5bd-4e32-9000-69333775a680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113223
+        "gn:id":1113223,
+        "ovtr:id":"f9be3651-d5bd-4e32-9000-69333775a680"
     },
     "wof:country":"IR",
     "wof:geomhash":"3cf4508c05d48c6fd7e210562ac2f24f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259908499,
-    "wof:lastmodified":1566719859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad Razzaqzadeh",
     "wof:parent_id":1108720259,
     "wof:placetype":"locality",

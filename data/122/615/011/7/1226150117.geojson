@@ -26,6 +26,12 @@
     "lbl:bbox":"50.20377,32.21447,50.24377,32.25447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908832802133: \"99aaf860-b865-4ee9-8ce2-2f186487995b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7566333
+        "gn:id":7566333,
+        "ovtr:id":"99aaf860-b865-4ee9-8ce2-2f186487995b"
     },
     "wof:country":"IR",
     "wof:geomhash":"33a735b9e42accdf904d3877a5168b0e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226150117,
-    "wof:lastmodified":1566720336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dam Tang Kura`i-ye Shah Mansuri",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

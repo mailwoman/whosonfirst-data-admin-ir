@@ -26,6 +26,12 @@
     "lbl:bbox":"48.35968,31.30775,48.39968,31.34775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756932052179: \"498a5c63-6601-47c7-93c1-46c68fb096ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134748
+        "gn:id":134748,
+        "ovtr:id":"498a5c63-6601-47c7-93c1-46c68fb096ab"
     },
     "wof:country":"IR",
     "wof:geomhash":"f20fd8c49716b0667b3aab5613c38d71",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326602769,
-    "wof:lastmodified":1566715604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Farasiyeh",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

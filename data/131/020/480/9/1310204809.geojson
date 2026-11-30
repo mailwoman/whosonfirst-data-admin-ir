@@ -26,6 +26,12 @@
     "lbl:bbox":"62.61109,28.11626,62.65109,28.15626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269276176283: \"596d812c-4a34-4a35-81cf-3ab06227ba9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113654
+        "gn:id":1113654,
+        "ovtr:id":"596d812c-4a34-4a35-81cf-3ab06227ba9f"
     },
     "wof:country":"IR",
     "wof:geomhash":"c2e2d861a9758aa3cdd98064c421ea37",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310204809,
-    "wof:lastmodified":1566718810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazeh-ye Pa'in",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

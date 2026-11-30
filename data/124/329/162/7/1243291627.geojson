@@ -26,6 +26,12 @@
     "lbl:bbox":"59.3172,36.3797,59.3572,36.4197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438343533032: \"45444e2d-0cc4-4189-89d6-f494482f9b5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31121
+        "gn:id":31121,
+        "ovtr:id":"45444e2d-0cc4-4189-89d6-f494482f9b5a"
     },
     "wof:country":"IR",
     "wof:geomhash":"aa2b7a6e52b8c09bf82dc5e9105a7f85",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243291627,
-    "wof:lastmodified":1566719764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Asiab",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

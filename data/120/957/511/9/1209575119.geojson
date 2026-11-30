@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0836,39.3929,48.1236,39.4329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586904887856: \"7dc45919-773e-4fa2-ba67-e5e978b3a015\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,6 +77,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139241,
+        "ovtr:id":"7dc45919-773e-4fa2-ba67-e5e978b3a015",
         "wk:page":"Chalmeh_Kandi"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1209575119,
-    "wof:lastmodified":1566717894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalmeh Kandi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

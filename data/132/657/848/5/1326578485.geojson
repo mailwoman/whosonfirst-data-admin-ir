@@ -26,6 +26,12 @@
     "lbl:bbox":"48.002,38.8082,48.042,38.8482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579471001490: \"5ee499ee-efe4-48bb-9a58-bc70e62fd7c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37754,
+        "ovtr:id":"5ee499ee-efe4-48bb-9a58-bc70e62fd7c3",
         "wk:page":"Qanlu_Bolagh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326578485,
-    "wof:lastmodified":1566715667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qanlu Bolagh",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

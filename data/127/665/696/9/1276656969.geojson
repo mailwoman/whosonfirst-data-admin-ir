@@ -26,6 +26,12 @@
     "lbl:bbox":"61.28611,28.89491,61.32611,28.93491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095268466720: \"2e1cce5d-ca84-41fe-925f-4a7085387c71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113804
+        "gn:id":1113804,
+        "ovtr:id":"2e1cce5d-ca84-41fe-925f-4a7085387c71"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276656969,
-    "wof:lastmodified":1706239901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lahrab",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

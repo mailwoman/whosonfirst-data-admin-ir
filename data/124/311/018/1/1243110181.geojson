@@ -26,6 +26,12 @@
     "lbl:bbox":"54.27323,36.78224,54.31323,36.82224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127195512167: \"5f05ca03-0b28-4953-bddd-425154f10bb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39300,
+        "ovtr:id":"5f05ca03-0b28-4953-bddd-425154f10bb4",
         "wk:page":"Esbu_Mahalleh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243110181,
-    "wof:lastmodified":1566719758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esbumahalleh",
     "wof:parent_id":1108720041,
     "wof:placetype":"locality",

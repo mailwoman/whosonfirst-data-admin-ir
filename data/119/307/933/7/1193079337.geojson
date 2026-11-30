@@ -26,6 +26,12 @@
     "lbl:bbox":"53.9731,31.6879,54.0131,31.7279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667364147904: \"6ad4fe85-340a-40be-9d76-eee8ee3bdb29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134573,
+        "ovtr:id":"6ad4fe85-340a-40be-9d76-eee8ee3bdb29",
         "wk:page":"Feyzabad,_Khatam"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1193079337,
-    "wof:lastmodified":1636495410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Feyzabad",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

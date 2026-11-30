@@ -26,6 +26,12 @@
     "lbl:bbox":"50.60785,30.73667,50.64785,30.77667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294611521275: \"1c93d007-d976-40cb-8692-d475b7f8b1f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45910,
+        "ovtr:id":"1c93d007-d976-40cb-8692-d475b7f8b1f2",
         "wk:page":"Adrkan"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293788509,
-    "wof:lastmodified":1566716827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dam Mahd-e Adrmakan",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

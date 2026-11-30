@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7715,38.867,47.8115,38.907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862334300969: \"b46fcb25-145b-493e-a024-d25c79888c45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731038
+        "gn:id":6731038,
+        "ovtr:id":"b46fcb25-145b-493e-a024-d25c79888c45"
     },
     "wof:country":"IR",
     "wof:geomhash":"d9165e8e268777b20075188c8d6175e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293449397,
-    "wof:lastmodified":1566717097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qurtlu",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

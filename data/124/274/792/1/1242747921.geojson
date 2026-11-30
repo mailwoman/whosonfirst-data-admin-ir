@@ -26,6 +26,12 @@
     "lbl:bbox":"50.18804,31.72028,50.22804,31.76028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161987156267: \"60e19dfe-9ff1-464b-9dca-9e1f68243424\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7565830
+        "gn:id":7565830,
+        "ovtr:id":"60e19dfe-9ff1-464b-9dca-9e1f68243424"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c176ca50fddab07bae322358ca6ea8c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242747921,
-    "wof:lastmodified":1566719427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalmat",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

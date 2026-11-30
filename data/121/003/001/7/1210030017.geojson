@@ -27,6 +27,12 @@
     "lbl:bbox":"45.1153,36.7191,45.1553,36.7591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777491193404: \"20b16b13-9d4f-467b-b17c-0dc750892904\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3344,
+        "ovtr:id":"20b16b13-9d4f-467b-b17c-0dc750892904",
         "wk:page":"Kalehkin"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1210030017,
-    "wof:lastmodified":1566718168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalehkin",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

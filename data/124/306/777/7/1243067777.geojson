@@ -26,6 +26,12 @@
     "lbl:bbox":"61.23509,25.38016,61.27509,25.42016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842902688726: \"0e2e8944-c62e-4635-93dd-48602d43211f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113330,
+        "ovtr:id":"0e2e8944-c62e-4635-93dd-48602d43211f",
         "wk:page":"Sitar-e_Ali"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243067777,
-    "wof:lastmodified":1566719394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitar-e Morad",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

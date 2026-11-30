@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5917,38.8354,47.6317,38.8754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002176925273: \"f105aeff-d3b9-45b4-b5e4-41c087c4518d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13316,
+        "ovtr:id":"f105aeff-d3b9-45b4-b5e4-41c087c4518d",
         "wk:page":"Chelleh_Darreh"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293825615,
-    "wof:lastmodified":1566716808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keleh Daraq",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

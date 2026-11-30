@@ -26,6 +26,12 @@
     "lbl:bbox":"55.0332,30.4726,55.0732,30.5126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861442363050: \"b77566fa-c3ef-43d6-a579-b34d021aa41f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405293
+        "gn:id":405293,
+        "ovtr:id":"b77566fa-c3ef-43d6-a579-b34d021aa41f"
     },
     "wof:country":"IR",
     "wof:geomhash":"23808e3bb5362ff335ba6ead0512108a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327195061,
-    "wof:lastmodified":1566715959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehshadu'iyeh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.06479,33.23192,50.10479,33.27192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820838431426: \"f3d88d70-91ed-451a-866e-5d53d6efe1e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140894,
+        "ovtr:id":"f3d88d70-91ed-451a-866e-5d53d6efe1e3",
         "wk:page":"Betlijeh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326591271,
-    "wof:lastmodified":1566715629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Betlijeh",
     "wof:parent_id":1108719993,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9677,33.9496,47.0077,33.9896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434523285861: \"aa06cbbe-0d24-4861-9d26-6a33e761d208\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27359
+        "gn:id":27359,
+        "ovtr:id":"aa06cbbe-0d24-4861-9d26-6a33e761d208"
     },
     "wof:country":"IR",
     "wof:geomhash":"3742402b23bce577fafb257590870a43",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309884995,
-    "wof:lastmodified":1566719286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh `Abbasian",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

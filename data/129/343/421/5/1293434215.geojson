@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48059,36.48568,52.52059,36.52568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239434742184: \"b0f197e6-fb54-4821-b2cb-2cd3e28ee91c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8690,
+        "ovtr:id":"b0f197e6-fb54-4821-b2cb-2cd3e28ee91c",
         "wk:page":"Motahhar-e_Sofla"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1293434215,
-    "wof:lastmodified":1566717109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motahharabad-e Pa`in",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

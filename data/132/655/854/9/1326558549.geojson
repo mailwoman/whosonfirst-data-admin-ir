@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8309,36.15814,50.8709,36.19814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309026490987: \"e4d8b947-6321-4044-946a-af0ca171d528\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7624832
+        "gn:id":7624832,
+        "ovtr:id":"e4d8b947-6321-4044-946a-af0ca171d528"
     },
     "wof:country":"IR",
     "wof:geomhash":"245fa84021362499c45d24c497f6e8ce",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326558549,
-    "wof:lastmodified":1566715873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Safchakhani",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

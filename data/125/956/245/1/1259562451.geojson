@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8846,34.1427,45.9246,34.1827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120980065719: \"6346c0ed-ab3e-482a-b1f8-293460d5674b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25891
+        "gn:id":25891,
+        "ovtr:id":"6346c0ed-ab3e-482a-b1f8-293460d5674b"
     },
     "wof:country":"IR",
     "wof:geomhash":"6267481df82a84e084056a965297a2da",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259562451,
-    "wof:lastmodified":1566719983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorazan-e`Olya",
     "wof:parent_id":1108720031,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.3122,36.0283,54.3522,36.0683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965389523370: \"33b1c145-7401-40a4-87bd-f6a85712bf9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129547
+        "gn:id":129547,
+        "ovtr:id":"33b1c145-7401-40a4-87bd-f6a85712bf9b"
     },
     "wof:country":"IR",
     "wof:geomhash":"ae8519b4a791d6689fac74d180c6d6c0",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1327189209,
-    "wof:lastmodified":1566716031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kela",
     "wof:parent_id":1108719937,
     "wof:placetype":"locality",

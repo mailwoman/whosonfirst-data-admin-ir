@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5367,34.7692,46.5767,34.8092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495044397907: \"3730add7-70d0-4ad5-8344-361b90a1364a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23795
+        "gn:id":23795,
+        "ovtr:id":"3730add7-70d0-4ad5-8344-361b90a1364a"
     },
     "wof:country":"IR",
     "wof:geomhash":"73132f36fa534b664a5a57ad811c351e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1292972111,
-    "wof:lastmodified":1566716992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalley",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

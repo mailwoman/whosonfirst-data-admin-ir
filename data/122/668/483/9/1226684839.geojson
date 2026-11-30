@@ -27,6 +27,12 @@
     "lbl:bbox":"50.0085,36.3295,50.0485,36.3695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366436763384: \"e27215c8-7457-479d-b9e1-66a6c5ee6306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10411
+        "gn:id":10411,
+        "ovtr:id":"e27215c8-7457-479d-b9e1-66a6c5ee6306"
     },
     "wof:country":"IR",
     "wof:geomhash":"b97f343654e29909577d397f360fc4b2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226684839,
-    "wof:lastmodified":1566720227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esma`ilabad",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

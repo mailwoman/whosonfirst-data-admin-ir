@@ -26,6 +26,12 @@
     "lbl:bbox":"52.36417,36.61503,52.40417,36.65503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418583067456: \"a3d5b8f7-ffc7-4e5c-9401-f8f1ed04473b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123777
+        "gn:id":123777,
+        "ovtr:id":"a3d5b8f7-ffc7-4e5c-9401-f8f1ed04473b"
     },
     "wof:country":"IR",
     "wof:geomhash":"aee5fe0ee2e4d7bfcbd2fbbbadd67312",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310445947,
-    "wof:lastmodified":1566718830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mo`allem Kola",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

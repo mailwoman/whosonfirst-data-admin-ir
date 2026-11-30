@@ -26,6 +26,12 @@
     "lbl:bbox":"45.92157,34.58987,45.96157,34.62987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912433862787: \"a3666d97-7a52-496f-8009-e7b91bd9f496\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":25819,
+        "ovtr:id":"a3666d97-7a52-496f-8009-e7b91bd9f496",
         "wk:page":"Mivali_Shirkhan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310391593,
-    "wof:lastmodified":1566718785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir`ali-ye Darab",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

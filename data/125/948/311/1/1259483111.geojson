@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2822,28.9015,61.3222,28.9415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183942134088: \"e6878503-d560-4e8e-bd71-152c149d659a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113843
+        "gn:id":1113843,
+        "ovtr:id":"e6878503-d560-4e8e-bd71-152c149d659a"
     },
     "wof:country":"IR",
     "wof:geomhash":"94ad446722f1d3012a5540634821f80e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259483111,
-    "wof:lastmodified":1566719877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

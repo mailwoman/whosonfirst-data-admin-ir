@@ -26,6 +26,12 @@
     "lbl:bbox":"55.01504,30.23642,55.05504,30.27642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097934379915: \"b492de1d-ebb1-4e2c-8a3c-d3bd45b05b4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522817
+        "gn:id":8522817,
+        "ovtr:id":"b492de1d-ebb1-4e2c-8a3c-d3bd45b05b4b"
     },
     "wof:country":"IR",
     "wof:geomhash":"773b753bbfdcbec60ea812c987aee41e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226700355,
-    "wof:lastmodified":1566720355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bist-o Do-e Bahman",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

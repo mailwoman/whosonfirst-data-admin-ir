@@ -26,6 +26,12 @@
     "lbl:bbox":"52.37648,36.53972,52.41648,36.57972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566916997274: \"295e35a3-c133-4626-b3c2-db419583fa92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8589
+        "gn:id":8589,
+        "ovtr:id":"295e35a3-c133-4626-b3c2-db419583fa92"
     },
     "wof:country":"IR",
     "wof:geomhash":"82707ff824a5980bea2eb4bb34c455ab",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327486895,
-    "wof:lastmodified":1566715726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykhabad",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

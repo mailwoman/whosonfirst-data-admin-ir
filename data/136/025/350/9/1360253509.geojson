@@ -26,6 +26,12 @@
     "lbl:bbox":"48.74341,33.6194,48.78341,33.6594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681511481602: \"a56e07a1-4fe7-46cf-96cc-0046ced0722a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127961
+        "gn:id":127961,
+        "ovtr:id":"a56e07a1-4fe7-46cf-96cc-0046ced0722a"
     },
     "wof:country":"IR",
     "wof:geomhash":"116650e3dc3c5c1f7ae7775a8be07950",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360253509,
-    "wof:lastmodified":1566719011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Amir",
     "wof:parent_id":1108719905,
     "wof:placetype":"locality",

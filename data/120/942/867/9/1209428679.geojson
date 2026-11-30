@@ -26,6 +26,12 @@
     "lbl:bbox":"44.6907,39.2872,44.7307,39.3272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614607426829: \"e1629fd5-15dc-4b2f-bf21-e205ad24c709\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14118
+        "gn:id":14118,
+        "ovtr:id":"e1629fd5-15dc-4b2f-bf21-e205ad24c709"
     },
     "wof:country":"IR",
     "wof:geomhash":"bc8bdf3c3709bee273bbae096db51d21",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209428679,
-    "wof:lastmodified":1566718078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jagan-e `Ajam",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

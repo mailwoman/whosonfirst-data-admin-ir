@@ -26,6 +26,12 @@
     "lbl:bbox":"50.34388,31.5109,50.38388,31.5509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031008935403: \"f6fea895-837f-4c32-88be-3c85eb961ac1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15104
+        "gn:id":15104,
+        "ovtr:id":"f6fea895-837f-4c32-88be-3c85eb961ac1"
     },
     "wof:country":"IR",
     "wof:geomhash":"6a27f3550d30537f097bf1cfbe9e7612",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259453055,
-    "wof:lastmodified":1566720017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Eshkaft",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.23904,36.97629,54.27904,37.01629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243214849326: \"e9eb4156-4ecf-42be-8aba-3b85552f8ab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11077746,
+        "ovtr:id":"e9eb4156-4ecf-42be-8aba-3b85552f8ab5",
         "wk:page":"Moradberdi"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259622167,
-    "wof:lastmodified":1566719835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moradbardi",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

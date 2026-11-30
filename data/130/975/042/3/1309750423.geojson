@@ -26,6 +26,12 @@
     "lbl:bbox":"52.49667,36.56333,52.53667,36.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843876280315: \"2f76e62a-7e94-4223-a3a9-700af9beb9d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11056,
+        "ovtr:id":"2f76e62a-7e94-4223-a3a9-700af9beb9d1",
         "wk:page":"Ghias_Kola"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1309750423,
-    "wof:lastmodified":1566719297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghias Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

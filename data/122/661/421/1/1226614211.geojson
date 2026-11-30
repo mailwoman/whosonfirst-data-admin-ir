@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8589,34.0757,47.8989,34.1157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876843893430: \"62a12b0c-2c60-4a53-83bf-9b0a4b93c221\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24756
+        "gn:id":24756,
+        "ovtr:id":"62a12b0c-2c60-4a53-83bf-9b0a4b93c221"
     },
     "wof:country":"IR",
     "wof:geomhash":"157740401d8407d51d137fb16e99a8dc",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226614211,
-    "wof:lastmodified":1566720224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarvali",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

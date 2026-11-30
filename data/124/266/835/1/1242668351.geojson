@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8108,30.0697,53.8508,30.1097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431148818383: \"c006ac45-2427-4ae7-9152-596f231bafed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":44817,
+        "ovtr:id":"c006ac45-2427-4ae7-9152-596f231bafed",
         "wk:page":"Chenar_Zahedan"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242668351,
-    "wof:lastmodified":1566719489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chenar Zahedan",
     "wof:parent_id":1108719883,
     "wof:placetype":"locality",

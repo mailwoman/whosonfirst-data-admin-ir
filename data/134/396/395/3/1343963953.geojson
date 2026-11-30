@@ -26,6 +26,12 @@
     "lbl:bbox":"60.69765,28.82114,60.73765,28.86114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033941084013: \"46e1be35-989b-44c3-a116-4d4681439d94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113830
+        "gn:id":1113830,
+        "ovtr:id":"46e1be35-989b-44c3-a116-4d4681439d94"
     },
     "wof:country":"IR",
     "wof:geomhash":"d9ac7fbe4e5e7b1a2cc5771ebe04bd8c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343963953,
-    "wof:lastmodified":1566716069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kameh Zard",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

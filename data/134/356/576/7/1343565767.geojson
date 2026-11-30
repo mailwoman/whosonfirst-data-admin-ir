@@ -26,6 +26,12 @@
     "lbl:bbox":"50.16861,30.98799,50.20861,31.02799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924469699590: \"058285de-c5e3-42aa-88b2-868ea65b2ecc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138797
+        "gn:id":138797,
+        "ovtr:id":"058285de-c5e3-42aa-88b2-868ea65b2ecc"
     },
     "wof:country":"IR",
     "wof:geomhash":"0aa82580ed025f33e568be93be99340d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343565767,
-    "wof:lastmodified":1566716386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Kharzaleh",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

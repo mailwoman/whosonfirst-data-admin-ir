@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8218,34.2699,46.8618,34.3099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792116587319: \"9bac1267-2f8e-4c45-937a-f7162e9c68f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24821
+        "gn:id":24821,
+        "ovtr:id":"9bac1267-2f8e-4c45-937a-f7162e9c68f7"
     },
     "wof:country":"IR",
     "wof:geomhash":"972dc45e6322ab000e6cb52a5b8fbe17",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242845693,
-    "wof:lastmodified":1566719674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qomsheh-ye Seyyed Ya`qub",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

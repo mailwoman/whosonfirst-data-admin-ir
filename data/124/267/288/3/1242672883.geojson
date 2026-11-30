@@ -26,6 +26,12 @@
     "lbl:bbox":"49.11961,37.54757,49.15961,37.58757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557803179242: \"82f8ee25-c328-491f-86d2-c5ce50ed4409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11035065
+        "gn:id":11035065,
+        "ovtr:id":"82f8ee25-c328-491f-86d2-c5ce50ed4409"
     },
     "wof:country":"IR",
     "wof:geomhash":"184e5cfc7a9416b3ef490d1099a31ec6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242672883,
-    "wof:lastmodified":1566719520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Moradkhani",
     "wof:parent_id":1108720353,
     "wof:placetype":"locality",

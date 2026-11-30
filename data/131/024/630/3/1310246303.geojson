@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8425,39.6097,47.8825,39.6497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020660716252: \"2247a427-2b78-41b4-abdc-ad20d0432011\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":442604,
+        "ovtr:id":"2247a427-2b78-41b4-abdc-ad20d0432011",
         "wk:page":"Ebrahimabad-e_Jadid"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310246303,
-    "wof:lastmodified":1566718622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ebrahimabad-e Jadid",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

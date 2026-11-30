@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0298,38.06062,47.0698,38.10062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202001679065: \"bd847319-1894-41e8-8254-73b26ac6acd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35651,
+        "ovtr:id":"bd847319-1894-41e8-8254-73b26ac6acd6",
         "wk:page":"Karam_Javan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1193077941,
-    "wof:lastmodified":1566718188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karam Javan",
     "wof:parent_id":1108720049,
     "wof:placetype":"locality",

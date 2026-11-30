@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8887,28.7086,52.9287,28.7486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510593500823: \"23d62e81-a743-4ade-8989-da734542f115\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129556
+        "gn:id":129556,
+        "ovtr:id":"23d62e81-a743-4ade-8989-da734542f115"
     },
     "wof:country":"IR",
     "wof:geomhash":"fb26661d115d059ee0d5c220de819b34",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209835957,
-    "wof:lastmodified":1566717768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kakun",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

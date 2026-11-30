@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8724,34.3989,50.9124,34.4389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063833209882: \"86953ee5-ec31-44db-8970-9c6bb546f7b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114246,
+        "ovtr:id":"86953ee5-ec31-44db-8970-9c6bb546f7b0",
         "wk:page":"Siru"
     },
     "wof:country":"IR",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209544237,
-    "wof:lastmodified":1566717651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siru",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

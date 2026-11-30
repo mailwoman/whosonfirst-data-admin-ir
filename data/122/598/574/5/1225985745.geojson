@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6714,37.2117,47.7114,37.2517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842511392326: \"487f5839-bd00-4613-baf9-b3801cd6f48e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22703,
+        "ovtr:id":"487f5839-bd00-4613-baf9-b3801cd6f48e",
         "wk:page":"Gugar_Chinlu"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1225985745,
-    "wof:lastmodified":1566720280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guvar Chinlu",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

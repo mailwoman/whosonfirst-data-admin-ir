@@ -26,6 +26,12 @@
     "lbl:bbox":"58.81015,32.96604,58.85015,33.00604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118387775482: \"6cf2f994-6bba-442d-a168-ae540cddc360\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133098
+        "gn:id":133098,
+        "ovtr:id":"6cf2f994-6bba-442d-a168-ae540cddc360"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b7ccb88b6ac66684697b06ec946dfbf",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293516555,
-    "wof:lastmodified":1566716919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golgun",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

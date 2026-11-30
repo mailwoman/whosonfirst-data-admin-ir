@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0919,38.8376,45.1319,38.8776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818672350473: \"c0671cb1-c971-42b1-ba81-63d6ce7fc38d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":34997
+        "gn:id":34997,
+        "ovtr:id":"c0671cb1-c971-42b1-ba81-63d6ce7fc38d"
     },
     "wof:country":"IR",
     "wof:geomhash":"03cbaa91b8933899d17671abbe17f039",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310208499,
-    "wof:lastmodified":1566718810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangelan-e Bala",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

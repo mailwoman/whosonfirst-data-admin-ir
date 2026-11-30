@@ -26,6 +26,12 @@
     "lbl:bbox":"50.47722,32.28253,50.51722,32.32253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934248795673: \"38d0bf71-c575-4d7a-9b38-7aa4a233b7e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134540,
+        "ovtr:id":"38d0bf71-c575-4d7a-9b38-7aa4a233b7e0",
         "wk:page":"Filabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209622087,
-    "wof:lastmodified":1566717690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Filabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

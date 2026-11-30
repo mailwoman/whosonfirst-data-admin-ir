@@ -26,6 +26,12 @@
     "lbl:bbox":"53.53038,28.35871,53.57038,28.39871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438552176060: \"7ab150b6-fd9a-4dcd-9dde-9be2d21bdf5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11361533
+        "gn:id":11361533,
+        "ovtr:id":"7ab150b6-fd9a-4dcd-9dde-9be2d21bdf5d"
     },
     "wof:country":"IR",
     "wof:geomhash":"b30ce99d62bb01eff75f48809852c038",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209435357,
-    "wof:lastmodified":1566718133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziaratgah-e Shah Karam",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

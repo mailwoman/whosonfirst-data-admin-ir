@@ -26,6 +26,12 @@
     "lbl:bbox":"55.03521,30.49489,55.07521,30.53489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619743153351: \"b79ea2b8-2cd7-41cd-9b23-d87a2589d997\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129644
+        "gn:id":129644,
+        "ovtr:id":"b79ea2b8-2cd7-41cd-9b23-d87a2589d997"
     },
     "wof:country":"IR",
     "wof:geomhash":"00da7e5015557889bfb972a8b769e4d6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225806171,
-    "wof:lastmodified":1566720253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahnu'iyeh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

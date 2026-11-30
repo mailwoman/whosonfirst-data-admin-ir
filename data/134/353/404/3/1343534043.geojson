@@ -27,6 +27,12 @@
     "lbl:bbox":"49.75722,31.94722,49.79722,31.98722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250422354100: \"3ffd9cbe-6f3f-4043-bca1-ae62a4581b3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121153
+        "gn:id":121153,
+        "ovtr:id":"3ffd9cbe-6f3f-4043-bca1-ae62a4581b3d"
     },
     "wof:country":"IR",
     "wof:geomhash":"451e1a307a872d0e7e5cc268e4067ef8",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1343534043,
-    "wof:lastmodified":1566716090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pian",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

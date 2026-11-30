@@ -26,6 +26,12 @@
     "lbl:bbox":"61.44843,31.05309,61.48843,31.09309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980496947120: \"abb95499-1ae5-420e-993d-71c2598bf148\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650911
+        "gn:id":6650911,
+        "ovtr:id":"abb95499-1ae5-420e-993d-71c2598bf148"
     },
     "wof:country":"IR",
     "wof:geomhash":"562edf0674b146773f1db5279f41409c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209314473,
-    "wof:lastmodified":1566717634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hojjatabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

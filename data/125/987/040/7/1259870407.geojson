@@ -26,6 +26,12 @@
     "lbl:bbox":"52.4555,30.2328,52.4955,30.2728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542963554875: \"145c3bee-2ddc-4951-82a1-4667bb19a31d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6872479
+        "gn:id":6872479,
+        "ovtr:id":"145c3bee-2ddc-4951-82a1-4667bb19a31d"
     },
     "wof:country":"IR",
     "wof:geomhash":"38d463f7b82edba18de750182a1818ea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259870407,
-    "wof:lastmodified":1566719995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowrijan",
     "wof:parent_id":1108720223,
     "wof:placetype":"locality",

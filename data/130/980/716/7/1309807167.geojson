@@ -26,6 +26,12 @@
     "lbl:bbox":"44.4036,39.2696,44.4436,39.3096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673969402853: \"c3e7bef6-f16f-4f4e-8ad7-cacf6bb46c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14156,
+        "ovtr:id":"c3e7bef6-f16f-4f4e-8ad7-cacf6bb46c50",
         "wk:page":"Baghcheh_Juq"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309807167,
-    "wof:lastmodified":1566719279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghcheh Juq",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

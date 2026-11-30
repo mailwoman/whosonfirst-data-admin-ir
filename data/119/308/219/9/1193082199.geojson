@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4595,37.4386,47.4995,37.4786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109138118183: \"e97b1bf7-3797-4620-b78a-939736783383\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22495,
+        "ovtr:id":"e97b1bf7-3797-4620-b78a-939736783383",
         "wk:page":"Pursekhlu"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1193082199,
-    "wof:lastmodified":1566718209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porsekhlu",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

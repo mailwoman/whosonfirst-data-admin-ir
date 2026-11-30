@@ -26,6 +26,12 @@
     "lbl:bbox":"57.25844,37.67147,57.29844,37.71147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370452390826: \"11611366-df89-4aec-89f3-990338069d0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114069
+        "gn:id":114069,
+        "ovtr:id":"11611366-df89-4aec-89f3-990338069d0c"
     },
     "wof:country":"IR",
     "wof:geomhash":"566a4085698f792d8a474ec127cdda4a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225873821,
-    "wof:lastmodified":1566720260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suluklu",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

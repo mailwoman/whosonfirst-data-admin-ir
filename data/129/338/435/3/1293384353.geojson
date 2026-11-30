@@ -26,6 +26,12 @@
     "lbl:bbox":"48.75405,35.34738,48.79405,35.38738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141180283706: \"aa0a22d6-95d1-4095-95cc-e80b91fe5abc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111500
+        "gn:id":111500,
+        "ovtr:id":"aa0a22d6-95d1-4095-95cc-e80b91fe5abc"
     },
     "wof:country":"IR",
     "wof:geomhash":"26367fa59e5ef5e0612de4991b94c9f7",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293384353,
-    "wof:lastmodified":1566716613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zandelij",
     "wof:parent_id":1108720349,
     "wof:placetype":"locality",

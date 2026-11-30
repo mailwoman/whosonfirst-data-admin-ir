@@ -26,6 +26,12 @@
     "lbl:bbox":"46.88485,34.30709,46.92485,34.34709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391099535426: \"52003afe-6c5b-4e1f-a564-e5314f855d30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24977
+        "gn:id":24977,
+        "ovtr:id":"52003afe-6c5b-4e1f-a564-e5314f855d30"
     },
     "wof:country":"IR",
     "wof:geomhash":"a1abfd864700f82efdc93efb180bec2f",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209494351,
-    "wof:lastmodified":1566717851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darkeh-ye Molla `Ali Karam",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

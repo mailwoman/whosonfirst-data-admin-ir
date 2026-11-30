@@ -26,6 +26,12 @@
     "lbl:bbox":"56.04278,26.94316,56.08278,26.98316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943811956661: \"4f19e77e-b365-45c9-ba29-b98680142da4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -84,6 +90,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137782,
+        "ovtr:id":"4f19e77e-b365-45c9-ba29-b98680142da4",
         "wk:page":"Dargahan"
     },
     "wof:country":"IR",
@@ -98,7 +105,7 @@
         }
     ],
     "wof:id":1343749821,
-    "wof:lastmodified":1566716532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dargahan",
     "wof:parent_id":1108720317,
     "wof:placetype":"locality",

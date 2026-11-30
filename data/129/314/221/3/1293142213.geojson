@@ -26,6 +26,12 @@
     "lbl:bbox":"48.49193,37.93371,48.53193,37.97371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221067146665: \"d69f2f2c-c2a9-47f1-a092-2064e04d8ff0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6743832
+        "gn:id":6743832,
+        "ovtr:id":"d69f2f2c-c2a9-47f1-a092-2064e04d8ff0"
     },
     "wof:country":"IR",
     "wof:geomhash":"0d8a444d8bc78c18ce07509cddfb306e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293142213,
-    "wof:lastmodified":1566716835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purruzabad",
     "wof:parent_id":1108720167,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.43833,33.17735,48.47833,33.21735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746034933919: \"09c0f4e2-18fb-41b2-af54-bb81b15d7bd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7414568
+        "gn:id":7414568,
+        "ovtr:id":"09c0f4e2-18fb-41b2-af54-bb81b15d7bd1"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b4594b0f5e10dcfce82040c9c3be47b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259938151,
-    "wof:lastmodified":1566719968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh `Annab",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

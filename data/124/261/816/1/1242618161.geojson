@@ -26,6 +26,12 @@
     "lbl:bbox":"49.34814,33.98027,49.38814,34.02027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378384203841: \"17d08526-c5a5-4a53-96f8-da2ce8b8feac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132193,
+        "ovtr:id":"17d08526-c5a5-4a53-96f8-da2ce8b8feac",
         "wk:page":"Hak-e_Sofla"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1242618161,
-    "wof:lastmodified":1566719497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakk-e Pa'in",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

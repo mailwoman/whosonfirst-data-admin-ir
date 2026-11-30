@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1819,34.9048,47.2219,34.9448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950396374987: \"493d15e1-e37e-4327-84da-847c37f99764\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23362
+        "gn:id":23362,
+        "ovtr:id":"493d15e1-e37e-4327-84da-847c37f99764"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d7f788987c394584430cb369f361536",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243334773,
-    "wof:lastmodified":1566719656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tappeh-ye Esma`il",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

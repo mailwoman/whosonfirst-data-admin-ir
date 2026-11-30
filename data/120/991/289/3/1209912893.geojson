@@ -27,6 +27,12 @@
     "lbl:bbox":"51.49667,30.71333,51.53667,30.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365216611236: \"23e4424a-8e41-4681-8dd6-5ecf863d9a58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":47332,
+        "ovtr:id":"23e4424a-8e41-4681-8dd6-5ecf863d9a58",
         "wk:page":"Habibabad-e_Mazdak"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1209912893,
-    "wof:lastmodified":1566717673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dartak",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.44667,39.18,47.48667,39.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661441173972: \"fac641f3-7a04-4be7-8b3a-690bff3d2451\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17273,
+        "ovtr:id":"fac641f3-7a04-4be7-8b3a-690bff3d2451",
         "wk:page":"Qarah_Daraq-e_Sofla"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326644357,
-    "wof:lastmodified":1566715887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Daraq-e Sofla",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

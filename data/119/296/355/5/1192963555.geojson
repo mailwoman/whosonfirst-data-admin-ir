@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7376,37.8811,46.7776,37.9211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268504094063: \"f2c42ebb-f12a-42da-8e88-b26df193ec23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22917,
+        "ovtr:id":"f2c42ebb-f12a-42da-8e88-b26df193ec23",
         "wk:page":"Akinabad"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1192963555,
-    "wof:lastmodified":1566718296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akinabad-e Qadim",
     "wof:parent_id":1108719907,
     "wof:placetype":"locality",

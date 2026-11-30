@@ -26,6 +26,12 @@
     "lbl:bbox":"59.4802,36.4515,59.5202,36.4915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725397091763: \"4e1eef6f-db06-488b-8d33-936a5fc90b26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31285
+        "gn:id":31285,
+        "ovtr:id":"4e1eef6f-db06-488b-8d33-936a5fc90b26"
     },
     "wof:country":"IR",
     "wof:geomhash":"89e90edca0daa023e6e4755074a607f0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225973431,
-    "wof:lastmodified":1566720274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Baghan",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

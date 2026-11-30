@@ -26,6 +26,12 @@
     "lbl:bbox":"45.9317,36.9695,45.9717,37.0095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473514425740: \"9d090092-e10d-4b8f-a862-d60ede86c917\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":410537,
+        "ovtr:id":"9d090092-e10d-4b8f-a862-d60ede86c917",
         "wk:page":"Deh-e_Veys_Aqa"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1242591357,
-    "wof:lastmodified":1566719494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veys Aqa Kandi",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

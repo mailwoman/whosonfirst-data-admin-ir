@@ -26,6 +26,12 @@
     "lbl:bbox":"59.52887,32.90495,59.56887,32.94495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763416390180: \"9f4a0cbd-200b-4981-a32d-5e3997a46519\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":66203
+        "gn:id":66203,
+        "ovtr:id":"9f4a0cbd-200b-4981-a32d-5e3997a46519"
     },
     "wof:country":"IR",
     "wof:geomhash":"28d8167d509a28ecac6915bc4adafe81",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326659187,
-    "wof:lastmodified":1636495379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Feyzabad",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

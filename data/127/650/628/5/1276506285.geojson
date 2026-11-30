@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6244,38.7528,47.6644,38.7928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783998307985: \"5ec1ba87-b3a3-41fc-8d2e-27143df5fc45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13511
+        "gn:id":13511,
+        "ovtr:id":"5ec1ba87-b3a3-41fc-8d2e-27143df5fc45"
     },
     "wof:country":"IR",
     "wof:geomhash":"355778891e4bff7e7c79cf85ba15b854",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276506285,
-    "wof:lastmodified":1566717343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuli Bolaghi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

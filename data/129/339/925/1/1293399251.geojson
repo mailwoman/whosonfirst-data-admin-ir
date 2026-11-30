@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1329,36.9973,45.1729,37.0373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413260563504: \"b905e70c-b619-4696-8ce7-eecbf3675c8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17907
+        "gn:id":17907,
+        "ovtr:id":"b905e70c-b619-4696-8ce7-eecbf3675c8b"
     },
     "wof:country":"IR",
     "wof:geomhash":"1837a4c2e3621989d287090410f92c5a",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1293399251,
-    "wof:lastmodified":1566716678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaledabad",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

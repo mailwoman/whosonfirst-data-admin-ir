@@ -26,6 +26,12 @@
     "lbl:bbox":"52.40769,36.54608,52.44769,36.58608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670104182492: \"09627b76-da4c-4394-af1b-a37458d5e6ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7785
+        "gn:id":7785,
+        "ovtr:id":"09627b76-da4c-4394-af1b-a37458d5e6ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"9f5664a7296d8b7c610d3dc77b68d435",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343902411,
-    "wof:lastmodified":1566716138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valik-e Bala",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

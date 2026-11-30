@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1386,29.1184,51.1786,29.1584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741148156676: \"b406fc9d-d8fa-44f4-acac-90722117d7c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134164,
+        "ovtr:id":"b406fc9d-d8fa-44f4-acac-90722117d7c9",
         "wk:page":"Gandomriz,_Bushehr"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243332395,
-    "wof:lastmodified":1566719659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandom Riz",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

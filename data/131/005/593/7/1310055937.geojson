@@ -26,6 +26,12 @@
     "lbl:bbox":"55.67521,29.83993,55.71521,29.87993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476216067781: \"dee2ef74-e79e-493f-8912-6e65dfc263de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127135
+        "gn:id":127135,
+        "ovtr:id":"dee2ef74-e79e-493f-8912-6e65dfc263de"
     },
     "wof:country":"IR",
     "wof:geomhash":"99a837c85eba33b4ec5a6f940d12bb96",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310055937,
-    "wof:lastmodified":1566718926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gostu'iyeh",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

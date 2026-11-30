@@ -26,6 +26,12 @@
     "lbl:bbox":"48.9097,32.2022,48.9497,32.2422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476467705564: \"f9ea8ecc-442e-4331-9474-180e3324a684\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140244,
+        "ovtr:id":"f9ea8ecc-442e-4331-9474-180e3324a684",
         "wk:page":"Posht_Darb-e_Sofla"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343644327,
-    "wof:lastmodified":1566716131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posht-e Darb-e Sofla",
     "wof:parent_id":1108720043,
     "wof:placetype":"locality",

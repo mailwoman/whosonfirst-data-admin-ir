@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8281,35.8189,50.8681,35.8589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942027641693: \"fb31f2f1-9c4b-49fe-9ef9-6b7dca25df84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41672
+        "gn:id":41672,
+        "ovtr:id":"fb31f2f1-9c4b-49fe-9ef9-6b7dca25df84"
     },
     "wof:country":"IR",
     "wof:geomhash":"34b5203a63891bfc8ec278ceeae10892",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243393015,
-    "wof:lastmodified":1566719398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Dangeh",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

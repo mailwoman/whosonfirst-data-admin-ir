@@ -27,6 +27,12 @@
     "lbl:bbox":"47.4736,38.8175,47.5136,38.8575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236931014833: \"947f7904-c7f5-4e22-9027-65b3971323cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13117,
+        "ovtr:id":"947f7904-c7f5-4e22-9027-65b3971323cb",
         "wk:page":"Tazeh_Kand-e_Yaft"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1310442821,
-    "wof:lastmodified":1566718835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

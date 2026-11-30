@@ -26,6 +26,12 @@
     "lbl:bbox":"49.91579,31.97503,49.95579,32.01503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981403400929: \"7cb783ce-e2e7-4e5f-a68b-64a3b5a63f41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15181
+        "gn:id":15181,
+        "ovtr:id":"7cb783ce-e2e7-4e5f-a68b-64a3b5a63f41"
     },
     "wof:country":"IR",
     "wof:geomhash":"96d5979b6c6020445c2d799604c205cf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309775945,
-    "wof:lastmodified":1566719161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bard Zard",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.60044,30.08101,51.64044,30.12101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747191824223: \"2be58c87-49d6-41fa-b902-3bfe5e1bad77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143516
+        "gn:id":143516,
+        "ovtr:id":"2be58c87-49d6-41fa-b902-3bfe5e1bad77"
     },
     "wof:country":"IR",
     "wof:geomhash":"ff51970b6d230baa7762751f872417c5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276217663,
-    "wof:lastmodified":1566717190,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Amu'i",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

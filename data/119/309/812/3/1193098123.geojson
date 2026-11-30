@@ -26,6 +26,12 @@
     "lbl:bbox":"58.29948,28.7718,58.33948,28.8118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818565932230: \"69c90909-431b-41d3-b77d-f42f8e854f6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":46372
+        "gn:id":46372,
+        "ovtr:id":"69c90909-431b-41d3-b77d-f42f8e854f6e"
     },
     "wof:country":"IR",
     "wof:geomhash":"ecb7f9d02f44007379ee84493f904db6",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1193098123,
-    "wof:lastmodified":1566718202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bondar",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

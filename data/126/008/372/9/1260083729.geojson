@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2045,39.0916,45.2445,39.1316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274267568158: \"fee4113a-4403-423e-a18b-f737b88779b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6685408
+        "gn:id":6685408,
+        "ovtr:id":"fee4113a-4403-423e-a18b-f737b88779b7"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4c7109310972f96a120b499c5a11704",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260083729,
-    "wof:lastmodified":1566718469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baqer Kandi",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

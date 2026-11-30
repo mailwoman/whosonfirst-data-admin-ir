@@ -26,6 +26,12 @@
     "lbl:bbox":"59.97022,31.94795,60.01022,31.98795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450699628490: \"ab6de1d2-62f4-4b76-b656-5cb446cc7e79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30044
+        "gn:id":30044,
+        "ovtr:id":"ab6de1d2-62f4-4b76-b656-5cb446cc7e79"
     },
     "wof:country":"IR",
     "wof:geomhash":"46e72d9d7a6edcfbca6637a33ee63c5f",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310531149,
-    "wof:lastmodified":1566718722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Deraz",
     "wof:parent_id":1108720259,
     "wof:placetype":"locality",

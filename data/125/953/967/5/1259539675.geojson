@@ -26,6 +26,12 @@
     "lbl:bbox":"48.10764,34.02774,48.14764,34.06774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063197417767: \"aa179ee7-5777-4087-b23f-d0e4965ef352\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143894
+        "gn:id":143894,
+        "ovtr:id":"aa179ee7-5777-4087-b23f-d0e4965ef352"
     },
     "wof:country":"IR",
     "wof:geomhash":"b78b0cd409064b34b0d43124db9a2c31",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259539675,
-    "wof:lastmodified":1566719818,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Mirza'i-ye Sofla",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

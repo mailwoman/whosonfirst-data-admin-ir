@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4469,34.7616,47.4869,34.8016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486388105228: \"461818b7-ff7e-4700-be24-2617336ad09b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24146
+        "gn:id":24146,
+        "ovtr:id":"461818b7-ff7e-4700-be24-2617336ad09b"
     },
     "wof:country":"IR",
     "wof:geomhash":"2cdc81880f3c8cc5aafeb15513391fcd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209801549,
-    "wof:lastmodified":1566718067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baba Sheykh`ali",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

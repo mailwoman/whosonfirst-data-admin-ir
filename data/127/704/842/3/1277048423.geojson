@@ -26,6 +26,12 @@
     "lbl:bbox":"49.4653,32.109,49.5053,32.149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8043928866049: \"b4ab50e0-bb24-41ce-a41d-f4457fe6b11d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136069
+        "gn:id":136069,
+        "ovtr:id":"b4ab50e0-bb24-41ce-a41d-f4457fe6b11d"
     },
     "wof:country":"IR",
     "wof:geomhash":"c1c4d1f1bcc8e195f607a038fc2c3a1a",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1277048423,
-    "wof:lastmodified":1566717388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid `Abbas-e Asadi",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

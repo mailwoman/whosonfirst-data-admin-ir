@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48032,36.54774,52.52032,36.58774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329259453073: \"920f932c-4434-46c8-a62a-343550dd2a28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11353
+        "gn:id":11353,
+        "ovtr:id":"920f932c-4434-46c8-a62a-343550dd2a28"
     },
     "wof:country":"IR",
     "wof:geomhash":"017b0a5dd0714ab04f0712e24970474f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193072233,
-    "wof:lastmodified":1566718189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pepin",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

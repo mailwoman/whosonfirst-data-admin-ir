@@ -26,6 +26,12 @@
     "lbl:bbox":"48.19276,34.82005,48.23276,34.86005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256268612819: \"4c414c64-7dd4-45e7-994b-23b73d45c712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":113553,
+        "ovtr:id":"4c414c64-7dd4-45e7-994b-23b73d45c712",
         "wk:page":"Rasulabad-e_Olya"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1310001661,
-    "wof:lastmodified":1566718729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasulabad-e Bala",
     "wof:parent_id":1108719857,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9546,39.3484,47.9946,39.3884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299061508436: \"edd5d509-17e6-469e-8743-15f7c040ea16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17014,
+        "ovtr:id":"edd5d509-17e6-469e-8743-15f7c040ea16",
         "wk:page":"Khalifehlu_Kandi-ye_Bozorg"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1193219531,
-    "wof:lastmodified":1566718376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Khalifehlu",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6692,38.9329,47.7092,38.9729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603192192354: \"9bf3868d-a67e-4991-80c1-899965dc56ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13703,
+        "ovtr:id":"9bf3868d-a67e-4991-80c1-899965dc56ce",
         "wk:page":"Adam_Darrehsi-ye_Sofla"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276506295,
-    "wof:lastmodified":1566717343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adam Darrehsi-ye Pa'in",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

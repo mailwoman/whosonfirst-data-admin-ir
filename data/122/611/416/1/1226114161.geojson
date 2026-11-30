@@ -26,6 +26,12 @@
     "lbl:bbox":"47.91243,36.08662,47.95243,36.12662",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711743168680: \"5163ea37-2d81-4dfe-885f-638037230b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119805,
+        "ovtr:id":"5163ea37-2d81-4dfe-885f-638037230b3b",
         "wk:page":"Qareh_Mohammadlu"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1226114161,
-    "wof:lastmodified":1566720158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qareh Mohammadlu",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

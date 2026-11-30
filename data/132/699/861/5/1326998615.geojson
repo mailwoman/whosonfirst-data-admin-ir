@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6341,33.6761,48.6741,33.7161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030978305446: \"e1a71508-d340-427e-8e22-dbae8a618bcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117342
+        "gn:id":117342,
+        "ovtr:id":"e1a71508-d340-427e-8e22-dbae8a618bcd"
     },
     "wof:country":"IR",
     "wof:geomhash":"f06b3d89a90a9177efefbb71b3d1b989",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326998615,
-    "wof:lastmodified":1566715876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarab-e Ganj `Ali",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

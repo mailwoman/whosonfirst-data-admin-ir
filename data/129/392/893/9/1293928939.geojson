@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6463,38.5823,46.6863,38.6223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480961903467: \"00725519-ad84-4b25-abfe-da8059acccfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125702,
+        "ovtr:id":"00725519-ad84-4b25-abfe-da8059acccfa",
         "wk:page":"Leyli_Khaneh"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1293928939,
-    "wof:lastmodified":1566716866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leyla Khani",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

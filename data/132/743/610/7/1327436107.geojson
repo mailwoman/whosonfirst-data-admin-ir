@@ -26,6 +26,12 @@
     "lbl:bbox":"50.52529,30.95722,50.56529,30.99722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824324700728: \"874c01fe-7fb2-4f76-875e-54d552855cef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129464
+        "gn:id":129464,
+        "ovtr:id":"874c01fe-7fb2-4f76-875e-54d552855cef"
     },
     "wof:country":"IR",
     "wof:geomhash":"be07afe5ed53120b04a1afbaa7503911",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327436107,
-    "wof:lastmodified":1566715943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.314,36.4487,45.354,36.4887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347993219065: \"93f4b31c-3eb3-44a7-a79a-cf8f8a1cb3fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676808
+        "gn:id":6676808,
+        "ovtr:id":"93f4b31c-3eb3-44a7-a79a-cf8f8a1cb3fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"13d890f5252a1dde8fce7e76a3467272",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293014291,
-    "wof:lastmodified":1566716671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiveh Mireh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

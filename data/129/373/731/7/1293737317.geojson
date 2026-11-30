@@ -26,6 +26,12 @@
     "lbl:bbox":"53.28256,36.78457,53.32256,36.82457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501607565785: \"27bc675c-994f-4e15-9f22-c479fc83ba5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":386346,
+        "ovtr:id":"27bc675c-994f-4e15-9f22-c479fc83ba5e",
         "wk:page":"Zagh_Marz"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1293737317,
-    "wof:lastmodified":1566717038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zagh Marz",
     "wof:parent_id":1108719887,
     "wof:placetype":"locality",

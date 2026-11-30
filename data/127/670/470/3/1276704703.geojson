@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48,36.39667,52.52,36.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366342182545: \"f3d5b470-48a1-4ab0-b9a0-e295c1111223\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8836
+        "gn:id":8836,
+        "ovtr:id":"f3d5b470-48a1-4ab0-b9a0-e295c1111223"
     },
     "wof:country":"IR",
     "wof:geomhash":"01105e8f2b74f0c5a0b21bafbded5887",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1276704703,
-    "wof:lastmodified":1566717483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chang Mian",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

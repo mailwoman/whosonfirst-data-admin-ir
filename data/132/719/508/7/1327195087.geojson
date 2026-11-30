@@ -26,6 +26,12 @@
     "lbl:bbox":"55.43993,29.59574,55.47993,29.63574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452761229949: \"0c05ed11-ce36-456c-8dc5-8578808ac4d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137951
+        "gn:id":137951,
+        "ovtr:id":"0c05ed11-ce36-456c-8dc5-8578808ac4d2"
     },
     "wof:country":"IR",
     "wof:geomhash":"82fe9074a41e12d8a9856dba4a9cc32d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327195087,
-    "wof:lastmodified":1566715958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darabad",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

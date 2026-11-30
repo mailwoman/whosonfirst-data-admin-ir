@@ -26,6 +26,12 @@
     "lbl:bbox":"50.6844,31.88482,50.7244,31.92482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855127841652: \"434e0511-fcb3-4da4-a359-3e88b1cdebff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136575
+        "gn:id":136575,
+        "ovtr:id":"434e0511-fcb3-4da4-a359-3e88b1cdebff"
     },
     "wof:country":"IR",
     "wof:geomhash":"78274c691d39dff98c5a4dc1b5de966b",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1360092025,
-    "wof:lastmodified":1566719024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehnow",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

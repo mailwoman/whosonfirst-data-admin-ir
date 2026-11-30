@@ -26,6 +26,12 @@
     "lbl:bbox":"47.33,34.98,47.37,35.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585565953989: \"cf220fea-f33e-4025-9ea9-edfe42d3d3bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":435741
+        "gn:id":435741,
+        "ovtr:id":"cf220fea-f33e-4025-9ea9-edfe42d3d3bb"
     },
     "wof:country":"IR",
     "wof:geomhash":"4f5fd4128fa154fb1ef7327ed94d6d85",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343440145,
-    "wof:lastmodified":1566716566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`idiyeh",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

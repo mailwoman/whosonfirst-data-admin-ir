@@ -26,6 +26,12 @@
     "lbl:bbox":"45.981,37.9601,46.021,38.0001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742682886028: \"cb544ca3-eb17-40db-93d5-4e4eb623588a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17603
+        "gn:id":17603,
+        "ovtr:id":"cb544ca3-eb17-40db-93d5-4e4eb623588a"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec7d7b3fcea9c6042ed5d1a11669c5f7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209456195,
-    "wof:lastmodified":1566718080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

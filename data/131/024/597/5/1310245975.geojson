@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6644,37.2889,47.7044,37.3289",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210120028581: \"d78dda2b-7335-4eed-8001-8781a86ced72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22456
+        "gn:id":22456,
+        "ovtr:id":"d78dda2b-7335-4eed-8001-8781a86ced72"
     },
     "wof:country":"IR",
     "wof:geomhash":"afdb2eba410d95b2fb6e3f4d17569d20",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310245975,
-    "wof:lastmodified":1566718621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qara Ziarat",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

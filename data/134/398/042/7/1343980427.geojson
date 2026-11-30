@@ -26,6 +26,12 @@
     "lbl:bbox":"50.83237,30.78417,50.87237,30.82417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136561630851: \"7b005194-6130-4fc7-b6a3-488d4fb73190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490221
+        "gn:id":7490221,
+        "ovtr:id":"7b005194-6130-4fc7-b6a3-488d4fb73190"
     },
     "wof:country":"IR",
     "wof:geomhash":"2ae8d40b9b06ac7c7ba25f3c676d7975",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343980427,
-    "wof:lastmodified":1566716083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarfayab-e Markazi",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

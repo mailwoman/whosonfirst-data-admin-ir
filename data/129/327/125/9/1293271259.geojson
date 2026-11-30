@@ -26,6 +26,12 @@
     "lbl:bbox":"47.81778,34.54754,47.85778,34.58754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518436568500: \"40fa755f-7047-4499-ad8a-f44f712082d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145146
+        "gn:id":145146,
+        "ovtr:id":"40fa755f-7047-4499-ad8a-f44f712082d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e8473cf4c81f8bbe2cb48861924083e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293271259,
-    "wof:lastmodified":1566717018,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdol Taj od Din",
     "wof:parent_id":1108720103,
     "wof:placetype":"locality",

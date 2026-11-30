@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7171,38.8913,47.7571,38.9313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143413442777: \"e5d5ebd7-cf9a-4be6-a6a8-d9d9fdc59d56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13697
+        "gn:id":13697,
+        "ovtr:id":"e5d5ebd7-cf9a-4be6-a6a8-d9d9fdc59d56"
     },
     "wof:country":"IR",
     "wof:geomhash":"5c2b5fa13413d4db6da7f204e4be637d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343710633,
-    "wof:lastmodified":1566716286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Tappeh",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

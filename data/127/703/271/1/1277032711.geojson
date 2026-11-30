@@ -26,6 +26,12 @@
     "lbl:bbox":"47.84667,33.44667,47.88667,33.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790856459474: \"522f4153-7d7e-4517-ab50-1fc078c32b15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28536
+        "gn:id":28536,
+        "ovtr:id":"522f4153-7d7e-4517-ab50-1fc078c32b15"
     },
     "wof:country":"IR",
     "wof:geomhash":"73fc37d6ff686315c294bdc941d80f94",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277032711,
-    "wof:lastmodified":1566717387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh Piruz-e Heygah",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

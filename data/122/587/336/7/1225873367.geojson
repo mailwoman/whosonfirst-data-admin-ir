@@ -26,6 +26,12 @@
     "lbl:bbox":"61.012,36.5856,61.052,36.6256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546769554704: \"25596d5d-e686-45ec-b82b-7e1b7d4b1efb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159313
+        "gn:id":1159313,
+        "ovtr:id":"25596d5d-e686-45ec-b82b-7e1b7d4b1efb"
     },
     "wof:country":"IR",
     "wof:geomhash":"8dd308c24296a3ad05ed779a3cd9e101",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225873367,
-    "wof:lastmodified":1566720257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaz Tappeh",
     "wof:parent_id":1108720387,
     "wof:placetype":"locality",

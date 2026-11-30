@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8556,28.8518,57.8956,28.8918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395993030251: \"537e3a44-5928-4e3a-bf3b-051049cb9f1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137836
+        "gn:id":137836,
+        "ovtr:id":"537e3a44-5928-4e3a-bf3b-051049cb9f1a"
     },
     "wof:country":"IR",
     "wof:geomhash":"092297481f0c9c3ac2ff423507a96a50",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242923799,
-    "wof:lastmodified":1566719481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar-e Dashk",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

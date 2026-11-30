@@ -26,6 +26,12 @@
     "lbl:bbox":"50.08647,31.30818,50.12647,31.34818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521525998578: \"b905a2ad-ebfc-4cf5-a9b5-f906a09eb886\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14596
+        "gn:id":14596,
+        "ovtr:id":"b905a2ad-ebfc-4cf5-a9b5-f906a09eb886"
     },
     "wof:country":"IR",
     "wof:geomhash":"73611c810c8f7fc03f0ef28e106cada5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242660277,
-    "wof:lastmodified":1566719492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh A`la",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

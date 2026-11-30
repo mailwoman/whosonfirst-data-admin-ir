@@ -26,6 +26,12 @@
     "lbl:bbox":"54.84737,36.89011,54.88737,36.93011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877682989831: \"86451005-a2b4-4acb-8fff-f30d1cffe32e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -84,6 +90,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144038,
+        "ovtr:id":"86451005-a2b4-4acb-8fff-f30d1cffe32e",
         "wk:page":"Aliabad-e_Katul"
     },
     "wof:country":"IR",
@@ -98,7 +105,7 @@
         }
     ],
     "wof:id":1276376295,
-    "wof:lastmodified":1566717535,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad-e Katul",
     "wof:parent_id":1108719799,
     "wof:placetype":"locality",

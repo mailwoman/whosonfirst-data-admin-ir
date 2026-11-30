@@ -26,6 +26,12 @@
     "lbl:bbox":"52.83595,36.46682,52.87595,36.50682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684788919159: \"7d46f184-271e-44c6-b39d-42497fc3d25c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1619
+        "gn:id":1619,
+        "ovtr:id":"7d46f184-271e-44c6-b39d-42497fc3d25c"
     },
     "wof:country":"IR",
     "wof:geomhash":"80aac7fba6ca99c2f361290d322fc412",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343401303,
-    "wof:lastmodified":1566716312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hardow Rud",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

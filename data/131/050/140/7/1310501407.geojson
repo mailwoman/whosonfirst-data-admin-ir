@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7843,30.9942,61.8243,31.0342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132879409424: \"a7918b78-5b39-46fa-a7a0-51e59aecb6ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7501448
+        "gn:id":7501448,
+        "ovtr:id":"a7918b78-5b39-46fa-a7a0-51e59aecb6ea"
     },
     "wof:country":"IR",
     "wof:geomhash":"8584c059eaff645b3cdf8f43ff2adcff",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310501407,
-    "wof:lastmodified":1566718903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajj Seyyed Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

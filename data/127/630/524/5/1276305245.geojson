@@ -26,6 +26,12 @@
     "lbl:bbox":"49.54311,31.2688,49.58311,31.3088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767041040415: \"bcfe556d-244d-42e8-8598-8dfcd5757ae6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135038
+        "gn:id":135038,
+        "ovtr:id":"bcfe556d-244d-42e8-8598-8dfcd5757ae6"
     },
     "wof:country":"IR",
     "wof:geomhash":"1d9f41ebbb56fe2cc062c10972640f2f",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276305245,
-    "wof:lastmodified":1566717542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahdar-e Sofla",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

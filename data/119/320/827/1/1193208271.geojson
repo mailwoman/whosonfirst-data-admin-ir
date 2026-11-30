@@ -26,6 +26,12 @@
     "lbl:bbox":"50.58364,36.87543,50.62364,36.91543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106403927084: \"7c49899b-5f82-4887-baa5-4bbf73bf725d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625448
+        "gn:id":7625448,
+        "ovtr:id":"7c49899b-5f82-4887-baa5-4bbf73bf725d"
     },
     "wof:country":"IR",
     "wof:geomhash":"25a8a8153e990b6bf62c9b4753c7637b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193208271,
-    "wof:lastmodified":1566718316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jur Chabok",
     "wof:parent_id":1108720333,
     "wof:placetype":"locality",

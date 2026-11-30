@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1013,29.0811,51.1413,29.1211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597861450042: \"f7fd191b-3c55-4762-9511-9016a9fedb97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144807,
+        "ovtr:id":"f7fd191b-3c55-4762-9511-9016a9fedb97",
         "wk:page":"Abtavil"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310062031,
-    "wof:lastmodified":1566718792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Tavil",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

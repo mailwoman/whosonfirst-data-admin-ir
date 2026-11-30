@@ -26,6 +26,12 @@
     "lbl:bbox":"50.47957,30.97875,50.51957,31.01875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462680249320: \"d85b7f56-f110-4652-9707-8eadf44e2518\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729673
+        "gn:id":6729673,
+        "ovtr:id":"d85b7f56-f110-4652-9707-8eadf44e2518"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d5540e1764d02173623eda9f836a5dc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209219171,
-    "wof:lastmodified":1566718103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Rahza",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.28968,37.07298,54.32968,37.11298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573036455619: \"c327fb1a-eabe-4b34-a600-5d98c7e1ac7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":411005,
+        "ovtr:id":"c327fb1a-eabe-4b34-a600-5d98c7e1ac7e",
         "wk:page":"Tumachlar-e_Altin"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276483901,
-    "wof:lastmodified":1566717501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumachlar",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4502,38.44084,47.4902,38.48084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564117436923: \"31892c94-4ad0-4200-a83b-db30c0110006\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35592,
+        "ovtr:id":"31892c94-4ad0-4200-a83b-db30c0110006",
         "wk:page":"Khan_Kandi,_Ahar"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1243013493,
-    "wof:lastmodified":1566719386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Kandi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

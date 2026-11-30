@@ -26,6 +26,12 @@
     "lbl:bbox":"46.115,34.94944,46.155,34.98944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336983005375: \"7cf2589a-7105-4715-a741-8ee1e5b8832c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25165
+        "gn:id":25165,
+        "ovtr:id":"7cf2589a-7105-4715-a741-8ee1e5b8832c"
     },
     "wof:country":"IR",
     "wof:geomhash":"18014f67c94e2849404329e758fd53c0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310672073,
-    "wof:lastmodified":1566718954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir `Abdoli-ye `Olya",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

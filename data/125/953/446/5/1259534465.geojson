@@ -26,6 +26,12 @@
     "lbl:bbox":"51.48345,32.48314,51.52345,32.52314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677805638353: \"244b0b8c-f2c1-4fd6-82fe-1ccd29202951\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418895,
+        "ovtr:id":"244b0b8c-f2c1-4fd6-82fe-1ccd29202951",
         "wk:page":"Dorcheh_Abed"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259534465,
-    "wof:lastmodified":1566719814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darcheh `Abed",
     "wof:parent_id":1108719989,
     "wof:placetype":"locality",

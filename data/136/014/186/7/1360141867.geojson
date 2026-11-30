@@ -26,6 +26,12 @@
     "lbl:bbox":"54.3673,36.04495,54.4073,36.08495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982517941231: \"c7caccbb-72fd-4cb4-b27f-b4c48b35de92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39347
+        "gn:id":39347,
+        "ovtr:id":"c7caccbb-72fd-4cb4-b27f-b4c48b35de92"
     },
     "wof:country":"IR",
     "wof:geomhash":"a0557e840da2a854d429c8350025c05e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360141867,
-    "wof:lastmodified":1566718998,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdia",
     "wof:parent_id":1108719937,
     "wof:placetype":"locality",

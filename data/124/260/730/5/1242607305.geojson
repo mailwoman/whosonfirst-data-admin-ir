@@ -26,6 +26,12 @@
     "lbl:bbox":"58.87343,36.19049,58.91343,36.23049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694541337677: \"de8e145f-5577-40b2-aeb6-d0c71747b61b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":31009,
+        "ovtr:id":"de8e145f-5577-40b2-aeb6-d0c71747b61b",
         "wk:page":"Fushenjan"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242607305,
-    "wof:lastmodified":1566719511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fushenjan",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

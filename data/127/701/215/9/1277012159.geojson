@@ -26,6 +26,12 @@
     "lbl:bbox":"59.04085,36.08663,59.08085,36.12663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989801096698: \"a43de6be-3447-4080-b283-b753a58bb596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":120743,
+        "ovtr:id":"a43de6be-3447-4080-b283-b753a58bb596",
         "wk:page":"Qadamgah"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1277012159,
-    "wof:lastmodified":1566717121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qadamgah",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.39506,28.3726,60.43506,28.4126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150288026463: \"4a1ea226-82c8-4406-9f8d-56411157fd7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7075645,
+        "ovtr:id":"4a1ea226-82c8-4406-9f8d-56411157fd7f",
         "wk:page":"Eslamabad,_Gowhar_Kuh"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293206329,
-    "wof:lastmodified":1566717003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eslamabad",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

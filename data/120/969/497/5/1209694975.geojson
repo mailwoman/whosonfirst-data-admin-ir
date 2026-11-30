@@ -26,6 +26,12 @@
     "lbl:bbox":"45.94388,34.39497,45.98388,34.43497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817253680687: \"fb6c6a9e-9994-4945-b025-c2f3adf56f4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25798
+        "gn:id":25798,
+        "ovtr:id":"fb6c6a9e-9994-4945-b025-c2f3adf56f4a"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc8fe9c8847720e87733884c59850cff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209694975,
-    "wof:lastmodified":1566717989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad `Ali Qoregah",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

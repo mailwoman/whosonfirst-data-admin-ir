@@ -26,6 +26,12 @@
     "lbl:bbox":"51.45063,30.65706,51.49063,30.69706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062425236840: \"6405a56e-9aca-4714-8f18-6f7e39d2557a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129102
+        "gn:id":129102,
+        "ovtr:id":"6405a56e-9aca-4714-8f18-6f7e39d2557a"
     },
     "wof:country":"IR",
     "wof:geomhash":"c62c8f56c09bf1938c51e15705aa2aca",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276552059,
-    "wof:lastmodified":1566717507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Dasht-e Kalus",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

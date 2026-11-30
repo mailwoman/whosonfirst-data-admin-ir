@@ -26,6 +26,12 @@
     "lbl:bbox":"50.03097,31.33451,50.07097,31.37451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015611496729: \"c683e964-e32c-47e2-b8ab-909f0f1fed51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8428547
+        "gn:id":8428547,
+        "ovtr:id":"c683e964-e32c-47e2-b8ab-909f0f1fed51"
     },
     "wof:country":"IR",
     "wof:geomhash":"dcacd3dd62d2597ef491625fcae1e024",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276839977,
-    "wof:lastmodified":1566717494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talavar-e Vosta",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

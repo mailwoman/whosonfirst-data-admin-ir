@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6176,35.514,46.6576,35.554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133231669802: \"462c89b0-fd5d-42eb-99a3-0cf06b632a97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129552,
+        "ovtr:id":"462c89b0-fd5d-42eb-99a3-0cf06b632a97",
         "wk:page":"Kaku_Zakaria"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1309675955,
-    "wof:lastmodified":1566719246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaku Zakaria",
     "wof:parent_id":1108720221,
     "wof:placetype":"locality",

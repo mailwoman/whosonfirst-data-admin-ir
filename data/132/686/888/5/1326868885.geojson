@@ -26,6 +26,12 @@
     "lbl:bbox":"54.1438,36.99097,54.1838,37.03097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649516919044: \"d6f6cdb2-29f5-4641-a8e3-b7a87ea6ff6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141108
+        "gn:id":141108,
+        "ovtr:id":"d6f6cdb2-29f5-4641-a8e3-b7a87ea6ff6f"
     },
     "wof:country":"IR",
     "wof:geomhash":"f89b5d6b6413168d4296b26a8d6e7008",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326868885,
-    "wof:lastmodified":1566715525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basirabad-e Salakh",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

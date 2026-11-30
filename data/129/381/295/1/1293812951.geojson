@@ -26,6 +26,12 @@
     "lbl:bbox":"57.34385,37.4653,57.38385,37.5053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409519259117: \"e08aea38-bb05-4e71-9b59-bf2a8a42aebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40866
+        "gn:id":40866,
+        "ovtr:id":"e08aea38-bb05-4e71-9b59-bf2a8a42aebe"
     },
     "wof:country":"IR",
     "wof:geomhash":"0772213456162f6166026bbeea5d507b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293812951,
-    "wof:lastmodified":1566717085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Hoseyni",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

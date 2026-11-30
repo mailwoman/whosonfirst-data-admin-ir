@@ -26,6 +26,12 @@
     "lbl:bbox":"46.81995,33.42605,46.85995,33.46605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639054233401: \"1a631c63-2c49-4c8c-bd3f-bb6af4a97b54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28417
+        "gn:id":28417,
+        "ovtr:id":"1a631c63-2c49-4c8c-bd3f-bb6af4a97b54"
     },
     "wof:country":"IR",
     "wof:geomhash":"7268977af68c103ceb8c68e78dd31398",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242766255,
-    "wof:lastmodified":1566719693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chenar-e Ja`fari",
     "wof:parent_id":1108719947,
     "wof:placetype":"locality",

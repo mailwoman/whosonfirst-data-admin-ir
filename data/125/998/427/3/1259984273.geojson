@@ -26,6 +26,12 @@
     "lbl:bbox":"50.60013,30.83604,50.64013,30.87604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673659948794: \"6d17428e-58de-4afe-b1c9-d59ce853dd1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45729
+        "gn:id":45729,
+        "ovtr:id":"6d17428e-58de-4afe-b1c9-d59ce853dd1a"
     },
     "wof:country":"IR",
     "wof:geomhash":"863de901425458a5d5c70e856af7058d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259984273,
-    "wof:lastmodified":1566719823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khiar Kaleh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

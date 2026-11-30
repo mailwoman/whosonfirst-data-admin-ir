@@ -26,6 +26,12 @@
     "lbl:bbox":"56.98009,29.25947,57.02009,29.29947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416841622697: \"dcdb2307-a950-4256-9f2b-3e6922c45739\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390707
+        "gn:id":390707,
+        "ovtr:id":"dcdb2307-a950-4256-9f2b-3e6922c45739"
     },
     "wof:country":"IR",
     "wof:geomhash":"e8f128fe5d90a7c76581d4da2876b414",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309966987,
-    "wof:lastmodified":1566719143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerinu'iyeh",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

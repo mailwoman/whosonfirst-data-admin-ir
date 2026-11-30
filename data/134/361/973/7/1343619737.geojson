@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3856,33.7067,48.4256,33.7467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239763735399: \"5d608791-a880-42b9-af33-e22669ba8f2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32039
+        "gn:id":32039,
+        "ovtr:id":"5d608791-a880-42b9-af33-e22669ba8f2a"
     },
     "wof:country":"IR",
     "wof:geomhash":"842201aad0974f94d80a668c5b38e756",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343619737,
-    "wof:lastmodified":1566716331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keshvarzeh-ye Sofla",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

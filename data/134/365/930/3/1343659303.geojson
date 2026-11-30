@@ -26,6 +26,12 @@
     "lbl:bbox":"48.65151,37.76375,48.69151,37.80375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285620312813: \"61d0d0e9-045c-4da3-bc40-219a96848681\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6743882
+        "gn:id":6743882,
+        "ovtr:id":"61d0d0e9-045c-4da3-bc40-219a96848681"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e3cb07f2e5271f7d18d9046072898c9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343659303,
-    "wof:lastmodified":1566716059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sipini Chal",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

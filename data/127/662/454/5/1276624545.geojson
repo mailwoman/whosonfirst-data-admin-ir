@@ -26,6 +26,12 @@
     "lbl:bbox":"49.99835,31.43537,50.03835,31.47537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984768936730: \"77710714-23dd-4440-a4f5-3e64d0b1b8e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7864211
+        "gn:id":7864211,
+        "ovtr:id":"77710714-23dd-4440-a4f5-3e64d0b1b8e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"ed6fc2e69ea8925f2586a7ea86d62b20",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276624545,
-    "wof:lastmodified":1566717550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjeh Kal",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

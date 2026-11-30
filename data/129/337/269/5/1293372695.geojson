@@ -26,6 +26,12 @@
     "lbl:bbox":"48.36785,31.80868,48.40785,31.84868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962169726343: \"f5602fb0-1ba7-4338-af08-25dda2fc027a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6687828
+        "gn:id":6687828,
+        "ovtr:id":"f5602fb0-1ba7-4338-af08-25dda2fc027a"
     },
     "wof:country":"IR",
     "wof:geomhash":"91067c5ac87fa0db4d0c9be3e51f15f5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293372695,
-    "wof:lastmodified":1566716662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed `Abbas",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

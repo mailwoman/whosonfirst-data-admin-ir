@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3146,36.5536,45.3546,36.5936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429183318643: \"7dd2aea4-53be-43ec-a649-bdbc35924377\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677110
+        "gn:id":6677110,
+        "ovtr:id":"7dd2aea4-53be-43ec-a649-bdbc35924377"
     },
     "wof:country":"IR",
     "wof:geomhash":"f851026250c93f5d5ba5be2bff2317b3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343265357,
-    "wof:lastmodified":1566716539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dulguzan",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

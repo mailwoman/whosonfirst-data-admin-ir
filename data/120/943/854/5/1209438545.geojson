@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7806,31.1158,61.8206,31.1558",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235940975356: \"fe2abefa-b1f1-4749-b054-c2e8950b29ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113112
+        "gn:id":1113112,
+        "ovtr:id":"fe2abefa-b1f1-4749-b054-c2e8950b29ae"
     },
     "wof:country":"IR",
     "wof:geomhash":"b97cdb0138fe722c77f7de9328cfae5e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209438545,
-    "wof:lastmodified":1566718135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Aqa Mokhtari",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

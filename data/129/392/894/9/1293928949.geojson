@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7469,38.6696,46.7869,38.7096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651813150064: \"eec1f233-b999-49c5-858f-545f41517f2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13429
+        "gn:id":13429,
+        "ovtr:id":"eec1f233-b999-49c5-858f-545f41517f2c"
     },
     "wof:country":"IR",
     "wof:geomhash":"a5baddc84c2040281e3868e35147bdb1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293928949,
-    "wof:lastmodified":1566716865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Lar",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

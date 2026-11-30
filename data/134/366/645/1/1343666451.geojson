@@ -26,6 +26,12 @@
     "lbl:bbox":"50.15659,31.01667,50.19659,31.05667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560344642552: \"4fe77f39-af2d-44fb-932c-de2dfa6dc2ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14977
+        "gn:id":14977,
+        "ovtr:id":"4fe77f39-af2d-44fb-932c-de2dfa6dc2ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"bf5bce6ebf0d5fb00d56cab0aa9b9ca5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343666451,
-    "wof:lastmodified":1566716347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachlun",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

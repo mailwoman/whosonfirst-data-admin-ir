@@ -26,6 +26,12 @@
     "lbl:bbox":"59.02534,32.75949,59.06534,32.79949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072857334467: \"0aa68f47-ee9a-4bb4-a87c-3a236912a17f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141093
+        "gn:id":141093,
+        "ovtr:id":"0aa68f47-ee9a-4bb4-a87c-3a236912a17f"
     },
     "wof:country":"IR",
     "wof:geomhash":"d18ad2d255d8467f9c69a41ad299d6b0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360314523,
-    "wof:lastmodified":1566719027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batajak",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

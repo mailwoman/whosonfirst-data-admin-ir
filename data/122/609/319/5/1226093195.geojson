@@ -26,6 +26,12 @@
     "lbl:bbox":"56.93216,33.50454,56.97216,33.54454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401175972224: \"347e9a6e-10cc-4857-b424-eec78b061f10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127239,
+        "ovtr:id":"347e9a6e-10cc-4857-b424-eec78b061f10",
         "wk:page":"Khosrowabad,_Khatam"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226093195,
-    "wof:lastmodified":1566720447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khosrowabad",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

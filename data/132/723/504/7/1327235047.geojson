@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1155,37.3177,45.1555,37.3577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640382583250: \"6fee4441-1750-49ac-b5ab-88700a443475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18148,
+        "ovtr:id":"6fee4441-1750-49ac-b5ab-88700a443475",
         "wk:page":"Baruzh"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1327235047,
-    "wof:lastmodified":1566715719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baruzh",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

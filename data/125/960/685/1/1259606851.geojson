@@ -26,6 +26,12 @@
     "lbl:bbox":"60.8878,29.6267,60.9278,29.6667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144766262742: \"e3994f87-32c3-4a2c-99ef-be8f88bcf1a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160385
+        "gn:id":1160385,
+        "ovtr:id":"e3994f87-32c3-4a2c-99ef-be8f88bcf1a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"e9812af597c1ad6beef5c1f9e3dc5a03",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259606851,
-    "wof:lastmodified":1566719978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lar-e Bala",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6605,28.6603,57.7005,28.7003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180988649729: \"71356f44-5d7b-4f55-b200-1461dc9bb31d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46374,
+        "ovtr:id":"71356f44-5d7b-4f55-b200-1461dc9bb31d",
         "wk:page":"Behjerd-e_Bala"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343507837,
-    "wof:lastmodified":1566716355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Behjerd",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

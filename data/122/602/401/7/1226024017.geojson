@@ -26,6 +26,12 @@
     "lbl:bbox":"45.88973,34.39058,45.92973,34.43058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682971057625: \"af5f1b17-3541-4677-99f0-baa192b9ea7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25911
+        "gn:id":25911,
+        "ovtr:id":"af5f1b17-3541-4677-99f0-baa192b9ea7f"
     },
     "wof:country":"IR",
     "wof:geomhash":"89421521988b5f16f547fc871ca8b1be",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226024017,
-    "wof:lastmodified":1566720169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolangan-e Pa'in",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

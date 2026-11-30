@@ -26,6 +26,12 @@
     "lbl:bbox":"54.1775,36.77778,54.2175,36.81778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879602615602: \"a2a09bc4-5c7e-4b6b-a70a-efdc48de480d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39291,
+        "ovtr:id":"a2a09bc4-5c7e-4b6b-a70a-efdc48de480d",
         "wk:page":"Ilvar-e_Panj_Dangeh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209153277,
-    "wof:lastmodified":1566717808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilvar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

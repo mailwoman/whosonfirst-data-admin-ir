@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4604,36.9537,46.5004,36.9937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699041309725: \"519d1f4f-bec1-42ea-a5c2-a7450f0b4785\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6709946
+        "gn:id":6709946,
+        "ovtr:id":"519d1f4f-bec1-42ea-a5c2-a7450f0b4785"
     },
     "wof:country":"IR",
     "wof:geomhash":"03ca287e806ed6ffa390914d31cc8a95",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292907025,
-    "wof:lastmodified":1566716989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gowzlu-ye `Olya",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

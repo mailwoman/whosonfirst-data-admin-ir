@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5842,38.4409,46.6242,38.4809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835633445502: \"1503a746-f80d-4e08-9791-92a91192d3a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":138889,
+        "ovtr:id":"1503a746-f80d-4e08-9791-92a91192d3a6",
         "wk:page":"Chay_Kandi,_Khoda_Afarin"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327478973,
-    "wof:lastmodified":1566715703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chay Kandi",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

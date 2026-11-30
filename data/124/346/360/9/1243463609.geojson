@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4623,36.662,46.5023,36.702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539758703701: \"27fe40cd-7835-4629-81dc-fead0aa14cfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6710031,
+        "ovtr:id":"27fe40cd-7835-4629-81dc-fead0aa14cfa",
         "wk:page":"Mushandarreh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243463609,
-    "wof:lastmodified":1566719541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mushandarreh",
     "wof:parent_id":1108720429,
     "wof:placetype":"locality",

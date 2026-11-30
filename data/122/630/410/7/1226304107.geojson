@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8463,32.8478,52.8863,32.8878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746428151285: \"a6ea5b3f-f181-48ec-ab6f-63d178881e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131099,
+        "ovtr:id":"a6ea5b3f-f181-48ec-ab6f-63d178881e34",
         "wk:page":"Hoseynabad,_Jarqavieh_Sofla"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226304107,
-    "wof:lastmodified":1566720394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

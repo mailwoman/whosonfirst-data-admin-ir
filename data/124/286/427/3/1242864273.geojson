@@ -26,6 +26,12 @@
     "lbl:bbox":"49.57694,37.38417,49.61694,37.42417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540089945778: \"c2e9372e-de03-4244-b523-41c099a7ae18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29147,
+        "ovtr:id":"c2e9372e-de03-4244-b523-41c099a7ae18",
         "wk:page":"Jirsar-e_Chukam"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242864273,
-    "wof:lastmodified":1566719450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jirsar-e Chukam",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.95759,33.5847,49.99759,33.6247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598526783624: \"bdb06d1b-2c35-4778-a1c5-b17ac5b17d52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132543,
+        "ovtr:id":"bdb06d1b-2c35-4778-a1c5-b17ac5b17d52",
         "wk:page":"Gusheh-ye_Mohammad_Malek"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1327387921,
-    "wof:lastmodified":1566715510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gusheh-ye Mohammad Malek",
     "wof:parent_id":1108720137,
     "wof:placetype":"locality",

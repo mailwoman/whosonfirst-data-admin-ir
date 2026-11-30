@@ -26,6 +26,12 @@
     "lbl:bbox":"46.22264,37.39207,46.26264,37.43207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385935554224: \"56d2a5e4-75e4-464f-a8f8-82687d48447b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17757
+        "gn:id":17757,
+        "ovtr:id":"56d2a5e4-75e4-464f-a8f8-82687d48447b"
     },
     "wof:country":"IR",
     "wof:geomhash":"d0bc01cc9e678fd061ce0b87b5c22d4f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344198621,
-    "wof:lastmodified":1566716432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qara Borqa`",
     "wof:parent_id":1108720217,
     "wof:placetype":"locality",

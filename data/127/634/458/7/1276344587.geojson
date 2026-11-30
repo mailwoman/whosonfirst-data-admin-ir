@@ -26,6 +26,12 @@
     "lbl:bbox":"44.3923,39.3325,44.4323,39.3725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349411315578: \"11b9967a-15f7-43e3-a387-bbfc84fdb0ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14139
+        "gn:id":14139,
+        "ovtr:id":"11b9967a-15f7-43e3-a387-bbfc84fdb0ea"
     },
     "wof:country":"IR",
     "wof:geomhash":"73fe66c7b6d278b9ba0ac616ddd6c8d3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276344587,
-    "wof:lastmodified":1566717260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand-e Bazargan",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

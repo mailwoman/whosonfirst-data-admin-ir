@@ -26,6 +26,12 @@
     "lbl:bbox":"60.53686,27.15953,60.57686,27.19953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975869127775: \"3c9a32bb-5877-494c-9979-0e7b06f56acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7028286
+        "gn:id":7028286,
+        "ovtr:id":"3c9a32bb-5877-494c-9979-0e7b06f56acc"
     },
     "wof:country":"IR",
     "wof:geomhash":"2187d6f6f010373932a17c640326dd09",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360291321,
-    "wof:lastmodified":1566719076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid Beheshti-ye Khowrab",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

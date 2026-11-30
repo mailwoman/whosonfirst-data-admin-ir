@@ -26,6 +26,12 @@
     "lbl:bbox":"47.77832,35.65941,47.81832,35.69941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485879771008: \"fc04dd71-a099-4acc-b6a4-5f833df48a24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142409
+        "gn:id":142409,
+        "ovtr:id":"fc04dd71-a099-4acc-b6a4-5f833df48a24"
     },
     "wof:country":"IR",
     "wof:geomhash":"007f0ee74f4d2af8c7aeac73779f43ca",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310077433,
-    "wof:lastmodified":1566718729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baba Rashani",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.89477,33.53157,48.93477,33.57157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046150667638: \"6e9b1951-5252-410b-9e5c-daf76da9db17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144993,
+        "ovtr:id":"6e9b1951-5252-410b-9e5c-daf76da9db17",
         "wk:page":"Abkot"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276502557,
-    "wof:lastmodified":1566717347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abkot",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

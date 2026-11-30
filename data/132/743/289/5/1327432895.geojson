@@ -26,6 +26,12 @@
     "lbl:bbox":"50.89102,32.4315,50.93102,32.4715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587970100371: \"9af6016c-7082-4da7-a00b-d544c477a49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":117627,
+        "ovtr:id":"9af6016c-7082-4da7-a00b-d544c477a49f",
         "wk:page":"Saman%2C_Iran"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327432895,
-    "wof:lastmodified":1566715943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saman",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2758,36.4658,45.3158,36.5058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338343929594: \"244912d4-5dbb-40bb-8ca6-3b4385241841\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676804
+        "gn:id":6676804,
+        "ovtr:id":"244912d4-5dbb-40bb-8ca6-3b4385241841"
     },
     "wof:country":"IR",
     "wof:geomhash":"975dc3650838d82dc629a23dd1c89805",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193019505,
-    "wof:lastmodified":1566718216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirdaneh",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

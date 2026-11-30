@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1712,30.6445,50.2112,30.6845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107536687928: \"355f690e-4870-406d-9e03-925595f1c9ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45928,
+        "ovtr:id":"355f690e-4870-406d-9e03-925595f1c9ff",
         "wk:page":"Perchelehzar"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209598079,
-    "wof:lastmodified":1566717925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perchelizar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

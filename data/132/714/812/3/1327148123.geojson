@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3986,36.0908,45.4386,36.1308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076087113834: \"8e18ba6f-ee81-4164-a42f-f0e782622705\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677001
+        "gn:id":6677001,
+        "ovtr:id":"8e18ba6f-ee81-4164-a42f-f0e782622705"
     },
     "wof:country":"IR",
     "wof:geomhash":"fbc605d5a2147cb353e62650af736789",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327148123,
-    "wof:lastmodified":1566715688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sureh Cham",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

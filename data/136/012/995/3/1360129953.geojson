@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5574,37.6461,47.5974,37.6861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407762274417: \"ca25762f-444d-466d-9c43-491becc6beb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22616
+        "gn:id":22616,
+        "ovtr:id":"ca25762f-444d-466d-9c43-491becc6beb9"
     },
     "wof:country":"IR",
     "wof:geomhash":"a6f3a39950c186dda52491f4aec629f5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360129953,
-    "wof:lastmodified":1566718987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalaflu",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

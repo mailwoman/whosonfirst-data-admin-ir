@@ -26,6 +26,12 @@
     "lbl:bbox":"60.3093,32.3847,60.3493,32.4247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968508782502: \"3fc6851b-269f-4d5a-b658-bd0174eb82d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160664,
+        "ovtr:id":"3fc6851b-269f-4d5a-b658-bd0174eb82d3",
         "wk:page":"Kanif"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242902639,
-    "wof:lastmodified":1566719735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanif",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

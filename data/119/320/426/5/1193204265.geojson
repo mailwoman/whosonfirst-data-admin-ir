@@ -26,6 +26,12 @@
     "lbl:bbox":"52.76126,35.96962,52.80126,36.00962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360516548447: \"8163ab18-77db-4bf1-88da-aa8add160550\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":112032,
+        "ovtr:id":"8163ab18-77db-4bf1-88da-aa8add160550",
         "wk:page":"Vasyeh_Kash"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193204265,
-    "wof:lastmodified":1566718320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasyeh Kash",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

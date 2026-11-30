@@ -27,6 +27,12 @@
     "lbl:bbox":"51.4327,32.1508,51.4727,32.1908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247216313188: \"7cf0e430-93a9-4781-a58c-da3ffcaf9111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418989,
+        "ovtr:id":"7cf0e430-93a9-4781-a58c-da3ffcaf9111",
         "wk:page":"Abru,_Isfahan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243310773,
-    "wof:lastmodified":1566719356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abrao",
     "wof:parent_id":1108720249,
     "wof:placetype":"locality",

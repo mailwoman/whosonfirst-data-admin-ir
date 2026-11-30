@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8994,38.9907,47.9394,39.0307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145407282316: \"42c10a32-e6eb-435a-b9ef-71ce5ca35315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731097
+        "gn:id":6731097,
+        "ovtr:id":"42c10a32-e6eb-435a-b9ef-71ce5ca35315"
     },
     "wof:country":"IR",
     "wof:geomhash":"f74c556daa1f14f0c74f096fcc9a6c4f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293843541,
-    "wof:lastmodified":1566716762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bodaghlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

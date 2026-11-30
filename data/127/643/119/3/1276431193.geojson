@@ -26,6 +26,12 @@
     "lbl:bbox":"50.32081,36.98039,50.36081,37.02039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603291046897: \"62522261-f6a9-49ae-a88c-9141f9d93343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28886
+        "gn:id":28886,
+        "ovtr:id":"62522261-f6a9-49ae-a88c-9141f9d93343"
     },
     "wof:country":"IR",
     "wof:geomhash":"c25b573c7032fc2d304dc7fc31121917",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276431193,
-    "wof:lastmodified":1566717164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karbas Sara-ye Bala",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.2188,37.1932,49.2588,37.2332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023219756744: \"717a8b5b-48c1-40b0-863c-c44701a4bef2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":416812,
+        "ovtr:id":"717a8b5b-48c1-40b0-863c-c44701a4bef2",
         "wk:page":"Shirzeyl"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1309895797,
-    "wof:lastmodified":1566719284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirzeyl",
     "wof:parent_id":1108720013,
     "wof:placetype":"locality",

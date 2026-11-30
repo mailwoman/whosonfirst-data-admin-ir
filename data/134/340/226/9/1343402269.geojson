@@ -26,6 +26,12 @@
     "lbl:bbox":"46.837,38.8462,46.877,38.8862",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322540160485: \"fc770644-e58b-4fd0-889f-34bd92821c3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13545,
+        "ovtr:id":"fc770644-e58b-4fd0-889f-34bd92821c3b",
         "wk:page":"Kolashlu"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343402269,
-    "wof:lastmodified":1566716307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golashlu",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

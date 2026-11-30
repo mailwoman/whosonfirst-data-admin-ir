@@ -27,6 +27,12 @@
     "lbl:bbox":"47.99779,37.73943,48.03779,37.77943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065267320598: \"7c0a3c8f-a817-4345-b2ca-e42723276039\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2218,
+        "ovtr:id":"7c0a3c8f-a817-4345-b2ca-e42723276039",
         "wk:page":"Haj_Yusef-e_Sofla"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226196425,
-    "wof:lastmodified":1566720107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajj Yusefluy-ye Sofla",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

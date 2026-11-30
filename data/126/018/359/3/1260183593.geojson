@@ -26,6 +26,12 @@
     "lbl:bbox":"51.01786,31.18155,51.05786,31.22155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191205550202: \"ba4258e2-a0fa-4f54-ab7c-b9607e0b5fb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38523
+        "gn:id":38523,
+        "ovtr:id":"ba4258e2-a0fa-4f54-ab7c-b9607e0b5fb1"
     },
     "wof:country":"IR",
     "wof:geomhash":"4729053223646f207fffa22f8c503f21",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260183593,
-    "wof:lastmodified":1566718492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowraj",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

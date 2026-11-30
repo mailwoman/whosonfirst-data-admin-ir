@@ -26,6 +26,12 @@
     "lbl:bbox":"49.13727,33.78839,49.17727,33.82839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900628173038: \"5113e84e-a93b-4eb6-aacd-0aae29ea533f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127838
+        "gn:id":127838,
+        "ovtr:id":"5113e84e-a93b-4eb6-aacd-0aae29ea533f"
     },
     "wof:country":"IR",
     "wof:geomhash":"18a698bf3da175aa58ccdd622251c257",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276490419,
-    "wof:lastmodified":1566717424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Kharabeh Kand",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9438,39.2912,44.9838,39.3312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752670376367: \"58e4553e-24ae-4fa1-a6bc-01f0224e4cf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13944
+        "gn:id":13944,
+        "ovtr:id":"58e4553e-24ae-4fa1-a6bc-01f0224e4cf3"
     },
     "wof:country":"IR",
     "wof:geomhash":"bb51eeb2581dfa1329f1f6ac44d1c5c1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276887327,
-    "wof:lastmodified":1566717167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moradlu-ye Vosta",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

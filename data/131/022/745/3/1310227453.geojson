@@ -26,6 +26,12 @@
     "lbl:bbox":"50.15089,31.06707,50.19089,31.10707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553698171290: \"1fa606a8-28fb-470b-96fc-65335b4333a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14837
+        "gn:id":14837,
+        "ovtr:id":"1fa606a8-28fb-470b-96fc-65335b4333a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"81fcaab35fc8d7f472f863fd2c2c7454",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310227453,
-    "wof:lastmodified":1566718669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pas Bagh",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.26515,36.44029,50.30515,36.48029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350027536646: \"cb67ab10-8728-4880-b17b-c0540539aada\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6658937,
+        "ovtr:id":"cb67ab10-8728-4880-b17b-c0540539aada",
         "wk:page":"Rajai_Dasht"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327276543,
-    "wof:lastmodified":1566716024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raja'i Dasht",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

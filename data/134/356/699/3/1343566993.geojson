@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7611,31.0029,61.8011,31.0429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531216660311: \"4a7cb882-6a5e-4dcf-821e-898f04e6f738\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113119,
+        "ovtr:id":"4a7cb882-6a5e-4dcf-821e-898f04e6f738",
         "wk:page":"Hajji_Malek,_Sistan_and_Baluchestan"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343566993,
-    "wof:lastmodified":1566716385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Malek",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

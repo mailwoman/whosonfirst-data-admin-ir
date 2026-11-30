@@ -26,6 +26,12 @@
     "lbl:bbox":"59.0154,32.52765,59.0554,32.56765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999322795141: \"f9c96076-ec02-4d6e-a2fa-d3ed380cf879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126174
+        "gn:id":126174,
+        "ovtr:id":"f9c96076-ec02-4d6e-a2fa-d3ed380cf879"
     },
     "wof:country":"IR",
     "wof:geomhash":"b32924629dc75e5404c7518566143751",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1259712645,
-    "wof:lastmodified":1566719918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kusheh",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.25968,37.02733,50.29968,37.06733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823801396915: \"d1d668b0-a788-4e90-9bfb-07d96f9b8894\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29346,
+        "ovtr:id":"d1d668b0-a788-4e90-9bfb-07d96f9b8894",
         "wk:page":"Azarbon-e_Olya"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1242963417,
-    "wof:lastmodified":1566719717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azarbon",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.493,35.3224,50.533,35.3624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644491678988: \"4550369a-7ef4-43f7-8a10-4db9a299a9c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41463
+        "gn:id":41463,
+        "ovtr:id":"4550369a-7ef4-43f7-8a10-4db9a299a9c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"5e58eb1980a1b5e3893afb71dbb7c098",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193204735,
-    "wof:lastmodified":1566718323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musaabad",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

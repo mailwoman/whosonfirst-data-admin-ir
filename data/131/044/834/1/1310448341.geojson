@@ -26,6 +26,12 @@
     "lbl:bbox":"56.96533,30.57749,57.00533,30.61749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861066905085: \"230e8afb-7bf1-4c09-8b20-6ee2c844ec2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129694
+        "gn:id":129694,
+        "ovtr:id":"230e8afb-7bf1-4c09-8b20-6ee2c844ec2e"
     },
     "wof:country":"IR",
     "wof:geomhash":"a72a56deea487e8f560f2cf69a4f1ecf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310448341,
-    "wof:lastmodified":1566718834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahnuj-e Mo`ezabad",
     "wof:parent_id":1108720115,
     "wof:placetype":"locality",

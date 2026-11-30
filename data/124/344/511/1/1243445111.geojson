@@ -26,6 +26,12 @@
     "lbl:bbox":"51.86074,29.78983,51.90074,29.82983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168166305396: \"e75fc84b-1701-459d-85a0-c9bcc797d8b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7449993
+        "gn:id":7449993,
+        "ovtr:id":"e75fc84b-1701-459d-85a0-c9bcc797d8b8"
     },
     "wof:country":"IR",
     "wof:geomhash":"2f82557cf72585f24f31df8b9633e23a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243445111,
-    "wof:lastmodified":1566719798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Karbala'i Mohammad `Ali",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

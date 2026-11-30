@@ -26,6 +26,12 @@
     "lbl:bbox":"55.30832,37.20769,55.34832,37.24769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734770911249: \"f772f06b-1fe5-4d83-97c8-988f0859f10f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40174
+        "gn:id":40174,
+        "ovtr:id":"f772f06b-1fe5-4d83-97c8-988f0859f10f"
     },
     "wof:country":"IR",
     "wof:geomhash":"18e147377fd0f42517305c282b32f05b",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293528179,
-    "wof:lastmodified":1566716681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amlak",
     "wof:parent_id":1108720245,
     "wof:placetype":"locality",

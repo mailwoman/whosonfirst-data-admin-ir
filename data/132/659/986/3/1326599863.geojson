@@ -26,6 +26,12 @@
     "lbl:bbox":"49.92916,31.80184,49.96916,31.84184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106659186157: \"cc2578e1-1253-49d0-8db7-9c0d554e321c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15227
+        "gn:id":15227,
+        "ovtr:id":"cc2578e1-1253-49d0-8db7-9c0d554e321c"
     },
     "wof:country":"IR",
     "wof:geomhash":"8ee17d8ce1873ff6f4ad71a168c46119",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326599863,
-    "wof:lastmodified":1566715633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abrak-e Yek",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

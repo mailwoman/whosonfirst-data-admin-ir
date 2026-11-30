@@ -26,6 +26,12 @@
     "lbl:bbox":"49.86569,35.57188,49.90569,35.61188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262288957397: \"a993bcff-d8c0-403e-b99a-eb7eabb06e91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":41540,
+        "ovtr:id":"a993bcff-d8c0-403e-b99a-eb7eabb06e91",
         "wk:page":"Hajjiabad,_Qazvin"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276166179,
-    "wof:lastmodified":1566717247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajjiabad",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

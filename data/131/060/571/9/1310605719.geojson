@@ -26,6 +26,12 @@
     "lbl:bbox":"50.64667,30.83,50.68667,30.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220655090980: \"4d15d5ca-3e43-4fdf-bb80-78a99520845f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111314
+        "gn:id":111314,
+        "ovtr:id":"4d15d5ca-3e43-4fdf-bb80-78a99520845f"
     },
     "wof:country":"IR",
     "wof:geomhash":"19357b747d02f847c40722da20a964bc",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310605719,
-    "wof:lastmodified":1566718964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarghamabad",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

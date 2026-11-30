@@ -26,6 +26,12 @@
     "lbl:bbox":"61.01421,25.57234,61.05421,25.61234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114085865742: \"778329dd-d494-4dc1-8366-0a4b01583ed4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160862,
+        "ovtr:id":"778329dd-d494-4dc1-8366-0a4b01583ed4",
         "wk:page":"Jama_Zehi"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209010181,
-    "wof:lastmodified":1566717692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jama Zehi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

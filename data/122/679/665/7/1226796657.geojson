@@ -26,6 +26,12 @@
     "lbl:bbox":"51.50659,31.56692,51.54659,31.60692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330355676569: \"c1a9fb21-ef4d-42e2-84df-e9b25e85c759\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38391,
+        "ovtr:id":"c1a9fb21-ef4d-42e2-84df-e9b25e85c759",
         "wk:page":"Mowla_Qoli"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226796657,
-    "wof:lastmodified":1566720349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mowlaabad",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8307,35.74061,48.8707,35.78061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398791557141: \"fb837f96-0749-472d-a2d1-0bae053c49fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":35799
+        "gn:id":35799,
+        "ovtr:id":"fb837f96-0749-472d-a2d1-0bae053c49fc"
     },
     "wof:country":"IR",
     "wof:geomhash":"cc4f78d1a83e5be6f717fe644ccc7c89",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310543657,
-    "wof:lastmodified":1566718708,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdollah Mas`ud-e `Olya",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

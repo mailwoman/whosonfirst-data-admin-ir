@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44835,36.58327,52.48835,36.62327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408144948644: \"d5da0fe0-d656-40bc-b715-f788e740ff42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8785
+        "gn:id":8785,
+        "ovtr:id":"d5da0fe0-d656-40bc-b715-f788e740ff42"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec2b9f1c93720f066a3250aab227df47",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1292954201,
-    "wof:lastmodified":1566716713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachab-e Bala",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.43066,30.59641,50.47066,30.63641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997514622866: \"9dc27759-7755-4468-a156-9c0f0d8feb67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144300
+        "gn:id":144300,
+        "ovtr:id":"9dc27759-7755-4468-a156-9c0f0d8feb67"
     },
     "wof:country":"IR",
     "wof:geomhash":"1868517519ca874b3e935f00b1428106",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243537313,
-    "wof:lastmodified":1566719370,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Alamdar",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

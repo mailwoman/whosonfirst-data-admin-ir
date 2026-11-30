@@ -26,6 +26,12 @@
     "lbl:bbox":"49.36681,30.8928,49.40681,30.9328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892344195151: \"76852a22-c0ca-444b-9ad5-3ad63b56eab6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648080
+        "gn:id":6648080,
+        "ovtr:id":"76852a22-c0ca-444b-9ad5-3ad63b56eab6"
     },
     "wof:country":"IR",
     "wof:geomhash":"ffc7bf711c6ab59646c5749acc840508",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259352915,
-    "wof:lastmodified":1566719962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belad Motaleb-e `Olya",
     "wof:parent_id":1108720335,
     "wof:placetype":"locality",

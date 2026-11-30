@@ -26,6 +26,12 @@
     "lbl:bbox":"52.99715,36.52121,53.03715,36.56121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579183261038: \"a57953ae-2d7e-496d-b6da-a44a8e03aa78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11596,
+        "ovtr:id":"a57953ae-2d7e-496d-b6da-a44a8e03aa78",
         "wk:page":"Gorji_Kola"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276163707,
-    "wof:lastmodified":1566717248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorji Kola",
     "wof:parent_id":1108720401,
     "wof:placetype":"locality",

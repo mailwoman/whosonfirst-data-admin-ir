@@ -26,6 +26,12 @@
     "lbl:bbox":"59.28807,32.79865,59.32807,32.83865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998891269229: \"5b2dcb47-e9ce-49a8-8148-f33d2fdd6d9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123896
+        "gn:id":123896,
+        "ovtr:id":"5b2dcb47-e9ce-49a8-8148-f33d2fdd6d9b"
     },
     "wof:country":"IR",
     "wof:geomhash":"858585ba53e4ce3052488516640cb9ec",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310331887,
-    "wof:lastmodified":1566718921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e Mir `Ali",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

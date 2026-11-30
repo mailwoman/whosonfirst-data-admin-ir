@@ -26,6 +26,12 @@
     "lbl:bbox":"49.50496,32.19247,49.54496,32.23247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399948336765: \"1e99b35c-e482-413f-929c-df9861279e07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33301
+        "gn:id":33301,
+        "ovtr:id":"1e99b35c-e482-413f-929c-df9861279e07"
     },
     "wof:country":"IR",
     "wof:geomhash":"c813ba348eada43dc55fca0b9cfaa93a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259455829,
-    "wof:lastmodified":1566720018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Farhadabad",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

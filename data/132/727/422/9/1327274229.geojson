@@ -26,6 +26,12 @@
     "lbl:bbox":"52.84296,36.29221,52.88296,36.33221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415918414913: \"e6c71d40-d5d8-46fa-8dc2-56e1858fe554\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11271,
+        "ovtr:id":"e6c71d40-d5d8-46fa-8dc2-56e1858fe554",
         "wk:page":"Shirjeh_Kola"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327274229,
-    "wof:lastmodified":1566716018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirjeh Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

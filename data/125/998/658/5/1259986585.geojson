@@ -26,6 +26,12 @@
     "lbl:bbox":"50.18567,32.55276,50.22567,32.59276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843502380994: \"d2948f1d-4b08-42a9-aefd-443fc2992ec2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33192
+        "gn:id":33192,
+        "ovtr:id":"d2948f1d-4b08-42a9-aefd-443fc2992ec2"
     },
     "wof:country":"IR",
     "wof:geomhash":"8749c851a17610967995ac3ef60430ad",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259986585,
-    "wof:lastmodified":1566719822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Bandestaki",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

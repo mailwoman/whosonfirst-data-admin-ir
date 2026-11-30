@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2457,35.94131,48.2857,35.98131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446161967176: \"b4f05d59-dbad-4f8a-8723-34a37db9ae87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126928
+        "gn:id":126928,
+        "ovtr:id":"b4f05d59-dbad-4f8a-8723-34a37db9ae87"
     },
     "wof:country":"IR",
     "wof:geomhash":"ff25c241528007afc1a5bfc7335844c1",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209144675,
-    "wof:lastmodified":1566717885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kineh Darlu",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

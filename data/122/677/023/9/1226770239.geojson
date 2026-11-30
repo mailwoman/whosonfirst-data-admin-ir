@@ -26,6 +26,12 @@
     "lbl:bbox":"51.48493,30.28816,51.52493,30.32816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269976411170: \"9809acc6-4f63-4ab3-8a5d-9afef8438689\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46767,
+        "ovtr:id":"9809acc6-4f63-4ab3-8a5d-9afef8438689",
         "wk:page":"Narenjun"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226770239,
-    "wof:lastmodified":1566720360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narenjun",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

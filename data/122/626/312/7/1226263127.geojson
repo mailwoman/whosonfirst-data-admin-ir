@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3893,29.4432,53.4293,29.4832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620166483274: \"a7ac7bb2-90c3-4e6e-aacf-b90f08858e11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44426
+        "gn:id":44426,
+        "ovtr:id":"a7ac7bb2-90c3-4e6e-aacf-b90f08858e11"
     },
     "wof:country":"IR",
     "wof:geomhash":"10bc5679c8451b6b91fcc2f3e327138b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226263127,
-    "wof:lastmodified":1566720113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuh Khiareh",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

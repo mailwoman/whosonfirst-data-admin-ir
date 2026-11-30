@@ -26,6 +26,12 @@
     "lbl:bbox":"61.516,31.1116,61.556,31.1516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952687076560: \"e4d29e50-794b-47b8-a1cc-a182359cef2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161358,
+        "ovtr:id":"e4d29e50-794b-47b8-a1cc-a182359cef2f",
         "wk:page":"Sarani,_Dust_Mohammad"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310601053,
-    "wof:lastmodified":1566718961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarani",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

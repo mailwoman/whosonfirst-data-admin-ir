@@ -26,6 +26,12 @@
     "lbl:bbox":"58.21534,37.1173,58.25534,37.1573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225418838938: \"da2d07b8-1ac9-457a-a902-e7ca99b56cef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40732
+        "gn:id":40732,
+        "ovtr:id":"da2d07b8-1ac9-457a-a902-e7ca99b56cef"
     },
     "wof:country":"IR",
     "wof:geomhash":"074d9ccf2db266a9ee3daa3118bc98f3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293128635,
-    "wof:lastmodified":1566716791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadat Qoli Bala",
     "wof:parent_id":1108720327,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6054,32.6652,48.6454,32.7052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199749176916: \"5b0dcb7f-5f7d-4c91-9647-d8e3976ad797\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6660735
+        "gn:id":6660735,
+        "ovtr:id":"5b0dcb7f-5f7d-4c91-9647-d8e3976ad797"
     },
     "wof:country":"IR",
     "wof:geomhash":"a78518d460479ec9578b552e09554b2a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326500113,
-    "wof:lastmodified":1566715674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abid Sareh-ye Dovvom",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.17811,30.33329,48.21811,30.37329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504657359229: \"41cbad47-81ff-42d8-888c-3ed72ecb7bc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44959
+        "gn:id":44959,
+        "ovtr:id":"41cbad47-81ff-42d8-888c-3ed72ecb7bc4"
     },
     "wof:country":"IR",
     "wof:geomhash":"b655f29b21e5d96a1169c6f53bade66a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343744821,
-    "wof:lastmodified":1566716529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Na`miyeh Mohammad Afsar",
     "wof:parent_id":1108720151,
     "wof:placetype":"locality",

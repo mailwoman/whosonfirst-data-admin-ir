@@ -26,6 +26,12 @@
     "lbl:bbox":"50.25461,37.10927,50.29461,37.14927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388200096320: \"d9b04684-7a49-495c-81f1-23ade9d824be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133315
+        "gn:id":133315,
+        "ovtr:id":"d9b04684-7a49-495c-81f1-23ade9d824be"
     },
     "wof:country":"IR",
     "wof:geomhash":"bac9bbebeb15a875c4585490ab76e68c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277061209,
-    "wof:lastmodified":1566717126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gishakjan",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

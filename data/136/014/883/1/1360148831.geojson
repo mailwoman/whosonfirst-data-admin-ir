@@ -26,6 +26,12 @@
     "lbl:bbox":"47.02057,35.44443,47.06057,35.48443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738482064644: \"6a35d408-94f0-497e-9dca-875ac2122fc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3786
+        "gn:id":3786,
+        "ovtr:id":"6a35d408-94f0-497e-9dca-875ac2122fc0"
     },
     "wof:country":"IR",
     "wof:geomhash":"7517156359ea277d4a7f2b2d5a0421bb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360148831,
-    "wof:lastmodified":1566718999,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Isa Dar",
     "wof:parent_id":1108720379,
     "wof:placetype":"locality",

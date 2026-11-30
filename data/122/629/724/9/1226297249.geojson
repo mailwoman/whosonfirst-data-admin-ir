@@ -26,6 +26,12 @@
     "lbl:bbox":"52.37432,35.68158,52.41432,35.72158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320801597616: \"23eefe98-c9ce-4384-a0d2-736794c5e2dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33013
+        "gn:id":33013,
+        "ovtr:id":"23eefe98-c9ce-4384-a0d2-736794c5e2dc"
     },
     "wof:country":"IR",
     "wof:geomhash":"ca7f369f942ed2e606bb7261ed134eaf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226297249,
-    "wof:lastmodified":1566720151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liposht",
     "wof:parent_id":1108719935,
     "wof:placetype":"locality",

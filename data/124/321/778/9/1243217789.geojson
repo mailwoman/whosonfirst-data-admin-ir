@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2745,39.006,47.3145,39.046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724649779408: \"28618a1f-71c1-464c-9b06-1577e26de4c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17313
+        "gn:id":17313,
+        "ovtr:id":"28618a1f-71c1-464c-9b06-1577e26de4c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"b9c94c477292afb312ad0815435e8c34",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243217789,
-    "wof:lastmodified":1566719793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salah Payahsi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2767,30.8931,61.3167,30.9331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194707847671: \"f9e38acb-a620-4778-962f-26f7e4a426b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114379
+        "gn:id":1114379,
+        "ovtr:id":"f9e38acb-a620-4778-962f-26f7e4a426b3"
     },
     "wof:country":"IR",
     "wof:geomhash":"04e81d2ec68e2467d7ae8558c3514f37",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226575555,
-    "wof:lastmodified":1566720229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad A`zam",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

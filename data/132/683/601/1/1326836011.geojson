@@ -26,6 +26,12 @@
     "lbl:bbox":"60.9462,25.78708,60.9862,25.82708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593843372247: \"f942143e-1a0e-4853-aca8-1065788498ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113455
+        "gn:id":1113455,
+        "ovtr:id":"f942143e-1a0e-4853-aca8-1065788498ea"
     },
     "wof:country":"IR",
     "wof:geomhash":"1fb3a02fc82556a1ed90366415ff509f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326836011,
-    "wof:lastmodified":1566715846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cha`ab",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9424,39.6564,47.9824,39.6964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366949405577: \"55023ffb-3588-4fbe-87d5-f11b96cb4895\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17364,
+        "ovtr:id":"55023ffb-3588-4fbe-87d5-f11b96cb4895",
         "wk:page":"Dust_Kandi"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1226808761,
-    "wof:lastmodified":1566720123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dust Kandi",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

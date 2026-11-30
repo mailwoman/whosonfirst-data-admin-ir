@@ -26,6 +26,12 @@
     "lbl:bbox":"50.76967,35.78342,50.80967,35.82342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110432586831: \"77731b9d-3208-4b54-a415-6049539c6713\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41711
+        "gn:id":41711,
+        "ovtr:id":"77731b9d-3208-4b54-a415-6049539c6713"
     },
     "wof:country":"IR",
     "wof:geomhash":"3d0163cc5963e942bd2b5b2a00d2897f",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343388839,
-    "wof:lastmodified":1566716039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Shur Qal`eh-ye Bala",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

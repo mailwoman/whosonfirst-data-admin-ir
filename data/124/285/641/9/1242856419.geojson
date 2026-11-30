@@ -26,6 +26,12 @@
     "lbl:bbox":"47.45163,35.26954,47.49163,35.30954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545833330970: \"0efe9979-6cc2-427a-a0a9-b52ce190dadb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145127
+        "gn:id":145127,
+        "ovtr:id":"0efe9979-6cc2-427a-a0a9-b52ce190dadb"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b0589a64a227c8fb58ab6fcdecb94a3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242856419,
-    "wof:lastmodified":1566719705,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Barik",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

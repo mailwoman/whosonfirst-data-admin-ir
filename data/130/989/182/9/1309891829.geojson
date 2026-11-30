@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4599,34.6748,46.4999,34.7148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169932669187: \"0782fdc6-c295-4c11-8b32-b59de82b87f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25738
+        "gn:id":25738,
+        "ovtr:id":"0782fdc6-c295-4c11-8b32-b59de82b87f5"
     },
     "wof:country":"IR",
     "wof:geomhash":"0422a5af99827e38fbb6e3a54650ee08",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309891829,
-    "wof:lastmodified":1566719284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shesh Bid-e `Olya",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

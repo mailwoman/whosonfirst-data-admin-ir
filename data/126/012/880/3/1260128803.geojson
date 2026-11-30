@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9913,38.2497,48.0313,38.2897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545612309373: \"bb1be980-e0d0-4b16-a327-dc5ea197bdc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37682,
+        "ovtr:id":"bb1be980-e0d0-4b16-a327-dc5ea197bdc1",
         "wk:page":"Shamshir_Khaneh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1260128803,
-    "wof:lastmodified":1566718399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shamshir Khani",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

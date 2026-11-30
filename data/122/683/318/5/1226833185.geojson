@@ -26,6 +26,12 @@
     "lbl:bbox":"48.47306,34.73489,48.51306,34.77489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163732930706: \"b739d454-105d-42fe-86cf-9211c0a6c288\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136149,
+        "ovtr:id":"b739d454-105d-42fe-86cf-9211c0a6c288",
         "wk:page":"Cheshmeh_Malek"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1226833185,
-    "wof:lastmodified":1566720357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Malek",
     "wof:parent_id":1108720047,
     "wof:placetype":"locality",

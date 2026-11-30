@@ -26,6 +26,12 @@
     "lbl:bbox":"47.11354,36.63178,47.15354,36.67178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157607656501: \"19ec3c76-9b9a-4f1b-8f12-65a500c3b116\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27162
+        "gn:id":27162,
+        "ovtr:id":"19ec3c76-9b9a-4f1b-8f12-65a500c3b116"
     },
     "wof:country":"IR",
     "wof:geomhash":"29ce94142e2fdb95fb8ed0ba525f19e5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326539203,
-    "wof:lastmodified":1566715937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yar`aziz",
     "wof:parent_id":1108720477,
     "wof:placetype":"locality",

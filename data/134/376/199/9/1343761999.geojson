@@ -26,6 +26,12 @@
     "lbl:bbox":"60.12166,29.40302,60.16166,29.44302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854495105448: \"0b4ba2e5-c559-4ba6-ab91-e7160f0ff6c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160993
+        "gn:id":1160993,
+        "ovtr:id":"0b4ba2e5-c559-4ba6-ab91-e7160f0ff6c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"144aa2eae20d5e48499f1315fbe65f6c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343761999,
-    "wof:lastmodified":1566716296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesaru",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

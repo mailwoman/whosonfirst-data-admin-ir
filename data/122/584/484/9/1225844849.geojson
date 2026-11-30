@@ -26,6 +26,12 @@
     "lbl:bbox":"61.064,26.50848,61.104,26.54848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940908400380: \"0114097b-8dde-4ae7-9870-281ccf6dc1f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159590
+        "gn:id":1159590,
+        "ovtr:id":"0114097b-8dde-4ae7-9870-281ccf6dc1f6"
     },
     "wof:country":"IR",
     "wof:geomhash":"98122218b3ee27756adb99b0b0b5b3ce",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1225844849,
-    "wof:lastmodified":1566720463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shokshizard",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.33815,33.81469,49.37815,33.85469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499459338117: \"f82cfe69-7e2d-4cdc-a006-6948c9b03734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":116808,
+        "ovtr:id":"f82cfe69-7e2d-4cdc-a006-6948c9b03734",
         "wk:page":"Sar_Sakhti-ye_Bala"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1310050475,
-    "wof:lastmodified":1566718929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Sakhti-ye `Olya",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

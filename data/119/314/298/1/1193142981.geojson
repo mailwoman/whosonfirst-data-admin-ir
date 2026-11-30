@@ -26,6 +26,12 @@
     "lbl:bbox":"61.32829,30.88117,61.36829,30.92117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496109961921: \"a0be041c-968c-41de-8cde-fda987480c48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114438
+        "gn:id":1114438,
+        "ovtr:id":"a0be041c-968c-41de-8cde-fda987480c48"
     },
     "wof:country":"IR",
     "wof:geomhash":"d68d20c4bfd1bdda7b46d64e97c705d6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193142981,
-    "wof:lastmodified":1566718256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Khiari",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

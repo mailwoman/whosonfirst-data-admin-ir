@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3571,31.63462,51.3971,31.67462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690407518955: \"f3eda0b5-9098-4ecb-bd38-7bdb9da45538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128160
+        "gn:id":128160,
+        "ovtr:id":"f3eda0b5-9098-4ecb-bd38-7bdb9da45538"
     },
     "wof:country":"IR",
     "wof:geomhash":"b12de90b299d59cc1008030693f9da8e",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1344019407,
-    "wof:lastmodified":1566716187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqdash",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

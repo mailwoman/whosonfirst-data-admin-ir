@@ -26,6 +26,12 @@
     "lbl:bbox":"52.91083,36.44377,52.95083,36.48377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123210169657: \"f5fd494c-185d-40a7-84ff-6e425606ff35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11248,
+        "ovtr:id":"f5fd494c-185d-40a7-84ff-6e425606ff35",
         "wk:page":"Sheykh_Rajeh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260341989,
-    "wof:lastmodified":1566718554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Rajeh",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

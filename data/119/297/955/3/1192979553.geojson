@@ -26,6 +26,12 @@
     "lbl:bbox":"56.93904,29.85719,56.97904,29.89719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722520302773: \"3eb89aad-c797-4a84-9f97-3e5fad7df28a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141922,
+        "ovtr:id":"3eb89aad-c797-4a84-9f97-3e5fad7df28a",
         "wk:page":"Bahramjerd"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1192979553,
-    "wof:lastmodified":1566718303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahram Jerd",
     "wof:parent_id":1108719879,
     "wof:placetype":"locality",

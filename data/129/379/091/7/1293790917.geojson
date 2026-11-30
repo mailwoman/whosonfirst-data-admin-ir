@@ -26,6 +26,12 @@
     "lbl:bbox":"50.53012,31.73014,50.57012,31.77014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710948006348: \"abfc1d97-777f-4cfe-9c94-70f1a38d7eea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116907
+        "gn:id":116907,
+        "ovtr:id":"abfc1d97-777f-4cfe-9c94-70f1a38d7eea"
     },
     "wof:country":"IR",
     "wof:geomhash":"66d90373a252d044f943bdc84709d2e2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293790917,
-    "wof:lastmodified":1566716732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Khun-e `Olya",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

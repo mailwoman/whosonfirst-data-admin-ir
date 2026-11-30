@@ -26,6 +26,12 @@
     "lbl:bbox":"56.3118,27.7235,56.3518,27.7635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851590217933: \"2231d460-66a9-4fa5-8ead-baef9444eee6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47975
+        "gn:id":47975,
+        "ovtr:id":"2231d460-66a9-4fa5-8ead-baef9444eee6"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8a7d9a3986df8014c06d29d7ec9d520",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344045239,
-    "wof:lastmodified":1566716492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuh-e Pa'in",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

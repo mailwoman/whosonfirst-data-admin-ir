@@ -26,6 +26,12 @@
     "lbl:bbox":"47.41186,35.23538,47.45186,35.27538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184765759506: \"e6965746-e525-4244-bde7-e6ba5e582ccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117816
+        "gn:id":117816,
+        "ovtr:id":"e6965746-e525-4244-bde7-e6ba5e582ccd"
     },
     "wof:country":"IR",
     "wof:geomhash":"15c26cd45fddefab7287bc2e6e0534d0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293847861,
-    "wof:lastmodified":1566716765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`idabad",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

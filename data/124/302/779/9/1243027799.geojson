@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0378,39.5815,48.0778,39.6215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596317479304: \"5265e565-87c3-4b40-8996-1c74e903e50e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38164
+        "gn:id":38164,
+        "ovtr:id":"5265e565-87c3-4b40-8996-1c74e903e50e"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ac174238af864c097becb307cce34bd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243027799,
-    "wof:lastmodified":1566719666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owzun Qu'i",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

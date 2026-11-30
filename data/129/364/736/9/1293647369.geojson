@@ -26,6 +26,12 @@
     "lbl:bbox":"48.5818,33.5653,48.6218,33.6053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751544733713: \"046a5ff9-0b53-462a-b023-77e0db5d085a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32188
+        "gn:id":32188,
+        "ovtr:id":"046a5ff9-0b53-462a-b023-77e0db5d085a"
     },
     "wof:country":"IR",
     "wof:geomhash":"5384230792a41381b5d6d433a9136564",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293647369,
-    "wof:lastmodified":1566716695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siah Gel",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

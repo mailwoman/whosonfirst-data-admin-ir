@@ -26,6 +26,12 @@
     "lbl:bbox":"56.92308,37.53239,56.96308,37.57239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981388938613: \"857e20a0-96d5-44df-b148-565e6d3cbd32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122951
+        "gn:id":122951,
+        "ovtr:id":"857e20a0-96d5-44df-b148-565e6d3cbd32"
     },
     "wof:country":"IR",
     "wof:geomhash":"b89f3cd9e36cb03fbc78d2b95e9ee2cb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260315013,
-    "wof:lastmodified":1566718459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naderabad",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

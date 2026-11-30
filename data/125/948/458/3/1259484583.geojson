@@ -26,6 +26,12 @@
     "lbl:bbox":"50.27332,32.37788,50.31332,32.41788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668248788668: \"c648eb7e-05f9-48d6-a49b-f184ebc4c5c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120531
+        "gn:id":120531,
+        "ovtr:id":"c648eb7e-05f9-48d6-a49b-f184ebc4c5c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"95bf16a1e1bc823c9a54862fd4cdc6bc",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1259484583,
-    "wof:lastmodified":1566719877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fereydunabad",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

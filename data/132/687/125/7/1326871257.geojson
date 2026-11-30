@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7354,37.3936,47.7754,37.4336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445841820452: \"a0914245-965a-44b1-ac93-c008eae8ef7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2221
+        "gn:id":2221,
+        "ovtr:id":"a0914245-965a-44b1-ac93-c008eae8ef7a"
     },
     "wof:country":"IR",
     "wof:geomhash":"3f225f086ccea6310bafea36a7a4e5fb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326871257,
-    "wof:lastmodified":1566715586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galan Gadar",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

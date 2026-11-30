@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8241,36.38812,52.8641,36.42812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539129143990: \"741d4f7d-550c-4891-9688-a1ac1ec98d19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10952
+        "gn:id":10952,
+        "ovtr:id":"741d4f7d-550c-4891-9688-a1ac1ec98d19"
     },
     "wof:country":"IR",
     "wof:geomhash":"4fa9a96916100a3a969ff3c0243e5b55",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259527849,
-    "wof:lastmodified":1566719866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Talar Posht",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.1125,36.5528,61.1525,36.5928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121024891380: \"2d9077a2-34fa-4955-b2b4-9cb3ba098fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112137,
+        "ovtr:id":"2d9077a2-34fa-4955-b2b4-9cb3ba098fea",
         "wk:page":"Tappeh-ye_Mir_Ahmad"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259613001,
-    "wof:lastmodified":1566719946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tappeh-ye Mir Ahmad",
     "wof:parent_id":1108720387,
     "wof:placetype":"locality",

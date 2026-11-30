@@ -26,6 +26,12 @@
     "lbl:bbox":"56.19432,37.54838,56.23432,37.58838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702787801680: \"301e4aa6-444c-4976-94a3-dc2500fa5fcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116029
+        "gn:id":116029,
+        "ovtr:id":"301e4aa6-444c-4976-94a3-dc2500fa5fcb"
     },
     "wof:country":"IR",
     "wof:geomhash":"b18b17c6c39c2d2fee93c58844f80a6c",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293418465,
-    "wof:lastmodified":1566716738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Behkadeh-ye Shahabad",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

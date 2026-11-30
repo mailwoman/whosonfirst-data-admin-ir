@@ -26,6 +26,12 @@
     "lbl:bbox":"47.87909,36.49251,47.91909,36.53251",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540036658415: \"599d97fb-5d86-408b-8972-75694baaeaee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":26900,
+        "ovtr:id":"599d97fb-5d86-408b-8972-75694baaeaee",
         "wk:page":"Duzkand"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1344196383,
-    "wof:lastmodified":1566716433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duzkand",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

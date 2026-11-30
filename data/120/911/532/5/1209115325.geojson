@@ -26,6 +26,12 @@
     "lbl:bbox":"45.7904,37.0562,45.8304,37.0962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004655849685: \"b41ac557-699e-4b43-b17e-b25a4ca0541b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113254
+        "gn:id":113254,
+        "ovtr:id":"b41ac557-699e-4b43-b17e-b25a4ca0541b"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8a7e7acd1fc2d391b544a0b9a4c464b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209115325,
-    "wof:lastmodified":1566718018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tappeh Rash",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

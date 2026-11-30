@@ -26,6 +26,12 @@
     "lbl:bbox":"58.80919,36.16493,58.84919,36.20493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754311089213: \"b4f80ab4-b0ab-457f-9dd1-f9433875491c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":30991,
+        "ovtr:id":"b4f80ab4-b0ab-457f-9dd1-f9433875491c",
         "wk:page":"Deh_Sheykh%2C_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226675829,
-    "wof:lastmodified":1566720200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Sheykh",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

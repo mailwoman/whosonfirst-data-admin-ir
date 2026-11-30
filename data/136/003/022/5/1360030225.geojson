@@ -26,6 +26,12 @@
     "lbl:bbox":"49.12295,33.81413,49.16295,33.85413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650245448979: \"487fee39-d6d0-4349-b778-a4ce89f979f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32024
+        "gn:id":32024,
+        "ovtr:id":"487fee39-d6d0-4349-b778-a4ce89f979f0"
     },
     "wof:country":"IR",
     "wof:geomhash":"8f152574b754f7fc54fe0561b0304c52",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360030225,
-    "wof:lastmodified":1566719107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molla Baqer-e Sofla",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

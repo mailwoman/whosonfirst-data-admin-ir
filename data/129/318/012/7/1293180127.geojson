@@ -26,6 +26,12 @@
     "lbl:bbox":"45.81389,34.61671,45.85389,34.65671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650481703712: \"85c7da53-54ca-4199-9a01-080b7e278342\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25655
+        "gn:id":25655,
+        "ovtr:id":"85c7da53-54ca-4199-9a01-080b7e278342"
     },
     "wof:country":"IR",
     "wof:geomhash":"20f46b3ddb6d2e5fc85b73ef9331feb9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293180127,
-    "wof:lastmodified":1566717009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bi Bayani",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

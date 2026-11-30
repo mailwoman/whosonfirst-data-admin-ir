@@ -26,6 +26,12 @@
     "lbl:bbox":"57.13729,35.30324,57.17729,35.34324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480803098686: \"acb4a574-085d-46ba-af60-d999408ec703\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10038561
+        "gn:id":10038561,
+        "ovtr:id":"acb4a574-085d-46ba-af60-d999408ec703"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ba6b031c3bc44dd3b50479c4f8b75d2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260008615,
-    "wof:lastmodified":1566718444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Tabaq Sar",
     "wof:parent_id":1108719877,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3503,36.42992,52.3903,36.46992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688531365569: \"3e940f84-ce98-42ce-918d-b8b293dd17d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7637207
+        "gn:id":7637207,
+        "ovtr:id":"3e940f84-ce98-42ce-918d-b8b293dd17d9"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc69c08a214386a538c6f9d6e77a9961",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225984759,
-    "wof:lastmodified":1566720281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polak-e Bala",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

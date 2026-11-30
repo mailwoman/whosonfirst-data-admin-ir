@@ -26,6 +26,12 @@
     "lbl:bbox":"52.62046,36.17338,52.66046,36.21338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150853462964: \"70249ffe-cef2-45c5-b229-d496a204b212\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7641963
+        "gn:id":7641963,
+        "ovtr:id":"70249ffe-cef2-45c5-b229-d496a204b212"
     },
     "wof:country":"IR",
     "wof:geomhash":"51ab27aace42f44cddce9bc332bed15d",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1226793775,
-    "wof:lastmodified":1566720346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kian",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

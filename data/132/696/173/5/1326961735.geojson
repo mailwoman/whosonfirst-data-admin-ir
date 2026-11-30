@@ -26,6 +26,12 @@
     "lbl:bbox":"51.26304,30.98928,51.30304,31.02928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948730064367: \"52d41df6-c211-4f5a-9036-38e440c19f03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140107,
+        "ovtr:id":"52d41df6-c211-4f5a-9036-38e440c19f03",
         "wk:page":"Bon_Zard-e_Sofla"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1326961735,
-    "wof:lastmodified":1566715911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bon Zard-e Sofla",
     "wof:parent_id":1108719965,
     "wof:placetype":"locality",

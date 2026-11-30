@@ -26,6 +26,12 @@
     "lbl:bbox":"49.39629,36.64653,49.43629,36.68653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478136379636: \"34a0ce08-9ab2-4b8e-8095-f81cb6fbc111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123861
+        "gn:id":123861,
+        "ovtr:id":"34a0ce08-9ab2-4b8e-8095-f81cb6fbc111"
     },
     "wof:country":"IR",
     "wof:geomhash":"d7d348881f861e803edcb4b3288ac0e1",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209968335,
-    "wof:lastmodified":1566717679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Khvand-e Sofla",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

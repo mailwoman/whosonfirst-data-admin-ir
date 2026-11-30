@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8976,29.2469,50.9376,29.2869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087978109496: \"11e1419d-ff11-495c-9578-bebd145f4aa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126560,
+        "ovtr:id":"11e1419d-ff11-495c-9578-bebd145f4aa0",
         "wk:page":"Koreh_Band"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1193095513,
-    "wof:lastmodified":1566718197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koreh Band",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

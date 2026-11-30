@@ -26,6 +26,12 @@
     "lbl:bbox":"50.0993,36.85674,50.1393,36.89674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755399273174: \"01fcaecb-a561-4529-81ba-8052c0dee126\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":10102,
+        "ovtr:id":"01fcaecb-a561-4529-81ba-8052c0dee126",
         "wk:page":"Malja_Dasht"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1193127271,
-    "wof:lastmodified":1566718249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malja Dasht",
     "wof:parent_id":1108719805,
     "wof:placetype":"locality",

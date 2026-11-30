@@ -26,6 +26,12 @@
     "lbl:bbox":"59.00574,27.06153,59.04574,27.10153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909800157663: \"bae71b89-b54c-4bf4-83b3-a7bb8f794897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7009933
+        "gn:id":7009933,
+        "ovtr:id":"bae71b89-b54c-4bf4-83b3-a7bb8f794897"
     },
     "wof:country":"IR",
     "wof:geomhash":"b78f9bf299c0b1d96a492976b15f2fbd",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327333413,
-    "wof:lastmodified":1566715768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziarat-e Chah-e Sangag",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

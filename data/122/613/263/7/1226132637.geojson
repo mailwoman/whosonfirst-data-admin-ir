@@ -26,6 +26,12 @@
     "lbl:bbox":"49.97332,37.16603,50.01332,37.20603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007279925581: \"49ad705e-057f-40b5-a456-f6872c21e210\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126410,
+        "ovtr:id":"49ad705e-057f-40b5-a456-f6872c21e210",
         "wk:page":"Kuh_Boneh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226132637,
-    "wof:lastmodified":1566720290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuh Boneh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

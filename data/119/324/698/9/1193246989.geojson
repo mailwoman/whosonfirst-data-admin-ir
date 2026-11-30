@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6038,33.4662,47.6438,33.5062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159168962971: \"c2be28be-ce40-4f50-981a-d57946574cb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27235,
+        "ovtr:id":"c2be28be-ce40-4f50-981a-d57946574cb2",
         "wk:page":"Seh_Asiab"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193246989,
-    "wof:lastmodified":1566718232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azadbakht",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.85508,37.70725,55.89508,37.74725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558405653992: \"4105d256-5c6a-42dd-b5d7-360e5788c085\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9508,
+        "ovtr:id":"4105d256-5c6a-42dd-b5d7-360e5788c085",
         "wk:page":"Kachik"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293152541,
-    "wof:lastmodified":1566716783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachik",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6045,30.9436,61.6445,30.9836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144580260061: \"b44f59fe-4b61-460d-84be-48626c8c3953\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114174
+        "gn:id":1114174,
+        "ovtr:id":"b44f59fe-4b61-460d-84be-48626c8c3953"
     },
     "wof:country":"IR",
     "wof:geomhash":"12eca4eb961e8db1e26d89452becbd90",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242601205,
-    "wof:lastmodified":1566719515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasankhun",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

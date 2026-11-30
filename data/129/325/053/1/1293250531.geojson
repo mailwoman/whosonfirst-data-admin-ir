@@ -26,6 +26,12 @@
     "lbl:bbox":"48.12891,34.0194,48.16891,34.0594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898583147211: \"efe4046b-7b6b-44dc-b954-e4d8206b47cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123513
+        "gn:id":123513,
+        "ovtr:id":"efe4046b-7b6b-44dc-b954-e4d8206b47cc"
     },
     "wof:country":"IR",
     "wof:geomhash":"1f4bf7031fe6c9907f33816461e82169",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293250531,
-    "wof:lastmodified":1566716848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadjan",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

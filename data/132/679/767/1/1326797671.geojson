@@ -26,6 +26,12 @@
     "lbl:bbox":"51.704,35.4523,51.744,35.4923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638918307707: \"75e7c312-b070-4522-b9c4-3f3eb35f7dc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7465130
+        "gn:id":7465130,
+        "ovtr:id":"75e7c312-b070-4522-b9c4-3f3eb35f7dc2"
     },
     "wof:country":"IR",
     "wof:geomhash":"2d2e9b3577cbff3663d8db5cf9a93054",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326797671,
-    "wof:lastmodified":1566715833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mojtame`-e Maskuni-ye Namju",
     "wof:parent_id":1108720295,
     "wof:placetype":"locality",

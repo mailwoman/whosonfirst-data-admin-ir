@@ -26,6 +26,12 @@
     "lbl:bbox":"51.13491,36.00866,51.17491,36.04866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161714743670: \"da84175a-982a-4a56-9371-410f518a953c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114283
+        "gn:id":114283,
+        "ovtr:id":"da84175a-982a-4a56-9371-410f518a953c"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2fbf85a7a9a6c7c0325f6c312fd4268",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1293127927,
-    "wof:lastmodified":1566716790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirah",
     "wof:parent_id":1108720105,
     "wof:placetype":"locality",

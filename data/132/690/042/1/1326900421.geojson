@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4344,31.4134,48.4744,31.4534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679427836798: \"73c0f365-47e8-4808-9ae3-ae094951c7a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116203
+        "gn:id":116203,
+        "ovtr:id":"73c0f365-47e8-4808-9ae3-ae094951c7a5"
     },
     "wof:country":"IR",
     "wof:geomhash":"587e170b60d5eca71b30f24e9f31adb3",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326900421,
-    "wof:lastmodified":1566715889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Hoseyn",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

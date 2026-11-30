@@ -26,6 +26,12 @@
     "lbl:bbox":"47.98,39.16333,48.02,39.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190896091206: \"048c58b0-b191-4af3-b0ec-ff761aafdde2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17299
+        "gn:id":17299,
+        "ovtr:id":"048c58b0-b191-4af3-b0ec-ff761aafdde2"
     },
     "wof:country":"IR",
     "wof:geomhash":"2cc97170424123b543d223216919e799",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309754963,
-    "wof:lastmodified":1566719293,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Alishabad Qeshlaqishabad",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

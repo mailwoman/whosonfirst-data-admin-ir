@@ -26,6 +26,12 @@
     "lbl:bbox":"54.32772,28.16698,54.36772,28.20698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337897206788: \"a127c414-dc54-4e41-aee5-2f21f52660b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11314430
+        "gn:id":11314430,
+        "ovtr:id":"a127c414-dc54-4e41-aee5-2f21f52660b2"
     },
     "wof:country":"IR",
     "wof:geomhash":"0bf5a443afcc23a13a693a78851b3aca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259999997,
-    "wof:lastmodified":1566719870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panj Chah",
     "wof:parent_id":1108720527,
     "wof:placetype":"locality",

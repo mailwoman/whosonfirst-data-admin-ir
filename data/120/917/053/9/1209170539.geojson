@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0214,29.2966,51.0614,29.3366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092262229688: \"46714192-0df5-4817-9470-9fac7e9d7d18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140318,
+        "ovtr:id":"46714192-0df5-4817-9470-9fac7e9d7d18",
         "wk:page":"Bonar-e_Soleymani"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1209170539,
-    "wof:lastmodified":1566718104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonar-e Soleymani",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

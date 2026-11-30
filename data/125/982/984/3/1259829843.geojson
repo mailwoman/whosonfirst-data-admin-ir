@@ -26,6 +26,12 @@
     "lbl:bbox":"57.13745,29.21221,57.17745,29.25221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978253265642: \"c6dfd80d-50dc-4a86-91a7-be0b4cbe13c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42762
+        "gn:id":42762,
+        "ovtr:id":"c6dfd80d-50dc-4a86-91a7-be0b4cbe13c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"474698abe5b6bb08f82c3d1a40c09a40",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259829843,
-    "wof:lastmodified":1566719925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Siva",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.03421,36.51231,51.07421,36.55231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632682071255: \"b6f763b6-912f-411e-ac98-1b54e442de69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":942
+        "gn:id":942,
+        "ovtr:id":"b6f763b6-912f-411e-ac98-1b54e442de69"
     },
     "wof:country":"IR",
     "wof:geomhash":"66979ffc6b4f02f06fa4183b43928ad2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209468317,
-    "wof:lastmodified":1566717796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazi Chal",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

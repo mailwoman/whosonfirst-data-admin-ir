@@ -26,6 +26,12 @@
     "lbl:bbox":"46.83446,33.42064,46.87446,33.46064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246867121914: \"1c043998-0394-44d9-b76a-c8d3401cbb5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":401556
+        "gn:id":401556,
+        "ovtr:id":"1c043998-0394-44d9-b76a-c8d3401cbb5b"
     },
     "wof:country":"IR",
     "wof:geomhash":"ea1c03a4309d9ece5735d98c6ddb2684",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209904795,
-    "wof:lastmodified":1566717734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talkhan",
     "wof:parent_id":1108719947,
     "wof:placetype":"locality",

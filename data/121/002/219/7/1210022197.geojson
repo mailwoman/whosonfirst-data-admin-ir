@@ -26,6 +26,12 @@
     "lbl:bbox":"61.74288,31.10103,61.78288,31.14103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786370664369: \"a6d30cb5-d69e-46dc-9d91-d619bf7f2734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651122
+        "gn:id":6651122,
+        "ovtr:id":"a6d30cb5-d69e-46dc-9d91-d619bf7f2734"
     },
     "wof:country":"IR",
     "wof:geomhash":"0a28ad2d27032b276f188c9fc682b1d3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1210022197,
-    "wof:lastmodified":1566718180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Khani `Abbas Soleyman",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6812,37.8515,47.7212,37.8915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300526055217: \"44081952-d5cf-4a85-99c9-6e21d9228609\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22549
+        "gn:id":22549,
+        "ovtr:id":"44081952-d5cf-4a85-99c9-6e21d9228609"
     },
     "wof:country":"IR",
     "wof:geomhash":"06a2d5b0260e73b8c901134725eeb531",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225790443,
-    "wof:lastmodified":1566720461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molla Ya`qub",
     "wof:parent_id":1108720385,
     "wof:placetype":"locality",

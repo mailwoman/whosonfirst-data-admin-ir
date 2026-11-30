@@ -26,6 +26,12 @@
     "lbl:bbox":"53.49912,36.07703,53.53912,36.11703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221098586175: \"12b7782b-5e3b-44ca-8a2a-bd741dcc0df3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385329
+        "gn:id":385329,
+        "ovtr:id":"12b7782b-5e3b-44ca-8a2a-bd741dcc0df3"
     },
     "wof:country":"IR",
     "wof:geomhash":"7bf5f122c417f87047ddf94657a9da9d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293154203,
-    "wof:lastmodified":1566716782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandin",
     "wof:parent_id":1108720401,
     "wof:placetype":"locality",

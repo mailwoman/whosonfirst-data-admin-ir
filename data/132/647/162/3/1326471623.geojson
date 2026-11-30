@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4241,39.3697,47.4641,39.4097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632832264341: \"81c58e0e-6518-4700-a6a1-d260783faa0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17450
+        "gn:id":17450,
+        "ovtr:id":"81c58e0e-6518-4700-a6a1-d260783faa0f"
     },
     "wof:country":"IR",
     "wof:geomhash":"4a7eec185ebce716e189f55100182704",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326471623,
-    "wof:lastmodified":1566715818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bujeh-ye Pa'in",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

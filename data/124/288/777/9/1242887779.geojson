@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4542,36.148,45.4942,36.188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450509709163: \"5ccaa1ec-c780-4c84-99f5-4c73ee6e951c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676984
+        "gn:id":6676984,
+        "ovtr:id":"5ccaa1ec-c780-4c84-99f5-4c73ee6e951c"
     },
     "wof:country":"IR",
     "wof:geomhash":"c35b94900f7e4cd9e26e1f0fc73e112c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242887779,
-    "wof:lastmodified":1566719445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachalabad",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

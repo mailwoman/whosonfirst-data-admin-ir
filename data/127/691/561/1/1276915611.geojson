@@ -26,6 +26,12 @@
     "lbl:bbox":"51.80851,36.18839,51.84851,36.22839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086747291768: \"3f4ad072-177e-4b6b-96f4-b9ebbb957002\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7766
+        "gn:id":7766,
+        "ovtr:id":"3f4ad072-177e-4b6b-96f4-b9ebbb957002"
     },
     "wof:country":"IR",
     "wof:geomhash":"46d5c4c57f65553b118dbeed4faa71ca",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276915611,
-    "wof:lastmodified":1566717561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zard Kamar",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

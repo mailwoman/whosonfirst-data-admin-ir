@@ -26,6 +26,12 @@
     "lbl:bbox":"47.78,39.51333,47.82,39.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636823381219: \"2ff6565f-59b2-4c70-b13a-1cf16465aa4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17040
+        "gn:id":17040,
+        "ovtr:id":"2ff6565f-59b2-4c70-b13a-1cf16465aa4f"
     },
     "wof:country":"IR",
     "wof:geomhash":"21a16a683f95aa49c0f08a0167f1224c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326978961,
-    "wof:lastmodified":1566715898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Luleh Darreh-ye Jamshid",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

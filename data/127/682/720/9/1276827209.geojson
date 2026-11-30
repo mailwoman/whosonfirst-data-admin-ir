@@ -26,6 +26,12 @@
     "lbl:bbox":"47.77797,33.37838,47.81797,33.41838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503937204120: \"ab1eccd8-58ee-4d48-939e-5916537ac23f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28476
+        "gn:id":28476,
+        "ovtr:id":"ab1eccd8-58ee-4d48-939e-5916537ac23f"
     },
     "wof:country":"IR",
     "wof:geomhash":"8ecdac181ad7fae3d874e8837c9ab07b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276827209,
-    "wof:lastmodified":1566717423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Qal`eh-ye Vosta",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

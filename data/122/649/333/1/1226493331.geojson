@@ -26,6 +26,12 @@
     "lbl:bbox":"50.23661,33.44712,50.27661,33.48712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215186786161: \"5105e521-3d95-4b8a-a1ad-cc0394a4bc2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7573868
+        "gn:id":7573868,
+        "ovtr:id":"5105e521-3d95-4b8a-a1ad-cc0394a4bc2c"
     },
     "wof:country":"IR",
     "wof:geomhash":"1e95961bfcdf82f8d6f0c620f1fd4c0a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226493331,
-    "wof:lastmodified":1566720304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Alvand",
     "wof:parent_id":1108720033,
     "wof:placetype":"locality",

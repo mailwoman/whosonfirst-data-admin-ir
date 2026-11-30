@@ -27,6 +27,12 @@
     "lbl:bbox":"45.24667,36.94667,45.28667,36.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300736428034: \"b00dc228-08ea-4ac4-b6a2-76787e4cc60a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3372
+        "gn:id":3372,
+        "ovtr:id":"b00dc228-08ea-4ac4-b6a2-76787e4cc60a"
     },
     "wof:country":"IR",
     "wof:geomhash":"a5ed8d264a03509a6485f9a9f38146c3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276231409,
-    "wof:lastmodified":1566717459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narzeh Marz",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

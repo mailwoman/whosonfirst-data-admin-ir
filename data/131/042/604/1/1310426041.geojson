@@ -26,6 +26,12 @@
     "lbl:bbox":"51.79412,30.07498,51.83412,30.11498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759523489066: \"e4d8f8b1-2ec8-44ca-ae87-f626df51a2ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118754
+        "gn:id":118754,
+        "ovtr:id":"e4d8f8b1-2ec8-44ca-ae87-f626df51a2ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"22694924591fedf3b6c2287e8c36f79e",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310426041,
-    "wof:lastmodified":1566718797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rashk-e Bala",
     "wof:parent_id":1108720421,
     "wof:placetype":"locality",

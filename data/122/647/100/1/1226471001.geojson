@@ -26,6 +26,12 @@
     "lbl:bbox":"59.4954,36.4676,59.5354,36.5076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473299671481: \"b4280b15-5ad7-44ee-8220-0675096486fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":115749,
+        "ovtr:id":"b4280b15-5ad7-44ee-8220-0675096486fe",
         "wk:page":"Tus-e_Olya"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226471001,
-    "wof:lastmodified":1566720312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahr-e Tus-e Bala",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

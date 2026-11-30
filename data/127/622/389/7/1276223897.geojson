@@ -26,6 +26,12 @@
     "lbl:bbox":"53.2423,27.2871,53.2823,27.3271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835101650530: \"a8a1c456-12d1-4391-987d-9419778828a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6916243
+        "gn:id":6916243,
+        "ovtr:id":"a8a1c456-12d1-4391-987d-9419778828a2"
     },
     "wof:country":"IR",
     "wof:geomhash":"e11c47a5d035e4029210d5a6914f1a80",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276223897,
-    "wof:lastmodified":1566717411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ra'isi",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

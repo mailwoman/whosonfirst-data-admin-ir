@@ -26,6 +26,12 @@
     "lbl:bbox":"48.36045,31.49452,48.40045,31.53452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478647277402: \"1bc60cc3-9ad9-46eb-914c-abd311e78a3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130456
+        "gn:id":130456,
+        "ovtr:id":"1bc60cc3-9ad9-46eb-914c-abd311e78a3c"
     },
     "wof:country":"IR",
     "wof:geomhash":"aff3abb560aa10b4cdd4f95791f0e944",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259756015,
-    "wof:lastmodified":1566720042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalizi-ye Sharqi",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

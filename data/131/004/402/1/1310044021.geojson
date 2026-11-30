@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8695,31.7224,53.9095,31.7624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708562023671: \"b8bdad8d-b656-44b9-b9a9-2907b406f79d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13027,
+        "ovtr:id":"b8bdad8d-b656-44b9-b9a9-2907b406f79d",
         "wk:page":"Khodaabad-e_Pain"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310044021,
-    "wof:lastmodified":1566718877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khodaabad-e Pa'in",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

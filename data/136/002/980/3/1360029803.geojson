@@ -26,6 +26,12 @@
     "lbl:bbox":"52.80665,36.62382,52.84665,36.66382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881115771265: \"8e649bf1-fb7a-44d5-a631-afbc90a06eca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1654
+        "gn:id":1654,
+        "ovtr:id":"8e649bf1-fb7a-44d5-a631-afbc90a06eca"
     },
     "wof:country":"IR",
     "wof:geomhash":"602e8c1cf9f956ad7568a068d9577dbc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360029803,
-    "wof:lastmodified":1566719130,
+    "wof:lastmodified":1796066469,
     "wof:name":"A`eyl Kola-ye Bozorg",
     "wof:parent_id":1108720085,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.89667,36.19667,52.93667,36.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087526016557: \"b0f09998-9b69-4fa5-93d6-a69540b3aa97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11471
+        "gn:id":11471,
+        "ovtr:id":"b0f09998-9b69-4fa5-93d6-a69540b3aa97"
     },
     "wof:country":"IR",
     "wof:geomhash":"564b8fa2e2f6577791773b831281aec4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310150117,
-    "wof:lastmodified":1566718635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirvarzan",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1382,33.3825,48.1782,33.4225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614208774667: \"d368bfd7-5d6e-470e-ae53-4020ded37f69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7414664
+        "gn:id":7414664,
+        "ovtr:id":"d368bfd7-5d6e-470e-ae53-4020ded37f69"
     },
     "wof:country":"IR",
     "wof:geomhash":"659448a38515c6bc75c9a0a9f4af40cc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209370827,
-    "wof:lastmodified":1566717718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halleh Tall",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.39326,34.0554,48.43326,34.0954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668941833785: \"d5a7223a-1ca9-4647-bd89-41501203d8c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136769,
+        "ovtr:id":"d5a7223a-1ca9-4647-bd89-41501203d8c1",
         "wk:page":"Deh-e_Heydar,_Hamadan"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360269461,
-    "wof:lastmodified":1566719094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Heydar",
     "wof:parent_id":1108720257,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.43611,26.6825,61.47611,26.7225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973876123916: \"7a0f4439-b1e0-4662-a480-d952308a5b18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114590
+        "gn:id":1114590,
+        "ovtr:id":"7a0f4439-b1e0-4662-a480-d952308a5b18"
     },
     "wof:country":"IR",
     "wof:geomhash":"204fcf76888b9bd5356379c381ef43af",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259985599,
-    "wof:lastmodified":1566719821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tulus",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

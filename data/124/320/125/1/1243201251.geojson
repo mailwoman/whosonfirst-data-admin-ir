@@ -26,6 +26,12 @@
     "lbl:bbox":"57.95075,35.24218,57.99075,35.28218",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459911189923: \"4ea8ce41-c9ff-4c12-b4e1-750216cf9755\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -121,6 +127,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141349,
+        "ovtr:id":"4ea8ce41-c9ff-4c12-b4e1-750216cf9755",
         "wk:page":"Bardaskan"
     },
     "wof:country":"IR",
@@ -135,7 +142,7 @@
         }
     ],
     "wof:id":1243201251,
-    "wof:lastmodified":1566719751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bardaskan",
     "wof:parent_id":1108719877,
     "wof:placetype":"locality",

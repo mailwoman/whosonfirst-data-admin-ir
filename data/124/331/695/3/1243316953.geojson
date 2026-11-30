@@ -26,6 +26,12 @@
     "lbl:bbox":"52.43134,36.51139,52.47134,36.55139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540499831894: \"995b5563-7408-4e00-bc99-0fee19a3c605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8688
+        "gn:id":8688,
+        "ovtr:id":"995b5563-7408-4e00-bc99-0fee19a3c605"
     },
     "wof:country":"IR",
     "wof:geomhash":"5c922b83392077777591ba2ef1d1c34b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243316953,
-    "wof:lastmodified":1566719359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Na'ijabad",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

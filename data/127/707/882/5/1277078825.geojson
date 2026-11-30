@@ -26,6 +26,12 @@
     "lbl:bbox":"51.69442,30.44257,51.73442,30.48257",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400624775853: \"f868c7ce-c9be-4b1e-be44-e7f9238aa527\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7454032
+        "gn:id":7454032,
+        "ovtr:id":"f868c7ce-c9be-4b1e-be44-e7f9238aa527"
     },
     "wof:country":"IR",
     "wof:geomhash":"10bea273f7cef0e1d1eb003d3ab0b807",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277078825,
-    "wof:lastmodified":1566717137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonjakan",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

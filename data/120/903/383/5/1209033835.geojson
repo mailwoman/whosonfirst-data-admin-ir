@@ -26,6 +26,12 @@
     "lbl:bbox":"57.11626,37.64781,57.15626,37.68781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564583832511: \"9ca698d6-2c83-46d0-9057-2427e50ed506\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40704
+        "gn:id":40704,
+        "ovtr:id":"9ca698d6-2c83-46d0-9057-2427e50ed506"
     },
     "wof:country":"IR",
     "wof:geomhash":"e0d3604b21c35e571e38d612da78c10c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209033835,
-    "wof:lastmodified":1566717937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chubli Tappeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

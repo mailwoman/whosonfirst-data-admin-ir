@@ -26,6 +26,12 @@
     "lbl:bbox":"48.7503,38.2676,48.7903,38.3076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684495723274: \"dfc4c958-13b1-41a9-98aa-fa95a640c30a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37688
+        "gn:id":37688,
+        "ovtr:id":"dfc4c958-13b1-41a9-98aa-fa95a640c30a"
     },
     "wof:country":"IR",
     "wof:geomhash":"1da1b5b02eb975dcd2c6ca1ca73ad8a4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343551231,
-    "wof:lastmodified":1566716118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiri Hayati",
     "wof:parent_id":1108719835,
     "wof:placetype":"locality",

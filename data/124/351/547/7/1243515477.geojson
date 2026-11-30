@@ -26,6 +26,12 @@
     "lbl:bbox":"57.87,28.8768,57.91,28.9168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431560214066: \"15f7f232-d048-425d-8ff0-bccff5cf7008\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6925292
+        "gn:id":6925292,
+        "ovtr:id":"15f7f232-d048-425d-8ff0-bccff5cf7008"
     },
     "wof:country":"IR",
     "wof:geomhash":"5ebae0f405000f201c205fd5af462e7c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243515477,
-    "wof:lastmodified":1566719641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Sa`idi",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.79611,28.37833,53.83611,28.41833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366678277124: \"fb46b81a-d8d7-43ef-b9b0-276ecebf319a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6925647,
+        "ovtr:id":"fb46b81a-d8d7-43ef-b9b0-276ecebf319a",
         "wk:page":"Avak-e_Pain"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310096167,
-    "wof:lastmodified":1566718737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avak-e Pa'in",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

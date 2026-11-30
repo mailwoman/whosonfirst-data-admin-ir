@@ -26,6 +26,12 @@
     "lbl:bbox":"48.05678,35.80118,48.09678,35.84118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719933328291: \"5ae3bad6-8f0a-4ede-b42a-880498043c74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":36093
+        "gn:id":36093,
+        "ovtr:id":"5ae3bad6-8f0a-4ede-b42a-880498043c74"
     },
     "wof:country":"IR",
     "wof:geomhash":"06b42a3417515bc8c790340fec1c38a8",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360057263,
-    "wof:lastmodified":1566719124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Din Beyg",
     "wof:parent_id":1108720135,
     "wof:placetype":"locality",

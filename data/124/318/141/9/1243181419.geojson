@@ -26,6 +26,12 @@
     "lbl:bbox":"44.2165,39.2581,44.2565,39.2981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660879119640: \"3bb8c609-2298-4352-88ac-df3c8f029cc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14057
+        "gn:id":14057,
+        "ovtr:id":"3bb8c609-2298-4352-88ac-df3c8f029cc5"
     },
     "wof:country":"IR",
     "wof:geomhash":"176cb32191cc3b41b629e7ad2a3a972e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243181419,
-    "wof:lastmodified":1566719752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shadlu-ye Sofla",
     "wof:parent_id":1108719923,
     "wof:placetype":"locality",

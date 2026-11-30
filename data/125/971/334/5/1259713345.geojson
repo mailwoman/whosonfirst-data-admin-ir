@@ -26,6 +26,12 @@
     "lbl:bbox":"57.01965,37.61433,57.05965,37.65433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088717425774: \"e4b44990-8664-4720-8e5b-5b91c6a720c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128172
+        "gn:id":128172,
+        "ovtr:id":"e4b44990-8664-4720-8e5b-5b91c6a720c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"d2153783c526c6e0b1ed7ea0792b55c9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259713345,
-    "wof:lastmodified":1566719917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiganlu",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.01496,37.64534,57.05496,37.68534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544492088235: \"2115c0eb-806f-478d-a2a4-440f2f63e6e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40719
+        "gn:id":40719,
+        "ovtr:id":"2115c0eb-806f-478d-a2a4-440f2f63e6e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"54355512610eec412cb892b1ad10e61e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293229655,
-    "wof:lastmodified":1566716841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasseh Gah",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

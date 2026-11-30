@@ -26,6 +26,12 @@
     "lbl:bbox":"50.72416,32.94668,50.76416,32.98668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907450943382: \"4df81ca4-cf1f-4b6d-8496-2b202598ec52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137641,
+        "ovtr:id":"4df81ca4-cf1f-4b6d-8496-2b202598ec52",
         "wk:page":"Darreh_Bid,_Tiran_and_Karvan"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209462245,
-    "wof:lastmodified":1566717795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Bid",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

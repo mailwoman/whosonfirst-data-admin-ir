@@ -26,6 +26,12 @@
     "lbl:bbox":"51.04058,31.53332,51.08058,31.57332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036608307329: \"36ee1fec-cd4b-4c7f-be00-262515d78098\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143758,
+        "ovtr:id":"36ee1fec-cd4b-4c7f-be00-262515d78098",
         "wk:page":"Aluni"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1293202031,
-    "wof:lastmodified":1566717003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aluni",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

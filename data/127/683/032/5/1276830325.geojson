@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8531,28.3752,57.8931,28.4152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535109664264: \"a1d1c3df-dc75-408f-b764-a2063091636f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46119,
+        "ovtr:id":"a1d1c3df-dc75-408f-b764-a2063091636f",
         "wk:page":"Zahmatabad,_Anbarabad"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276830325,
-    "wof:lastmodified":1566717497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zahmatabad",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

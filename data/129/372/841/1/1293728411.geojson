@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64667,36.48,52.68667,36.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712322727778: \"c8291aad-d7df-46a1-a9f6-aeb282f393f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11238
+        "gn:id":11238,
+        "ovtr:id":"c8291aad-d7df-46a1-a9f6-aeb282f393f1"
     },
     "wof:country":"IR",
     "wof:geomhash":"f8dd85181e9fc9d837c4cf8e6a65940d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293728411,
-    "wof:lastmodified":1566717096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surben",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

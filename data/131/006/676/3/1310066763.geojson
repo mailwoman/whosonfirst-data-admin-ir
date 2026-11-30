@@ -26,6 +26,12 @@
     "lbl:bbox":"57.7698,28.6229,57.8098,28.6629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609096381018: \"242ef202-0e01-42d2-8ce0-acc4f69cff84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133764
+        "gn:id":133764,
+        "ovtr:id":"242ef202-0e01-42d2-8ce0-acc4f69cff84"
     },
     "wof:country":"IR",
     "wof:geomhash":"410f4a944e0aecf06e2ac5bfa132b19c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310066763,
-    "wof:lastmodified":1566718794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazabad",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

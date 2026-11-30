@@ -26,6 +26,12 @@
     "lbl:bbox":"49.14492,37.47784,49.18492,37.51784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917020609417: \"3a9f8ab6-c759-4315-af06-d1f242d0acd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758072
+        "gn:id":6758072,
+        "ovtr:id":"3a9f8ab6-c759-4315-af06-d1f242d0acd9"
     },
     "wof:country":"IR",
     "wof:geomhash":"165cf9d54e3a16a3710f076c9452b6f1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276754083,
-    "wof:lastmodified":1566717151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galesh Khil",
     "wof:parent_id":1108720353,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.80912,31.80902,55.84912,31.84902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138947912746: \"1172a90e-a2ef-4b1d-86e5-53baf741a484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136935
+        "gn:id":136935,
+        "ovtr:id":"1172a90e-a2ef-4b1d-86e5-53baf741a484"
     },
     "wof:country":"IR",
     "wof:geomhash":"b705626d3e28e62385a52da1b46fbeb7",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243214975,
-    "wof:lastmodified":1566719792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Kabiz",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

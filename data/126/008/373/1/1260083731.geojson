@@ -26,6 +26,12 @@
     "lbl:bbox":"46.0179,36.9387,46.0579,36.9787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091001058000: \"6ac40c4f-d082-40ff-8bbd-df3163abd7e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3506,
+        "ovtr:id":"6ac40c4f-d082-40ff-8bbd-df3163abd7e6",
         "wk:page":"Armanak-e_Sofla"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1260083731,
-    "wof:lastmodified":1566718468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Armanak-e Sofla",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

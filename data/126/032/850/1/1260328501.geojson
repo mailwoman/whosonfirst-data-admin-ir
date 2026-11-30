@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9612,38.0043,47.0012,38.0443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712165919542: \"40b681f6-575d-4735-b75a-30b14a10f57f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121792
+        "gn:id":121792,
+        "ovtr:id":"40b681f6-575d-4735-b75a-30b14a10f57f"
     },
     "wof:country":"IR",
     "wof:geomhash":"611259b31740f299e558715948759721",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1260328501,
-    "wof:lastmodified":1566718546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oshtelaq-e Pa'in",
     "wof:parent_id":1108719907,
     "wof:placetype":"locality",

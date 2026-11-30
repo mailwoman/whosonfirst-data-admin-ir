@@ -26,6 +26,12 @@
     "lbl:bbox":"47.90904,34.48081,47.94904,34.52081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076403851754: \"82564aa9-af1f-48df-8b41-3d6e55806653\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23612
+        "gn:id":23612,
+        "ovtr:id":"82564aa9-af1f-48df-8b41-3d6e55806653"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc3e1a4d136e02cdcf10321e62fd9b00",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193116279,
-    "wof:lastmodified":1566718339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowleh",
     "wof:parent_id":1108720103,
     "wof:placetype":"locality",

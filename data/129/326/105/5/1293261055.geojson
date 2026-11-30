@@ -26,6 +26,12 @@
     "lbl:bbox":"51.87816,27.81594,51.91816,27.85594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593485129197: \"295da478-1525-47c4-9936-5422b6a07a55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8476572
+        "gn:id":8476572,
+        "ovtr:id":"295da478-1525-47c4-9936-5422b6a07a55"
     },
     "wof:country":"IR",
     "wof:geomhash":"c63b13b6649c52812a11fc051cd5b9fb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293261055,
-    "wof:lastmodified":1566717073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali-ye Jonubi",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

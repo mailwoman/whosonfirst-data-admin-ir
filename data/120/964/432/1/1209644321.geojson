@@ -26,6 +26,12 @@
     "lbl:bbox":"59.7492,36.1863,59.7892,36.2263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792021929157: \"99be650f-a888-4e1e-87fa-2de690189f73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6678685
+        "gn:id":6678685,
+        "ovtr:id":"99be650f-a888-4e1e-87fa-2de690189f73"
     },
     "wof:country":"IR",
     "wof:geomhash":"58997bbc3850aaa03df3a4f510ef480d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209644321,
-    "wof:lastmodified":1566717743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Razavi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

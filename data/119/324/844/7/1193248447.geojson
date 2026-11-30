@@ -26,6 +26,12 @@
     "lbl:bbox":"48.41212,31.48395,48.45212,31.52395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721822129163: \"e0024b64-a0af-4a78-9adf-4f9467d86343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42467,
+        "ovtr:id":"e0024b64-a0af-4a78-9adf-4f9467d86343",
         "wk:page":"Albu_Sayyad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1193248447,
-    "wof:lastmodified":1566718230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Albu Sayyad",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

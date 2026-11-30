@@ -26,6 +26,12 @@
     "lbl:bbox":"46.98,36.0892,47.02,36.1292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081204909807: \"c235b04e-92ec-4d1a-a9db-6e1883554372\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26763
+        "gn:id":26763,
+        "ovtr:id":"c235b04e-92ec-4d1a-a9db-6e1883554372"
     },
     "wof:country":"IR",
     "wof:geomhash":"d8368252f9a1b4133a50f152cca888ad",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276315189,
-    "wof:lastmodified":1566717592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Chay",
     "wof:parent_id":1108719971,
     "wof:placetype":"locality",

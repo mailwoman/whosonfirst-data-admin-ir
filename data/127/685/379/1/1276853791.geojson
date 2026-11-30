@@ -26,6 +26,12 @@
     "lbl:bbox":"48.33687,30.8837,48.37687,30.9237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284969533844: \"38729011-1ac5-4757-acef-30d30b1cbb48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44934
+        "gn:id":44934,
+        "ovtr:id":"38729011-1ac5-4757-acef-30d30b1cbb48"
     },
     "wof:country":"IR",
     "wof:geomhash":"9f3983c70de3bb6cd27e258d163e5393",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276853791,
-    "wof:lastmodified":1566717430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahmanniyeh-ye Do va Seh",
     "wof:parent_id":1108720151,
     "wof:placetype":"locality",

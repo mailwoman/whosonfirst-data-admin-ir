@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7418,31.1935,61.7818,31.2335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068789199630: \"3906b302-df85-49df-8259-6141a9fe6c5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113105,
+        "ovtr:id":"3906b302-df85-49df-8259-6141a9fe6c5b",
         "wk:page":"Deh-e_Nur_Mohammad_Khan"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293686601,
-    "wof:lastmodified":1566716877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Nur Mohammad Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.34223,25.63041,59.38223,25.67041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827663459548: \"bbfeeec5-7216-4031-8b98-e123f8035607\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43105
+        "gn:id":43105,
+        "ovtr:id":"bbfeeec5-7216-4031-8b98-e123f8035607"
     },
     "wof:country":"IR",
     "wof:geomhash":"805bf2d4c2ee2398546fbf0199ffd0da",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343458573,
-    "wof:lastmodified":1566716508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moradi Gashk",
     "wof:parent_id":1108720163,
     "wof:placetype":"locality",

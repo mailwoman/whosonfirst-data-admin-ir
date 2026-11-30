@@ -26,6 +26,12 @@
     "lbl:bbox":"44.7753,38.1241,44.8153,38.1641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940917209425: \"b97ad4d2-7185-49ea-a171-000ca63a32d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40520,
+        "ovtr:id":"b97ad4d2-7185-49ea-a171-000ca63a32d1",
         "wk:page":"Kalashan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226456105,
-    "wof:lastmodified":1566720114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalashan",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

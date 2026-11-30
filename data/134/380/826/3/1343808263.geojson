@@ -26,6 +26,12 @@
     "lbl:bbox":"56.6308,30.8178,56.6708,30.8578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654560026224: \"89b337c0-d017-4552-a6fc-eb9f17cf2bc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7626079
+        "gn:id":7626079,
+        "ovtr:id":"89b337c0-d017-4552-a6fc-eb9f17cf2bc5"
     },
     "wof:country":"IR",
     "wof:geomhash":"e56aa13d29fa111e5b187dcfc50373aa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343808263,
-    "wof:lastmodified":1566716521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid Beheshti",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

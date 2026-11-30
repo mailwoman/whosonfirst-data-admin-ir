@@ -26,6 +26,12 @@
     "lbl:bbox":"49.83969,37.09803,49.87969,37.13803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247398956256: \"671b45cf-f3e8-4851-81ad-45756098ad95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29319
+        "gn:id":29319,
+        "ovtr:id":"671b45cf-f3e8-4851-81ad-45756098ad95"
     },
     "wof:country":"IR",
     "wof:geomhash":"56fc533b9cac74bc9407c2fb2d97b208",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209511945,
-    "wof:lastmodified":1566717992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashkejan-e Pahlu",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

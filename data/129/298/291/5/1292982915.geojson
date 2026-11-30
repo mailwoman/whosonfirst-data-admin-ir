@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9014,34.8988,46.9414,34.9388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219980434062: \"f378356d-612a-445d-9b7f-bc57129e0cab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24162
+        "gn:id":24162,
+        "ovtr:id":"f378356d-612a-445d-9b7f-bc57129e0cab"
     },
     "wof:country":"IR",
     "wof:geomhash":"c168c80fc088aeda65e9b86f64d325b3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292982915,
-    "wof:lastmodified":1566716978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asaveleh",
     "wof:parent_id":1108720099,
     "wof:placetype":"locality",

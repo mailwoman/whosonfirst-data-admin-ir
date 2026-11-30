@@ -26,6 +26,12 @@
     "lbl:bbox":"52.31333,36.61333,52.35333,36.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487499609191: \"8cc916f3-5f70-4676-a11f-a44a67424dd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8743
+        "gn:id":8743,
+        "ovtr:id":"8cc916f3-5f70-4676-a11f-a44a67424dd5"
     },
     "wof:country":"IR",
     "wof:geomhash":"35ccee9433498b2415b7aead1442cad2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293334687,
-    "wof:lastmodified":1566716960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolemarz-e `Olya",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

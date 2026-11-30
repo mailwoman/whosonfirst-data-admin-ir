@@ -26,6 +26,12 @@
     "lbl:bbox":"56.98472,37.055,57.02472,37.095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496813075848: \"216ee9a3-cd9a-42e0-8e1d-01f36fd00e2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40941
+        "gn:id":40941,
+        "ovtr:id":"216ee9a3-cd9a-42e0-8e1d-01f36fd00e2f"
     },
     "wof:country":"IR",
     "wof:geomhash":"49dcfe56e8d9f97dece5e556744c2802",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1343676863,
-    "wof:lastmodified":1566716398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ark",
     "wof:parent_id":1108720073,
     "wof:placetype":"locality",

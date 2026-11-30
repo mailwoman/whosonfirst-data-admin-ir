@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7418,31.2072,61.7818,31.2472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364339565105: \"00bc70ef-7a2d-47ba-8498-fdfb5a1b8b4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6651093,
+        "ovtr:id":"00bc70ef-7a2d-47ba-8498-fdfb5a1b8b4d",
         "wk:page":"Kanal,_Iran"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259589109,
-    "wof:lastmodified":1566719976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Kanal",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

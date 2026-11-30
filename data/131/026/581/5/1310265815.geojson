@@ -26,6 +26,12 @@
     "lbl:bbox":"58.75522,27.73221,58.79522,27.77221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658278195259: \"ef701e92-5614-4829-b4db-9bbd25d7e1a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7052307
+        "gn:id":7052307,
+        "ovtr:id":"ef701e92-5614-4829-b4db-9bbd25d7e1a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a00fcd96baaf86a353490acdb178bfb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310265815,
-    "wof:lastmodified":1566718856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Bid",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

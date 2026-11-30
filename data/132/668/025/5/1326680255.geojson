@@ -26,6 +26,12 @@
     "lbl:bbox":"58.02052,27.92301,58.06052,27.96301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688834836798: \"5c492f49-3f74-4e71-b532-4fc85621aaf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7088096
+        "gn:id":7088096,
+        "ovtr:id":"5c492f49-3f74-4e71-b532-4fc85621aaf8"
     },
     "wof:country":"IR",
     "wof:geomhash":"23d4aa924e3208966bf4a2e89c3952a9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326680255,
-    "wof:lastmodified":1566715657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bizhanabad-e Sofla",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

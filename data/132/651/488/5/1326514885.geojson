@@ -26,6 +26,12 @@
     "lbl:bbox":"50.06381,37.24154,50.10381,37.28154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965790394920: \"8a6aadaf-cb4e-4e4e-8761-3615113aae74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29312
+        "gn:id":29312,
+        "ovtr:id":"8a6aadaf-cb4e-4e4e-8761-3615113aae74"
     },
     "wof:country":"IR",
     "wof:geomhash":"5b4ce9ea80e453b2234aa4ca0d4ccb7c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326514885,
-    "wof:lastmodified":1566715590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emam Deh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

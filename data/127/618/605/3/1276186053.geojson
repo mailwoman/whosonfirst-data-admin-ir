@@ -26,6 +26,12 @@
     "lbl:bbox":"50.94767,32.59016,50.98767,32.63016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336702892505: \"10d9bfc9-8da6-4ea6-9e71-424bf04b7b9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120476
+        "gn:id":120476,
+        "ovtr:id":"10d9bfc9-8da6-4ea6-9e71-424bf04b7b9e"
     },
     "wof:country":"IR",
     "wof:geomhash":"bdd3bd98393a41089ab88eef8dc3b75c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276186053,
-    "wof:lastmodified":1566717228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Musa Khan",
     "wof:parent_id":1108720493,
     "wof:placetype":"locality",

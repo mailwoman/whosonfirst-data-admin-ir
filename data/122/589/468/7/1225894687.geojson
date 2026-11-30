@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0557,30.3562,56.0957,30.3962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516918796579: \"f7519f19-e928-446f-ae04-7ce6c871ea46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123573,
+        "ovtr:id":"f7519f19-e928-446f-ae04-7ce6c871ea46",
         "wk:page":"Mohammadabad-e_Meysam"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1225894687,
-    "wof:lastmodified":1566720251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad-e Meysam",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

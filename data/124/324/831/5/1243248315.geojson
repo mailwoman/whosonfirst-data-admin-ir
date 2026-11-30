@@ -26,6 +26,12 @@
     "lbl:bbox":"49.65872,36.82487,49.69872,36.86487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650574351319: \"e6ff1e38-ad7e-4a0e-b95f-523385850563\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9983
+        "gn:id":9983,
+        "ovtr:id":"e6ff1e38-ad7e-4a0e-b95f-523385850563"
     },
     "wof:country":"IR",
     "wof:geomhash":"a8d121644bc716da7366e69045dc867c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243248315,
-    "wof:lastmodified":1566719557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sir Dasht",
     "wof:parent_id":1108720361,
     "wof:placetype":"locality",

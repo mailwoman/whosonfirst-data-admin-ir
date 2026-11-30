@@ -26,6 +26,12 @@
     "lbl:bbox":"59.56707,35.8522,59.60707,35.8922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789282555631: \"41016f65-855e-4a82-83e1-0225a36423fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":34012
+        "gn:id":34012,
+        "ovtr:id":"41016f65-855e-4a82-83e1-0225a36423fe"
     },
     "wof:country":"IR",
     "wof:geomhash":"09fbcc4cd0291be52b50b145ff6dd1e8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209745113,
-    "wof:lastmodified":1566718061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shurab-e Pa'in",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

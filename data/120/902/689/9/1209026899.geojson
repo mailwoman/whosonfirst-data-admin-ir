@@ -26,6 +26,12 @@
     "lbl:bbox":"51.44116,30.10298,51.48116,30.14298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975435009227: \"e3b0d00c-3118-4075-aaf6-fe9c83d937ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129193
+        "gn:id":129193,
+        "ovtr:id":"e3b0d00c-3118-4075-aaf6-fe9c83d937ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"480a339ead6174f4f352de5c90bbaa66",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209026899,
-    "wof:lastmodified":1566718006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Kah-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

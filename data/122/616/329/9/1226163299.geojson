@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8387,29.5972,52.8787,29.6372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854921070077: \"997772b0-a65c-4c28-8a32-388fca3debec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113174
+        "gn:id":113174,
+        "ovtr:id":"997772b0-a65c-4c28-8a32-388fca3debec"
     },
     "wof:country":"IR",
     "wof:geomhash":"58e623b130ac5ca1dcba149909e2f9ce",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226163299,
-    "wof:lastmodified":1566720154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarbor-e Ja`fari",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

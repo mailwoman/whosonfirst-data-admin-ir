@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5129,30.9766,61.5529,31.0166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020920427472: \"13bb5de5-c23b-4eab-9778-68d911fc22f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677815
+        "gn:id":6677815,
+        "ovtr:id":"13bb5de5-c23b-4eab-9778-68d911fc22f0"
     },
     "wof:country":"IR",
     "wof:geomhash":"5c2d5639e33c2364a417b8156b806846",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309744565,
-    "wof:lastmodified":1566719273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahu Zahi",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6802,38.8807,47.7202,38.9207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040256947552: \"e714e74a-1f6c-41a6-8401-c0f9ef5475cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13593,
+        "ovtr:id":"e714e74a-1f6c-41a6-8401-c0f9ef5475cb",
         "wk:page":"Heybat-e_Olya"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1293142209,
-    "wof:lastmodified":1566716835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heybat-e Bala",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

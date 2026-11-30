@@ -26,6 +26,12 @@
     "lbl:bbox":"57.41755,28.98269,57.45755,29.02269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937867094684: \"45738966-6b26-4968-b6ae-9b6599c4c3c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116865
+        "gn:id":116865,
+        "ovtr:id":"45738966-6b26-4968-b6ae-9b6599c4c3c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"0869b65777b17edf4708fa499135db94",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1260338649,
-    "wof:lastmodified":1566718563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Kangari",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

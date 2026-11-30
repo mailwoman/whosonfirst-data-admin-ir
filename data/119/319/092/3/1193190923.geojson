@@ -27,6 +27,12 @@
     "lbl:bbox":"52.48278,36.17306,52.52278,36.21306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011236613986: \"a532997d-aec0-4d42-9b39-b690df6710c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385270
+        "gn:id":385270,
+        "ovtr:id":"a532997d-aec0-4d42-9b39-b690df6710c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"298b60a5060cb261ce4b2a8e099de246",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1193190923,
-    "wof:lastmodified":1566718367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gat Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

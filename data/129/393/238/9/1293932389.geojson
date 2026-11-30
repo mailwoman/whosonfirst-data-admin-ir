@@ -26,6 +26,12 @@
     "lbl:bbox":"47.601,39.4649,47.641,39.5049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755426233005: \"3bc77e5e-0f05-4e88-b4bb-a60d2b873bbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17379
+        "gn:id":17379,
+        "ovtr:id":"3bc77e5e-0f05-4e88-b4bb-a60d2b873bbb"
     },
     "wof:country":"IR",
     "wof:geomhash":"b1e188452a267e985f9bed8bc8ead218",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293932389,
-    "wof:lastmodified":1566716940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalillu",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

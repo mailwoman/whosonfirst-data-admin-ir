@@ -26,6 +26,12 @@
     "lbl:bbox":"52.04753,35.3233,52.08753,35.3633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125718402165: \"f64791d7-6483-4881-9afa-f98a9101c9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -79,6 +85,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135001,
+        "ovtr:id":"f64791d7-6483-4881-9afa-f98a9101c9ad",
         "wk:page":"Eyvanki"
     },
     "wof:country":"IR",
@@ -93,7 +100,7 @@
         }
     ],
     "wof:id":1309973717,
-    "wof:lastmodified":1566719147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eyvanekey",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.65378,37.10901,49.69378,37.14901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195687986332: \"545f2896-1d6e-49cc-a87c-62a42a7f594b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137019,
+        "ovtr:id":"545f2896-1d6e-49cc-a87c-62a42a7f594b",
         "wk:page":"Deh_Boneh,_Siahkal"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276570835,
-    "wof:lastmodified":1566717334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Boneh",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

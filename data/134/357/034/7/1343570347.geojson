@@ -26,6 +26,12 @@
     "lbl:bbox":"45.6307,36.5223,45.6707,36.5623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434739458942: \"4d496634-82b2-4c7e-968e-a4ed8f69a9e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410234
+        "gn:id":410234,
+        "ovtr:id":"4d496634-82b2-4c7e-968e-a4ed8f69a9e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"e453e4a870a5c674df2a416ad8ba80af",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343570347,
-    "wof:lastmodified":1566716365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shorabad",
     "wof:parent_id":1108720193,
     "wof:placetype":"locality",

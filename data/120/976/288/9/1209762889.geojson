@@ -26,6 +26,12 @@
     "lbl:bbox":"51.85994,32.48912,51.89994,32.52912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290639603633: \"57fcad12-878b-4480-8d59-fbc4fc254126\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":417641,
+        "ovtr:id":"57fcad12-878b-4480-8d59-fbc4fc254126",
         "wk:page":"Hermedan"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209762889,
-    "wof:lastmodified":1566717859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hermedan",
     "wof:parent_id":1108719977,
     "wof:placetype":"locality",

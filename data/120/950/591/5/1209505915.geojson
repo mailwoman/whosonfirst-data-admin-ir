@@ -26,6 +26,12 @@
     "lbl:bbox":"53.4332,29.1244,53.4732,29.1644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252186183992: \"617e468a-ff10-421b-9e59-fe11515adc8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123472
+        "gn:id":123472,
+        "ovtr:id":"617e468a-ff10-421b-9e59-fe11515adc8b"
     },
     "wof:country":"IR",
     "wof:geomhash":"29e551c542379283c65ac57af22f5099",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209505915,
-    "wof:lastmodified":1566717890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mo`inabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

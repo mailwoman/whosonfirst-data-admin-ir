@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6306,38.9154,47.6706,38.9554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734641172629: \"74c3cf5f-23f1-4700-83bb-cac1b2ecfb5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13431,
+        "ovtr:id":"74c3cf5f-23f1-4700-83bb-cac1b2ecfb5e",
         "wk:page":"Seyyed_Javadlu"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1260128811,
-    "wof:lastmodified":1566718399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Javadli",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.9217,31.8198,53.9617,31.8598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921747384464: \"acb38460-6577-40d7-9a71-d90d1740b5b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":404238
+        "gn:id":404238,
+        "ovtr:id":"acb38460-6577-40d7-9a71-d90d1740b5b2"
     },
     "wof:country":"IR",
     "wof:geomhash":"97a68c4d9c0f51072fd3564df01d9496",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260118379,
-    "wof:lastmodified":1566718495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Mian",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

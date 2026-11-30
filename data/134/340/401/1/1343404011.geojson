@@ -26,6 +26,12 @@
     "lbl:bbox":"54.16476,36.73624,54.20476,36.77624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448273202746: \"bc81ebfa-4be9-4869-abfd-217c0b82718d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39541,
+        "ovtr:id":"bc81ebfa-4be9-4869-abfd-217c0b82718d",
         "wk:page":"Qalandar_Ayesh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343404011,
-    "wof:lastmodified":1566716308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalandar Ayesh",
     "wof:parent_id":1108720165,
     "wof:placetype":"locality",

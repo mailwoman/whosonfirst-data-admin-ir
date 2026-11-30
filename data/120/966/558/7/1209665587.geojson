@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5498,27.4822,57.5898,27.5222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562529955077: \"0813d4b8-8228-4315-92ba-e15d3be76d3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48489
+        "gn:id":48489,
+        "ovtr:id":"0813d4b8-8228-4315-92ba-e15d3be76d3b"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e1a096704fc09e109a3346698576497",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209665587,
-    "wof:lastmodified":1566717912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Hasan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

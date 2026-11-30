@@ -26,6 +26,12 @@
     "lbl:bbox":"50.54827,35.97544,50.58827,36.01544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842639175175: \"ed707118-fe01-4156-b60b-a0293601c340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":41471,
+        "ovtr:id":"ed707118-fe01-4156-b60b-a0293601c340",
         "wk:page":"Meskinabad"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293913019,
-    "wof:lastmodified":1566716629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meskinabad",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

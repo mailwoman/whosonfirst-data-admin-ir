@@ -26,6 +26,12 @@
     "lbl:bbox":"57.4007,28.0779,57.4407,28.1179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448780558505: \"dcfabfed-d386-41bd-b593-afdb3a9ee827\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6988429
+        "gn:id":6988429,
+        "ovtr:id":"dcfabfed-d386-41bd-b593-afdb3a9ee827"
     },
     "wof:country":"IR",
     "wof:geomhash":"226f8681f5bfdb8cf6f95798df4b7da9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310651029,
-    "wof:lastmodified":1566718694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehru'iyeh-ye Bala",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

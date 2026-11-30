@@ -26,6 +26,12 @@
     "lbl:bbox":"46.49667,38.29667,46.53667,38.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295886915912: \"7a877d72-f590-41bf-a95c-67c22a4c34f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139196,
+        "ovtr:id":"7a877d72-f590-41bf-a95c-67c22a4c34f0",
         "wk:page":"Chaman_Zamin"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310654757,
-    "wof:lastmodified":1566718699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaman Zamin",
     "wof:parent_id":1108720049,
     "wof:placetype":"locality",

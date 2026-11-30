@@ -26,6 +26,12 @@
     "lbl:bbox":"49.64376,36.38492,49.68376,36.42492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404840408628: \"1fb63b01-dcf8-47ed-8bae-d6abd14973c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142867,
+        "ovtr:id":"1fb63b01-dcf8-47ed-8bae-d6abd14973c6",
         "wk:page":"Asadabad,_Qazvin"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276375971,
-    "wof:lastmodified":1636495402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asadabad",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

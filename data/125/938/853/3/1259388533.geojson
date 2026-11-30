@@ -26,6 +26,12 @@
     "lbl:bbox":"61.14021,25.46512,61.18021,25.50512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177813325853: \"a7cf08e8-50a4-4fc6-bf2d-8c8e5a40a690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113319,
+        "ovtr:id":"a7cf08e8-50a4-4fc6-bf2d-8c8e5a40a690",
         "wk:page":"Sital_(25%C2%B027%E2%80%B2_N_61%C2%B015%E2%80%B2_E),_Chabahar"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259388533,
-    "wof:lastmodified":1566719809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sital",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

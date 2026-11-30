@@ -26,6 +26,12 @@
     "lbl:bbox":"50.11474,32.47722,50.15474,32.51722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516272457253: \"87c03ee2-f9a2-4437-be93-b994de8824f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120419
+        "gn:id":120419,
+        "ovtr:id":"87c03ee2-f9a2-4437-be93-b994de8824f3"
     },
     "wof:country":"IR",
     "wof:geomhash":"b0aaab11823771066ab4ac4e25947173",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226049523,
-    "wof:lastmodified":1566720202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalatak",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

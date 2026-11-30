@@ -26,6 +26,12 @@
     "lbl:bbox":"47.83,33.66333,47.87,33.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026057687559: \"8a702010-997d-421a-ba8c-59cd6d4323a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27960
+        "gn:id":27960,
+        "ovtr:id":"8a702010-997d-421a-ba8c-59cd6d4323a6"
     },
     "wof:country":"IR",
     "wof:geomhash":"39296adec2dbbcbf91ba8c3154314ad5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326498721,
-    "wof:lastmodified":1566715797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shams`ali",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

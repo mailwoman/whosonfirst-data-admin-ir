@@ -26,6 +26,12 @@
     "lbl:bbox":"49.36747,37.30081,49.40747,37.34081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667717683696: \"df5997b9-d2b4-45e8-9073-ab1a98696927\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":416732
+        "gn:id":416732,
+        "ovtr:id":"df5997b9-d2b4-45e8-9073-ab1a98696927"
     },
     "wof:country":"IR",
     "wof:geomhash":"bcd0861e6309b5296bd507fbe12d4619",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259773501,
-    "wof:lastmodified":1566719880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Khvajeh Mandan",
     "wof:parent_id":1108720465,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12659,32.69881,59.16659,32.73881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996224313993: \"6f46fa1e-d295-48f2-bf64-7f6c1e888ad9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128575
+        "gn:id":128575,
+        "ovtr:id":"6f46fa1e-d295-48f2-bf64-7f6c1e888ad9"
     },
     "wof:country":"IR",
     "wof:geomhash":"31be894da3f1d1bad52e2927b8b0296e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226569373,
-    "wof:lastmodified":1566720182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kariz-e Now",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

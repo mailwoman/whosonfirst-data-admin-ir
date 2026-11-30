@@ -26,6 +26,12 @@
     "lbl:bbox":"51.50625,27.93367,51.54625,27.97367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459361112993: \"913e44ad-4088-4637-b113-825547c7a10c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":41000,
+        "ovtr:id":"913e44ad-4088-4637-b113-825547c7a10c",
         "wk:page":"Mal_Sukhteh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310261169,
-    "wof:lastmodified":1566718856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mal Sukhteh",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.00506,31.79157,54.04506,31.83157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221765104694: \"102a5c6b-8912-4c3b-b688-40f23138e2ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114865,
+        "ovtr:id":"102a5c6b-8912-4c3b-b688-40f23138e2ae",
         "wk:page":"Shorb_ol_Ayn"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276913523,
-    "wof:lastmodified":1566717561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shorb ol `Ayn",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

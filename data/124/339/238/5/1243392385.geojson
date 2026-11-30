@@ -26,6 +26,12 @@
     "lbl:bbox":"57.31195,37.66558,57.35195,37.70558",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365811191266: \"f791265f-a732-450d-b163-9f2cd3fb16ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120513
+        "gn:id":120513,
+        "ovtr:id":"f791265f-a732-450d-b163-9f2cd3fb16ed"
     },
     "wof:country":"IR",
     "wof:geomhash":"1b4736aa12c77bd912d62b13997be5b2",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243392385,
-    "wof:lastmodified":1566719403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Joq-e Kuchek",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

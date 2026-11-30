@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3189,36.4868,45.3589,36.5268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515196645936: \"2e59d3ef-9239-4ea8-88a9-9ddceeabbccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677123
+        "gn:id":6677123,
+        "ovtr:id":"2e59d3ef-9239-4ea8-88a9-9ddceeabbccd"
     },
     "wof:country":"IR",
     "wof:geomhash":"77a7ce74c91859963799544e4313ff54",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226456101,
-    "wof:lastmodified":1566720114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bard-e Kur",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.315,37.1539,49.355,37.1939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202335517984: \"22876114-d54b-46ed-a15d-d4913616d1d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37411,
+        "ovtr:id":"22876114-d54b-46ed-a15d-d4913616d1d1",
         "wk:page":"Rasteh_Kenar-e_Buin"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209210421,
-    "wof:lastmodified":1566718100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasteh Kenar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.00615,36.12615,53.04615,36.16615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707459548736: \"6f41e9ee-a233-4751-905a-9ae4c4353cb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11766
+        "gn:id":11766,
+        "ovtr:id":"6f41e9ee-a233-4751-905a-9ae4c4353cb2"
     },
     "wof:country":"IR",
     "wof:geomhash":"ea9f7842feddb3f6d64ec69599faca03",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276812255,
-    "wof:lastmodified":1566717161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Azad Mehr",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

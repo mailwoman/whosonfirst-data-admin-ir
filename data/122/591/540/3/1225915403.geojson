@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3951,34.7813,47.4351,34.8213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536671998320: \"04127d1d-d829-4d70-b331-94a098f7784e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":24161,
+        "ovtr:id":"04127d1d-d829-4d70-b331-94a098f7784e",
         "wk:page":"Aseman_Dul"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225915403,
-    "wof:lastmodified":1566720278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aseman Dul",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

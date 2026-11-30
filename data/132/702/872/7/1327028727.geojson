@@ -26,6 +26,12 @@
     "lbl:bbox":"50.64038,31.37283,50.68038,31.41283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343774392520: \"be88d434-2156-44d1-b955-cad7e47e60ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15178
+        "gn:id":15178,
+        "ovtr:id":"be88d434-2156-44d1-b955-cad7e47e60ee"
     },
     "wof:country":"IR",
     "wof:geomhash":"475fcc069752ce4a3e0d974209250a70",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327028727,
-    "wof:lastmodified":1566715758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bard-e Pahn",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.62156,36.48364,56.66156,36.52364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258524390776: \"de08fa58-29c9-4b68-8fb1-de0fcb664ea0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544
+        "gn:id":6544,
+        "ovtr:id":"de08fa58-29c9-4b68-8fb1-de0fcb664ea0"
     },
     "wof:country":"IR",
     "wof:geomhash":"fb2e8ef1cdd9084b3a8f3c99e7c0481f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326987231,
-    "wof:lastmodified":1566715930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Mir A`lam",
     "wof:parent_id":1108720441,
     "wof:placetype":"locality",

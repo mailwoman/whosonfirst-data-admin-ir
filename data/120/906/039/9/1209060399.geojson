@@ -27,6 +27,12 @@
     "lbl:bbox":"47.2946,38.646,47.3346,38.686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916611761753: \"d45d4ac7-d583-4236-80e4-4608d737738b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13683,
+        "ovtr:id":"d45d4ac7-d583-4236-80e4-4608d737738b",
         "wk:page":"Aydinlu,_East_Azerbaijan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209060399,
-    "wof:lastmodified":1566717704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydinlu",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.14421,36.08698,48.18421,36.12698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718213330205: \"f617468e-2b4a-45cd-8117-ef1e77b74e1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119836
+        "gn:id":119836,
+        "ovtr:id":"f617468e-2b4a-45cd-8117-ef1e77b74e1c"
     },
     "wof:country":"IR",
     "wof:geomhash":"1d726dba4423560635681707086d743a",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1293836725,
-    "wof:lastmodified":1566716743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Dulakh",
     "wof:parent_id":1108720059,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.37905,32.00084,50.41905,32.04084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261137337952: \"c6b8e87e-559e-4267-91cf-4bfa43b8ebb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7566231
+        "gn:id":7566231,
+        "ovtr:id":"c6b8e87e-559e-4267-91cf-4bfa43b8ebb0"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e60d1b791b0d8fc23c32e645c7e11d1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260183597,
-    "wof:lastmodified":1566718492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahdudeh-ye Shahrak-e Qarab",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.08147,30.31906,51.12147,30.35906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583197633587: \"d14790af-f623-45fe-ae97-730a510ff72c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115163
+        "gn:id":115163,
+        "ovtr:id":"d14790af-f623-45fe-ae97-730a510ff72c"
     },
     "wof:country":"IR",
     "wof:geomhash":"16a439c17269ff7c8bdfa1e028681513",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226746255,
-    "wof:lastmodified":1566720126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Sheykhha",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

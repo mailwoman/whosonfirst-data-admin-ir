@@ -26,6 +26,12 @@
     "lbl:bbox":"61.3038,26.61468,61.3438,26.65468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523104201954: \"1c8e9a0c-2e1c-422e-9a0b-c20574bac534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1336342
+        "gn:id":1336342,
+        "ovtr:id":"1c8e9a0c-2e1c-422e-9a0b-c20574bac534"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ba8d8a4528200e5727d3d308d3e8b8f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260207209,
-    "wof:lastmodified":1566718483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qargin",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

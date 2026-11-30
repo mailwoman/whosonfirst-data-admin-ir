@@ -26,6 +26,12 @@
     "lbl:bbox":"50.42389,37.0111,50.46389,37.0511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746176151452: \"c56ccf78-73f4-43c5-9856-98611d361d09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29017
+        "gn:id":29017,
+        "ovtr:id":"c56ccf78-73f4-43c5-9856-98611d361d09"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4eed7af542a1cadc92d85ff1f2e52fe",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310295009,
-    "wof:lastmodified":1566718829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadat Mahalleh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

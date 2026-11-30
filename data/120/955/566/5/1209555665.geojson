@@ -26,6 +26,12 @@
     "lbl:bbox":"52.67658,36.61671,52.71658,36.65671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819648589697: \"0d8fcc37-1179-4a0a-997a-1f784710cd77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11573
+        "gn:id":11573,
+        "ovtr:id":"0d8fcc37-1179-4a0a-997a-1f784710cd77"
     },
     "wof:country":"IR",
     "wof:geomhash":"4e4a26a0022ad2b4958245a18afc3898",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209555665,
-    "wof:lastmodified":1566717751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabutudan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

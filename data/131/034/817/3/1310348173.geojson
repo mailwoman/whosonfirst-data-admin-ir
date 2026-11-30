@@ -26,6 +26,12 @@
     "lbl:bbox":"55.16737,37.19995,55.20737,37.23995",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639152639638: \"6537f691-0b7e-4c6c-8f2d-743d6f0f4bde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11140020
+        "gn:id":11140020,
+        "ovtr:id":"6537f691-0b7e-4c6c-8f2d-743d6f0f4bde"
     },
     "wof:country":"IR",
     "wof:geomhash":"a83a50460f39a0cdeccbedabed618ada",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310348173,
-    "wof:lastmodified":1566718914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makhtum Pir Hajji",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

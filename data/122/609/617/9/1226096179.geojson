@@ -26,6 +26,12 @@
     "lbl:bbox":"46.94667,38.01333,46.98667,38.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803940942556: \"1d1a0905-b1c7-468b-8787-9ac210a8d4f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13290
+        "gn:id":13290,
+        "ovtr:id":"1d1a0905-b1c7-468b-8787-9ac210a8d4f2"
     },
     "wof:country":"IR",
     "wof:geomhash":"8d4a6c55bcf274fdf80433557891d6e4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226096179,
-    "wof:lastmodified":1566720443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Faranjeh",
     "wof:parent_id":1108719907,
     "wof:placetype":"locality",

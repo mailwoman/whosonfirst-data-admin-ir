@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64706,36.47608,52.68706,36.51608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774395923445: \"4ca49ef9-be51-436e-906d-e09101d9c55b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8535294
+        "gn:id":8535294,
+        "ovtr:id":"4ca49ef9-be51-436e-906d-e09101d9c55b"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2a4445f56dee661c205d3439bb19eca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226597879,
-    "wof:lastmodified":1566720220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Kola-ye Bala",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

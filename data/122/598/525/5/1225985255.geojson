@@ -26,6 +26,12 @@
     "lbl:bbox":"50.4392,35.4384,50.4792,35.4784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750524715112: \"c11d8545-6b29-4361-b706-0abb83be304e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144645,
+        "ovtr:id":"c11d8545-6b29-4361-b706-0abb83be304e",
         "wk:page":"Aghozi_Gang"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1225985255,
-    "wof:lastmodified":1566720282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghozi Gang",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

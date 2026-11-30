@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2588,26.3977,61.2988,26.4377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847031492342: \"83ea3001-d968-4684-aafc-cd56b66fca30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114606
+        "gn:id":1114606,
+        "ovtr:id":"83ea3001-d968-4684-aafc-cd56b66fca30"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b9dcd88ecf319a6e0eb2aa028d372c9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326836005,
-    "wof:lastmodified":1566715847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahman-e Hit",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

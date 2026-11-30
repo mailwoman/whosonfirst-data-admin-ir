@@ -26,6 +26,12 @@
     "lbl:bbox":"50.52116,36.97103,50.56116,37.01103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256804777614: \"d07d00c8-d13f-4efe-b5d0-aa93992d8cb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10422
+        "gn:id":10422,
+        "ovtr:id":"d07d00c8-d13f-4efe-b5d0-aa93992d8cb6"
     },
     "wof:country":"IR",
     "wof:geomhash":"e224058217f5bfbc12d9d3d6dd5589ff",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259473213,
-    "wof:lastmodified":1566719913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowran Mahalleh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

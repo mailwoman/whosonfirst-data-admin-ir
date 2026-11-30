@@ -26,6 +26,12 @@
     "lbl:bbox":"49.85329,31.11276,49.89329,31.15276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668956519238: \"3cc646cd-66aa-4ca6-bbec-eefd97a3aa51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14494
+        "gn:id":14494,
+        "ovtr:id":"3cc646cd-66aa-4ca6-bbec-eefd97a3aa51"
     },
     "wof:country":"IR",
     "wof:geomhash":"ebf373254cd911524784a2d7d7eb6152",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1360068095,
-    "wof:lastmodified":1566719048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuran",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

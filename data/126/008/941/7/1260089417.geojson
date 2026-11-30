@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8466,36.9697,45.8866,37.0097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752666667317: \"30237236-2e93-47d6-947b-051e6376249e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":401276
+        "gn:id":401276,
+        "ovtr:id":"30237236-2e93-47d6-947b-051e6376249e"
     },
     "wof:country":"IR",
     "wof:geomhash":"62d06f804872d79b29292f6d91d57d58",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260089417,
-    "wof:lastmodified":1566718466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qez Qal`eh",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

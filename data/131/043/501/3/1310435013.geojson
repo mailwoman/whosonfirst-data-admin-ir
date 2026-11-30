@@ -26,6 +26,12 @@
     "lbl:bbox":"58.91388,32.575,58.95388,32.615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843243082301: \"f4af1975-21d7-4480-8237-acc32a42726d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134051,
+        "ovtr:id":"f4af1975-21d7-4480-8237-acc32a42726d",
         "wk:page":"Karijgan"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310435013,
-    "wof:lastmodified":1566718840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garijgan",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

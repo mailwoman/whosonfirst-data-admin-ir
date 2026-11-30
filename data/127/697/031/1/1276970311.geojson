@@ -26,6 +26,12 @@
     "lbl:bbox":"54.5691,28.6911,54.6091,28.7311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944847106764: \"d3206426-d7a0-43ed-822d-57bdf6ae1856\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45289
+        "gn:id":45289,
+        "ovtr:id":"d3206426-d7a0-43ed-822d-57bdf6ae1856"
     },
     "wof:country":"IR",
     "wof:geomhash":"8cffaaceb761016cf31263e89b5ee4de",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276970311,
-    "wof:lastmodified":1566717529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konar-e Hajji",
     "wof:parent_id":1108719939,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"57.88806,28.98306,57.92806,29.02306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161929657446: \"ed682db2-bfe2-404c-b83b-c2ac8bcfdef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400602
+        "gn:id":400602,
+        "ovtr:id":"ed682db2-bfe2-404c-b83b-c2ac8bcfdef8"
     },
     "wof:country":"IR",
     "wof:geomhash":"ea24289d577ce3f3c3ec5e32d3790eb7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310366429,
-    "wof:lastmodified":1566718743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bid Jangal",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

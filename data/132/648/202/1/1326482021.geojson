@@ -26,6 +26,12 @@
     "lbl:bbox":"54.54509,36.95211,54.58509,36.99211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848218641223: \"b6afdafa-e856-439a-a6e8-d29977c225a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123593
+        "gn:id":123593,
+        "ovtr:id":"b6afdafa-e856-439a-a6e8-d29977c225a7"
     },
     "wof:country":"IR",
     "wof:geomhash":"c48a219ea38ab75a0869e7861fcb5a17",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326482021,
-    "wof:lastmodified":1566715860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majdabad-e Sofla",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

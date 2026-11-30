@@ -26,6 +26,12 @@
     "lbl:bbox":"52.45195,36.52204,52.49195,36.56204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768614513071: \"cf0e1313-8d4b-4d95-ad13-8f3b0c584d3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8037,
+        "ovtr:id":"cf0e1313-8d4b-4d95-ad13-8f3b0c584d3f",
         "wk:page":"Aspahi_Kola"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1276382353,
-    "wof:lastmodified":1566717585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aspahi Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

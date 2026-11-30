@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5484,37.2413,47.5884,37.2813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402303552121: \"e736a28b-0c78-482e-844f-cf0be0df08e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22200,
+        "ovtr:id":"e736a28b-0c78-482e-844f-cf0be0df08e4",
         "wk:page":"Zardeh_Malek"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226283725,
-    "wof:lastmodified":1566720099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zardeh Malek",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

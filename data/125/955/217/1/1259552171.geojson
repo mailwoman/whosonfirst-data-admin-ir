@@ -26,6 +26,12 @@
     "lbl:bbox":"50.917,29.2498,50.957,29.2898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708996320968: \"aa50d5a7-1ef8-4438-9b1a-1a82224360fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111375,
+        "ovtr:id":"aa50d5a7-1ef8-4438-9b1a-1a82224360fc",
         "wk:page":"Zardaki-ye_Sofla"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1259552171,
-    "wof:lastmodified":1566719872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zardaki-ye Sofla",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1712,29.7722,51.2112,29.8122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423771286047: \"59b73aed-3af3-4518-a4de-0eaa5700c419\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144894,
+        "ovtr:id":"59b73aed-3af3-4518-a4de-0eaa5700c419",
         "wk:page":"Ab_Shirin,_Mamasani"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259379455,
-    "wof:lastmodified":1566719846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Shirin",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

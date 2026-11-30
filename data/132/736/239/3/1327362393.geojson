@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12002,36.64418,59.16002,36.68418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425254179273: \"54812e50-04a5-4ba5-a775-d83e2002f616\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7082128,
+        "ovtr:id":"54812e50-04a5-4ba5-a775-d83e2002f616",
         "wk:page":"Galk%2C_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327362393,
-    "wof:lastmodified":1566715495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golak",
     "wof:parent_id":1108719931,
     "wof:placetype":"locality",

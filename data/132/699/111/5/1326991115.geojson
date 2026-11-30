@@ -26,6 +26,12 @@
     "lbl:bbox":"57.33223,29.18605,57.37223,29.22605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408822564647: \"055be09c-5e30-411e-b59e-414097696a73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42680
+        "gn:id":42680,
+        "ovtr:id":"055be09c-5e30-411e-b59e-414097696a73"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc88f149b13bba271c6086f74951a672",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326991115,
-    "wof:lastmodified":1566715877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad Ruz Peykaram",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

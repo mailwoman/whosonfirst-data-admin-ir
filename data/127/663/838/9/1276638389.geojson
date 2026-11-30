@@ -26,6 +26,12 @@
     "lbl:bbox":"48.43249,31.81212,48.47249,31.85212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734651593073: \"8d8578d7-edb9-4fd0-98f5-47fb1e2c9bc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":118013,
+        "ovtr:id":"8d8578d7-edb9-4fd0-98f5-47fb1e2c9bc0",
         "wk:page":"Sadd-e_Shavur"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276638389,
-    "wof:lastmodified":1566717533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Shavur",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

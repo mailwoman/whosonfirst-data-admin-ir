@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9146,27.2538,52.9546,27.2938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532996352725: \"d893a7bb-698b-41ce-90d7-8a281bc030c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,6 +77,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140811,
+        "ovtr:id":"d893a7bb-698b-41ce-90d7-8a281bc030c7",
         "wk:page":"Berkeh_Doka"
     },
     "wof:country":"IR",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1293477803,
-    "wof:lastmodified":1566716824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berkeh Dokan",
     "wof:parent_id":1108720025,
     "wof:placetype":"locality",

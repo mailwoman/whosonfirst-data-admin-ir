@@ -26,6 +26,12 @@
     "lbl:bbox":"50.24847,33.66213,50.28847,33.70213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685592735611: \"fb8c8827-35da-47c1-a276-9823424b138d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124035
+        "gn:id":124035,
+        "ovtr:id":"fb8c8827-35da-47c1-a276-9823424b138d"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c941d81938d566485d199b30e486ead",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343515313,
-    "wof:lastmodified":1566716393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miyan Roodan",
     "wof:parent_id":1108720137,
     "wof:placetype":"locality",

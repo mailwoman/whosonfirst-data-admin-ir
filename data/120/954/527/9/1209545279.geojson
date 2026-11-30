@@ -26,6 +26,12 @@
     "lbl:bbox":"57.64276,35.80762,57.68276,35.84762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332561170380: \"9918ddf3-8614-4883-8632-37e7c3c94172\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15429
+        "gn:id":15429,
+        "ovtr:id":"9918ddf3-8614-4883-8632-37e7c3c94172"
     },
     "wof:country":"IR",
     "wof:geomhash":"d702d2390baa98ab870bbe5ee2b47191",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209545279,
-    "wof:lastmodified":1566717652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baluchkhaneh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

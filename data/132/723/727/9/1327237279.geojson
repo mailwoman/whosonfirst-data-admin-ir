@@ -26,6 +26,12 @@
     "lbl:bbox":"61.43425,25.74182,61.47425,25.78182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153673273139: \"49c41ace-b4d8-4607-871e-eac7ec980628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7578558
+        "gn:id":7578558,
+        "ovtr:id":"49c41ace-b4d8-4607-871e-eac7ec980628"
     },
     "wof:country":"IR",
     "wof:geomhash":"b228e5637abef840b73c7b7d618ac7c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327237279,
-    "wof:lastmodified":1566715722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaksuj",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

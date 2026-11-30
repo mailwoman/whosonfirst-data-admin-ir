@@ -26,6 +26,12 @@
     "lbl:bbox":"48.86104,34.48509,48.90104,34.52509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122936036378: \"1b412893-6886-4e98-8a92-be85f7415c70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":113542,
+        "ovtr:id":"1b412893-6886-4e98-8a92-be85f7415c70",
         "wk:page":"Tajar-e_Alavi"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309901613,
-    "wof:lastmodified":1566719151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajar `Alavi",
     "wof:parent_id":1108720205,
     "wof:placetype":"locality",

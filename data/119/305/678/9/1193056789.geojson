@@ -26,6 +26,12 @@
     "lbl:bbox":"54.2224,29.8485,54.2624,29.8885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450529426081: \"c18b753d-cdbd-4df2-85b6-b64476651da4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7047674
+        "gn:id":7047674,
+        "ovtr:id":"c18b753d-cdbd-4df2-85b6-b64476651da4"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ee595b31a40881932fdeabb2adf0ebe",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193056789,
-    "wof:lastmodified":1566718285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vali-ye `Asr-e Kondor",
     "wof:parent_id":1108720133,
     "wof:placetype":"locality",

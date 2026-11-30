@@ -26,6 +26,12 @@
     "lbl:bbox":"58.4758,36.48132,58.5158,36.52132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980959903838: \"01dfaec7-a0b3-4397-bdfd-421d1b0dfe23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11264093
+        "gn:id":11264093,
+        "ovtr:id":"01dfaec7-a0b3-4397-bdfd-421d1b0dfe23"
     },
     "wof:country":"IR",
     "wof:geomhash":"ff4ebca00b6b22b5f1b6f247580f7a5c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310134457,
-    "wof:lastmodified":1566718662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyedabad-e Asadollah Khan",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

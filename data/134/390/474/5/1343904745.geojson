@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8759,29.0884,57.9159,29.1284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164078266561: \"8d34daab-f4a8-4124-856c-20d4eec1852b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42811
+        "gn:id":42811,
+        "ovtr:id":"8d34daab-f4a8-4124-856c-20d4eec1852b"
     },
     "wof:country":"IR",
     "wof:geomhash":"0fff37c4f51b2f60509a7dd60831727b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343904745,
-    "wof:lastmodified":1566716141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Shuru Morghak",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

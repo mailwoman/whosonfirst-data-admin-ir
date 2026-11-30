@@ -26,6 +26,12 @@
     "lbl:bbox":"57.102,26.4855,57.142,26.5255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103323959317: \"00696a6f-4518-4d84-8f64-1f7d02c3dc6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,6 +78,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114262,
+        "ovtr:id":"00696a6f-4518-4d84-8f64-1f7d02c3dc6b",
         "wk:page":"Sirik%2C_Iran"
     },
     "wof:country":"IR",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1225832973,
-    "wof:lastmodified":1566720467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirik-e Kohneh",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

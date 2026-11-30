@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9492,37.9706,47.9892,38.0106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416844555965: \"3d6a2cb2-e674-493c-8606-49c8737e4790\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140912,
+        "ovtr:id":"3d6a2cb2-e674-493c-8606-49c8737e4790",
         "wk:page":"Mejmir"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1360244649,
-    "wof:lastmodified":1566718966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bijeh Mir",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

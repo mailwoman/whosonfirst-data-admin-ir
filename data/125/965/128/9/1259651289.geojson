@@ -26,6 +26,12 @@
     "lbl:bbox":"54.37491,36.18895,54.41491,36.22895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917536714881: \"9f647656-1d2f-4aba-98dd-9c8f3bf27e04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130226
+        "gn:id":130226,
+        "ovtr:id":"9f647656-1d2f-4aba-98dd-9c8f3bf27e04"
     },
     "wof:country":"IR",
     "wof:geomhash":"580a82d70b4cbb55447771cd80f76477",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259651289,
-    "wof:lastmodified":1566719826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jazan",
     "wof:parent_id":1108719937,
     "wof:placetype":"locality",

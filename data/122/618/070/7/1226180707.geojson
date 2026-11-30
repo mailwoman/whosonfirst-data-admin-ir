@@ -26,6 +26,12 @@
     "lbl:bbox":"54.77558,31.48756,54.81558,31.52756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407991724339: \"2bf1767d-3599-4365-bb22-945fae0598c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123320
+        "gn:id":123320,
+        "ovtr:id":"2bf1767d-3599-4365-bb22-945fae0598c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"2f5687087e4e9f94a6f9f03c2a3ab632",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226180707,
-    "wof:lastmodified":1566720133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerd Kuh",
     "wof:parent_id":1108720235,
     "wof:placetype":"locality",

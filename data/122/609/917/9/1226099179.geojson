@@ -26,6 +26,12 @@
     "lbl:bbox":"52.00276,35.40884,52.04276,35.44884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617701765810: \"70290b51-364f-429c-be9b-fa312df55059\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32735,
+        "ovtr:id":"70290b51-364f-429c-be9b-fa312df55059",
         "wk:page":"Korus-e_Bala"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226099179,
-    "wof:lastmodified":1566720447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kowrus-e Bala",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

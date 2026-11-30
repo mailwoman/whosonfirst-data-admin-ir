@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4496,38.5192,45.4896,38.5592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820773581756: \"7a2d53d1-063c-45ce-8d00-80a8fa0bb4b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":34962,
+        "ovtr:id":"7a2d53d1-063c-45ce-8d00-80a8fa0bb4b5",
         "wk:page":"Qamesh_Aghol"
     },
     "wof:country":"IR",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1209760975,
-    "wof:lastmodified":1566717861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qamish Aghol",
     "wof:parent_id":1108720219,
     "wof:placetype":"locality",

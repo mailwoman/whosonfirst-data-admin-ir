@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0357,29.7977,56.0757,29.8377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403834400688: \"fd479edc-0723-4e40-9dfe-3e1f0058eae5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43320
+        "gn:id":43320,
+        "ovtr:id":"fd479edc-0723-4e40-9dfe-3e1f0058eae5"
     },
     "wof:country":"IR",
     "wof:geomhash":"2b03a9f5ae0c425b4c28c577317e2016",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225891079,
-    "wof:lastmodified":1566720250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanjetuyeh",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9417,37.7715,47.9817,37.8115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770548669127: \"c688e941-7e87-4275-9326-ea9ed94b93e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22260,
+        "ovtr:id":"c688e941-7e87-4275-9326-ea9ed94b93e4",
         "wk:page":"Tushmanlu"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343903333,
-    "wof:lastmodified":1566716137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tush Manlu",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

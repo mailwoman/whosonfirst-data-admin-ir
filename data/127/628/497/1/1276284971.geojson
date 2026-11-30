@@ -26,6 +26,12 @@
     "lbl:bbox":"48.9705,33.9049,49.0105,33.9449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874155446524: \"e738e3df-d5f6-4a89-9d64-91543789a221\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":116935,
+        "ovtr:id":"e738e3df-d5f6-4a89-9d64-91543789a221",
         "wk:page":"Sar_Kamari"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276284971,
-    "wof:lastmodified":1566717173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Kamari",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5567,31.0612,61.5967,31.1012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525008589340: \"a1cb195b-c5e1-4ba6-91d8-c21f3a79a10b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651337
+        "gn:id":6651337,
+        "ovtr:id":"a1cb195b-c5e1-4ba6-91d8-c21f3a79a10b"
     },
     "wof:country":"IR",
     "wof:geomhash":"d5697fef1c2fa673b981acc28fb77ebf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276584943,
-    "wof:lastmodified":1566717280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Mohammad Ebrahim",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

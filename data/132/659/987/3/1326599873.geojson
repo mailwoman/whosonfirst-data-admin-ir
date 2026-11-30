@@ -26,6 +26,12 @@
     "lbl:bbox":"49.55484,31.11077,49.59484,31.15077",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108720862222: \"0dea5f3a-c5ca-415a-9c91-dca541a6b605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136205
+        "gn:id":136205,
+        "ovtr:id":"0dea5f3a-c5ca-415a-9c91-dca541a6b605"
     },
     "wof:country":"IR",
     "wof:geomhash":"37a937976173ae2890b4f4269e070fef",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326599873,
-    "wof:lastmodified":1566715632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dimeh-ye Shar Golar",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

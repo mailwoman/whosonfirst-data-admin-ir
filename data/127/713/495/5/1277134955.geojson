@@ -26,6 +26,12 @@
     "lbl:bbox":"48.53,33.19667,48.57,33.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560927384635: \"12bc579e-dbe1-4a82-b10a-8d5ad5d1aba1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1934
+        "gn:id":1934,
+        "ovtr:id":"12bc579e-dbe1-4a82-b10a-8d5ad5d1aba1"
     },
     "wof:country":"IR",
     "wof:geomhash":"874bc6892632bf150f42f2423b959844",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277134955,
-    "wof:lastmodified":1566717355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakabud",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

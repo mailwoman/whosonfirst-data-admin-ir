@@ -26,6 +26,12 @@
     "lbl:bbox":"47.62229,35.29387,47.66229,35.33387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806987694947: \"f03919d5-c810-42e9-9a43-1f8bee85afcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127292
+        "gn:id":127292,
+        "ovtr:id":"f03919d5-c810-42e9-9a43-1f8bee85afcc"
     },
     "wof:country":"IR",
     "wof:geomhash":"47a1a2ede26ef41215e542606563a3f4",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293372007,
-    "wof:lastmodified":1566716663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoshkamrud-e `Olya",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

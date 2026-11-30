@@ -26,6 +26,12 @@
     "lbl:bbox":"50.79232,36.0266,50.83232,36.0666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382337238291: \"b25261da-2aae-4622-ac97-cee3317e2152\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9964,
+        "ovtr:id":"b25261da-2aae-4622-ac97-cee3317e2152",
         "wk:page":"Sibestan"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243582945,
-    "wof:lastmodified":1566719644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibestan",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

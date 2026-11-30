@@ -26,6 +26,12 @@
     "lbl:bbox":"61.01976,25.78988,61.05976,25.82988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358410508865: \"b112ac10-1aec-4e64-a029-73b012ef69b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160320
+        "gn:id":1160320,
+        "ovtr:id":"b112ac10-1aec-4e64-a029-73b012ef69b7"
     },
     "wof:country":"IR",
     "wof:geomhash":"8ae70d3c554845a7942baf79b45c0952",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209314487,
-    "wof:lastmodified":1566717635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandirow",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

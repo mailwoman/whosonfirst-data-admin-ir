@@ -26,6 +26,12 @@
     "lbl:bbox":"57.629,28.6393,57.669,28.6793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294295088526: \"fa525abd-44b3-4417-aa06-de9f4a5201a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124869
+        "gn:id":124869,
+        "ovtr:id":"fa525abd-44b3-4417-aa06-de9f4a5201a2"
     },
     "wof:country":"IR",
     "wof:geomhash":"591435367a196a7157d8991cef369445",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209161139,
-    "wof:lastmodified":1566718028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maran Galuyeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

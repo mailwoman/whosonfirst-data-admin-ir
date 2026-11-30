@@ -26,6 +26,12 @@
     "lbl:bbox":"57.902,28.6711,57.942,28.7111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508595155166: \"1eab20fb-a60f-4cff-9d4b-6bc111ac7cfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400413
+        "gn:id":400413,
+        "ovtr:id":"1eab20fb-a60f-4cff-9d4b-6bc111ac7cfe"
     },
     "wof:country":"IR",
     "wof:geomhash":"facaf6d18f5c4f8a1d1a734b9e3b3722",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309856055,
-    "wof:lastmodified":1566719205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koldan",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

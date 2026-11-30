@@ -26,6 +26,12 @@
     "lbl:bbox":"56.7967,30.9463,56.8367,30.9863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104382191292: \"4de49623-5814-4b9d-b552-5edb4aa4fe64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119563
+        "gn:id":119563,
+        "ovtr:id":"4de49623-5814-4b9d-b552-5edb4aa4fe64"
     },
     "wof:country":"IR",
     "wof:geomhash":"2634216a96ffc80801a0b47c8bef77d3",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209977761,
-    "wof:lastmodified":1566717728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qadrun",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8627,38.4901,44.9027,38.5301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897978048102: \"16458d48-6896-44dd-8889-a84f85859a14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40399
+        "gn:id":40399,
+        "ovtr:id":"16458d48-6896-44dd-8889-a84f85859a14"
     },
     "wof:country":"IR",
     "wof:geomhash":"8982920613579554a4b5c709d80de859",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293690351,
-    "wof:lastmodified":1566716909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`lkadeh",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

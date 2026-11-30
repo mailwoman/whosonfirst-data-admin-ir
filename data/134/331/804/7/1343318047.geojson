@@ -26,6 +26,12 @@
     "lbl:bbox":"49.13186,33.57364,49.17186,33.61364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183665494564: \"2306e86b-92d3-442f-8439-f718d01fbc3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114863
+        "gn:id":114863,
+        "ovtr:id":"2306e86b-92d3-442f-8439-f718d01fbc3c"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d8a66bc9eccc8b412d71be3cb209c22",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343318047,
-    "wof:lastmodified":1566716047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shor Shoreh",
     "wof:parent_id":1108719973,
     "wof:placetype":"locality",

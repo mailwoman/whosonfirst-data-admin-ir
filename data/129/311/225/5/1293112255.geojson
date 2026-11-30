@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9626,39.2966,45.0026,39.3366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641655108782: \"354a4d78-9368-4f97-855f-a82cae77e580\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13945
+        "gn:id":13945,
+        "ovtr:id":"354a4d78-9368-4f97-855f-a82cae77e580"
     },
     "wof:country":"IR",
     "wof:geomhash":"ebbb933a4924f1ecfc0987bcc24abdbf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293112255,
-    "wof:lastmodified":1566717019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moradlu-ye Sofla",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

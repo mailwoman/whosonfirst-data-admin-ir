@@ -26,6 +26,12 @@
     "lbl:bbox":"47.51036,34.75332,47.55036,34.79332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457628067531: \"7cde6761-920d-46ad-ae8d-381d9770f162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122139,
+        "ovtr:id":"7cde6761-920d-46ad-ae8d-381d9770f162",
         "wk:page":"Nokhvod_Tappeh"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259762299,
-    "wof:lastmodified":1566719930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nokhowd Tappeh",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

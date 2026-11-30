@@ -26,6 +26,12 @@
     "lbl:bbox":"46.2476,35.5315,46.2876,35.5715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890312989892: \"cfea685e-895f-446e-a296-ccdb37e30924\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142687
+        "gn:id":142687,
+        "ovtr:id":"cfea685e-895f-446e-a296-ccdb37e30924"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d18d41560fb395d3783fe8ba0345394",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1360156605,
-    "wof:lastmodified":1566718979,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Asrabad-e Tazeh",
     "wof:parent_id":1108720221,
     "wof:placetype":"locality",

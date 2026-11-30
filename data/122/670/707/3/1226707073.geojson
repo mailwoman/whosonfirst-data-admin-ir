@@ -26,6 +26,12 @@
     "lbl:bbox":"52.67559,35.44943,52.71559,35.48943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918912796735: \"50e02ef3-576c-4a72-8858-d877785fac68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118832
+        "gn:id":118832,
+        "ovtr:id":"50e02ef3-576c-4a72-8858-d877785fac68"
     },
     "wof:country":"IR",
     "wof:geomhash":"2cb4c0f5e889085bc0423311d232becf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226707073,
-    "wof:lastmodified":1566720350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rameh-ye Pa'in",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

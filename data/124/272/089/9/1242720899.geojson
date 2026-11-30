@@ -26,6 +26,12 @@
     "lbl:bbox":"54.98213,37.22253,55.02213,37.26253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639280662523: \"f0c8dfe9-ad82-4064-abd7-57c02d233140\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40187,
+        "ovtr:id":"f0c8dfe9-ad82-4064-abd7-57c02d233140",
         "wk:page":"Charvayolqi"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1242720899,
-    "wof:lastmodified":1566719456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charvayolqi",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

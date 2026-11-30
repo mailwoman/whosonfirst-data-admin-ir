@@ -26,6 +26,12 @@
     "lbl:bbox":"61.04994,35.65657,61.08994,35.69657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927712223284: \"84e0d17d-8550-48d4-8f8f-3fdff92f59f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7319509,
+        "ovtr:id":"84e0d17d-8550-48d4-8f8f-3fdff92f59f7",
         "wk:page":"Mehdiabad,_Torbat-e_Jam"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293229673,
-    "wof:lastmodified":1566716844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehdiabad",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

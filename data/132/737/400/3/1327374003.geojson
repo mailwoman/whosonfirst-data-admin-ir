@@ -26,6 +26,12 @@
     "lbl:bbox":"52.61311,36.58339,52.65311,36.62339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573277199651: \"b9de6705-f1a6-4920-955c-0ddcdf3c1fe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385086
+        "gn:id":385086,
+        "ovtr:id":"b9de6705-f1a6-4920-955c-0ddcdf3c1fe2"
     },
     "wof:country":"IR",
     "wof:geomhash":"d1c19fa6d9bca1484eb1081936d07e61",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327374003,
-    "wof:lastmodified":1566715479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fulad Kola",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

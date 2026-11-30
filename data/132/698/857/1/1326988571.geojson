@@ -26,6 +26,12 @@
     "lbl:bbox":"51.78,27.96333,51.82,28.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608496387176: \"2324ee09-0fbe-47e3-a8cd-7c235fb24888\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":41022,
+        "ovtr:id":"2324ee09-0fbe-47e3-a8cd-7c235fb24888",
         "wk:page":"Ehsham-e_Now"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326988571,
-    "wof:lastmodified":1566715929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ehsham-e Now",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

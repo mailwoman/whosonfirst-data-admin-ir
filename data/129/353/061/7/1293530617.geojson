@@ -26,6 +26,12 @@
     "lbl:bbox":"45.7599,38.749,45.7999,38.789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925924666933: \"39792c73-5397-4d29-ba53-b6b45a002a87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119436
+        "gn:id":119436,
+        "ovtr:id":"39792c73-5397-4d29-ba53-b6b45a002a87"
     },
     "wof:country":"IR",
     "wof:geomhash":"bf4ed861618dac922ca4e46d7e3657cd",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293530617,
-    "wof:lastmodified":1566716656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq",
     "wof:parent_id":1108720083,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9887,27.0892,57.0287,27.1292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688472084001: \"c8d64459-77d1-40d1-8323-4fff14453ca7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":48192,
+        "ovtr:id":"c8d64459-77d1-40d1-8323-4fff14453ca7",
         "wk:page":"Tomb-e_Sat"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343649469,
-    "wof:lastmodified":1566716127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Towm-e Basat",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

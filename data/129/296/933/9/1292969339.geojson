@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8442,33.5028,48.8842,33.5428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001942664522: \"2407a28e-12b4-4fee-afa0-cfefe8a4f57e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111867
+        "gn:id":111867,
+        "ovtr:id":"2407a28e-12b4-4fee-afa0-cfefe8a4f57e"
     },
     "wof:country":"IR",
     "wof:geomhash":"28947bd97b1877c92a133daa2e308d47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292969339,
-    "wof:lastmodified":1566716982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yar `Ali",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

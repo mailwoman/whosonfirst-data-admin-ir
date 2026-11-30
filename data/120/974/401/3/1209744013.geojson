@@ -26,6 +26,12 @@
     "lbl:bbox":"58.62686,36.27751,58.66686,36.31751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217132915899: \"991d3b54-9850-4b93-a6f3-9b5ce8889472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31773
+        "gn:id":31773,
+        "ovtr:id":"991d3b54-9850-4b93-a6f3-9b5ce8889472"
     },
     "wof:country":"IR",
     "wof:geomhash":"8b0f8a8aaf770eb301ae5ec2f922e431",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209744013,
-    "wof:lastmodified":1566718060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shuri-ye Kuchak",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

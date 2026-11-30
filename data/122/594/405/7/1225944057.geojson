@@ -26,6 +26,12 @@
     "lbl:bbox":"61.60266,27.09724,61.64266,27.13724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491602602347: \"a3174104-cd8c-4104-80dd-08bbd9edfd45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6979424
+        "gn:id":6979424,
+        "ovtr:id":"a3174104-cd8c-4104-80dd-08bbd9edfd45"
     },
     "wof:country":"IR",
     "wof:geomhash":"a0e81cd52f80fb33575f61596c780d60",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225944057,
-    "wof:lastmodified":1566720055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahn-e Hoseyn",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

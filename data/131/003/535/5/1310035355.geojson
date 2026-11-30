@@ -26,6 +26,12 @@
     "lbl:bbox":"59.53343,33.70816,59.57343,33.74816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124800995672: \"cea1d5e5-e3b1-4a1e-8f0c-9e7ce7698994\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10352665
+        "gn:id":10352665,
+        "ovtr:id":"cea1d5e5-e3b1-4a1e-8f0c-9e7ce7698994"
     },
     "wof:country":"IR",
     "wof:geomhash":"225c541a34fb82342ca940bf61136f7f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310035355,
-    "wof:lastmodified":1566718867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinidar",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

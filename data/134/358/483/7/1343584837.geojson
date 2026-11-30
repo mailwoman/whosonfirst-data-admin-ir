@@ -26,6 +26,12 @@
     "lbl:bbox":"60.7575,28.5915,60.7975,28.6315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380113628747: \"24053993-3684-40ff-bb8e-47ae679e3fdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161349,
+        "ovtr:id":"24053993-3684-40ff-bb8e-47ae679e3fdc",
         "wk:page":"Deh-e_Pabid"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343584837,
-    "wof:lastmodified":1566716395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehpabid",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

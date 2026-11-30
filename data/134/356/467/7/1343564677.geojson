@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8846,36.3212,45.9246,36.3612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636102347323: \"9ccc1541-fa4d-482a-b79d-e755c7d4bb75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686364
+        "gn:id":6686364,
+        "ovtr:id":"9ccc1541-fa4d-482a-b79d-e755c7d4bb75"
     },
     "wof:country":"IR",
     "wof:geomhash":"db728176459e6d16b8aaa6cbbfb4c104",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343564677,
-    "wof:lastmodified":1566716385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarvchay-e `Olya",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

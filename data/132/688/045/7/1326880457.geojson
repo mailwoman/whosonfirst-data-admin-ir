@@ -26,6 +26,12 @@
     "lbl:bbox":"59.14319,28.56581,59.18319,28.60581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795864751448: \"41ba9b6c-a5a7-416b-a821-6b3b0b3feee2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45967,
+        "ovtr:id":"41ba9b6c-a5a7-416b-a821-6b3b0b3feee2",
         "wk:page":"Mohammadabad-e_Rud_Shur"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326880457,
-    "wof:lastmodified":1566715550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

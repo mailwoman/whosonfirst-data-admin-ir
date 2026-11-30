@@ -26,6 +26,12 @@
     "lbl:bbox":"49.925,37.20648,49.965,37.24648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073892992858: \"962ad94b-5855-4b20-bf58-6d82cdee049d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29194,
+        "ovtr:id":"962ad94b-5855-4b20-bf58-6d82cdee049d",
         "wk:page":"Panchah"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1242869433,
-    "wof:lastmodified":1566719452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panchah",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8408,37.1454,46.8808,37.1854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009729526318: \"8300c324-b334-4d0b-8867-45f4e77dd951\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22240
+        "gn:id":22240,
+        "ovtr:id":"8300c324-b334-4d0b-8867-45f4e77dd951"
     },
     "wof:country":"IR",
     "wof:geomhash":"4e6218e6e9d0bf946dd94690f81b87b2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243495389,
-    "wof:lastmodified":1566719582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idahlu",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.99447,34.63886,48.03447,34.67886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645433534459: \"79d60cad-c9e0-45be-a367-f37a25dd21fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121006
+        "gn:id":121006,
+        "ovtr:id":"79d60cad-c9e0-45be-a367-f37a25dd21fe"
     },
     "wof:country":"IR",
     "wof:geomhash":"166c01bcaef058562a4d02664390a7e3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360069459,
-    "wof:lastmodified":1566719049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pir Shams od Din",
     "wof:parent_id":1108719829,
     "wof:placetype":"locality",

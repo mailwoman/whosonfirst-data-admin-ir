@@ -26,6 +26,12 @@
     "lbl:bbox":"51.5922,35.2413,51.6322,35.2813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075173685504: \"ee9b9fa1-1429-4273-9d34-ccc796b322d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":406988,
+        "ovtr:id":"ee9b9fa1-1429-4273-9d34-ccc796b322d2",
         "wk:page":"Ab_Barik,_Tehran"
     },
     "wof:country":"IR",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209262335,
-    "wof:lastmodified":1566718087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abbarik",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9658,37.1783,47.0058,37.2183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042384881822: \"214abb38-7d57-4809-b86c-bb0309d08b82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22698,
+        "ovtr:id":"214abb38-7d57-4809-b86c-bb0309d08b82",
         "wk:page":"Goli_Bolagh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1309751349,
-    "wof:lastmodified":1566719291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goli Bolagh",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

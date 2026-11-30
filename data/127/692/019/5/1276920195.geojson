@@ -26,6 +26,12 @@
     "lbl:bbox":"50.75188,36.82377,50.79188,36.86377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002142669968: \"fa17d371-2d2f-4b0b-8d5a-fd2c6834f079\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9839
+        "gn:id":9839,
+        "ovtr:id":"fa17d371-2d2f-4b0b-8d5a-fd2c6834f079"
     },
     "wof:country":"IR",
     "wof:geomhash":"a63b6670fea7edc9a81c7208e7ba2046",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276920195,
-    "wof:lastmodified":1566717312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sharifabad",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

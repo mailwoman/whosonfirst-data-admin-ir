@@ -26,6 +26,12 @@
     "lbl:bbox":"50.94458,36.70545,50.98458,36.74545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127824571990: \"39bb648e-769e-4f6a-a6cc-76636767c900\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625190
+        "gn:id":7625190,
+        "ovtr:id":"39bb648e-769e-4f6a-a6cc-76636767c900"
     },
     "wof:country":"IR",
     "wof:geomhash":"05e051a438aa02238bbc08c739a85797",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260120343,
-    "wof:lastmodified":1566718404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shabkhows Meydan",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

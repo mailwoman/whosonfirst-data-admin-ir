@@ -26,6 +26,12 @@
     "lbl:bbox":"51.50345,32.56417,51.54345,32.60417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813498225555: \"a1fde77e-2c24-46d4-a040-a2320cccd777\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418775,
+        "ovtr:id":"a1fde77e-2c24-46d4-a040-a2320cccd777",
         "wk:page":"Huyyeh,_Isfahan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1344019439,
-    "wof:lastmodified":1566716190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huyeh",
     "wof:parent_id":1108719989,
     "wof:placetype":"locality",

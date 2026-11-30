@@ -26,6 +26,12 @@
     "lbl:bbox":"49.98611,37.26361,50.02611,37.30361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516680120913: \"d1a125ae-a3c6-410d-9c80-ad5703dad8d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29081,
+        "ovtr:id":"d1a125ae-a3c6-410d-9c80-ad5703dad8d8",
         "wk:page":"Dakhel"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1260070215,
-    "wof:lastmodified":1566718439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dakhel",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

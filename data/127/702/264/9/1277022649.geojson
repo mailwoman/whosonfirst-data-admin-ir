@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0381,38.9109,48.0781,38.9509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917389208818: \"7f13fc17-32d0-4f67-a2d5-9f505290bd16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38054
+        "gn:id":38054,
+        "ovtr:id":"7f13fc17-32d0-4f67-a2d5-9f505290bd16"
     },
     "wof:country":"IR",
     "wof:geomhash":"b3e699c63e9194a280e6091951212bfa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277022649,
-    "wof:lastmodified":1566717383,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Azizlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

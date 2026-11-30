@@ -26,6 +26,12 @@
     "lbl:bbox":"55.27245,37.90485,55.31245,37.94485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638940071612: \"7414b9a5-7624-4961-9ab8-54a003468329\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9921369
+        "gn:id":9921369,
+        "ovtr:id":"7414b9a5-7624-4961-9ab8-54a003468329"
     },
     "wof:country":"IR",
     "wof:geomhash":"861541eea338550c5086221473c6e22c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310044445,
-    "wof:lastmodified":1566718875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amin Daleq",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

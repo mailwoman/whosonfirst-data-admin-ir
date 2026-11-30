@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8805,33.8583,48.9205,33.8983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501095185790: \"71525153-21c0-4339-96a7-6964d67f3091\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111087
+        "gn:id":111087,
+        "ovtr:id":"71525153-21c0-4339-96a7-6964d67f3091"
     },
     "wof:country":"IR",
     "wof:geomhash":"3377c2c493cda1eac0cece5c0ee29b7b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344215257,
-    "wof:lastmodified":1566716442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeyn`ali",
     "wof:parent_id":1108719905,
     "wof:placetype":"locality",

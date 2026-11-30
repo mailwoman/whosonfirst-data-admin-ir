@@ -26,6 +26,12 @@
     "lbl:bbox":"47.53,34.01333,47.57,34.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376884875917: \"ff839e2d-0626-4355-99e6-45aeda53de76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24893
+        "gn:id":24893,
+        "ovtr:id":"ff839e2d-0626-4355-99e6-45aeda53de76"
     },
     "wof:country":"IR",
     "wof:geomhash":"53a25c7ced83932ed9146d843bff19a7",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243130307,
-    "wof:lastmodified":1566719598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalilabad",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

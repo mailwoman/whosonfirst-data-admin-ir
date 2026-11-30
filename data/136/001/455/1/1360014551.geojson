@@ -26,6 +26,12 @@
     "lbl:bbox":"59.03158,32.4417,59.07158,32.4817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150372657130: \"7d4aabca-e720-4345-a778-e196d735460e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21748
+        "gn:id":21748,
+        "ovtr:id":"7d4aabca-e720-4345-a778-e196d735460e"
     },
     "wof:country":"IR",
     "wof:geomhash":"8586813532144a9b3b5696894f4585ee",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360014551,
-    "wof:lastmodified":1566719041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padestan",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

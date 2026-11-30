@@ -26,6 +26,12 @@
     "lbl:bbox":"45.6384,36.1593,45.6784,36.1993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580128945537: \"3009d662-0f47-45aa-81b4-d0e619460120\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686550
+        "gn:id":6686550,
+        "ovtr:id":"3009d662-0f47-45aa-81b4-d0e619460120"
     },
     "wof:country":"IR",
     "wof:geomhash":"362c8cdced749271c6d6ce7bbebb141a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259889153,
-    "wof:lastmodified":1566720023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shamula",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

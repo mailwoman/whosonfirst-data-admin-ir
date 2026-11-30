@@ -26,6 +26,12 @@
     "lbl:bbox":"60.7149,26.3578,60.7549,26.3978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176806258758: \"4b1592b8-483d-405a-aa88-583e8629be38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161260,
+        "ovtr:id":"4b1592b8-483d-405a-aa88-583e8629be38",
         "wk:page":"Azad_Gaz"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326736085,
-    "wof:lastmodified":1566715574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azad Gaz",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 8420881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/8420881"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8184503853026: \"447b37f4-a2b4-497c-ad10-df3f1242b194\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8420881
+        "gn:id":8420881,
+        "ovtr:id":"447b37f4-a2b4-497c-ad10-df3f1242b194"
     },
     "wof:country":"IR",
     "wof:geomhash":"31d6f6c62a0f25614cea5fba16502a17",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895093015,
-    "wof:lastmodified":1795932633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Va\u1e29\u012bd\u012byeh",
     "wof:parent_id":1108720439,
     "wof:placetype":"locality",

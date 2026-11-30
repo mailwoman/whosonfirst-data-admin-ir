@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0944,28.9574,51.1344,28.9974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053396818077: \"c8ade1cc-c489-409e-b04b-9b8769e0d1c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45501,
+        "ovtr:id":"c8ade1cc-c489-409e-b04b-9b8769e0d1c0",
         "wk:page":"Tol_Siah,_Bushehr"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1260347185,
-    "wof:lastmodified":1566718558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tol Siah",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

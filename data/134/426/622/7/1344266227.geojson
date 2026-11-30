@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3698,36.1944,45.4098,36.2344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369903849146: \"57397312-fd43-4b84-afd7-c8f333f163c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676965
+        "gn:id":6676965,
+        "ovtr:id":"57397312-fd43-4b84-afd7-c8f333f163c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"dacbbd68653685e23a8f811d38be54f9",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344266227,
-    "wof:lastmodified":1566716435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taveh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

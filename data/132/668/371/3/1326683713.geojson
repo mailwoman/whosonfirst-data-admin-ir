@@ -26,6 +26,12 @@
     "lbl:bbox":"50.66209,35.34183,50.70209,35.38183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736738234201: \"091822ee-0c51-46da-b22f-0b4bd25887f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,6 +89,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":400756,
+        "ovtr:id":"091822ee-0c51-46da-b22f-0b4bd25887f6",
         "wk:page":"Parandak%2C_Markazi"
     },
     "wof:country":"IR",
@@ -97,7 +104,7 @@
         }
     ],
     "wof:id":1326683713,
-    "wof:lastmodified":1566715658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahimabad-e Parandak",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.63111,37.37611,49.67111,37.41611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546265343747: \"09fdff4d-2616-4bcf-8b79-0a9303c7a34e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29040
+        "gn:id":29040,
+        "ovtr:id":"09fdff4d-2616-4bcf-8b79-0a9303c7a34e"
     },
     "wof:country":"IR",
     "wof:geomhash":"bd6ced39f813e58122c58896914f72d1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293574091,
-    "wof:lastmodified":1566716881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasteh Kenar-e Shijan",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

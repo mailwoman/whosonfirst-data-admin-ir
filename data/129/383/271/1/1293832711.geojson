@@ -26,6 +26,12 @@
     "lbl:bbox":"48.26835,37.95722,48.30835,37.99722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122622593838: \"858d3583-0a28-46ad-af9b-68b6c0384016\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37577,
+        "ovtr:id":"858d3583-0a28-46ad-af9b-68b6c0384016",
         "wk:page":"Jin_Qeshlaq"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293832711,
-    "wof:lastmodified":1566716747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jin Qeshlaqi",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

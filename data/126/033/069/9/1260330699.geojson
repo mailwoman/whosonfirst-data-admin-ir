@@ -26,6 +26,12 @@
     "lbl:bbox":"48.72919,36.42557,48.76919,36.46557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315984388785: \"e5033408-fdc5-463b-adb3-5a13e5eee7fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6741269
+        "gn:id":6741269,
+        "ovtr:id":"e5033408-fdc5-463b-adb3-5a13e5eee7fd"
     },
     "wof:country":"IR",
     "wof:geomhash":"3446edc89257bfd971ce6a811194df64",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260330699,
-    "wof:lastmodified":1566718563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehmanshahr Soltaniyeh",
     "wof:parent_id":1108719787,
     "wof:placetype":"locality",

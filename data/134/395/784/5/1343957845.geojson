@@ -26,6 +26,12 @@
     "lbl:bbox":"61.46322,28.33307,61.50322,28.37307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929478140120: \"13738fb9-bd2b-4c1c-a4b8-5234d54f5cbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113734,
+        "ovtr:id":"13738fb9-bd2b-4c1c-a4b8-5234d54f5cbc",
         "wk:page":"Sabz_Gaz-e_Vosta"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343957845,
-    "wof:lastmodified":1566716336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabz Gaz-e Bala",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

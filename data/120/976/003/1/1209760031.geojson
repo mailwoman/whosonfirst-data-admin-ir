@@ -26,6 +26,12 @@
     "lbl:bbox":"52.67103,36.19086,52.71103,36.23086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421599399558: \"f0bca3eb-17da-4890-b64a-741e663e6813\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385414
+        "gn:id":385414,
+        "ovtr:id":"f0bca3eb-17da-4890-b64a-741e663e6813"
     },
     "wof:country":"IR",
     "wof:geomhash":"434a9c26ed76a6f5961bb3c195cd008e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209760031,
-    "wof:lastmodified":1566717864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fek",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

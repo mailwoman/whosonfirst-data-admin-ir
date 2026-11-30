@@ -26,6 +26,12 @@
     "lbl:bbox":"59.31464,37.24907,59.35464,37.28907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343491130418: \"88d4bdde-6683-42b3-ab75-1e47fa7d936a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":115495,
+        "ovtr:id":"88d4bdde-6683-42b3-ab75-1e47fa7d936a",
         "wk:page":"Shams_Khan"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309833861,
-    "wof:lastmodified":1566719176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shamsi Khan Qal`eh",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

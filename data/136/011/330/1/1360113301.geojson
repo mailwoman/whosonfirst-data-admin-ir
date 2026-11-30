@@ -26,6 +26,12 @@
     "lbl:bbox":"58.63795,36.8431,58.67795,36.8831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424846020385: \"4d364388-87ba-4ad6-b3b5-66ebd8b4afd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31053
+        "gn:id":31053,
+        "ovtr:id":"4d364388-87ba-4ad6-b3b5-66ebd8b4afd8"
     },
     "wof:country":"IR",
     "wof:geomhash":"3e80cd9258e65f2c06c2c30cc7dfd149",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1360113301,
-    "wof:lastmodified":1566719065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Chah",
     "wof:parent_id":1108720327,
     "wof:placetype":"locality",

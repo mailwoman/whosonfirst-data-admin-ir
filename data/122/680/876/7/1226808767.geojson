@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0216,39.035,48.0616,39.075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162999298365: \"d7566c35-02bc-4dfe-9704-5d0ce161c893\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689395
+        "gn:id":6689395,
+        "ovtr:id":"d7566c35-02bc-4dfe-9704-5d0ce161c893"
     },
     "wof:country":"IR",
     "wof:geomhash":"9594a8839bae4d2beae98b33088eed8f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226808767,
-    "wof:lastmodified":1566720123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Guch",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.0624,36.4768,46.1024,36.5168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551926507704: \"c9154509-a066-4bae-9b5b-801dc465e328\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128810,
+        "ovtr:id":"c9154509-a066-4bae-9b5b-801dc465e328",
         "wk:page":"Kani_Pankeh_Qajer"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1209529357,
-    "wof:lastmodified":1566717746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Pankeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

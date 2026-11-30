@@ -26,6 +26,12 @@
     "lbl:bbox":"52.629,36.16916,52.669,36.20916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364271467047: \"f1a58ee6-65bc-4598-bdad-d50722e2d72b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7641964
+        "gn:id":7641964,
+        "ovtr:id":"f1a58ee6-65bc-4598-bdad-d50722e2d72b"
     },
     "wof:country":"IR",
     "wof:geomhash":"e6cdcbd5be44db80f95d11806dc1a2b5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209059689,
-    "wof:lastmodified":1566718002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gariv",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

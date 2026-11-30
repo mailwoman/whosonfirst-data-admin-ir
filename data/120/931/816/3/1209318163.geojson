@@ -26,6 +26,12 @@
     "lbl:bbox":"45.5177,36.1971,45.5577,36.2371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087107251871: \"8ef84a9d-7931-411a-abcd-6f5be8d79dfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686482
+        "gn:id":6686482,
+        "ovtr:id":"8ef84a9d-7931-411a-abcd-6f5be8d79dfd"
     },
     "wof:country":"IR",
     "wof:geomhash":"5f3599bb322d016d964c1cec7815b49c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209318163,
-    "wof:lastmodified":1566717635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Jowz",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

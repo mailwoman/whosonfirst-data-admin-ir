@@ -26,6 +26,12 @@
     "lbl:bbox":"59.47253,32.70588,59.51253,32.74588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921562803060: \"52560571-b6d6-4fd2-bf1c-7eb03b78332c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137185
+        "gn:id":137185,
+        "ovtr:id":"52560571-b6d6-4fd2-bf1c-7eb03b78332c"
     },
     "wof:country":"IR",
     "wof:geomhash":"ac5728b2da376742974fdae633b18d3b",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1343887791,
-    "wof:lastmodified":1566716578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dastgerd",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

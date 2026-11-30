@@ -26,6 +26,12 @@
     "lbl:bbox":"54.277,28.9445,54.317,28.9845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209971460594: \"422f8caf-6764-4ef5-bdaa-a6fefd4f7366\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145140
+        "gn:id":145140,
+        "ovtr:id":"422f8caf-6764-4ef5-bdaa-a6fefd4f7366"
     },
     "wof:country":"IR",
     "wof:geomhash":"f2ec72158936f6be97aa3ee044b41ebc",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226163275,
-    "wof:lastmodified":1566720154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fath ol Mobin",
     "wof:parent_id":1108719987,
     "wof:placetype":"locality",

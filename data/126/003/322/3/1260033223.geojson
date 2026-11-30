@@ -26,6 +26,12 @@
     "lbl:bbox":"52.52061,35.98276,52.56061,36.02276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116168385406: \"4fcc1dbe-6288-4084-b117-df60f18c8211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":385112,
+        "ovtr:id":"4fcc1dbe-6288-4084-b117-df60f18c8211",
         "wk:page":"Gariv_Deh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260033223,
-    "wof:lastmodified":1566718534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gariv Deh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.29257,36.07714,51.33257,36.11714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836698633811: \"37deab14-4ba1-4242-8554-fa948e249686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7936,
+        "ovtr:id":"37deab14-4ba1-4242-8554-fa948e249686",
         "wk:page":"Kushkak,_Alborz"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310233885,
-    "wof:lastmodified":1566718628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kushkak",
     "wof:parent_id":1108720105,
     "wof:placetype":"locality",

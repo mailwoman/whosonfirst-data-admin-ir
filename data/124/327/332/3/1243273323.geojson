@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5623,36.7761,46.6023,36.8161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319883023038: \"0a597822-fe64-4e6e-bb14-a4dc936efe36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27063,
+        "ovtr:id":"0a597822-fe64-4e6e-bb14-a4dc936efe36",
         "wk:page":"Akhi_Jan"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1243273323,
-    "wof:lastmodified":1566719754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akhijan",
     "wof:parent_id":1108720429,
     "wof:placetype":"locality",

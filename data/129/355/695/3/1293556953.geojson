@@ -26,6 +26,12 @@
     "lbl:bbox":"52.32752,35.2182,52.36752,35.2582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854681172248: \"f47f9790-0b62-4e8b-aea5-2ec9598c7920\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128733
+        "gn:id":128733,
+        "ovtr:id":"f47f9790-0b62-4e8b-aea5-2ec9598c7920"
     },
     "wof:country":"IR",
     "wof:geomhash":"e9110a62b7f2cbf95c655bca8fe3cc23",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293556953,
-    "wof:lastmodified":1566716685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karand",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

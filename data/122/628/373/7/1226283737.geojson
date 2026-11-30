@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0539,37.4467,47.0939,37.4867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202003582834: \"918fd58d-8442-4e6c-a15b-58baabd25d77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23144
+        "gn:id":23144,
+        "ovtr:id":"918fd58d-8442-4e6c-a15b-58baabd25d77"
     },
     "wof:country":"IR",
     "wof:geomhash":"178fcaa519be3dd0213e305e17e56c69",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226283737,
-    "wof:lastmodified":1566720098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjineh Ketab",
     "wof:parent_id":1108720055,
     "wof:placetype":"locality",

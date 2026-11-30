@@ -26,6 +26,12 @@
     "lbl:bbox":"59.86708,36.64038,59.90708,36.68038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942635161134: \"576b0ebf-68f9-40b0-9a81-bf876945c581\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127119
+        "gn:id":127119,
+        "ovtr:id":"576b0ebf-68f9-40b0-9a81-bf876945c581"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d67a847fe26604fa25d789235be5504",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243483021,
-    "wof:lastmodified":1566719549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deqez",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

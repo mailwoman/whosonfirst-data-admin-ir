@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6926,29.149,57.7326,29.189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163675522695: \"df7d59f7-d4e0-4f45-8869-7d89004e6e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400612
+        "gn:id":400612,
+        "ovtr:id":"df7d59f7-d4e0-4f45-8869-7d89004e6e1b"
     },
     "wof:country":"IR",
     "wof:geomhash":"40f138c5da08bfcd39b162525d6d77f8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259433105,
-    "wof:lastmodified":1566720033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gevar-e Pa'in",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

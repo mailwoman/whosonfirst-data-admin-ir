@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8044,38.6895,46.8444,38.7295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825350419760: \"2b693a9c-a553-48f1-a7f0-ab835e7f109b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":115190,
+        "ovtr:id":"2b693a9c-a553-48f1-a7f0-ab835e7f109b",
         "wk:page":"Sheykh_Ahmadlu"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1226598539,
-    "wof:lastmodified":1566720219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Ahmadlu",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.39296,28.36733,60.43296,28.40733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534867478129: \"bffd59a3-acb7-47d7-80e1-bc6c52490fca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7075646
+        "gn:id":7075646,
+        "ovtr:id":"bffd59a3-acb7-47d7-80e1-bc6c52490fca"
     },
     "wof:country":"IR",
     "wof:geomhash":"e09706251a874fb1eb0a467d01431aa1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226266275,
-    "wof:lastmodified":1566720112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalleh Sefid",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

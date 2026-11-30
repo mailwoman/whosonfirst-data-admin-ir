@@ -26,6 +26,12 @@
     "lbl:bbox":"53.2312,35.85851,53.2712,35.89851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689575690582: \"0a753669-e8dc-4667-9bb0-b6b0c0ca659e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521632
+        "gn:id":8521632,
+        "ovtr:id":"0a753669-e8dc-4667-9bb0-b6b0c0ca659e"
     },
     "wof:country":"IR",
     "wof:geomhash":"48b12e8961e7ef40e9b93f480a58b2e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276714609,
-    "wof:lastmodified":1566717440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah sar",
     "wof:parent_id":1108720419,
     "wof:placetype":"locality",

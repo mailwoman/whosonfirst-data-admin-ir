@@ -26,6 +26,12 @@
     "lbl:bbox":"61.3123,30.7111,61.3523,30.7511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040158622335: \"4cdeebb0-09cb-4298-a93f-13089842944b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650877
+        "gn:id":6650877,
+        "ovtr:id":"4cdeebb0-09cb-4298-a93f-13089842944b"
     },
     "wof:country":"IR",
     "wof:geomhash":"9e33ad3a7229d2fe953f520de56f8641",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243454321,
-    "wof:lastmodified":1566719776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Kandu",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

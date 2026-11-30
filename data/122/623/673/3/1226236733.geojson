@@ -26,6 +26,12 @@
     "lbl:bbox":"53.84946,28.67208,53.88946,28.71208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170776347408: \"fbe54dfa-d816-481a-b943-3141fce4024d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122554,
+        "ovtr:id":"fbe54dfa-d816-481a-b943-3141fce4024d",
         "wk:page":"Nazarabad,_Jahrom"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226236733,
-    "wof:lastmodified":1566720325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasirabad",
     "wof:parent_id":1108720003,
     "wof:placetype":"locality",

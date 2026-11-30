@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4997,36.5047,46.5397,36.5447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772115912152: \"08a1227f-6cbc-4e53-9b55-7f06621dffc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26649
+        "gn:id":26649,
+        "ovtr:id":"08a1227f-6cbc-4e53-9b55-7f06621dffc3"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8d33479f871430e65729d332f7252e0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209618751,
-    "wof:lastmodified":1566717907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahmudabad-e Sofla",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

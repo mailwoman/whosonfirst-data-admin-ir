@@ -26,6 +26,12 @@
     "lbl:bbox":"61.55963,30.8088,61.59963,30.8488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157377060297: \"550133ee-b548-4585-9867-a453d7b868c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114237
+        "gn:id":1114237,
+        "ovtr:id":"550133ee-b548-4585-9867-a453d7b868c2"
     },
     "wof:country":"IR",
     "wof:geomhash":"7321d3ed9fc0064eb28127f7c6fa1a7c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310310871,
-    "wof:lastmodified":1566718747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esma`il Zahi",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

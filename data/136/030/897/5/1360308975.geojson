@@ -26,6 +26,12 @@
     "lbl:bbox":"62.4878,26.9846,62.5278,27.0246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691452180408: \"16b3e9fa-1900-41d3-89d9-6a7adf5c299a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7047619
+        "gn:id":7047619,
+        "ovtr:id":"16b3e9fa-1900-41d3-89d9-6a7adf5c299a"
     },
     "wof:country":"IR",
     "wof:geomhash":"fbf6b2992c2898c694d8882004ee4be8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360308975,
-    "wof:lastmodified":1566719033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Askan Dasht",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

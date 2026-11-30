@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0025,30.42972,56.0425,30.46972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490058734267: \"3e69745a-ab1c-4325-88eb-d77886ab8c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131146
+        "gn:id":131146,
+        "ovtr:id":"3e69745a-ab1c-4325-88eb-d77886ab8c33"
     },
     "wof:country":"IR",
     "wof:geomhash":"616d9ebf488621e9ca93f6b4a6cf2f17",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259630009,
-    "wof:lastmodified":1566719847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad-e `Ali Akbarkhan",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

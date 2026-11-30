@@ -26,6 +26,12 @@
     "lbl:bbox":"51.54633,36.18671,51.58633,36.22671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458114480712: \"858d3ee9-61f6-40b0-8740-a5ce92091de9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960
+        "gn:id":7960,
+        "ovtr:id":"858d3ee9-61f6-40b0-8740-a5ce92091de9"
     },
     "wof:country":"IR",
     "wof:geomhash":"99c78fc0106487bd6d565e1a204a8ff0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326883785,
-    "wof:lastmodified":1566715549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelak-e Sofla",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

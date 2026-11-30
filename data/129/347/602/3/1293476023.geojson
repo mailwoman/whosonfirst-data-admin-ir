@@ -26,6 +26,12 @@
     "lbl:bbox":"45.74141,34.55204,45.78141,34.59204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403210827395: \"289ff155-be4d-4f11-a151-76413868da31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25664
+        "gn:id":25664,
+        "ovtr:id":"289ff155-be4d-4f11-a151-76413868da31"
     },
     "wof:country":"IR",
     "wof:geomhash":"4743a9c1575a7a09f7076ed8eba976ec",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293476023,
-    "wof:lastmodified":1566716819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akbarabad",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

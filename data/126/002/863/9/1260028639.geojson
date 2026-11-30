@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2364,38.9713,48.2764,39.0113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535075094222: \"ecb68763-1282-40bd-bb6b-dd3d392e3513\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37805,
+        "ovtr:id":"ecb68763-1282-40bd-bb6b-dd3d392e3513",
         "wk:page":"Mir_Ab"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260028639,
-    "wof:lastmodified":1566718574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Ab",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

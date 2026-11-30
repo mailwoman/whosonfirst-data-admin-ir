@@ -26,6 +26,12 @@
     "lbl:bbox":"52.89834,36.45849,52.93834,36.49849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833671188526: \"82150f71-e347-42ab-9cb2-fe09ea8f6e0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11381
+        "gn:id":11381,
+        "ovtr:id":"82150f71-e347-42ab-9cb2-fe09ea8f6e0b"
     },
     "wof:country":"IR",
     "wof:geomhash":"f526398c6430bff363d54f8ec20448b0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326569975,
-    "wof:lastmodified":1566715598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Afra Koti",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

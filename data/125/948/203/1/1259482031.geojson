@@ -26,6 +26,12 @@
     "lbl:bbox":"51.25879,30.69718,51.29879,30.73718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702012367044: \"af2d2904-8762-4dfc-abbb-e87d81f45266\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47102
+        "gn:id":47102,
+        "ovtr:id":"af2d2904-8762-4dfc-abbb-e87d81f45266"
     },
     "wof:country":"IR",
     "wof:geomhash":"f53cc5daa51976405a8f6f8b0389eb39",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259482031,
-    "wof:lastmodified":1566719875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Bozorg-e Pereshgaft",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

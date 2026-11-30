@@ -26,6 +26,12 @@
     "lbl:bbox":"50.0239,37.05182,50.0639,37.09182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647360195260: \"64838419-b10c-427f-bc68-bea72cfded9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29253,
+        "ovtr:id":"64838419-b10c-427f-bc68-bea72cfded9b",
         "wk:page":"Bandar_Mahalleh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310002577,
-    "wof:lastmodified":1566718730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandun Mahalleh",
     "wof:parent_id":1108720183,
     "wof:placetype":"locality",

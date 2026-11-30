@@ -26,6 +26,12 @@
     "lbl:bbox":"52.55028,36.52944,52.59028,36.56944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999548396191: \"5bf95ff1-c325-4bc3-964a-fd7555d60c1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385482
+        "gn:id":385482,
+        "ovtr:id":"5bf95ff1-c325-4bc3-964a-fd7555d60c1f"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ba8c63015c38e4ca0fbb4a5f22f92c7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310445955,
-    "wof:lastmodified":1566718831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Ardkola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

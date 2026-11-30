@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8396,38.9567,47.8796,38.9967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853874682656: \"9286d731-e2d3-49dd-91c0-31fa0634fdb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13637
+        "gn:id":13637,
+        "ovtr:id":"9286d731-e2d3-49dd-91c0-31fa0634fdb6"
     },
     "wof:country":"IR",
     "wof:geomhash":"3744a3726e2999b33a9b2c8102a4664d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326871597,
-    "wof:lastmodified":1566715576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Gahlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

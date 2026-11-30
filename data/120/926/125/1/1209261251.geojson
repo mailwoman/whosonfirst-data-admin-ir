@@ -26,6 +26,12 @@
     "lbl:bbox":"55.9932,30.4534,56.0332,30.4934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987975441329: \"f03d9be8-9a9c-4cd7-a74b-5f2e139263db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113554
+        "gn:id":113554,
+        "ovtr:id":"f03d9be8-9a9c-4cd7-a74b-5f2e139263db"
     },
     "wof:country":"IR",
     "wof:geomhash":"9e7e8b3af180cfe40d2ec3eaf42d23c1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209261251,
-    "wof:lastmodified":1566718092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajabad-e Now",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

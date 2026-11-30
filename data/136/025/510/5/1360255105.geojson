@@ -26,6 +26,12 @@
     "lbl:bbox":"48.94963,31.20117,48.98963,31.24117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082937877880: \"b084da65-c8d7-49dd-aef8-0876f599ede0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11239778
+        "gn:id":11239778,
+        "ovtr:id":"b084da65-c8d7-49dd-aef8-0876f599ede0"
     },
     "wof:country":"IR",
     "wof:geomhash":"704a29f8e5f7957696e4a9699b55f5fe",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360255105,
-    "wof:lastmodified":1566719010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meliget",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

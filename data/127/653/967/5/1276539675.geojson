@@ -26,6 +26,12 @@
     "lbl:bbox":"53.67822,28.35136,53.71822,28.39136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960955785510: \"ce10827e-2fd9-4d52-a256-ac761eb05d70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6925756
+        "gn:id":6925756,
+        "ovtr:id":"ce10827e-2fd9-4d52-a256-ac761eb05d70"
     },
     "wof:country":"IR",
     "wof:geomhash":"598b117f7797a3497c064d1dcf592915",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276539675,
-    "wof:lastmodified":1566717578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zard Zal",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.38871,33.62364,49.42871,33.66364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818044663684: \"d72190eb-6097-4ec7-b10f-f2f2609f1eef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142742,
+        "ovtr:id":"d72190eb-6097-4ec7-b10f-f2f2609f1eef",
         "wk:page":"Ashurabad"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277145469,
-    "wof:lastmodified":1566717361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashurabad",
     "wof:parent_id":1108719843,
     "wof:placetype":"locality",

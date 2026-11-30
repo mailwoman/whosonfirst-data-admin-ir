@@ -26,6 +26,12 @@
     "lbl:bbox":"56.6317,28.5944,56.6717,28.6344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874904079906: \"1fa94f9b-4fdc-4a4b-82bd-8c33b95b1d9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6986824
+        "gn:id":6986824,
+        "ovtr:id":"1fa94f9b-4fdc-4a4b-82bd-8c33b95b1d9f"
     },
     "wof:country":"IR",
     "wof:geomhash":"906ba2ecc36ef5fdc3137adc724801c0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242820861,
-    "wof:lastmodified":1566719699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Shomareh-ye Do-e Hoseynabad",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

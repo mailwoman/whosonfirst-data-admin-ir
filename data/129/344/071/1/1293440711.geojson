@@ -26,6 +26,12 @@
     "lbl:bbox":"51.51583,31.62116,51.55583,31.66116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823277077809: \"76bbfcb2-7fca-4148-8a04-aebb2e40d30c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38333
+        "gn:id":38333,
+        "ovtr:id":"76bbfcb2-7fca-4148-8a04-aebb2e40d30c"
     },
     "wof:country":"IR",
     "wof:geomhash":"9b2cee4cf3afcb647f3d260fb137317f",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293440711,
-    "wof:lastmodified":1566717099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Chaqa",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

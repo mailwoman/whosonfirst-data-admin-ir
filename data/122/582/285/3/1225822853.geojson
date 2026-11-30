@@ -26,6 +26,12 @@
     "lbl:bbox":"54.65247,27.29411,54.69247,27.33411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031623901249: \"84557a9a-5d4d-461a-831d-67238626f5a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7596964
+        "gn:id":7596964,
+        "ovtr:id":"84557a9a-5d4d-461a-831d-67238626f5a8"
     },
     "wof:country":"IR",
     "wof:geomhash":"061ac268f9d14b51647f059bbeaa2fdd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225822853,
-    "wof:lastmodified":1566720450,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Kandi",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

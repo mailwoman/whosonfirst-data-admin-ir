@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5435,28.3199,52.5835,28.3599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315040784416: \"127b09e6-1369-4a2a-a210-bfba8bb78c1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48803
+        "gn:id":48803,
+        "ovtr:id":"127b09e6-1369-4a2a-a210-bfba8bb78c1d"
     },
     "wof:country":"IR",
     "wof:geomhash":"995a7855807b424bb9a568160ce75480",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326821039,
-    "wof:lastmodified":1566715790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeynabad",
     "wof:parent_id":1108720319,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8866,38.2195,45.9266,38.2595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935112128287: \"57c70e74-5fa5-4920-a545-0cc940eb1c38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122381
+        "gn:id":122381,
+        "ovtr:id":"57c70e74-5fa5-4920-a545-0cc940eb1c38"
     },
     "wof:country":"IR",
     "wof:geomhash":"5328abc50b14e9daba4389c3514faf90",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226598531,
-    "wof:lastmodified":1566720219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ne`matollah",
     "wof:parent_id":1108720423,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.96694,34.20278,46.00694,34.24278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045325638280: \"86950cc0-fad3-4505-84e7-b3d2e928bf02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139212
+        "gn:id":139212,
+        "ovtr:id":"86950cc0-fad3-4505-84e7-b3d2e928bf02"
     },
     "wof:country":"IR",
     "wof:geomhash":"750b8f3db7c0ac33f8b70f585b6e5d70",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309785035,
-    "wof:lastmodified":1566719193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaman-e Allahyar",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.59693,36.97663,58.63693,37.01663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004910564086: \"cfe596d7-3284-468e-b2e5-1fd9d102b6e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30955
+        "gn:id":30955,
+        "ovtr:id":"cfe596d7-3284-468e-b2e5-1fd9d102b6e8"
     },
     "wof:country":"IR",
     "wof:geomhash":"0acc1f0f242e6eb41b24ab519306a0f3",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293812893,
-    "wof:lastmodified":1566717085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolverian",
     "wof:parent_id":1108720327,
     "wof:placetype":"locality",

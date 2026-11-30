@@ -26,6 +26,12 @@
     "lbl:bbox":"49.68589,37.35019,49.72589,37.39019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962352633222: \"a314473e-a8c6-4875-b4e6-e4bfb51fd3b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129544
+        "gn:id":129544,
+        "ovtr:id":"a314473e-a8c6-4875-b4e6-e4bfb51fd3b2"
     },
     "wof:country":"IR",
     "wof:geomhash":"c96c27c10d7728b9af274e3e04125821",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226338987,
-    "wof:lastmodified":1566720162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kola Chah-e Avval",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

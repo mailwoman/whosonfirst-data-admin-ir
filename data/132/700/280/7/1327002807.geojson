@@ -26,6 +26,12 @@
     "lbl:bbox":"49.5445,32.14304,49.5845,32.18304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819013766210: \"c0394074-c2c7-4d2d-bb45-c9890202c39d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":145011,
+        "ovtr:id":"c0394074-c2c7-4d2d-bb45-c9890202c39d",
         "wk:page":"Ab_Koreh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1327002807,
-    "wof:lastmodified":1566715522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Koreh",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

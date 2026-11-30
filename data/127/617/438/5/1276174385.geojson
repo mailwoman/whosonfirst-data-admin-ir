@@ -26,6 +26,12 @@
     "lbl:bbox":"57.03191,30.74263,57.07191,30.78263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879033298588: \"6665c52c-9a2c-47a6-82f5-1e592984580a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133928
+        "gn:id":133928,
+        "ovtr:id":"6665c52c-9a2c-47a6-82f5-1e592984580a"
     },
     "wof:country":"IR",
     "wof:geomhash":"a81d3a81ee70eb89292331306d8c480b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276174385,
-    "wof:lastmodified":1566717183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorug",
     "wof:parent_id":1108720347,
     "wof:placetype":"locality",

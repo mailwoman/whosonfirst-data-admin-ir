@@ -26,6 +26,12 @@
     "lbl:bbox":"45.99423,37.05721,46.03423,37.09721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131420140608: \"deb66b41-b0dc-41a2-adfa-36e16bb7335e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141843,
+        "ovtr:id":"deb66b41-b0dc-41a2-adfa-36e16bb7335e",
         "wk:page":"Bagtash"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1326833729,
-    "wof:lastmodified":1566715847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagtash",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

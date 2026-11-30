@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7712,30.9845,61.8112,31.0245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923054657711: \"8535484a-f345-4148-b63d-ffe3bd002351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160881
+        "gn:id":1160881,
+        "ovtr:id":"8535484a-f345-4148-b63d-ffe3bd002351"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ef1b56c6df1112223901fc538d17d95",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209129517,
-    "wof:lastmodified":1566717810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Jani Meylak",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

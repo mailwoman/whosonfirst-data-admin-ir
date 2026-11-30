@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0039,35.8939,47.0439,35.9339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373484630872: \"63f8b678-f67f-48ea-a3db-369ea34b2c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -86,6 +92,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136156,
+        "ovtr:id":"63f8b678-f67f-48ea-a3db-369ea34b2c50",
         "wk:page":"Divandarreh"
     },
     "wof:country":"IR",
@@ -100,7 +107,7 @@
         }
     ],
     "wof:id":1310377237,
-    "wof:lastmodified":1566718779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Divandarreh",
     "wof:parent_id":1108719971,
     "wof:placetype":"locality",

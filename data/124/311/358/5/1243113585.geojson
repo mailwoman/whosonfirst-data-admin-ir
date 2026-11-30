@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1848,38.994,48.2248,39.034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489649558902: \"5466c5a9-a283-4653-90f6-4371d8b62840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38148,
+        "ovtr:id":"5466c5a9-a283-4653-90f6-4371d8b62840",
         "wk:page":"Qarah_Yataq"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1243113585,
-    "wof:lastmodified":1566719757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Yataq",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

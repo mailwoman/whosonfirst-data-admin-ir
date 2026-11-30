@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0026,39.2476,48.0426,39.2876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039119126959: \"7c42f531-1748-4ade-afa5-0dd72d29b0ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38150
+        "gn:id":38150,
+        "ovtr:id":"7c42f531-1748-4ade-afa5-0dd72d29b0ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"2b3785898c2589902b74a6909b947354",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226383995,
-    "wof:lastmodified":1566720430,
+    "wof:lastmodified":1796066469,
     "wof:name":"E`temad",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

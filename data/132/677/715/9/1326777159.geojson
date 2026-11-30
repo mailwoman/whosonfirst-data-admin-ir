@@ -26,6 +26,12 @@
     "lbl:bbox":"54.66501,30.49059,54.70501,30.53059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847830050842: \"f5173cca-2ec2-4f84-a651-3fb92e4a0bbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121556
+        "gn:id":121556,
+        "ovtr:id":"f5173cca-2ec2-4f84-a651-3fb92e4a0bbb"
     },
     "wof:country":"IR",
     "wof:geomhash":"de189c27a24aede62fdd01d574ce79c9",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326777159,
-    "wof:lastmodified":1566715851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamva'iyeh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.79923,37.55243,55.83923,37.59243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272026566065: \"4e4b3e61-efec-4ad3-a499-886dffa98882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9699,
+        "ovtr:id":"4e4b3e61-efec-4ad3-a499-886dffa98882",
         "wk:page":"Yel_Cheshmeh-ye_Jadid"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276268647,
-    "wof:lastmodified":1566717197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yel Cheshmeh-ye Jadid",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

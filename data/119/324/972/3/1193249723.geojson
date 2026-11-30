@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3805,34.7377,46.4205,34.7777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985379521215: \"e4a5e41e-6349-4845-be6e-8d5d7d9e733e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25218
+        "gn:id":25218,
+        "ovtr:id":"e4a5e41e-6349-4845-be6e-8d5d7d9e733e"
     },
     "wof:country":"IR",
     "wof:geomhash":"9bfdb4f0bc52eaea2233e0f70c94b8fe",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193249723,
-    "wof:lastmodified":1566718233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fuladi-ye `Olya",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

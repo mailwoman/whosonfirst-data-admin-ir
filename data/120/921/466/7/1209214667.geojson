@@ -26,6 +26,12 @@
     "lbl:bbox":"61.73,25.91333,61.77,25.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155914346375: \"b54c703e-5e5a-48bb-8640-e4fae890433c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113520,
+        "ovtr:id":"b54c703e-5e5a-48bb-8640-e4fae890433c",
         "wk:page":"Faqirabad,_Khash"
     },
     "wof:country":"IR",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209214667,
-    "wof:lastmodified":1566718102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Faqirabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

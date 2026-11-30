@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8454,28.3393,53.8854,28.3793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333716856933: \"059dd04c-78e3-4ef3-beec-93a0a255dae2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48897
+        "gn:id":48897,
+        "ovtr:id":"059dd04c-78e3-4ef3-beec-93a0a255dae2"
     },
     "wof:country":"IR",
     "wof:geomhash":"92c30ef7a7bd5fcb4c3cd4d4e8235319",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276970325,
-    "wof:lastmodified":1566717531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehkadeh-ye `Ashayeri-ye Chah-e Darbast",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

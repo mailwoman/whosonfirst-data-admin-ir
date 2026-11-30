@@ -26,6 +26,12 @@
     "lbl:bbox":"46.49972,34.61222,46.53972,34.65222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837217975813: \"efd1f903-bfc2-4e69-85fb-8813372a2c5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24474
+        "gn:id":24474,
+        "ovtr:id":"efd1f903-bfc2-4e69-85fb-8813372a2c5c"
     },
     "wof:country":"IR",
     "wof:geomhash":"160df14a1f294dce8e5e99a218dd0ba4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276205551,
-    "wof:lastmodified":1566717241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koran",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

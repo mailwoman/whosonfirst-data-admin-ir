@@ -26,6 +26,12 @@
     "lbl:bbox":"57.33282,37.4221,57.37282,37.4621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001723512447: \"fc9a9632-6f0c-4d0e-b7ab-e86f0ca1418a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140087
+        "gn:id":140087,
+        "ovtr:id":"fc9a9632-6f0c-4d0e-b7ab-e86f0ca1418a"
     },
     "wof:country":"IR",
     "wof:geomhash":"028ba4128bc1cab21bea526f5a3dd938",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310233889,
-    "wof:lastmodified":1566718628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borj",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

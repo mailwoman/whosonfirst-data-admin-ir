@@ -26,6 +26,12 @@
     "lbl:bbox":"48.83805,32.50774,48.87805,32.54774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139956711248: \"feac9583-4094-41c9-bf19-9969100ef485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128673
+        "gn:id":128673,
+        "ovtr:id":"feac9583-4094-41c9-bf19-9969100ef485"
     },
     "wof:country":"IR",
     "wof:geomhash":"fbf67e4c484b08c5ab4e77e14ced838d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259862213,
-    "wof:lastmodified":1566720050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karbeh",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

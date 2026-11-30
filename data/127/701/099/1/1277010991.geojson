@@ -26,6 +26,12 @@
     "lbl:bbox":"59.0154,37.37253,59.0554,37.41253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368796380009: \"bb0762ac-a8da-4ef1-bdbd-c47f5c5de49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120412
+        "gn:id":120412,
+        "ovtr:id":"bb0762ac-a8da-4ef1-bdbd-c47f5c5de49f"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4120df54862873d780869b3b841a2f8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277010991,
-    "wof:lastmodified":1566717119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye `Abbas",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

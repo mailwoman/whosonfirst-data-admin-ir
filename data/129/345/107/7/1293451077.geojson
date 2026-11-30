@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8767,32.6972,52.9167,32.7372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269001725824: \"972f43a5-d65e-4021-aa9f-d6dea2c143a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111545,
+        "ovtr:id":"972f43a5-d65e-4021-aa9f-d6dea2c143a0",
         "wk:page":"Zamanabad,_Nain"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293451077,
-    "wof:lastmodified":1566717037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamanabad",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

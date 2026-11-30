@@ -27,6 +27,13 @@
     "lbl:bbox":"51.57008,30.64789,51.61008,30.68789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 66093: \"Yasuj\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/66093"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -157,7 +164,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111836
+        "gn:id":66093
     },
     "wof:country":"IR",
     "wof:geomhash":"1746979bdffc896aa63f35ef2dea4795",
@@ -171,7 +178,7 @@
         }
     ],
     "wof:id":1309716643,
-    "wof:lastmodified":1636495428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yasuj",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

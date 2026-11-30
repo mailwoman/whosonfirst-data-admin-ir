@@ -26,6 +26,12 @@
     "lbl:bbox":"57.9602,26.6183,58.0002,26.6583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170277657681: \"fe60f913-824e-4c25-84ce-800b57f1d6b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6958623
+        "gn:id":6958623,
+        "ovtr:id":"fe60f913-824e-4c25-84ce-800b57f1d6b1"
     },
     "wof:country":"IR",
     "wof:geomhash":"21d53bc1a2a1599e1decf84fa8db3299",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293377845,
-    "wof:lastmodified":1566716663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Persman",
     "wof:parent_id":1108720077,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.85515,37.04057,49.89515,37.08057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593444666483: \"2d3ad950-8462-4819-8af2-8dfc4e6bf5b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29344,
+        "ovtr:id":"2d3ad950-8462-4819-8af2-8dfc4e6bf5b1",
         "wk:page":"Asu,_Gilan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242992607,
-    "wof:lastmodified":1566719745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asu",
     "wof:parent_id":1108720459,
     "wof:placetype":"locality",

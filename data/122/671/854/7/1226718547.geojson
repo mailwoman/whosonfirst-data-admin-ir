@@ -26,6 +26,12 @@
     "lbl:bbox":"48.7231,33.755,48.7631,33.795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431769831418: \"5d9b47be-a15b-4268-8bfe-f4868803dbb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":138873,
+        "ovtr:id":"5d9b47be-a15b-4268-8bfe-f4868803dbb5",
         "wk:page":"Chegini_Kosh"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1226718547,
-    "wof:lastmodified":1566720309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chegni Kosh",
     "wof:parent_id":1108719905,
     "wof:placetype":"locality",

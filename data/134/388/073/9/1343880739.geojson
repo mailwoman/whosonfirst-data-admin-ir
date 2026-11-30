@@ -26,6 +26,12 @@
     "lbl:bbox":"50.57577,31.05763,50.61577,31.09763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911615623165: \"c0573818-784f-4975-85c6-75dea03eaacf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119693
+        "gn:id":119693,
+        "ovtr:id":"c0573818-784f-4975-85c6-75dea03eaacf"
     },
     "wof:country":"IR",
     "wof:geomhash":"1732a8d7cf415e48ca4abe3588e46fa5",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343880739,
-    "wof:lastmodified":1566716579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dam-e `Abbas",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

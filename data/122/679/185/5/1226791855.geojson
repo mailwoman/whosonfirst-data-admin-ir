@@ -26,6 +26,12 @@
     "lbl:bbox":"55.92855,32.0074,55.96855,32.0474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964106943822: \"3553f55a-40a3-4edd-a93a-1ef818a821c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136904,
+        "ovtr:id":"3553f55a-40a3-4edd-a93a-1ef818a821c5",
         "wk:page":"Deh-e_Mohammad_Rafi"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226791855,
-    "wof:lastmodified":1566720350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Mohammad Rafi`",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2238,39.1071,47.2638,39.1471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804135125944: \"c36b4d7b-5be2-48a0-8869-439732bb5c11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17501
+        "gn:id":17501,
+        "ovtr:id":"c36b4d7b-5be2-48a0-8869-439732bb5c11"
     },
     "wof:country":"IR",
     "wof:geomhash":"9fe6dbae5b73ad41631c705a81e8fd92",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343606663,
-    "wof:lastmodified":1566716415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asbhar-e Bala",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

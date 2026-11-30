@@ -26,6 +26,12 @@
     "lbl:bbox":"59.48313,32.54548,59.52313,32.58548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572140073677: \"1888be7f-f8d3-4bc5-8ad1-e9c93bde1647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114511
+        "gn:id":114511,
+        "ovtr:id":"1888be7f-f8d3-4bc5-8ad1-e9c93bde1647"
     },
     "wof:country":"IR",
     "wof:geomhash":"53ec0c7a67ef126c95355f2f927b3fc3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260108833,
-    "wof:lastmodified":1566718514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siahdarreh",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

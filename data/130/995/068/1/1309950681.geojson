@@ -26,6 +26,12 @@
     "lbl:bbox":"49.865,34.51,49.905,34.55",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242637968975: \"d46e83f5-62a5-42de-94a4-0d15301e7e44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21966
+        "gn:id":21966,
+        "ovtr:id":"d46e83f5-62a5-42de-94a4-0d15301e7e44"
     },
     "wof:country":"IR",
     "wof:geomhash":"12c5785098c896badde086f0e5a5fc22",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309950681,
-    "wof:lastmodified":1566719235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`dabad",
     "wof:parent_id":1108719831,
     "wof:placetype":"locality",

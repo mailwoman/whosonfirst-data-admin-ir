@@ -26,6 +26,12 @@
     "lbl:bbox":"60.7961,36.00103,60.8361,36.04103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105240036995: \"9b58f2e4-0321-49dd-aed2-8c6509792d66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7319422
+        "gn:id":7319422,
+        "ovtr:id":"9b58f2e4-0321-49dd-aed2-8c6509792d66"
     },
     "wof:country":"IR",
     "wof:geomhash":"4de14056951756865721ba14b6831aea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225972997,
-    "wof:lastmodified":1566720273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqdarband-e Bala",
     "wof:parent_id":1108720387,
     "wof:placetype":"locality",

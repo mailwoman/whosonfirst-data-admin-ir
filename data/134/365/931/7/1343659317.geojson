@@ -26,6 +26,12 @@
     "lbl:bbox":"50.16956,37.04614,50.20956,37.08614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939088243884: \"e2179331-2c59-491f-b274-2f54948049dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7622112
+        "gn:id":7622112,
+        "ovtr:id":"e2179331-2c59-491f-b274-2f54948049dc"
     },
     "wof:country":"IR",
     "wof:geomhash":"5401c92ebf771bf8778830c3609b774e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343659317,
-    "wof:lastmodified":1566716059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aftab Khowrdeh",
     "wof:parent_id":1108719805,
     "wof:placetype":"locality",

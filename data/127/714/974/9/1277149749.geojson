@@ -26,6 +26,12 @@
     "lbl:bbox":"49.89288,31.78083,49.93288,31.82083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256532915550: \"16bab71e-d968-4d03-a465-6157f994cda3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14913
+        "gn:id":14913,
+        "ovtr:id":"16bab71e-d968-4d03-a465-6157f994cda3"
     },
     "wof:country":"IR",
     "wof:geomhash":"248573e539292fea3d8fc86dd7f537d4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277149749,
-    "wof:lastmodified":1566717361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lova'i",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

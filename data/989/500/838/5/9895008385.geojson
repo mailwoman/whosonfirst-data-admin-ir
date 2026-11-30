@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13405749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13405749"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8758975984904: \"ab9e6f58-0ce8-4d8d-af3d-6523f9275036\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13405749
+        "gn:id":13405749,
+        "ovtr:id":"ab9e6f58-0ce8-4d8d-af3d-6523f9275036"
     },
     "wof:country":"IR",
     "wof:geomhash":"cefd9a50fce07eaabc9ccabd9f1fec73",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895008385,
-    "wof:lastmodified":1795932633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasimshahr",
     "wof:parent_id":1108720355,
     "wof:placetype":"locality",

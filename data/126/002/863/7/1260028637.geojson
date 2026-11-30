@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9333,39.6152,47.9733,39.6552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988841312300: \"5e01dfc2-1f59-41d8-a3e9-38999a9a4d58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":388963,
+        "ovtr:id":"5e01dfc2-1f59-41d8-a3e9-38999a9a4d58",
         "wk:page":"Majidabad,_Parsabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260028637,
-    "wof:lastmodified":1566718574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majidabad",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

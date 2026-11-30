@@ -26,6 +26,12 @@
     "lbl:bbox":"52.29646,36.43308,52.33646,36.47308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160966050262: \"e9da3225-a310-4f1f-a4d7-50fdf7b4efa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8772
+        "gn:id":8772,
+        "ovtr:id":"e9da3225-a310-4f1f-a4d7-50fdf7b4efa1"
     },
     "wof:country":"IR",
     "wof:geomhash":"7fb1ea21f1e4aded35deb76cfc0eac60",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293824305,
-    "wof:lastmodified":1566716809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karcheh Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

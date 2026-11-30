@@ -26,6 +26,12 @@
     "lbl:bbox":"61.03914,25.8261,61.07914,25.8661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145504536794: \"a9bdcae3-2678-49ac-afbf-6a62523b5ed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341616
+        "gn:id":1341616,
+        "ovtr:id":"a9bdcae3-2678-49ac-afbf-6a62523b5ed2"
     },
     "wof:country":"IR",
     "wof:geomhash":"4810a85e2e3f0b73e4b9436ed73c2611",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327053671,
-    "wof:lastmodified":1566715753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohim Bazar",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

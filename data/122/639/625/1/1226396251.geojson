@@ -26,6 +26,12 @@
     "lbl:bbox":"50.6788,34.8866,50.7188,34.9266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778067678711: \"1e8b038f-c110-461e-8078-d71d0cc776c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":403817,
+        "ovtr:id":"1e8b038f-c110-461e-8078-d71d0cc776c6",
         "wk:page":"Ahmadabad-e_Shadjerd"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226396251,
-    "wof:lastmodified":1566720400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad-e Shahjerd",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

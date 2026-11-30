@@ -26,6 +26,12 @@
     "lbl:bbox":"50.85263,32.83909,50.89263,32.87909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233508824906: \"c6e84dd3-2db0-4071-93d5-94219104396b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143741,
+        "ovtr:id":"c6e84dd3-2db0-4071-93d5-94219104396b",
         "wk:page":"Alvar%2C_Isfahan"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293636595,
-    "wof:lastmodified":1566716691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alvar",
     "wof:parent_id":1108720493,
     "wof:placetype":"locality",

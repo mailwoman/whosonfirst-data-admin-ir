@@ -27,6 +27,12 @@
     "lbl:bbox":"48.38389,30.125,48.42389,30.165",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265803268094: \"874d070d-2ff4-4aa0-9aad-07b374d8ac75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127643
+        "gn:id":127643,
+        "ovtr:id":"874d070d-2ff4-4aa0-9aad-07b374d8ac75"
     },
     "wof:country":"IR",
     "wof:geomhash":"c5772e5c221d3ff56da63505bdd8dd32",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360154715,
-    "wof:lastmodified":1566718979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahmanbar",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

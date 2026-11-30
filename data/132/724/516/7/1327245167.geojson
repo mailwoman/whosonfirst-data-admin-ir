@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3213,36.2557,45.3613,36.2957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518363966890: \"bb3d3c9a-ce04-4bb1-9299-64b87f2a94eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676829
+        "gn:id":6676829,
+        "ovtr:id":"bb3d3c9a-ce04-4bb1-9299-64b87f2a94eb"
     },
     "wof:country":"IR",
     "wof:geomhash":"14f1951cec6e06407ce3d8d350568b29",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327245167,
-    "wof:lastmodified":1566715717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.56837,36.9171,54.60837,36.9571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587906006172: \"5d4b85e1-c70c-4abf-a998-fa6b9472ea65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39271,
+        "ovtr:id":"5d4b85e1-c70c-4abf-a998-fa6b9472ea65",
         "wk:page":"Tureng_Tepe"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1242826079,
-    "wof:lastmodified":1566719700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turang Tappeh",
     "wof:parent_id":1108720041,
     "wof:placetype":"locality",

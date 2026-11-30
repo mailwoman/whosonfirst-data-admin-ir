@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2065,33.5615,47.2465,33.6015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010461236058: \"661336e8-733d-41da-8199-f580b0928d71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6720385
+        "gn:id":6720385,
+        "ovtr:id":"661336e8-733d-41da-8199-f580b0928d71"
     },
     "wof:country":"IR",
     "wof:geomhash":"4771641fa5f8e42c3e00215acdd129aa",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293260763,
-    "wof:lastmodified":1566717074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganj`ali-ye `Olya",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

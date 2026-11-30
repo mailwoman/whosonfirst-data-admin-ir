@@ -26,6 +26,12 @@
     "lbl:bbox":"51.46291,34.03751,51.50291,34.07751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222570622909: \"43a3de5f-dfdc-4591-8c50-c39e07fb8b93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -97,6 +103,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143122,
+        "ovtr:id":"43a3de5f-dfdc-4591-8c50-c39e07fb8b93",
         "wk:page":"Aran_va_Bidgol"
     },
     "wof:country":"IR",
@@ -111,7 +118,7 @@
         }
     ],
     "wof:id":1243019195,
-    "wof:lastmodified":1566719392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aran Bidgol",
     "wof:parent_id":1108719815,
     "wof:placetype":"locality",

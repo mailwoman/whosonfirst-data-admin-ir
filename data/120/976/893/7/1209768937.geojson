@@ -26,6 +26,12 @@
     "lbl:bbox":"50.60897,36.90428,50.64897,36.94428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695691658771: \"84400962-c437-4f56-99e5-60647a6c8fc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625464
+        "gn:id":7625464,
+        "ovtr:id":"84400962-c437-4f56-99e5-60647a6c8fc9"
     },
     "wof:country":"IR",
     "wof:geomhash":"d6eb2d092c5135691cb4c4ad585c2344",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209768937,
-    "wof:lastmodified":1566717861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangdarreh",
     "wof:parent_id":1108720333,
     "wof:placetype":"locality",

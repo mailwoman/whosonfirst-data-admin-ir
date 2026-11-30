@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7459,34.234,46.7859,34.274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758699320350: \"666c101b-dfa0-4d3e-9e64-57bfffa1bc8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":23631,
+        "ovtr:id":"666c101b-dfa0-4d3e-9e64-57bfffa1bc8d",
         "wk:page":"Meymaz"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260066421,
-    "wof:lastmodified":1566718477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meymaz",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

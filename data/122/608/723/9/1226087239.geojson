@@ -26,6 +26,12 @@
     "lbl:bbox":"46.524,38.6408,46.564,38.6808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390186742732: \"046fe811-eb70-447e-9f0d-d93355e54dc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128106,
+        "ovtr:id":"046fe811-eb70-447e-9f0d-d93355e54dc3",
         "wk:page":"Khak_Vanaq"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1226087239,
-    "wof:lastmodified":1566720389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khak Vanaq",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

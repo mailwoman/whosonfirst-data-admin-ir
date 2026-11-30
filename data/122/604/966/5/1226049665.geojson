@@ -26,6 +26,12 @@
     "lbl:bbox":"50.63559,32.26779,50.67559,32.30779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104618041756: \"56d4b552-c92c-49ad-9ce6-ec3a454e19f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123195
+        "gn:id":123195,
+        "ovtr:id":"56d4b552-c92c-49ad-9ce6-ec3a454e19f3"
     },
     "wof:country":"IR",
     "wof:geomhash":"e40cf6157f898397be9a9c19c628663a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226049665,
-    "wof:lastmodified":1566720203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mostafaabad",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

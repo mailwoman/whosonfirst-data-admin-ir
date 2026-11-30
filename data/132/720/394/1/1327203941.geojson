@@ -26,6 +26,12 @@
     "lbl:bbox":"48.31922,31.98871,48.35922,32.02871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748604897650: \"e47f9f7e-a0a1-405c-8369-3e6f2f30ef47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111579
+        "gn:id":111579,
+        "ovtr:id":"e47f9f7e-a0a1-405c-8369-3e6f2f30ef47"
     },
     "wof:country":"IR",
     "wof:geomhash":"c20862c95812379f676fa12e41e5aa52",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1327203941,
-    "wof:lastmodified":1566716017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malek-e Ashtar",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.18813,37.71047,48.22813,37.75047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581057532493: \"965a1c69-d7f0-4d24-a539-251bfdfeb285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122540
+        "gn:id":122540,
+        "ovtr:id":"965a1c69-d7f0-4d24-a539-251bfdfeb285"
     },
     "wof:country":"IR",
     "wof:geomhash":"164e1e1935bf9d703eb4c47bd3a051fa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243503293,
-    "wof:lastmodified":1566719622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasrawa",
     "wof:parent_id":1108720167,
     "wof:placetype":"locality",

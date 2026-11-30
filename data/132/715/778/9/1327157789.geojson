@@ -26,6 +26,12 @@
     "lbl:bbox":"59.10806,26.22191,59.14806,26.26191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067442074637: \"6ab938cf-eb30-4ce2-a211-98e0e197d557\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120845
+        "gn:id":120845,
+        "ovtr:id":"6ab938cf-eb30-4ce2-a211-98e0e197d557"
     },
     "wof:country":"IR",
     "wof:geomhash":"599d0f777907b33a93e792b88f6e2157",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327157789,
-    "wof:lastmodified":1566715706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posht Kuh",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

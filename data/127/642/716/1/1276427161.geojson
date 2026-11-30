@@ -26,6 +26,12 @@
     "lbl:bbox":"45.85035,34.45376,45.89035,34.49376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646236982327: \"bb949807-5b6c-4a66-b909-14f73cd3bcca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25125
+        "gn:id":25125,
+        "ovtr:id":"bb949807-5b6c-4a66-b909-14f73cd3bcca"
     },
     "wof:country":"IR",
     "wof:geomhash":"903bfac9ae260dcc6e9c9d158f950faf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276427161,
-    "wof:lastmodified":1566717204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rashid `Abbas",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

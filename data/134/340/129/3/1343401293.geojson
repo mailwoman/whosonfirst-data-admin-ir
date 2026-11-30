@@ -26,6 +26,12 @@
     "lbl:bbox":"50.92033,36.51687,50.96033,36.55687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030143567897: \"4cf5e1d2-9c13-4bb2-93f7-9b5cfdc82734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625220
+        "gn:id":7625220,
+        "ovtr:id":"4cf5e1d2-9c13-4bb2-93f7-9b5cfdc82734"
     },
     "wof:country":"IR",
     "wof:geomhash":"158c614c2de4b922831e62662c04cabb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343401293,
-    "wof:lastmodified":1566716310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darya Sar",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

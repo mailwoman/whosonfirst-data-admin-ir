@@ -26,6 +26,12 @@
     "lbl:bbox":"54.71264,37.16456,54.75264,37.20456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562696681612: \"1f0f58e9-3ee0-40b2-86a0-3f7ad32cea49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":400817,
+        "ovtr:id":"1f0f58e9-3ee0-40b2-86a0-3f7ad32cea49",
         "wk:page":"Yolmeh_Salian"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1309757795,
-    "wof:lastmodified":1566719295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yolmeh Salian",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.32649,26.78485,60.36649,26.82485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189550511105: \"a32ae5d1-d401-453b-a4ad-5421d0e62b00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160276
+        "gn:id":1160276,
+        "ovtr:id":"a32ae5d1-d401-453b-a4ad-5421d0e62b00"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec872746b0193c7cdd6de05bb4a070f3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276799887,
-    "wof:lastmodified":1566717480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mianshahr",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

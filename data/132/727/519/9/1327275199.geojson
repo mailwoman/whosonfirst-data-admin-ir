@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1708,37.4899,46.2108,37.5299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710011848971: \"5d07950b-929d-4854-9dc6-e0bb3f3e5de1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18108,
+        "ovtr:id":"5d07950b-929d-4854-9dc6-e0bb3f3e5de1",
         "wk:page":"Chavan-e_Olya"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327275199,
-    "wof:lastmodified":1566716020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chavan-e `Olya",
     "wof:parent_id":1108719899,
     "wof:placetype":"locality",

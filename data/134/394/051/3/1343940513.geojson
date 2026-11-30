@@ -26,6 +26,12 @@
     "lbl:bbox":"48.565,31.27797,48.605,31.31797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943731066275: \"f50c4589-3767-4608-842a-0896545ad18c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648664
+        "gn:id":6648664,
+        "ovtr:id":"f50c4589-3767-4608-842a-0896545ad18c"
     },
     "wof:country":"IR",
     "wof:geomhash":"885ec0500e823f73dd6490e065646117",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343940513,
-    "wof:lastmodified":1566716411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kerishan-e Chahar",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

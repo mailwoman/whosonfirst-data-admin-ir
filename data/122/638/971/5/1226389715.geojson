@@ -26,6 +26,12 @@
     "lbl:bbox":"52.268,33.2723,52.308,33.3123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925681310582: \"11145172-9a7a-4575-949e-a52bfc4b8c2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9330,
+        "ovtr:id":"11145172-9a7a-4575-949e-a52bfc4b8c2f",
         "wk:page":"Astaneh,_Ardestan"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226389715,
-    "wof:lastmodified":1566720432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Astaneh",
     "wof:parent_id":1108719825,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1972,29.7089,53.2372,29.7489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782946531108: \"16f140de-383c-40f7-99f4-640839425485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":138924,
+        "ovtr:id":"16f140de-383c-40f7-99f4-640839425485",
         "wk:page":"Chasht_Khvor"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326624405,
-    "wof:lastmodified":1566715905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chashtkhowr",
     "wof:parent_id":1108719827,
     "wof:placetype":"locality",

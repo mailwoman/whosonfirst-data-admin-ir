@@ -26,6 +26,12 @@
     "lbl:bbox":"54.89321,36.32642,54.93321,36.36642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026025303455: \"6eab65f8-83a4-4455-af06-417248057502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39776
+        "gn:id":39776,
+        "ovtr:id":"6eab65f8-83a4-4455-af06-417248057502"
     },
     "wof:country":"IR",
     "wof:geomhash":"ab8d8b69b1b652a037462328792de43e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1292955793,
-    "wof:lastmodified":1566716715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Showkat Nezam",
     "wof:parent_id":1108720441,
     "wof:placetype":"locality",

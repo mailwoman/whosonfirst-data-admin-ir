@@ -26,6 +26,12 @@
     "lbl:bbox":"54.20125,37.12173,54.24125,37.16173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499445699308: \"807885db-29c5-49f0-b34a-ce5b1e13ec34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39951,
+        "ovtr:id":"807885db-29c5-49f0-b34a-ce5b1e13ec34",
         "wk:page":"Kalleh_Post"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326672757,
-    "wof:lastmodified":1566715615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalleh Post",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.93915,35.96639,48.97915,36.00639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585618398126: \"65cdd8b9-e823-4252-8a34-5324882bfdc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126977,
+        "ovtr:id":"65cdd8b9-e823-4252-8a34-5324882bfdc4",
         "wk:page":"Khvoshnam,_Zanjan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1225987525,
-    "wof:lastmodified":1566720278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowshnam",
     "wof:parent_id":1108719787,
     "wof:placetype":"locality",

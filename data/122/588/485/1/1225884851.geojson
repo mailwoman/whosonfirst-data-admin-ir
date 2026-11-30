@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5168,36.54702,52.5568,36.58702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833397397113: \"d72adcaa-8e0e-4988-9571-cc5c9789dbd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11762
+        "gn:id":11762,
+        "ovtr:id":"d72adcaa-8e0e-4988-9571-cc5c9789dbd4"
     },
     "wof:country":"IR",
     "wof:geomhash":"df7d4ab5967dd38f1545028c536998cc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225884851,
-    "wof:lastmodified":1566720240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Visheh Mahalleh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

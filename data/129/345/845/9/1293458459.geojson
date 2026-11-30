@@ -26,6 +26,12 @@
     "lbl:bbox":"50.9022,29.4873,50.9422,29.5273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323756808512: \"a14e749e-cf7c-493a-8a2e-f5a14a78e269\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136994
+        "gn:id":136994,
+        "ovtr:id":"a14e749e-cf7c-493a-8a2e-f5a14a78e269"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe4327bf9761128e65947fef9493b8fe",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293458459,
-    "wof:lastmodified":1566717035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehdaran-e `Olya",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

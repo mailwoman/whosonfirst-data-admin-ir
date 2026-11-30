@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2106,35.1191,50.2506,35.1591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428095980326: \"fcbf2f48-76b4-4e09-89a1-bb13ad7243c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136186
+        "gn:id":136186,
+        "ovtr:id":"fcbf2f48-76b4-4e09-89a1-bb13ad7243c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"d52f8d174de6f360212535896174ecad",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343406103,
-    "wof:lastmodified":1566716307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danirabad",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

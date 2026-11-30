@@ -26,6 +26,12 @@
     "lbl:bbox":"59.82684,36.85227,59.86684,36.89227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490119920684: \"3a03e9a0-e257-4c66-aafd-32588fa416ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7075107
+        "gn:id":7075107,
+        "ovtr:id":"3a03e9a0-e257-4c66-aafd-32588fa416ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"d939ea53712d4d34ecacb1f0100f72df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209544197,
-    "wof:lastmodified":1566717653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bafaraji",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

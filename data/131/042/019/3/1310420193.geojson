@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5844,27.4127,57.6244,27.4527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653703401955: \"950a8b2a-3ecd-4927-bd76-f6961614ce57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6959945
+        "gn:id":6959945,
+        "ovtr:id":"950a8b2a-3ecd-4927-bd76-f6961614ce57"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e6c421e487aee3d1ba6f8d19317d25a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310420193,
-    "wof:lastmodified":1566718798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Muzi",
     "wof:parent_id":1108720213,
     "wof:placetype":"locality",

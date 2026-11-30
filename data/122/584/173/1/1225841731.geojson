@@ -26,6 +26,12 @@
     "lbl:bbox":"50.33021,36.67056,50.37021,36.71056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447546649165: \"580a73d2-63e9-44b4-8dbc-da4260800e1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7620860
+        "gn:id":7620860,
+        "ovtr:id":"580a73d2-63e9-44b4-8dbc-da4260800e1d"
     },
     "wof:country":"IR",
     "wof:geomhash":"472f8cdc5f359668aac3cef8549716a7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225841731,
-    "wof:lastmodified":1566720464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowkal",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

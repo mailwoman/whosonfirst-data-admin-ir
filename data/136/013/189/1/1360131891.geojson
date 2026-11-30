@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9169,32.668,52.9569,32.708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041152559911: \"a05ed763-63a8-4c7f-bf56-a47d8135714a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6914014
+        "gn:id":6914014,
+        "ovtr:id":"a05ed763-63a8-4c7f-bf56-a47d8135714a"
     },
     "wof:country":"IR",
     "wof:geomhash":"db577e991748b6ccc1a31a0c66e66aa1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360131891,
-    "wof:lastmodified":1566718992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marghchu'iyeh",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

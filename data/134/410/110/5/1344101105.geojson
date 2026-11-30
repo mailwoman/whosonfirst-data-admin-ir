@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48367,36.42238,52.52367,36.46238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326276437636: \"1fe307b6-beec-428e-94ff-1f71ee515fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11530
+        "gn:id":11530,
+        "ovtr:id":"1fe307b6-beec-428e-94ff-1f71ee515fbf"
     },
     "wof:country":"IR",
     "wof:geomhash":"392cb95b1b0706af4d4b7aaa3ea7b2b9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344101105,
-    "wof:lastmodified":1566716448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatif",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

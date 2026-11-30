@@ -26,6 +26,12 @@
     "lbl:bbox":"59.04726,32.98182,59.08726,33.02182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724246757828: \"3da1f478-9324-4926-95e0-a48c02b5363c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118447
+        "gn:id":118447,
+        "ovtr:id":"3da1f478-9324-4926-95e0-a48c02b5363c"
     },
     "wof:country":"IR",
     "wof:geomhash":"29c81663be71009eee3450381f7eb17d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343987609,
-    "wof:lastmodified":1566716081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Riz Ab",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

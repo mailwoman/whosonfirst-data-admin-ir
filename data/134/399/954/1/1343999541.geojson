@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0867,38.9643,48.1267,39.0043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708308464310: \"34e41bec-4c7b-41e6-98fd-a290636d8d01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37949,
+        "ovtr:id":"34e41bec-4c7b-41e6-98fd-a290636d8d01",
         "wk:page":"Chalak,_Ardabil"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1343999541,
-    "wof:lastmodified":1566716104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalak",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

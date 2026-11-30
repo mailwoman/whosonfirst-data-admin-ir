@@ -26,6 +26,12 @@
     "lbl:bbox":"57.99051,37.60037,58.03051,37.64037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628712027884: \"edaa1236-3641-43f8-bc47-dd4626413fb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126199
+        "gn:id":126199,
+        "ovtr:id":"edaa1236-3641-43f8-bc47-dd4626413fb3"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ec364712b0bcf7eedbccd1262da72a2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243484081,
-    "wof:lastmodified":1566719547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurkanlu",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9436,28.3735,52.9836,28.4135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353391403434: \"e7b89841-5c42-4c0a-bca3-36499f4ad520\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142102
+        "gn:id":142102,
+        "ovtr:id":"e7b89841-5c42-4c0a-bca3-36499f4ad520"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d13cf86dad7a4b9abe50f479d8edccc",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343756149,
-    "wof:lastmodified":1566716546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh-e Now",
     "wof:parent_id":1108720319,
     "wof:placetype":"locality",

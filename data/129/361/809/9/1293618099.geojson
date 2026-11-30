@@ -26,6 +26,12 @@
     "lbl:bbox":"60.93895,35.83711,60.97895,35.87711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434846472731: \"5aabee62-d484-47d9-8acc-54eef7a3b9c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112757
+        "gn:id":1112757,
+        "ovtr:id":"5aabee62-d484-47d9-8acc-54eef7a3b9c7"
     },
     "wof:country":"IR",
     "wof:geomhash":"e30a43726a07be2aa7edaa27b2a513b4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293618099,
-    "wof:lastmodified":1566716857,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deraz Ab-e Bala",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

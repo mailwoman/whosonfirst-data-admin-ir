@@ -26,6 +26,12 @@
     "lbl:bbox":"51.18079,35.59349,51.22079,35.63349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933339861344: \"18f30b8c-9732-4b79-81b5-5865f9e0aa40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":406464,
+        "ovtr:id":"18f30b8c-9732-4b79-81b5-5865f9e0aa40",
         "wk:page":"Hasanabad-e_Khaleseh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193245591,
-    "wof:lastmodified":1566718229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad-e Khaleseh",
     "wof:parent_id":1108719985,
     "wof:placetype":"locality",

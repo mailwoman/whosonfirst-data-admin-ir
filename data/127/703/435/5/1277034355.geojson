@@ -26,6 +26,12 @@
     "lbl:bbox":"47.496,38.71946,47.536,38.75946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864555684322: \"f4600480-c5ec-4331-9bbe-53baa4927513\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11197020
+        "gn:id":11197020,
+        "ovtr:id":"f4600480-c5ec-4331-9bbe-53baa4927513"
     },
     "wof:country":"IR",
     "wof:geomhash":"5874209dfbb06ad1a7cda4ab81368018",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277034355,
-    "wof:lastmodified":1566717387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Sheykh Mehdi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

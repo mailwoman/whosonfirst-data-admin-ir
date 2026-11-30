@@ -26,6 +26,12 @@
     "lbl:bbox":"59.05914,32.44196,59.09914,32.48196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720886514555: \"b57dc7d3-9719-4117-96f0-c2287bd316a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143910
+        "gn:id":143910,
+        "ovtr:id":"b57dc7d3-9719-4117-96f0-c2287bd316a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"2b3627ee8549ab7d38885c1fac98f9c4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226776299,
-    "wof:lastmodified":1566720361,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Kuri",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"47.29898,38.92397,47.33898,38.96397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956078683125: \"10f56177-dc59-43d6-b2e8-490ece381170\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13183,
+        "ovtr:id":"10f56177-dc59-43d6-b2e8-490ece381170",
         "wk:page":"Parijan"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1327079579,
-    "wof:lastmodified":1566715517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abureyhan",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.3928,32.0254,49.4328,32.0654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860609789274: \"79529192-a616-4030-bc4d-433678d08667\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":36784,
+        "ovtr:id":"79529192-a616-4030-bc4d-433678d08667",
         "wk:page":"Ahmadabad-e_Sar_Tang"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259453081,
-    "wof:lastmodified":1566720015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rusta-ye Shahid Nader Qoli-ye Yusefi Moqaddam",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

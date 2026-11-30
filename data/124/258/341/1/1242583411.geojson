@@ -26,6 +26,12 @@
     "lbl:bbox":"60.6348,26.1828,60.6748,26.2228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118783226567: \"6190fa2e-d35c-4a1e-ac63-75dc6abffed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7007815
+        "gn:id":7007815,
+        "ovtr:id":"6190fa2e-d35c-4a1e-ac63-75dc6abffed2"
     },
     "wof:country":"IR",
     "wof:geomhash":"d27c82f155978421919f861ffa5bd334",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242583411,
-    "wof:lastmodified":1566719530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banaship",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

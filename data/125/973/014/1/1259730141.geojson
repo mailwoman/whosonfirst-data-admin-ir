@@ -26,6 +26,12 @@
     "lbl:bbox":"55.15918,30.03104,55.19918,30.07104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058798112820: \"cc26fc47-0cd3-4559-852c-0badb44436c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":49424
+        "gn:id":49424,
+        "ovtr:id":"cc26fc47-0cd3-4559-852c-0badb44436c0"
     },
     "wof:country":"IR",
     "wof:geomhash":"21cf34e1c111f4b58f3cd1274876ab57",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259730141,
-    "wof:lastmodified":1566719999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eshkur",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

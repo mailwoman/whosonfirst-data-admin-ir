@@ -26,6 +26,12 @@
     "lbl:bbox":"54.36138,30.08029,54.40138,30.12029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618354279676: \"6e82792d-a51d-420f-aed4-f7183ee65592\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139348
+        "gn:id":139348,
+        "ovtr:id":"6e82792d-a51d-420f-aed4-f7183ee65592"
     },
     "wof:country":"IR",
     "wof:geomhash":"3622d34d634f26633b8efe99f4329526",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1343603821,
-    "wof:lastmodified":1566716416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakeri",
     "wof:parent_id":1108720133,
     "wof:placetype":"locality",

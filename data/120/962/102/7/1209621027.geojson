@@ -26,6 +26,12 @@
     "lbl:bbox":"61.05061,25.57017,61.09061,25.61017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343152882989: \"9795988e-1945-40b1-9792-83a0358b586d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1113314,
+        "ovtr:id":"9795988e-1945-40b1-9792-83a0358b586d",
         "wk:page":"Solur_Bazar"
     },
     "wof:country":"IR",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209621027,
-    "wof:lastmodified":1566717687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sowlur Bazar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

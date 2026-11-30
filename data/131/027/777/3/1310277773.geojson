@@ -26,6 +26,12 @@
     "lbl:bbox":"48.66632,31.65942,48.70632,31.69942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851361970265: \"2dbaba88-cf5b-4db1-9275-86a8c36098c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42198,
+        "ovtr:id":"2dbaba88-cf5b-4db1-9275-86a8c36098c1",
         "wk:page":"Seyyed_Salman"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310277773,
-    "wof:lastmodified":1566718814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Salman",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

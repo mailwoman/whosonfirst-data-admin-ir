@@ -26,6 +26,12 @@
     "lbl:bbox":"60.5526,32.3132,60.5926,32.3532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519425746541: \"6f024683-95b9-4a29-9a8e-095e8e4db379\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161771,
+        "ovtr:id":"6f024683-95b9-4a29-9a8e-095e8e4db379",
         "wk:page":"Bagh-e_Khvajeh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226776759,
-    "wof:lastmodified":1566720360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e Bagh-e Khvajeh",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

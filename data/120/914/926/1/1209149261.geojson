@@ -26,6 +26,12 @@
     "lbl:bbox":"50.80339,36.79694,50.84339,36.83694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216740905920: \"0e6b292a-a683-4b07-8395-975fbeaf6aa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7786778
+        "gn:id":7786778,
+        "ovtr:id":"0e6b292a-a683-4b07-8395-975fbeaf6aa4"
     },
     "wof:country":"IR",
     "wof:geomhash":"dadc145c9981abbb5a56605bb2eb26a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209149261,
-    "wof:lastmodified":1566717886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalkhali Mahalleh-ye Qadim",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

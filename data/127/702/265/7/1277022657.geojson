@@ -26,6 +26,12 @@
     "lbl:bbox":"47.868,38.0013,47.908,38.0413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455855837130: \"e0cfc690-1c91-44b3-a927-95c4f9271218\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13115,
+        "ovtr:id":"e0cfc690-1c91-44b3-a927-95c4f9271218",
         "wk:page":"Tablak"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1277022657,
-    "wof:lastmodified":1566717383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanom-e Bala Kandi",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

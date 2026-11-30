@@ -26,6 +26,12 @@
     "lbl:bbox":"47.76333,39.33,47.80333,39.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183351048284: \"399505c9-11a2-4c5e-a4df-321b56aebb65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17264
+        "gn:id":17264,
+        "ovtr:id":"399505c9-11a2-4c5e-a4df-321b56aebb65"
     },
     "wof:country":"IR",
     "wof:geomhash":"0728df34e9e1e3180faeb542fbd949c0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343703179,
-    "wof:lastmodified":1566716260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Aji Eshmeh-ye Hoseyn Aqa",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

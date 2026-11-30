@@ -26,6 +26,12 @@
     "lbl:bbox":"61.33217,28.05688,61.37217,28.09688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519379299403: \"bbd495a4-6465-428a-b7e7-54f3f670cb8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7094492
+        "gn:id":7094492,
+        "ovtr:id":"bbd495a4-6465-428a-b7e7-54f3f670cb8f"
     },
     "wof:country":"IR",
     "wof:geomhash":"e604eeb04d86b0f80ca3f4643ea08da0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209914011,
-    "wof:lastmodified":1566717674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Mohammadabad",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.13441,37.31524,55.17441,37.35524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433711709458: \"5af833ae-c1ec-4038-b6f7-aff21e68a434\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39871,
+        "ovtr:id":"5af833ae-c1ec-4038-b6f7-aff21e68a434",
         "wk:page":"Guzoni_Tappeh"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1326668691,
-    "wof:lastmodified":1566715639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guzoni Tappeh",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

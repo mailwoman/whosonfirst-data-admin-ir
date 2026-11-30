@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7451,32.9654,47.7851,33.0054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855978467598: \"92dc2a5a-38b6-46eb-84b8-9616c6824bdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722253
+        "gn:id":6722253,
+        "ovtr:id":"92dc2a5a-38b6-46eb-84b8-9616c6824bdf"
     },
     "wof:country":"IR",
     "wof:geomhash":"642bee0eae4e5fee58e38ecbf3c93073",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209709271,
-    "wof:lastmodified":1566717782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Beheshti",
     "wof:parent_id":1108719947,
     "wof:placetype":"locality",

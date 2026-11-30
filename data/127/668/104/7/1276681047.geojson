@@ -26,6 +26,12 @@
     "lbl:bbox":"50.88602,30.93758,50.92602,30.97758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519313984414: \"076dd1d2-4b66-424c-ac17-41309248a167\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45618
+        "gn:id":45618,
+        "ovtr:id":"076dd1d2-4b66-424c-ac17-41309248a167"
     },
     "wof:country":"IR",
     "wof:geomhash":"ccfa05f5fb60d414d18ec25154d369b7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276681047,
-    "wof:lastmodified":1566717327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tul-e Deraz",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

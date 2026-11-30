@@ -26,6 +26,12 @@
     "lbl:bbox":"50.66386,31.34504,50.70386,31.38504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010070289378: \"7526b80f-b0e1-43ad-b437-3d6078bf67a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529734
+        "gn:id":7529734,
+        "ovtr:id":"7526b80f-b0e1-43ad-b437-3d6078bf67a4"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc4075fca5e098d2109ef3d2bd372385",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209110649,
-    "wof:lastmodified":1566718018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Bani",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

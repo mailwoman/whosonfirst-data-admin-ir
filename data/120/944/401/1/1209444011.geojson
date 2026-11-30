@@ -26,6 +26,12 @@
     "lbl:bbox":"58.58274,36.79608,58.62274,36.83608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960748425176: \"e639de36-3c82-471c-a615-51f4070261af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129318
+        "gn:id":129318,
+        "ovtr:id":"e639de36-3c82-471c-a615-51f4070261af"
     },
     "wof:country":"IR",
     "wof:geomhash":"a720e0ccfa286760a661086817bba71f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209444011,
-    "wof:lastmodified":1566718121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Molla Mohammad Qoli",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

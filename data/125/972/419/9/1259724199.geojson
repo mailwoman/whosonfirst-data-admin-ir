@@ -26,6 +26,12 @@
     "lbl:bbox":"50.10418,34.77873,50.14418,34.81873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092896779630: \"d794689d-efe6-4906-89a0-cb81b9c3a9ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144931,
+        "ovtr:id":"d794689d-efe6-4906-89a0-cb81b9c3a9ea",
         "wk:page":"Abrahdar"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1259724199,
-    "wof:lastmodified":1566720045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abredar",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

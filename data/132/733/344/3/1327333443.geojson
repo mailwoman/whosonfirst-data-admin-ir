@@ -26,6 +26,12 @@
     "lbl:bbox":"62.5243,26.6835,62.5643,26.7235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562483384673: \"3b00a26a-5fc3-4b8b-b108-bda2ec558f2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7047720
+        "gn:id":7047720,
+        "ovtr:id":"3b00a26a-5fc3-4b8b-b108-bda2ec558f2f"
     },
     "wof:country":"IR",
     "wof:geomhash":"001ef87aa8137c39cc87e32300c37cbb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327333443,
-    "wof:lastmodified":1566715770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Kulegi",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

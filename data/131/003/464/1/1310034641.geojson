@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2466,34.51499,50.2866,34.55499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764908826421: \"ee498124-ba3e-43c7-9571-b5cab86cf043\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22188
+        "gn:id":22188,
+        "ovtr:id":"ee498124-ba3e-43c7-9571-b5cab86cf043"
     },
     "wof:country":"IR",
     "wof:geomhash":"2fa5019ec8c1ad9fb2ccd2cd93c1e3e3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310034641,
-    "wof:lastmodified":1566718869,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Isaabad",
     "wof:parent_id":1108720321,
     "wof:placetype":"locality",

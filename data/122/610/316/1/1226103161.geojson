@@ -26,6 +26,12 @@
     "lbl:bbox":"56.6873,29.3004,56.7273,29.3404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543495166812: \"c3050a02-432e-4b04-b4d6-371df7ca3bce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6987195
+        "gn:id":6987195,
+        "ovtr:id":"c3050a02-432e-4b04-b4d6-371df7ca3bce"
     },
     "wof:country":"IR",
     "wof:geomhash":"8417c2a35b0c968fe5877c0a8db6240e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226103161,
-    "wof:lastmodified":1566720091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burkenan-e `Olya",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

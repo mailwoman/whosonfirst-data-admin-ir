@@ -26,6 +26,12 @@
     "lbl:bbox":"50.81454,31.81792,50.85454,31.85792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716356985381: \"15dbc5b4-6b8b-40e1-bb25-dc4459522767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139636
+        "gn:id":139636,
+        "ovtr:id":"15dbc5b4-6b8b-40e1-bb25-dc4459522767"
     },
     "wof:country":"IR",
     "wof:geomhash":"59a08434989c796b2f8994256c0bbc19",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343568207,
-    "wof:lastmodified":1566716383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Taq",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

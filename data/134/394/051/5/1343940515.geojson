@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9156,32.1814,47.9556,32.2214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877985750974: \"cc8e386c-5102-44fe-b525-ac1af59432f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722227
+        "gn:id":6722227,
+        "ovtr:id":"cc8e386c-5102-44fe-b525-ac1af59432f4"
     },
     "wof:country":"IR",
     "wof:geomhash":"ab0b20cf304e686c9a68a22a9569fb6d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343940515,
-    "wof:lastmodified":1566716411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowselaq",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6348,27.8435,57.6748,27.8835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872651407281: \"424307e7-b9e5-41ef-b625-0f41da57a343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":48241,
+        "ovtr:id":"424307e7-b9e5-41ef-b625-0f41da57a343",
         "wk:page":"Sahlavar"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310547895,
-    "wof:lastmodified":1566718715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahlavar",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

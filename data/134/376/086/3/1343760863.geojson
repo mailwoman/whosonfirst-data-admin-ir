@@ -26,6 +26,12 @@
     "lbl:bbox":"50.61686,31.40359,50.65686,31.44359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699567753533: \"4f5129bd-d4e0-4c87-b25c-3608a80f81c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529702
+        "gn:id":7529702,
+        "ovtr:id":"4f5129bd-d4e0-4c87-b25c-3608a80f81c2"
     },
     "wof:country":"IR",
     "wof:geomhash":"16c252e82a608e527c122402f864b9f0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343760863,
-    "wof:lastmodified":1566716297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Murgham-e Pa'in",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

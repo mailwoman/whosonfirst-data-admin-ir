@@ -26,6 +26,12 @@
     "lbl:bbox":"48.51495,31.70247,48.55495,31.74247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368517035928: \"18848d09-0291-4a25-8c0c-25cc203e9bac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42201
+        "gn:id":42201,
+        "ovtr:id":"18848d09-0291-4a25-8c0c-25cc203e9bac"
     },
     "wof:country":"IR",
     "wof:geomhash":"c7f70efa493f6b59a395599668e75271",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226720011,
-    "wof:lastmodified":1566720072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Taher Fazeli",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3133,33.4352,47.3533,33.4752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699351533685: \"078c5b99-2824-48f5-8136-0bf7ec3362e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28229
+        "gn:id":28229,
+        "ovtr:id":"078c5b99-2824-48f5-8136-0bf7ec3362e0"
     },
     "wof:country":"IR",
     "wof:geomhash":"c57ca26f6eb39d2fd25d4e14c9686513",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276408385,
-    "wof:lastmodified":1566717455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asadollah",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

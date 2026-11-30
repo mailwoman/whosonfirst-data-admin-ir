@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3007,31.0552,53.3407,31.0952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751684246797: \"31abab21-c293-4ca4-880c-bf65661c428d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142865
+        "gn:id":142865,
+        "ovtr:id":"31abab21-c293-4ca4-880c-bf65661c428d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7bbf9e9297e2c22f2140a9c4de76821b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310539565,
-    "wof:lastmodified":1566718719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asadabad-e Sofla",
     "wof:parent_id":1108719781,
     "wof:placetype":"locality",

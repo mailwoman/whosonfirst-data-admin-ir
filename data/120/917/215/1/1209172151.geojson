@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6463,33.568,47.6863,33.608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909218688481: \"65f3cb89-3de0-4235-9827-9b80a4675bcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129220
+        "gn:id":129220,
+        "ovtr:id":"65f3cb89-3de0-4235-9827-9b80a4675bcf"
     },
     "wof:country":"IR",
     "wof:geomhash":"73125c6fafeee0a61a330a210336f4b2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209172151,
-    "wof:lastmodified":1566718107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kal Gavara",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.96948,27.65561,61.00948,27.69561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392177453044: \"f77e0687-e149-4eda-8357-95f47ac4af22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159441
+        "gn:id":1159441,
+        "ovtr:id":"f77e0687-e149-4eda-8357-95f47ac4af22"
     },
     "wof:country":"IR",
     "wof:geomhash":"1f896f2998f8852b547f9035a27abd7f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226148817,
-    "wof:lastmodified":1566720283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorkh Dekal",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

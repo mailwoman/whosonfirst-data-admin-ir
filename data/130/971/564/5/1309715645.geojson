@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4588,36.9284,46.4988,36.9684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877351877952: \"9b7b34e1-6d85-4406-8450-928cca4385ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6709950
+        "gn:id":6709950,
+        "ovtr:id":"9b7b34e1-6d85-4406-8450-928cca4385ee"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d6eb89f78898e10ff691b599db56548",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309715645,
-    "wof:lastmodified":1566719198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gowzlu-ye Sofla",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

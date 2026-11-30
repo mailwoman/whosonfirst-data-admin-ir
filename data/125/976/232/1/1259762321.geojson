@@ -26,6 +26,12 @@
     "lbl:bbox":"46.33556,34.52361,46.37556,34.56361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591716426389: \"88556a69-7090-47f7-bb5d-2753ea49115e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25638
+        "gn:id":25638,
+        "ovtr:id":"88556a69-7090-47f7-bb5d-2753ea49115e"
     },
     "wof:country":"IR",
     "wof:geomhash":"fcd4b7f430a056844e81b3cc764b4ad8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259762321,
-    "wof:lastmodified":1566719931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bansuleh Veysi",
     "wof:parent_id":1108719933,
     "wof:placetype":"locality",

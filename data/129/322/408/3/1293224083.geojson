@@ -26,6 +26,12 @@
     "lbl:bbox":"60.15186,26.77988,60.19186,26.81988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342866570723: \"dc27aaa5-51ef-4de8-81c3-912f8981e8e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114624
+        "gn:id":1114624,
+        "ovtr:id":"dc27aaa5-51ef-4de8-81c3-912f8981e8e1"
     },
     "wof:country":"IR",
     "wof:geomhash":"d12b89c382a204248390a3a6935d49d2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293224083,
-    "wof:lastmodified":1566716842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamont",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

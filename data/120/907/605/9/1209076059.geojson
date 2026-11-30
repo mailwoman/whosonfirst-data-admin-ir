@@ -26,6 +26,12 @@
     "lbl:bbox":"49.87639,31.88031,49.91639,31.92031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054447566985: \"52dd299b-6d78-4c23-a8e7-bdd3e3acdc13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132606
+        "gn:id":132606,
+        "ovtr:id":"52dd299b-6d78-4c23-a8e7-bdd3e3acdc13"
     },
     "wof:country":"IR",
     "wof:geomhash":"362713574b00f963b45c8131175a2471",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209076059,
-    "wof:lastmodified":1566717646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perchestan-e Guru'i",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

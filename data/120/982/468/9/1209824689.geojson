@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8655,37.3122,44.9055,37.3522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246018830779: \"979bf72d-0edb-4864-ad17-24411c30fbc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20848
+        "gn:id":20848,
+        "ovtr:id":"979bf72d-0edb-4864-ad17-24411c30fbc4"
     },
     "wof:country":"IR",
     "wof:geomhash":"474b325a8dc666167cc16cb5b6ab98a7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209824689,
-    "wof:lastmodified":1566717855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Razangeh",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

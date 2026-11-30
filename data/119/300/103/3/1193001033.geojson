@@ -26,6 +26,12 @@
     "lbl:bbox":"50.115,31.69833,50.155,31.73833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498598073659: \"35b3ec6d-3e03-4e32-8e6c-d80773379485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15013
+        "gn:id":15013,
+        "ovtr:id":"35b3ec6d-3e03-4e32-8e6c-d80773379485"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c919ecbaa986d494d02efefa97d2165",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193001033,
-    "wof:lastmodified":1566718192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gavileh",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

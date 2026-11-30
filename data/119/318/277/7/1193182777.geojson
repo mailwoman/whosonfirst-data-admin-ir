@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4315,38.3598,48.4715,38.3998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167511664225: \"463d06f2-8ee0-4eba-9465-c6b684e08699\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127864,
+        "ovtr:id":"463d06f2-8ee0-4eba-9465-c6b684e08699",
         "wk:page":"Khan_Kandi,_Germi"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1193182777,
-    "wof:lastmodified":1566718331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Kandi",
     "wof:parent_id":1108720263,
     "wof:placetype":"locality",

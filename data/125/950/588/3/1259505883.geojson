@@ -26,6 +26,12 @@
     "lbl:bbox":"51.73153,30.42879,51.77153,30.46879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802406487211: \"602712fd-ab2c-43d2-8048-208ae43d84ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47289
+        "gn:id":47289,
+        "ovtr:id":"602712fd-ab2c-43d2-8048-208ae43d84ec"
     },
     "wof:country":"IR",
     "wof:geomhash":"506bfb81843381b2a1de20e71d268692",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259505883,
-    "wof:lastmodified":1566719934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allahabad-e Tang Sorkh",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

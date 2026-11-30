@@ -26,6 +26,12 @@
     "lbl:bbox":"59.20196,26.6975,59.24196,26.7375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270793833028: \"cb34588f-ecd9-4989-be17-c36598ca71f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":406139
+        "gn:id":406139,
+        "ovtr:id":"cb34588f-ecd9-4989-be17-c36598ca71f5"
     },
     "wof:country":"IR",
     "wof:geomhash":"bdfab8ea66c21bcdfc70a09dde4c63b7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242577425,
-    "wof:lastmodified":1566719472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hikan",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

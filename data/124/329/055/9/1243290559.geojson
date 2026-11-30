@@ -26,6 +26,12 @@
     "lbl:bbox":"59.59251,31.88854,59.63251,31.92854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034934128156: \"f3739405-f18b-478b-963c-0a96dbcff067\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30048
+        "gn:id":30048,
+        "ovtr:id":"f3739405-f18b-478b-963c-0a96dbcff067"
     },
     "wof:country":"IR",
     "wof:geomhash":"74b19de7752b8ceca13fa731ff9a3e52",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243290559,
-    "wof:lastmodified":1566719764,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abbasabad-e Kollab",
     "wof:parent_id":1108720259,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.51095,35.54105,48.55095,35.58105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813685868492: \"90b2d960-c277-4dcb-ba58-d12f8e3c06d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131054,
+        "ovtr:id":"90b2d960-c277-4dcb-ba58-d12f8e3c06d0",
         "wk:page":"Hoseynabad-e_Baba_Khanjar"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343954571,
-    "wof:lastmodified":1566716336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108720087,
     "wof:placetype":"locality",

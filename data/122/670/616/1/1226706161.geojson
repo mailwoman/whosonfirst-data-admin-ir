@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6568,34.0423,47.6968,34.0823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046501974001: \"aa6617f1-2d09-42b6-a792-c70d3e213734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":716
+        "gn:id":716,
+        "ovtr:id":"aa6617f1-2d09-42b6-a792-c70d3e213734"
     },
     "wof:country":"IR",
     "wof:geomhash":"02a9968659faa27ff30c46bd77cce96a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226706161,
-    "wof:lastmodified":1566720351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed `Ali",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.5844,30.021,50.6244,30.061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436396624475: \"b6f3b7e1-11a2-48ef-81e8-96db615ce870\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140692,
+        "ovtr:id":"b6f3b7e1-11a2-48ef-81e8-96db615ce870",
         "wk:page":"Bibi_Hakimeh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1242676573,
-    "wof:lastmodified":1566719521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bibi Hakimeh",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

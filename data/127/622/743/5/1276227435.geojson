@@ -26,6 +26,12 @@
     "lbl:bbox":"60.43664,26.65322,60.47664,26.69322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768477394112: \"ba7cb475-8142-4829-9390-9a1a7e874946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7049046
+        "gn:id":7049046,
+        "ovtr:id":"ba7cb475-8142-4829-9390-9a1a7e874946"
     },
     "wof:country":"IR",
     "wof:geomhash":"f4e73895d93024254bbf46a92537ae5a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276227435,
-    "wof:lastmodified":1566717411,
+    "wof:lastmodified":1796066469,
     "wof:name":"L`al Zaminan",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

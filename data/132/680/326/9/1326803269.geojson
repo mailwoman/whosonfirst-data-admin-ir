@@ -26,6 +26,12 @@
     "lbl:bbox":"48.54432,31.56148,48.58432,31.60148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301281948215: \"d2ebcd75-0b70-4648-9e6b-0b2f2d5f8728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6649416,
+        "ovtr:id":"d2ebcd75-0b70-4648-9e6b-0b2f2d5f8728",
         "wk:page":"Halaf-e_Seh"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1326803269,
-    "wof:lastmodified":1566715569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halaf-e Seh",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5667,39.4137,47.6067,39.4537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435755864814: \"447db2cd-bce8-446c-ac73-58ca79142f07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17229
+        "gn:id":17229,
+        "ovtr:id":"447db2cd-bce8-446c-ac73-58ca79142f07"
     },
     "wof:country":"IR",
     "wof:geomhash":"aba9a810f406e43e31b4e087abacb2e9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310561143,
-    "wof:lastmodified":1566718941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Bayandor",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

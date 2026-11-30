@@ -26,6 +26,12 @@
     "lbl:bbox":"49.53417,36.89371,49.57417,36.93371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461194049736: \"84e5fc4e-dfd9-421f-ad17-9c10f6ab2b13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7431945
+        "gn:id":7431945,
+        "ovtr:id":"84e5fc4e-dfd9-421f-ad17-9c10f6ab2b13"
     },
     "wof:country":"IR",
     "wof:geomhash":"f95f71d594f6ec646dd5ab2af6b7fd04",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293474665,
-    "wof:lastmodified":1566716823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lisin",
     "wof:parent_id":1108720361,
     "wof:placetype":"locality",

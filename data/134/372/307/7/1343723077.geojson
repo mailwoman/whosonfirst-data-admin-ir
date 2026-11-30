@@ -26,6 +26,12 @@
     "lbl:bbox":"57.4927,29.0882,57.5327,29.1282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712301921118: \"fc7957e3-5c29-4e35-a6d6-3d6bd62d94d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6926996,
+        "ovtr:id":"fc7957e3-5c29-4e35-a6d6-3d6bd62d94d9",
         "wk:page":"Kahgan"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343723077,
-    "wof:lastmodified":1566716560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahgan",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

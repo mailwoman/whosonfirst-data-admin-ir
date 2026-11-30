@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7185,33.2079,47.7585,33.2479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710947136472: \"2a8423d4-1106-4519-b333-0d53fcf3fdcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133100
+        "gn:id":133100,
+        "ovtr:id":"2a8423d4-1106-4519-b333-0d53fcf3fdcd"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e7881742f5bde99a77e5816b83abb28",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209584179,
-    "wof:lastmodified":1566717959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Gol",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

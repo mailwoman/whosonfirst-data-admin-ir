@@ -26,6 +26,12 @@
     "lbl:bbox":"59.53773,35.51309,59.57773,35.55309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957512693742: \"1e935826-d45f-4049-a3e2-3d25f9af1602\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":34210,
+        "ovtr:id":"1e935826-d45f-4049-a3e2-3d25f9af1602",
         "wk:page":"Hasanabad-e_Sufi"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343589853,
-    "wof:lastmodified":1566716396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

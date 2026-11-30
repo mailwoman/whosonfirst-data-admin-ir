@@ -26,6 +26,12 @@
     "lbl:bbox":"52.58083,36.60523,52.62083,36.64523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476872801256: \"3e6d1b66-c817-4427-a9cb-6803605eac9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11405,
+        "ovtr:id":"3e6d1b66-c817-4427-a9cb-6803605eac9a",
         "wk:page":"Nosrat_Kola"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276807871,
-    "wof:lastmodified":1566717211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nosrat Kola",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.81277,32.06428,49.85277,32.10428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800429680963: \"b7465742-272f-48fe-848b-f81e782c56aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33265
+        "gn:id":33265,
+        "ovtr:id":"b7465742-272f-48fe-848b-f81e782c56aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"749771c9db136d3ef901b4f94a73b6e9",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309976103,
-    "wof:lastmodified":1566719145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Barvar",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

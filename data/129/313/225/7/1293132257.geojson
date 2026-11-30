@@ -26,6 +26,12 @@
     "lbl:bbox":"50.78249,30.96824,50.82249,31.00824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961539532888: \"94817bbb-0cd3-4b41-90d0-d5e1f98e69da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139645
+        "gn:id":139645,
+        "ovtr:id":"94817bbb-0cd3-4b41-90d0-d5e1f98e69da"
     },
     "wof:country":"IR",
     "wof:geomhash":"c6ffe108522ce2c4f327d67e9d6ef975",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293132257,
-    "wof:lastmodified":1566716832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Tang",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4554,36.3524,46.4954,36.3924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171023182053: \"0ae16a51-e221-4755-b38f-171cc0768bdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3580
+        "gn:id":3580,
+        "ovtr:id":"0ae16a51-e221-4755-b38f-171cc0768bdc"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4914d416775c1542594e5292b421689",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209323913,
-    "wof:lastmodified":1566717926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`ehgah",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

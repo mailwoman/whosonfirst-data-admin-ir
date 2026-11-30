@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2566,36.578,45.2966,36.618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531385440901: \"b98332a3-a1f9-4bae-a74b-cfee6bbede55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132959
+        "gn:id":132959,
+        "ovtr:id":"b98332a3-a1f9-4bae-a74b-cfee6bbede55"
     },
     "wof:country":"IR",
     "wof:geomhash":"da5a4e3e2b6877217f3b7108d3271a9f",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259396257,
-    "wof:lastmodified":1566719842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonah Dar-e Mangur",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

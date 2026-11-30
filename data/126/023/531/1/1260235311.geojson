@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0846,37.1464,47.1246,37.1864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685447528184: \"f2ffe28c-d551-4f0c-885e-92d3f52d82ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22333
+        "gn:id":22333,
+        "ovtr:id":"f2ffe28c-d551-4f0c-885e-92d3f52d82ef"
     },
     "wof:country":"IR",
     "wof:geomhash":"f8d7ac3b377848d567e2c8f15ad89109",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260235311,
-    "wof:lastmodified":1566718389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shisuyar",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

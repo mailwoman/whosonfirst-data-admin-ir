@@ -26,6 +26,12 @@
     "lbl:bbox":"57.52753,35.23398,57.56753,35.27398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783653345182: \"36f3f1a6-3ba1-45ca-8e79-cf47a08e7a4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116866
+        "gn:id":116866,
+        "ovtr:id":"36f3f1a6-3ba1-45ca-8e79-cf47a08e7a4f"
     },
     "wof:country":"IR",
     "wof:geomhash":"35beb97c42ed724fa55c7f93c4bd8618",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327460523,
-    "wof:lastmodified":1566715735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Nakhvab",
     "wof:parent_id":1108719877,
     "wof:placetype":"locality",

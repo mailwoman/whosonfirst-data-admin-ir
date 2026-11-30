@@ -26,6 +26,12 @@
     "lbl:bbox":"52.86514,36.49126,52.90514,36.53126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248474798419: \"cb405bca-8118-4122-b23f-cf74b8687e5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11399
+        "gn:id":11399,
+        "ovtr:id":"cb405bca-8118-4122-b23f-cf74b8687e5c"
     },
     "wof:country":"IR",
     "wof:geomhash":"27eb98d633ddce837ab1870821ef1c69",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226690189,
-    "wof:lastmodified":1566720180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Now Deh",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

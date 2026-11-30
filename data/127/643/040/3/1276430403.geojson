@@ -26,6 +26,12 @@
     "lbl:bbox":"48.61118,34.67273,48.65118,34.71273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844193530107: \"bea162bd-e8d4-4afd-b417-0176f14b0a99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143968,
+        "ovtr:id":"bea162bd-e8d4-4afd-b417-0176f14b0a99",
         "wk:page":"Aliabad-e_Varkaneh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276430403,
-    "wof:lastmodified":1566717163,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad",
     "wof:parent_id":1108720047,
     "wof:placetype":"locality",

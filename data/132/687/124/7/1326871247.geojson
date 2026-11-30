@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3909,37.3975,47.4309,37.4375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089636068230: \"9732967f-0478-499c-9c63-7832a4f39503\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22425
+        "gn:id":22425,
+        "ovtr:id":"9732967f-0478-499c-9c63-7832a4f39503"
     },
     "wof:country":"IR",
     "wof:geomhash":"089be3e4e86cfb7e10253d3f984d3e04",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326871247,
-    "wof:lastmodified":1566715585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qelich Chi",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

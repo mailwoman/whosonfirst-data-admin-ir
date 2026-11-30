@@ -26,6 +26,12 @@
     "lbl:bbox":"54.38998,36.17854,54.42998,36.21854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409946628130: \"26a5d2d8-520f-4d54-89ac-c1cf67db0378\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132294
+        "gn:id":132294,
+        "ovtr:id":"26a5d2d8-520f-4d54-89ac-c1cf67db0378"
     },
     "wof:country":"IR",
     "wof:geomhash":"eb125b39de7703085397e4e3a714bd7f",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226297855,
-    "wof:lastmodified":1566720151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajjiabad-e Bostejan",
     "wof:parent_id":1108719937,
     "wof:placetype":"locality",

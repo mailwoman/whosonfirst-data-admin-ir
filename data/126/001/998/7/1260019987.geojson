@@ -26,6 +26,12 @@
     "lbl:bbox":"52.61333,36.39667,52.65333,36.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770608519205: \"dc462f62-4943-4360-ace5-0440b6bbc8dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11283
+        "gn:id":11283,
+        "ovtr:id":"dc462f62-4943-4360-ace5-0440b6bbc8dc"
     },
     "wof:country":"IR",
     "wof:geomhash":"49c743a42e9742fd25b54c68ff1ef718",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260019987,
-    "wof:lastmodified":1566718474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.55632,35.35977,49.59632,35.39977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252065499840: \"d8927f86-1230-45f0-ab86-2970b41528e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41787
+        "gn:id":41787,
+        "ovtr:id":"d8927f86-1230-45f0-ab86-2970b41528e2"
     },
     "wof:country":"IR",
     "wof:geomhash":"0a2b4a29e82100118362fe2204924714",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209146375,
-    "wof:lastmodified":1566717885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Bolagh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

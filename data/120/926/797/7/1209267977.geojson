@@ -26,6 +26,12 @@
     "lbl:bbox":"52.31333,36.49667,52.35333,36.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435798688132: \"48dd8356-fef5-4f31-858b-383f4aa9f418\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8745
+        "gn:id":8745,
+        "ovtr:id":"48dd8356-fef5-4f31-858b-383f4aa9f418"
     },
     "wof:country":"IR",
     "wof:geomhash":"73f152b864357974e50a114dde861f86",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209267977,
-    "wof:lastmodified":1566718084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolah Safa",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

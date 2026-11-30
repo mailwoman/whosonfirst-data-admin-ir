@@ -26,6 +26,12 @@
     "lbl:bbox":"52.36868,35.17002,52.40868,35.21002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668861165636: \"2bfebf2e-14e9-4bcc-976e-3c641643e081\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118482
+        "gn:id":118482,
+        "ovtr:id":"2bfebf2e-14e9-4bcc-976e-3c641643e081"
     },
     "wof:country":"IR",
     "wof:geomhash":"b6552178d44f50bd458a9dcd60fb9b2e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293446985,
-    "wof:lastmodified":1566717105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rigan",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

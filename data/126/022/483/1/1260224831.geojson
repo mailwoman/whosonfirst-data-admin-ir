@@ -26,6 +26,12 @@
     "lbl:bbox":"52.61525,36.36782,52.65525,36.40782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979850888607: \"8ad3f917-53cb-4e99-b79f-8e1b0a5da4bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":385152,
+        "ovtr:id":"8ad3f917-53cb-4e99-b79f-8e1b0a5da4bb",
         "wk:page":"Abu_ol_Hasan_Kola"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260224831,
-    "wof:lastmodified":1566718419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu ol Hasan Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

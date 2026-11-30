@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0282,29.3524,51.0682,29.3924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729074547609: \"6db966f2-0a8e-4c6f-ae8a-f03d9b0db54a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120655
+        "gn:id":120655,
+        "ovtr:id":"6db966f2-0a8e-4c6f-ae8a-f03d9b0db54a"
     },
     "wof:country":"IR",
     "wof:geomhash":"2393a0c2d66ff04a3387c030c04da870",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259936427,
-    "wof:lastmodified":1566719965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulal",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.08542,37.46411,49.12542,37.50411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966711195998: \"8c1bb8e8-77d6-4619-98e8-10f1abd37b2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37253,
+        "ovtr:id":"8c1bb8e8-77d6-4619-98e8-10f1abd37b2a",
         "wk:page":"Aqajan_Mahalleh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326520223,
-    "wof:lastmodified":1566715879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqa Mahalleh",
     "wof:parent_id":1108720353,
     "wof:placetype":"locality",

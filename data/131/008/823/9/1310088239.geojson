@@ -26,6 +26,12 @@
     "lbl:bbox":"50.23,31.70574,50.27,31.74574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500032089227: \"9664a5af-07dd-49e8-a387-181d10fe8ddf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14782,
+        "ovtr:id":"9664a5af-07dd-49e8-a387-181d10fe8ddf",
         "wk:page":"Sar_Masjed"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310088239,
-    "wof:lastmodified":1566718775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Masjed",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

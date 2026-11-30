@@ -26,6 +26,12 @@
     "lbl:bbox":"50.49436,31.94004,50.53436,31.98004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329217670989: \"eaa9e911-86f8-4045-b831-2b6e4a80a8dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125032
+        "gn:id":125032,
+        "ovtr:id":"eaa9e911-86f8-4045-b831-2b6e4a80a8dc"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d0173e00b67c005208dc8432a1fac9f",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343964983,
-    "wof:lastmodified":1566716068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamasani",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.826,29.2546,50.866,29.2946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566088532489: \"724ceacd-3fce-4206-be24-43ce436ea5a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142708
+        "gn:id":142708,
+        "ovtr:id":"724ceacd-3fce-4206-be24-43ce436ea5a1"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbab63a2f037ad88f2713a48f1531368",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293545729,
-    "wof:lastmodified":1566716644,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Asgari",
     "wof:parent_id":1108719917,
     "wof:placetype":"locality",

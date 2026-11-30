@@ -26,6 +26,12 @@
     "lbl:bbox":"50.98446,30.44393,51.02446,30.48393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351513740891: \"2354e0de-2a0c-464a-ac92-0366ea3eae44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132038
+        "gn:id":132038,
+        "ovtr:id":"2354e0de-2a0c-464a-ac92-0366ea3eae44"
     },
     "wof:country":"IR",
     "wof:geomhash":"41407062ea6dd39f6b8f6b721015f06e",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310104471,
-    "wof:lastmodified":1566718851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tang-e Hangun",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

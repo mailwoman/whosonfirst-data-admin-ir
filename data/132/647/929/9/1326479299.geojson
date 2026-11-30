@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0612,39.0581,48.1012,39.0981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995331370278: \"9a21eab4-cdd5-4e0b-bc4b-09473da0db54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38202
+        "gn:id":38202,
+        "ovtr:id":"9a21eab4-cdd5-4e0b-bc4b-09473da0db54"
     },
     "wof:country":"IR",
     "wof:geomhash":"c21e6a25468b8050b739981bec498c14",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1326479299,
-    "wof:lastmodified":1566715820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacha Kandi",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

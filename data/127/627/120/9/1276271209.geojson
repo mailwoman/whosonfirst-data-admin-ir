@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2764,38.0018,47.3164,38.0418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393781105802: \"8d17cf75-0c30-4276-b4bd-e2c68dd5ec03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144427,
+        "ovtr:id":"8d17cf75-0c30-4276-b4bd-e2c68dd5ec03",
         "wk:page":"Ajirabad"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1276271209,
-    "wof:lastmodified":1566717235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ajirabad",
     "wof:parent_id":1108720385,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7606,38.807,47.8006,38.847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677395823555: \"ecd026d0-3b3d-4174-9fab-a80e41410b8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13196,
+        "ovtr:id":"ecd026d0-3b3d-4174-9fab-a80e41410b8b",
         "wk:page":"Nasir_Kandi"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225886131,
-    "wof:lastmodified":1566720242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasir Kandi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

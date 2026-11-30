@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4176,36.8261,45.4576,36.8661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747416433221: \"977949c2-6ad3-4717-b55b-42975e280529\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137229,
+        "ovtr:id":"977949c2-6ad3-4717-b55b-42975e280529",
         "wk:page":"Dasht-e_Qureh"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1226345743,
-    "wof:lastmodified":1566720164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dasht-e Qureh",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

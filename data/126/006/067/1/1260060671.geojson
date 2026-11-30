@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0779,27.1229,56.1179,27.1629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898272266795: \"fa3062d7-ee53-45f5-8eb6-e4b0ca1f2a2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136017
+        "gn:id":136017,
+        "ovtr:id":"fa3062d7-ee53-45f5-8eb6-e4b0ca1f2a2c"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e8a71e24632ae147ac52555e0f87259",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260060671,
-    "wof:lastmodified":1566718481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Do Gerdan",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

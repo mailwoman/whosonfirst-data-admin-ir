@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3608,38.7598,45.4008,38.7998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052539380680: \"c41e6a6d-8b65-4b03-ac96-a51b37654b31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6685347
+        "gn:id":6685347,
+        "ovtr:id":"c41e6a6d-8b65-4b03-ac96-a51b37654b31"
     },
     "wof:country":"IR",
     "wof:geomhash":"7992dbd29d6e26c71bf3e8adb615da8b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276701307,
-    "wof:lastmodified":1566717486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahriz-e Pa'in",
     "wof:parent_id":1108720219,
     "wof:placetype":"locality",

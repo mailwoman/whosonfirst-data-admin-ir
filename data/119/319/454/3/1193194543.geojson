@@ -26,6 +26,12 @@
     "lbl:bbox":"54.21831,36.98554,54.25831,37.02554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236500934080: \"c736145f-8ad5-4a5b-b84e-f53fb239704b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7108601
+        "gn:id":7108601,
+        "ovtr:id":"c736145f-8ad5-4a5b-b84e-f53fb239704b"
     },
     "wof:country":"IR",
     "wof:geomhash":"de1c79ab13f602fffa999607f7ff746d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193194543,
-    "wof:lastmodified":1566718363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katuk",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

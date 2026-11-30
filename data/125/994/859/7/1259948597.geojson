@@ -26,6 +26,12 @@
     "lbl:bbox":"51.2343,28.5376,51.2743,28.5776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479142453546: \"521c715d-bdde-41f7-b739-cbac895f529d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":124066,
+        "ovtr:id":"521c715d-bdde-41f7-b739-cbac895f529d",
         "wk:page":"Mian_Kharreh-ye_Bala"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1259948597,
-    "wof:lastmodified":1566719980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Kherreh",
     "wof:parent_id":1108719953,
     "wof:placetype":"locality",

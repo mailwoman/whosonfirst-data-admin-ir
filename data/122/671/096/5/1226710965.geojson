@@ -26,6 +26,12 @@
     "lbl:bbox":"57.35711,29.12603,57.39711,29.16603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044039933598: \"dd070da9-704a-4963-bafe-9ebc91e05ac4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390667
+        "gn:id":390667,
+        "ovtr:id":"dd070da9-704a-4963-bafe-9ebc91e05ac4"
     },
     "wof:country":"IR",
     "wof:geomhash":"f84f2f8237c3abb3b155a47fe1470fd8",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226710965,
-    "wof:lastmodified":1566720308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Shahid Nazari",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

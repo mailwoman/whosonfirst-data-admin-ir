@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8413,29.7357,52.8813,29.7757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392363070990: \"178a048e-9470-46dd-99b9-8435f0c44ecc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390273
+        "gn:id":390273,
+        "ovtr:id":"178a048e-9470-46dd-99b9-8435f0c44ecc"
     },
     "wof:country":"IR",
     "wof:geomhash":"57489446c162873118a8514893f5b2e6",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326620877,
-    "wof:lastmodified":1566715908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolah Siah",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

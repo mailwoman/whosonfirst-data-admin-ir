@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3339,35.98267,47.3739,36.02267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976061446985: \"58855aaf-c7d0-4b30-85f2-5385c67041f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119392,
+        "ovtr:id":"58855aaf-c7d0-4b30-85f2-5385c67041f1",
         "wk:page":"Qeshlaq-e_Sefid"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1226214415,
-    "wof:lastmodified":1566720104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Sefid",
     "wof:parent_id":1108719971,
     "wof:placetype":"locality",

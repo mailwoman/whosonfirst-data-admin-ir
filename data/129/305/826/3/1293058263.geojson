@@ -26,6 +26,12 @@
     "lbl:bbox":"53.24761,35.96758,53.28761,36.00758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627341953436: \"9d086ac1-125a-41bd-b26f-e2945fe93469\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7108077
+        "gn:id":7108077,
+        "ovtr:id":"9d086ac1-125a-41bd-b26f-e2945fe93469"
     },
     "wof:country":"IR",
     "wof:geomhash":"0b684da57c6e502ca7f9dd70169e28ea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293058263,
-    "wof:lastmodified":1566716964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Riz Sar",
     "wof:parent_id":1108720419,
     "wof:placetype":"locality",

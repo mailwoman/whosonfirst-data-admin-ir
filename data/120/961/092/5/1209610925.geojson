@@ -26,6 +26,12 @@
     "lbl:bbox":"49.15155,35.28779,49.19155,35.32779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851539791374: \"682f5ffc-ff55-4071-80d9-cfb7a939423f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115993
+        "gn:id":115993,
+        "ovtr:id":"682f5ffc-ff55-4071-80d9-cfb7a939423f"
     },
     "wof:country":"IR",
     "wof:geomhash":"d42b2214e08bde1d52048a6d05692fad",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209610925,
-    "wof:lastmodified":1566717909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahanjarin",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

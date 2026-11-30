@@ -26,6 +26,12 @@
     "lbl:bbox":"53.6936,36.17177,53.7336,36.21177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109957574812: \"5efd6627-03ce-4ed4-9082-c10b483575ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11087
+        "gn:id":11087,
+        "ovtr:id":"5efd6627-03ce-4ed4-9082-c10b483575ec"
     },
     "wof:country":"IR",
     "wof:geomhash":"2917bc56e815b8ac5100958d500b16a3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293629383,
-    "wof:lastmodified":1566716640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ara'",
     "wof:parent_id":1108720401,
     "wof:placetype":"locality",

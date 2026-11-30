@@ -26,6 +26,12 @@
     "lbl:bbox":"48.99115,34.13481,49.03115,34.17481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035694176512: \"08ef6912-ac08-490f-8a0a-b26e2e3b722e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111483
+        "gn:id":111483,
+        "ovtr:id":"08ef6912-ac08-490f-8a0a-b26e2e3b722e"
     },
     "wof:country":"IR",
     "wof:geomhash":"8b8d84ba44680ecec9b21d0e804389ba",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1225940693,
-    "wof:lastmodified":1566720055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangeneh-ye Bala",
     "wof:parent_id":1108720205,
     "wof:placetype":"locality",

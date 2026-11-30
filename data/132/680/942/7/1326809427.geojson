@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3157,34.6499,47.3557,34.6899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867905672756: \"17cb89ee-eb4e-418e-96e3-c2585f785df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24252
+        "gn:id":24252,
+        "ovtr:id":"17cb89ee-eb4e-418e-96e3-c2585f785df2"
     },
     "wof:country":"IR",
     "wof:geomhash":"02bc77000f430f726325a74a03ad700e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326809427,
-    "wof:lastmodified":1566715568,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abd ol Mohammad",
     "wof:parent_id":1108720371,
     "wof:placetype":"locality",

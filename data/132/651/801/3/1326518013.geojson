@@ -26,6 +26,12 @@
     "lbl:bbox":"58.17739,25.70069,58.21739,25.74069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951895971947: \"6ce84d2a-bd34-4e69-951e-a4bf5bce6e05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43195
+        "gn:id":43195,
+        "ovtr:id":"6ce84d2a-bd34-4e69-951e-a4bf5bce6e05"
     },
     "wof:country":"IR",
     "wof:geomhash":"e33595aa3bede72164c10bb04a149e1b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326518013,
-    "wof:lastmodified":1566715592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dabul",
     "wof:parent_id":1108720077,
     "wof:placetype":"locality",

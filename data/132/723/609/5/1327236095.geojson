@@ -26,6 +26,12 @@
     "lbl:bbox":"50.79895,31.18785,50.83895,31.22785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610830997020: \"ed55779e-4568-4f30-86aa-90841b7cb609\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529457
+        "gn:id":7529457,
+        "ovtr:id":"ed55779e-4568-4f30-86aa-90841b7cb609"
     },
     "wof:country":"IR",
     "wof:geomhash":"04eeb452c26b7013d6040bbf53e5fb0a",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327236095,
-    "wof:lastmodified":1566715721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Bid",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

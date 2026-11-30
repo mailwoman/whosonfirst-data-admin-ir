@@ -26,6 +26,12 @@
     "lbl:bbox":"60.10367,35.45481,60.14367,35.49481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587529675581: \"4d553fc1-7dd5-496b-b5dd-15bd16cb0afe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112847
+        "gn:id":1112847,
+        "ovtr:id":"4d553fc1-7dd5-496b-b5dd-15bd16cb0afe"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c11b627b5508c313ad4e030cfa9f674",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276258295,
-    "wof:lastmodified":1566717401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aman Mohammad",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

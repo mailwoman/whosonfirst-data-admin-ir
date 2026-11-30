@@ -26,6 +26,12 @@
     "lbl:bbox":"58.8991,36.16306,58.9391,36.20306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201122402798: \"d9b6c864-f60a-47dd-8d7f-dfd04cb1476c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,7 +89,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31005
+        "gn:id":31005,
+        "ovtr:id":"d9b6c864-f60a-47dd-8d7f-dfd04cb1476c"
     },
     "wof:country":"IR",
     "wof:geomhash":"ffc80c2b6d9505aaedeeb73823a239ea",
@@ -97,7 +104,7 @@
         }
     ],
     "wof:id":1360014565,
-    "wof:lastmodified":1636495427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adak",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

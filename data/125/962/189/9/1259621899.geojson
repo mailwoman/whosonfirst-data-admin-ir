@@ -27,6 +27,12 @@
     "lbl:bbox":"50.0835,36.0458,50.1235,36.0858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750485557296: \"632bc8ea-f625-4bed-afab-ac6ac973375d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":10061,
+        "ovtr:id":"632bc8ea-f625-4bed-afab-ac6ac973375d",
         "wk:page":"Nowduz"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259621899,
-    "wof:lastmodified":1566719837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowduz",
     "wof:parent_id":1108719789,
     "wof:placetype":"locality",

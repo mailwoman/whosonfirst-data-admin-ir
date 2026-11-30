@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9299,38.0848,47.9699,38.1248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688766855214: \"0252e701-2e56-4103-98f7-0f79fa7a0993\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35693,
+        "ovtr:id":"0252e701-2e56-4103-98f7-0f79fa7a0993",
         "wk:page":"Kaleh_Sar"
     },
     "wof:country":"IR",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259732371,
-    "wof:lastmodified":1566720003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaleh Sar",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

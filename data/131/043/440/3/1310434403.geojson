@@ -26,6 +26,12 @@
     "lbl:bbox":"57.32,35.19463,57.36,35.23463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208578898238: \"adb21d93-a79a-42d6-937d-b0584e2b767d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15779
+        "gn:id":15779,
+        "ovtr:id":"adb21d93-a79a-42d6-937d-b0584e2b767d"
     },
     "wof:country":"IR",
     "wof:geomhash":"2a830408954050ca926339d32601c09b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310434403,
-    "wof:lastmodified":1566718838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barq-e Bala",
     "wof:parent_id":1108719877,
     "wof:placetype":"locality",

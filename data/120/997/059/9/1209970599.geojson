@@ -26,6 +26,12 @@
     "lbl:bbox":"49.61323,33.97857,49.65323,34.01857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202542102062: \"36b45e69-5e31-42f7-a4fe-a890f1b35ce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143202
+        "gn:id":143202,
+        "ovtr:id":"36b45e69-5e31-42f7-a4fe-a890f1b35ce5"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c2143ed203284c2799647aa8933285c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209970599,
-    "wof:lastmodified":1566717730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghil Abad",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

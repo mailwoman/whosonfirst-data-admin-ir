@@ -26,6 +26,12 @@
     "lbl:bbox":"53.24895,36.05579,53.28895,36.09579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027210192694: \"c7aa4c78-4dff-4d83-9365-7a1eb0b26877\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11005
+        "gn:id":11005,
+        "ovtr:id":"c7aa4c78-4dff-4d83-9365-7a1eb0b26877"
     },
     "wof:country":"IR",
     "wof:geomhash":"cad874330a0faa17db4811604ddc6e37",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225789565,
-    "wof:lastmodified":1566720455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miana",
     "wof:parent_id":1108720401,
     "wof:placetype":"locality",

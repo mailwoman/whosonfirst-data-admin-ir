@@ -26,6 +26,12 @@
     "lbl:bbox":"52.35364,36.54377,52.39364,36.58377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010545886342: \"78526b17-ea49-4c94-b5ff-74503619ee9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129105
+        "gn:id":129105,
+        "ovtr:id":"78526b17-ea49-4c94-b5ff-74503619ee9e"
     },
     "wof:country":"IR",
     "wof:geomhash":"e776532482ceaee49ddc4c92d0d8913c",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293728413,
-    "wof:lastmodified":1566717096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalusa",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

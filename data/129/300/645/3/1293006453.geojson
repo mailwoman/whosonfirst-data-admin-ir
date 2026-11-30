@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6505,30.8939,61.6905,30.9339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665537389913: \"00e37aa6-0ba1-4e25-a9dd-807688bf886d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677872
+        "gn:id":6677872,
+        "ovtr:id":"00e37aa6-0ba1-4e25-a9dd-807688bf886d"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc6bbff689240b878f2c4a8f27d15e5d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293006453,
-    "wof:lastmodified":1566716613,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ata Mohammad",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.85164,34.79731,49.89164,34.83731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199472538353: \"590fef0e-c0ce-4f76-8ed0-7de9b175fdb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126203
+        "gn:id":126203,
+        "ovtr:id":"590fef0e-c0ce-4f76-8ed0-7de9b175fdb0"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d4dd9fcb89f5c92e3586853937754c1",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276705213,
-    "wof:lastmodified":1566717483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurian",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

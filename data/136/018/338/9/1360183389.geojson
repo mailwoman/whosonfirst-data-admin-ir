@@ -26,6 +26,12 @@
     "lbl:bbox":"51.165,30.24444,51.205,30.28444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607242784061: \"b0aacc65-578d-4c3f-a0cc-f428ab7feac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133386
+        "gn:id":133386,
+        "ovtr:id":"b0aacc65-578d-4c3f-a0cc-f428ab7feac5"
     },
     "wof:country":"IR",
     "wof:geomhash":"52106bdebade0a106256b10575bd605d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360183389,
-    "wof:lastmodified":1566719058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghurak-e Bala",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

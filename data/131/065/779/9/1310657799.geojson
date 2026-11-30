@@ -26,6 +26,12 @@
     "lbl:bbox":"52.38222,35.22141,52.42222,35.26141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581182938752: \"c3ca0d03-8478-4e58-8815-a375df1b4347\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132318,
+        "ovtr:id":"c3ca0d03-8478-4e58-8815-a375df1b4347",
         "wk:page":"Hajjiabad-e_Atashgah"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310657799,
-    "wof:lastmodified":1566718698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajjiabad",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9101,33.5326,47.9501,33.5726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304071160332: \"7e232ada-9c56-47d2-82b0-dc21a5728b34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139174,
+        "ovtr:id":"7e232ada-9c56-47d2-82b0-dc21a5728b34",
         "wk:page":"Cham_Davud"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1259948321,
-    "wof:lastmodified":1566719980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Davud",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

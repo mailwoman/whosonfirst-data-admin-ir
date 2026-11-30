@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0784,29.1313,51.1184,29.1713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727346847540: \"07d8ada4-3dd3-49a8-962e-8961afc5cc0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130723,
+        "ovtr:id":"07d8ada4-3dd3-49a8-962e-8961afc5cc0a",
         "wk:page":"Isvand"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226718809,
-    "wof:lastmodified":1566720308,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Isvand",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.7319,30.81279,55.7719,30.85279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522634070288: \"d3054274-7e9b-4f58-ad4c-fa177651b1e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":35252
+        "gn:id":35252,
+        "ovtr:id":"d3054274-7e9b-4f58-ad4c-fa177651b1e0"
     },
     "wof:country":"IR",
     "wof:geomhash":"852b788dcfbe105f62c54b21366a7aed",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293151035,
-    "wof:lastmodified":1566716777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jannatabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

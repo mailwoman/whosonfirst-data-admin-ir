@@ -26,6 +26,12 @@
     "lbl:bbox":"48.5474,38.0403,48.5874,38.0803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423066580678: \"4ca5a69d-e263-4db6-8d10-b893be7904b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37728,
+        "ovtr:id":"4ca5a69d-e263-4db6-8d10-b893be7904b3",
         "wk:page":"Qeshlaq-e_Mohammad_Beyk-e_Sofla"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293149649,
-    "wof:lastmodified":1566716834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Mohammad Beyk-e Sofla",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

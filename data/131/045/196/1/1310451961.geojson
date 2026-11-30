@@ -26,6 +26,12 @@
     "lbl:bbox":"57.621,27.8451,57.661,27.8851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211936434514: \"ee74f30c-6605-438a-a7d1-32b9675ad927\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48274
+        "gn:id":48274,
+        "ovtr:id":"ee74f30c-6605-438a-a7d1-32b9675ad927"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e8388294cb9aa43f5f49dd571913cb5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310451961,
-    "wof:lastmodified":1566718802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rashgard",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

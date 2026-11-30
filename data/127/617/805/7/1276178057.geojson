@@ -26,6 +26,12 @@
     "lbl:bbox":"49.00463,33.72902,49.04463,33.76902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025353370534: \"fb0e959a-73e3-4ba8-b5af-323b7f199d24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143294,
+        "ovtr:id":"fb0e959a-73e3-4ba8-b5af-323b7f199d24",
         "wk:page":"Aqa_Jakandi"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276178057,
-    "wof:lastmodified":1566717183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqajkandi",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

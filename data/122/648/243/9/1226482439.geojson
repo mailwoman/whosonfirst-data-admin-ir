@@ -26,6 +26,12 @@
     "lbl:bbox":"53.71523,36.69378,53.75523,36.73378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683735409592: \"c71b0d38-cae7-427d-933b-77819361dab3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125727,
+        "ovtr:id":"c71b0d38-cae7-427d-933b-77819361dab3",
         "wk:page":"Lemrask"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226482439,
-    "wof:lastmodified":1566720366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lemrask",
     "wof:parent_id":1108720019,
     "wof:placetype":"locality",

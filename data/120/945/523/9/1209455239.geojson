@@ -26,6 +26,12 @@
     "lbl:bbox":"52.86333,36.43,52.90333,36.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245132567471: \"f2add13f-8650-4602-8d73-558d9f00ebed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11800
+        "gn:id":11800,
+        "ovtr:id":"f2add13f-8650-4602-8d73-558d9f00ebed"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e996f587f4abf2b306204d6d4b55f80",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209455239,
-    "wof:lastmodified":1566718083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abmal",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

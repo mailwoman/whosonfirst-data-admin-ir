@@ -26,6 +26,12 @@
     "lbl:bbox":"48.22134,36.0354,48.26134,36.0754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079492446279: \"c80efd43-95ed-4dcf-a4ad-5babbacb9c3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135510
+        "gn:id":135510,
+        "ovtr:id":"c80efd43-95ed-4dcf-a4ad-5babbacb9c3b"
     },
     "wof:country":"IR",
     "wof:geomhash":"1023569bad8ada7ec9e81bcd5ac051b4",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1225997621,
-    "wof:lastmodified":1566720262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ebrahimabad",
     "wof:parent_id":1108720135,
     "wof:placetype":"locality",

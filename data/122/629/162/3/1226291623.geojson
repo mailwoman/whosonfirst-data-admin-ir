@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8048,39.1553,47.8448,39.1953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831076598800: \"c387480b-eb92-4738-b54c-c33896042a96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17432
+        "gn:id":17432,
+        "ovtr:id":"c387480b-eb92-4738-b54c-c33896042a96"
     },
     "wof:country":"IR",
     "wof:geomhash":"b692a87e79e8c0e4cba4263a6d0d7db3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226291623,
-    "wof:lastmodified":1566720151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tablgah",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

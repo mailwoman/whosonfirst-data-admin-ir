@@ -26,6 +26,12 @@
     "lbl:bbox":"50.26817,32.44049,50.30817,32.48049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724875424331: \"0a659003-6c60-42dd-90e8-dcac330f7481\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7566071
+        "gn:id":7566071,
+        "ovtr:id":"0a659003-6c60-42dd-90e8-dcac330f7481"
     },
     "wof:country":"IR",
     "wof:geomhash":"924e9016b487003d8b3115315bf25da4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326637019,
-    "wof:lastmodified":1566715899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye `Ali Hoseyn",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

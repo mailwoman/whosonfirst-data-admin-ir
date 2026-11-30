@@ -26,6 +26,12 @@
     "lbl:bbox":"47.13084,38.644,47.17084,38.684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799466101488: \"9b8dbb00-f0ad-4534-8963-0a4bd7c492a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144659,
+        "ovtr:id":"9b8dbb00-f0ad-4534-8963-0a4bd7c492a7",
         "wk:page":"Aghcheh_Qeshlaq-e_Olya,_East_Azerbaijan"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1225786283,
-    "wof:lastmodified":1566720454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqcheh Qeshlaq-e `Olya",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

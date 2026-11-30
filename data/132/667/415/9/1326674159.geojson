@@ -26,6 +26,12 @@
     "lbl:bbox":"52.41045,36.65069,52.45045,36.69069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074100571432: \"0dfdcfbb-3e41-45cf-b573-b62d375e7834\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8844,
+        "ovtr:id":"0dfdcfbb-3e41-45cf-b573-b62d375e7834",
         "wk:page":"Chaksar"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326674159,
-    "wof:lastmodified":1566715614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaksar",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

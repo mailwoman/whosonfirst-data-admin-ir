@@ -26,6 +26,12 @@
     "lbl:bbox":"51.2086,28.2727,51.2486,28.3127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157950020172: \"25d2fcd6-1a0e-4421-a463-6beb89d592a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,6 +77,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":110990,
+        "ovtr:id":"25d2fcd6-1a0e-4421-a463-6beb89d592a8",
         "wk:page":"Zir_Ahak"
     },
     "wof:country":"IR",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1226301189,
-    "wof:lastmodified":1566720393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zir Rahak",
     "wof:parent_id":1108720481,
     "wof:placetype":"locality",

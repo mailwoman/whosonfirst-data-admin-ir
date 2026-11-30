@@ -26,6 +26,12 @@
     "lbl:bbox":"62.6448,26.7285,62.6848,26.7685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768036623423: \"4c10830b-155f-4470-850f-882871e7b5a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114537
+        "gn:id":1114537,
+        "ovtr:id":"4c10830b-155f-4470-850f-882871e7b5a4"
     },
     "wof:country":"IR",
     "wof:geomhash":"d4e1d9354a7d3b3a59a77cd32abc47a0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243073477,
-    "wof:lastmodified":1566719331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Geravani",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

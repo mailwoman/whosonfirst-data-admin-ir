@@ -26,6 +26,12 @@
     "lbl:bbox":"56.5379,28.3349,56.5779,28.3749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832414303105: \"6a544814-02a4-4589-8976-77bd70bbe5ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6986691,
+        "ovtr:id":"6a544814-02a4-4589-8976-77bd70bbe5ed",
         "wk:page":"Mowtowr-e_Baluchha"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1242724665,
-    "wof:lastmodified":1566719459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mowtowr-e Baluchha",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

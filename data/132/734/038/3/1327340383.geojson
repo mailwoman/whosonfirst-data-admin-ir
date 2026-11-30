@@ -26,6 +26,12 @@
     "lbl:bbox":"50.04285,32.48388,50.08285,32.52388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358258235871: \"95649226-631d-4c0a-b7e4-aa9ce963a175\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7566828
+        "gn:id":7566828,
+        "ovtr:id":"95649226-631d-4c0a-b7e4-aa9ce963a175"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8d9949a271efdcc5981b094917e67d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327340383,
-    "wof:lastmodified":1566715764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh `Ali Khan",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.09545,29.19525,57.13545,29.23525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629630120347: \"62208ce8-1ecd-477f-821d-d6662b91fce8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7617078,
+        "ovtr:id":"62208ce8-1ecd-477f-821d-d6662b91fce8",
         "wk:page":"Gowd-e_Gerd"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226188925,
-    "wof:lastmodified":1566720133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Gowd-e Gerdu",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

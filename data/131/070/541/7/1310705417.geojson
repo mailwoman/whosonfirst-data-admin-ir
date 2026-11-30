@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1551,37.63,45.1951,37.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668397866766: \"af63fc02-d93e-4a67-875c-7695c570bb1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18564
+        "gn:id":18564,
+        "ovtr:id":"af63fc02-d93e-4a67-875c-7695c570bb1d"
     },
     "wof:country":"IR",
     "wof:geomhash":"96de09a6c74843d631825c3876432beb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310705417,
-    "wof:lastmodified":1566718656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qahremanlu-ye Sofla",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

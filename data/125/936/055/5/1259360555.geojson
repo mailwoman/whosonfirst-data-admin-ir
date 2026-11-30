@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9138,27.354,56.9538,27.394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351465043732: \"c1145177-abb4-4a7d-9822-8a8addfbe52b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139578
+        "gn:id":139578,
+        "ovtr:id":"c1145177-abb4-4a7d-9822-8a8addfbe52b"
     },
     "wof:country":"IR",
     "wof:geomhash":"43ef35db0a5839cd70050b06aa4ab9d9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259360555,
-    "wof:lastmodified":1566719804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Esma`il",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

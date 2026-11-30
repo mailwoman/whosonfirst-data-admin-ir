@@ -26,6 +26,12 @@
     "lbl:bbox":"61.70955,30.86129,61.74955,30.90129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307774743310: \"6cad9bfd-649a-4b53-9025-e9377f85ea00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114223
+        "gn:id":1114223,
+        "ovtr:id":"6cad9bfd-649a-4b53-9025-e9377f85ea00"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243005697,
-    "wof:lastmodified":1706239891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Ahmad `Ali Khan",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

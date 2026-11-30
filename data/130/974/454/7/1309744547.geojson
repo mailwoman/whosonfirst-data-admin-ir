@@ -26,6 +26,12 @@
     "lbl:bbox":"61.765,30.8492,61.805,30.8892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330046962640: \"3ecbe581-bbd4-4e3a-8259-6ffa478ea808\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114157
+        "gn:id":1114157,
+        "ovtr:id":"3ecbe581-bbd4-4e3a-8259-6ffa478ea808"
     },
     "wof:country":"IR",
     "wof:geomhash":"95cf97c3a9e448a35b965b2ee1ce3cf9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309744547,
-    "wof:lastmodified":1566719272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molla Sharif",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

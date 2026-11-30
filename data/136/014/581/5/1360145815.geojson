@@ -26,6 +26,12 @@
     "lbl:bbox":"55.69994,30.81738,55.73994,30.85738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595127010843: \"6de77f59-f32c-4378-a327-1cba41facdba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123583,
+        "ovtr:id":"6de77f59-f32c-4378-a327-1cba41facdba",
         "wk:page":"Mohammadabad-e_Barkhvordar"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360145815,
-    "wof:lastmodified":1566718998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad-e Barkhvordar",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

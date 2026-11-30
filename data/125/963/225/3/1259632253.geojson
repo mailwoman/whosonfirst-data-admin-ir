@@ -26,6 +26,12 @@
     "lbl:bbox":"47.69667,39.21333,47.73667,39.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416555935060: \"e8d45164-08e9-4466-9e57-1dd748bd2873\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17409
+        "gn:id":17409,
+        "ovtr:id":"e8d45164-08e9-4466-9e57-1dd748bd2873"
     },
     "wof:country":"IR",
     "wof:geomhash":"31146014a3f20d94c8113f4145aff51a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259632253,
-    "wof:lastmodified":1566719850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Boyuk",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

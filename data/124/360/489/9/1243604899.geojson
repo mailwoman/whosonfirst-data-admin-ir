@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8079,32.815,52.8479,32.855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827695367373: \"810a0632-4cb4-41e0-8bf6-e7b8e8c2c6c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":117463,
+        "ovtr:id":"810a0632-4cb4-41e0-8bf6-e7b8e8c2c6c5",
         "wk:page":"Sangij"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243604899,
-    "wof:lastmodified":1566719649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangij",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

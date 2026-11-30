@@ -27,6 +27,12 @@
     "lbl:bbox":"50.0075,31.8775,50.0475,31.9175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544639046418: \"30eb3f3a-d85a-473b-ba0d-89dc71744aa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":120958,
+        "ovtr:id":"30eb3f3a-d85a-473b-ba0d-89dc71744aa1",
         "wk:page":"Pol-e_Abdugh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1243524545,
-    "wof:lastmodified":1566719406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pol-e Abdugh",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

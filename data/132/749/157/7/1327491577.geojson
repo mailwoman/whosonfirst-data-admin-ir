@@ -26,6 +26,12 @@
     "lbl:bbox":"47.69667,34.23,47.73667,34.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038189753122: \"7ffa33e8-5dd4-465f-8c2e-454ec07130cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":786
+        "gn:id":786,
+        "ovtr:id":"7ffa33e8-5dd4-465f-8c2e-454ec07130cf"
     },
     "wof:country":"IR",
     "wof:geomhash":"e7046f10a267cebbe1cda810f2817b77",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327491577,
-    "wof:lastmodified":1566715703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gashur-e Ommid",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

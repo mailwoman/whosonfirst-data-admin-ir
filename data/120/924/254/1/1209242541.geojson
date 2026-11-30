@@ -26,6 +26,12 @@
     "lbl:bbox":"60.37433,35.24791,60.41433,35.28791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056668092299: \"11b7d0b9-8374-484f-bfb5-0279302642be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112622,
+        "ovtr:id":"11b7d0b9-8374-484f-bfb5-0279302642be",
         "wk:page":"Nik_Pey,_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209242541,
-    "wof:lastmodified":1566717818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nik Pey",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

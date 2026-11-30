@@ -26,6 +26,12 @@
     "lbl:bbox":"50.17913,36.75398,50.21913,36.79398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609316494923: \"b1295392-105c-4eb9-973e-644081841c1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7621918
+        "gn:id":7621918,
+        "ovtr:id":"b1295392-105c-4eb9-973e-644081841c1b"
     },
     "wof:country":"IR",
     "wof:geomhash":"3b1e7dd1a419439f630edbb49ab0566b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242762505,
-    "wof:lastmodified":1566719691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barchaleh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

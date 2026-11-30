@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6937,37.7468,48.7337,37.7868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599135094162: \"a7b64097-50a1-44dd-94aa-9d87d52d9d41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6743885
+        "gn:id":6743885,
+        "ovtr:id":"a7b64097-50a1-44dd-94aa-9d87d52d9d41"
     },
     "wof:country":"IR",
     "wof:geomhash":"f4efd404e5a2b15b45275b640c3ae440",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327423889,
-    "wof:lastmodified":1566715992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sardakhaneh-ye Posht",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

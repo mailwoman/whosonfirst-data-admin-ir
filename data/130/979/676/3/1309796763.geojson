@@ -26,6 +26,12 @@
     "lbl:bbox":"54.485,28.6478,54.525,28.6878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766960020383: \"0587120d-7a41-4663-b7ee-a5e4597624da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6976813
+        "gn:id":6976813,
+        "ovtr:id":"0587120d-7a41-4663-b7ee-a5e4597624da"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e7392aaa797819f86e4006087b55910",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309796763,
-    "wof:lastmodified":1566719192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khun Gav",
     "wof:parent_id":1108719939,
     "wof:placetype":"locality",

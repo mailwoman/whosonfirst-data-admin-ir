@@ -26,6 +26,12 @@
     "lbl:bbox":"60.8471,27.2053,60.8871,27.2453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658928823967: \"b6b85ca1-5275-4806-85d6-ccd51feb8cbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7028269
+        "gn:id":7028269,
+        "ovtr:id":"b6b85ca1-5275-4806-85d6-ccd51feb8cbe"
     },
     "wof:country":"IR",
     "wof:geomhash":"4588e2bc63a43097091524029c48eef2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242970877,
-    "wof:lastmodified":1566719737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowkar",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

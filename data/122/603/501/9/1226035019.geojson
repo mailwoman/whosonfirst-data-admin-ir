@@ -26,6 +26,12 @@
     "lbl:bbox":"48.71215,37.84375,48.75215,37.88375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552503968301: \"75531c33-6ce9-407f-89b4-a4bed505bb11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6743871,
+        "ovtr:id":"75531c33-6ce9-407f-89b4-a4bed505bb11",
         "wk:page":"Asb_Sara"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226035019,
-    "wof:lastmodified":1566720206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukatasht",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

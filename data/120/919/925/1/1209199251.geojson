@@ -26,6 +26,12 @@
     "lbl:bbox":"48.81333,37.99667,48.85333,38.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591091024328: \"e4c38ba8-5a35-4dc2-a0e5-e52c4c2bcb16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37992
+        "gn:id":37992,
+        "ovtr:id":"e4c38ba8-5a35-4dc2-a0e5-e52c4c2bcb16"
     },
     "wof:country":"IR",
     "wof:geomhash":"345744c66a754c45f25029eeb671372a",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209199251,
-    "wof:lastmodified":1566718094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anbuh-e Mashayekh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4595,37.4277,47.4995,37.4677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242978220824: \"540a6f40-20bf-4e20-b314-d7155a4d2a65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119824,
+        "ovtr:id":"540a6f40-20bf-4e20-b314-d7155a4d2a65",
         "wk:page":"Qarajeh_Qaya"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1243013505,
-    "wof:lastmodified":1566719386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarajeh Qayah",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

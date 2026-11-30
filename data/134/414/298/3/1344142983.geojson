@@ -26,6 +26,12 @@
     "lbl:bbox":"45.84667,34.49667,45.88667,34.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995704245298: \"273b6cfe-41d6-464e-9ff7-3bf90e2f47d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25359
+        "gn:id":25359,
+        "ovtr:id":"273b6cfe-41d6-464e-9ff7-3bf90e2f47d3"
     },
     "wof:country":"IR",
     "wof:geomhash":"a874486defb1a9d49aaeb4a5a81d6289",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344142983,
-    "wof:lastmodified":1566716162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Sadeq",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.983,37.6944,49.023,37.7344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361104756585: \"df473651-10ef-4e63-8275-8df42d2d14ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144314,
+        "ovtr:id":"df473651-10ef-4e63-8275-8df42d2d14ab",
         "wk:page":"Alalan-e_Qadim"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1209700537,
-    "wof:lastmodified":1566717778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gilak Mahalleh",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

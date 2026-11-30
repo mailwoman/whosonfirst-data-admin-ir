@@ -26,6 +26,12 @@
     "lbl:bbox":"57.33747,34.72496,57.37747,34.76496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933828028855: \"60e30b31-88d6-44cb-85c2-7413dc533c31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":30218,
+        "ovtr:id":"60e30b31-88d6-44cb-85c2-7413dc533c31",
         "wk:page":"Karkas_Ab"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243592337,
-    "wof:lastmodified":1566719614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkas Ow",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

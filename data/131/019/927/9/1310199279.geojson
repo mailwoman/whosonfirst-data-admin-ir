@@ -26,6 +26,12 @@
     "lbl:bbox":"52.7734,28.6276,52.8134,28.6676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086462450683: \"4c15d942-f1bf-4db5-8994-b224fcc7a0d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6907791
+        "gn:id":6907791,
+        "ovtr:id":"4c15d942-f1bf-4db5-8994-b224fcc7a0d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"8db8f1f5d68f0331031731218f9f8384",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310199279,
-    "wof:lastmodified":1566718862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalat-e Zanguyeh",
     "wof:parent_id":1108720009,
     "wof:placetype":"locality",

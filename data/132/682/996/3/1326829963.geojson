@@ -26,6 +26,12 @@
     "lbl:bbox":"61.41243,26.18022,61.45243,26.22022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108495770899: \"5275b770-889d-43f9-903b-a649483a98b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7319453
+        "gn:id":7319453,
+        "ovtr:id":"5275b770-889d-43f9-903b-a649483a98b5"
     },
     "wof:country":"IR",
     "wof:geomhash":"6596908b57ac5f807f6d551929812e54",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326829963,
-    "wof:lastmodified":1566715791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shekar Jangal",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

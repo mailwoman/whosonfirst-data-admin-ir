@@ -26,6 +26,12 @@
     "lbl:bbox":"57.9079,29.0186,57.9479,29.0586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955047712971: \"1b8d1d4e-fe78-46f0-90a9-43a68c304ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400595
+        "gn:id":400595,
+        "ovtr:id":"1b8d1d4e-fe78-46f0-90a9-43a68c304ea2"
     },
     "wof:country":"IR",
     "wof:geomhash":"132d6fcbb0ff2a5fd3c3d100c4b38764",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360035565,
-    "wof:lastmodified":1566719105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahn Sir",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

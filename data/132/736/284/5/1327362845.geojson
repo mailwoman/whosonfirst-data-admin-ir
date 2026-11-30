@@ -26,6 +26,12 @@
     "lbl:bbox":"58.59789,35.98814,58.63789,36.02814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768939052034: \"bb059c6b-6b94-4c17-817a-9d0b24d50185\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31473
+        "gn:id":31473,
+        "ovtr:id":"bb059c6b-6b94-4c17-817a-9d0b24d50185"
     },
     "wof:country":"IR",
     "wof:geomhash":"610829afc6e4874bd56d7f6d1f96b83c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327362845,
-    "wof:lastmodified":1566715493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghju",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

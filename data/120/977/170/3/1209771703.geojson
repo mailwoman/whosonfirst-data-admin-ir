@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7347,33.4582,47.7747,33.4982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797106611882: \"ff792062-005d-42fb-959f-250d36d69153\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141443,
+        "ovtr:id":"ff792062-005d-42fb-959f-250d36d69153",
         "wk:page":"Baraftab-e_Seyd_Mohammad"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1209771703,
-    "wof:lastmodified":1566717766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Aftab Chah Seyyed Mohammad",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

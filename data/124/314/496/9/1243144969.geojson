@@ -26,6 +26,12 @@
     "lbl:bbox":"48.86475,31.96334,48.90475,32.00334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141918229953: \"a219ca1b-aaa8-45ed-b812-27c092e87843\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42429
+        "gn:id":42429,
+        "ovtr:id":"a219ca1b-aaa8-45ed-b812-27c092e87843"
     },
     "wof:country":"IR",
     "wof:geomhash":"316255bb3a1352dd14b6b1ef0672acb3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243144969,
-    "wof:lastmodified":1566719602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Konar",
     "wof:parent_id":1108720457,
     "wof:placetype":"locality",

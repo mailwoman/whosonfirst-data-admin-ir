@@ -26,6 +26,12 @@
     "lbl:bbox":"52.238,36.46351,52.278,36.50351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601086802688: \"585b101d-8ffb-4961-a3f2-82787f20eda2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8017
+        "gn:id":8017,
+        "ovtr:id":"585b101d-8ffb-4961-a3f2-82787f20eda2"
     },
     "wof:country":"IR",
     "wof:geomhash":"c56723cac11e4ea2e232c366208fa598",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343601595,
-    "wof:lastmodified":1566716412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galun",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

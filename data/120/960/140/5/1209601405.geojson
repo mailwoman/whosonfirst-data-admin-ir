@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5277,34.4715,46.5677,34.5115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803124046633: \"8eeec5cf-3e86-4c84-901a-e96b39366340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24255
+        "gn:id":24255,
+        "ovtr:id":"8eeec5cf-3e86-4c84-901a-e96b39366340"
     },
     "wof:country":"IR",
     "wof:geomhash":"1cd90d70eb4e1eb5003cb7a26ed60854",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209601405,
-    "wof:lastmodified":1566717968,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abbasabad-e Kol Kol",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

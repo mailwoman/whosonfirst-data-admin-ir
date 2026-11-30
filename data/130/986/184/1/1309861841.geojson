@@ -26,6 +26,12 @@
     "lbl:bbox":"47.371,33.4859,47.411,33.5259",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980248894022: \"37cd9ae2-8fa5-4040-b349-7e5c88d38ced\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28232
+        "gn:id":28232,
+        "ovtr:id":"37cd9ae2-8fa5-4040-b349-7e5c88d38ced"
     },
     "wof:country":"IR",
     "wof:geomhash":"72ab006274395c849fa2987a024a0fb2",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309861841,
-    "wof:lastmodified":1566719306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabud Abu ol Vafa'",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

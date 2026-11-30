@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12863,32.68693,59.16863,32.72693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334472094378: \"7e235f0e-57a3-40b2-be63-493b3f459ee0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134805
+        "gn:id":134805,
+        "ovtr:id":"7e235f0e-57a3-40b2-be63-493b3f459ee0"
     },
     "wof:country":"IR",
     "wof:geomhash":"3af19cec6bb8e015e795b2a53aeebc54",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242607247,
-    "wof:lastmodified":1566719516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Feriz",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

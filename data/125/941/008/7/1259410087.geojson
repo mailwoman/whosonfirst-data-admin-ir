@@ -26,6 +26,12 @@
     "lbl:bbox":"57.34107,37.46747,57.38107,37.50747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302653379364: \"e521349c-a115-46a9-a0d0-0572690bdf6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40849
+        "gn:id":40849,
+        "ovtr:id":"e521349c-a115-46a9-a0d0-0572690bdf6b"
     },
     "wof:country":"IR",
     "wof:geomhash":"55f76485038d68d42c93bf9cc88f1ac8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259410087,
-    "wof:lastmodified":1566719899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Ma`sumi",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

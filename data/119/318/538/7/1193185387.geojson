@@ -26,6 +26,12 @@
     "lbl:bbox":"48.27056,35.96514,48.31056,36.00514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838807294910: \"9fc2febe-28f8-4f57-bf51-c14a556bb01d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129867
+        "gn:id":129867,
+        "ovtr:id":"9fc2febe-28f8-4f57-bf51-c14a556bb01d"
     },
     "wof:country":"IR",
     "wof:geomhash":"9f02f32808252c9db471045637c47eec",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1193185387,
-    "wof:lastmodified":1566718331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachal Alu",
     "wof:parent_id":1108720135,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.80617,36.41383,52.84617,36.45383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665675330587: \"b0f04352-d821-4828-8318-531b7569aac0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11244,
+        "ovtr:id":"b0f04352-d821-4828-8318-531b7569aac0",
         "wk:page":"Sukhteh_Kola"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260019999,
-    "wof:lastmodified":1566718475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukhteh Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

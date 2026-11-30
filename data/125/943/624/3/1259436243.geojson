@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48717,36.5011,52.52717,36.5411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054569208376: \"d2e13fa4-0ed3-4d2c-81e6-72bccf4479b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11223
+        "gn:id":11223,
+        "ovtr:id":"d2e13fa4-0ed3-4d2c-81e6-72bccf4479b5"
     },
     "wof:country":"IR",
     "wof:geomhash":"73162d26cdbb48ffb8a5d6e7c8ffdc5b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259436243,
-    "wof:lastmodified":1566720032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tana Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

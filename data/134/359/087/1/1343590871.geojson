@@ -26,6 +26,12 @@
     "lbl:bbox":"59.2096,32.69045,59.2496,32.73045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414626716946: \"d20afdb4-6272-4cf5-941a-f103ce1535bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135044
+        "gn:id":135044,
+        "ovtr:id":"d20afdb4-6272-4cf5-941a-f103ce1535bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"6383bfeb4071c1cbd6ba37d65c66b500",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343590871,
-    "wof:lastmodified":1566716340,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Eylaki-ye Pa'in",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

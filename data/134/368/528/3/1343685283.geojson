@@ -26,6 +26,12 @@
     "lbl:bbox":"60.5065,30.9571,60.5465,30.9971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003625270544: \"f196ec12-b0b2-4875-ade9-bb903057136d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159660
+        "gn:id":1159660,
+        "ovtr:id":"f196ec12-b0b2-4875-ade9-bb903057136d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7db546fe7c2b1cefe0f3b7481e86c655",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343685283,
-    "wof:lastmodified":1566716362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefidabeh",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

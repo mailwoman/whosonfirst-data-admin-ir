@@ -26,6 +26,12 @@
     "lbl:bbox":"58.75421,36.17014,58.79421,36.21014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711568892412: \"a118d521-8626-413b-b808-e9aeb9601e0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":31306,
+        "ovtr:id":"a118d521-8626-413b-b808-e9aeb9601e0b",
         "wk:page":"Rahimabad,_Rivand"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343987591,
-    "wof:lastmodified":1566716082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahimabad",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.756,36.38726,47.796,36.42726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332512965431: \"9493d1e8-63f2-41e9-8bee-d4b143c37c19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26879
+        "gn:id":26879,
+        "ovtr:id":"9493d1e8-63f2-41e9-8bee-d4b143c37c19"
     },
     "wof:country":"IR",
     "wof:geomhash":"e173bd6f1eb1d4b9d22eab2c66e25402",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259626371,
-    "wof:lastmodified":1566719839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaf Gol",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.05623,36.54751,55.09623,36.58751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559108548371: \"e0c3190c-0c9b-45c0-83d4-95563644be12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39844
+        "gn:id":39844,
+        "ovtr:id":"e0c3190c-0c9b-45c0-83d4-95563644be12"
     },
     "wof:country":"IR",
     "wof:geomhash":"010a9830fa59a38fa6f4082c1e4d27b3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1277042971,
-    "wof:lastmodified":1566717391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qahej-e Sofla",
     "wof:parent_id":1108720441,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.5761,36.6472,45.6161,36.6872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757688251374: \"8e933145-e9ab-44df-a443-012dd28387b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,6 +75,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3410,
+        "ovtr:id":"8e933145-e9ab-44df-a443-012dd28387b1",
         "wk:page":"Salim_Saghul"
     },
     "wof:country":"IR",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1259497061,
-    "wof:lastmodified":1566719922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salim Saghlu",
     "wof:parent_id":1108720193,
     "wof:placetype":"locality",

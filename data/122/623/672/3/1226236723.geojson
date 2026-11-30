@@ -26,6 +26,12 @@
     "lbl:bbox":"53.34149,27.25413,53.38149,27.29413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595281529912: \"c3f70926-053f-495b-afcf-42627da4f7ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":133485,
+        "ovtr:id":"c3f70926-053f-495b-afcf-42627da4f7ab",
         "wk:page":"Gazdan-e_Abbas_Abdollah"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226236723,
-    "wof:lastmodified":1566720323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazdan-e Sheykh",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

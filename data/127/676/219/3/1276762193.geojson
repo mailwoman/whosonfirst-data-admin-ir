@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7725,31.1247,61.8125,31.1647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929640271154: \"d0a61623-b1d3-4f2e-a28a-8b3fcab07097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161297
+        "gn:id":1161297,
+        "ovtr:id":"d0a61623-b1d3-4f2e-a28a-8b3fcab07097"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b5f3f05359927ff94bbce951615c3ad",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276762193,
-    "wof:lastmodified":1566717414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dust Mohammad Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

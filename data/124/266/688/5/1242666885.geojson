@@ -26,6 +26,12 @@
     "lbl:bbox":"47.90145,35.46294,47.94145,35.50294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221596568564: \"8d9b088a-25d5-4e01-9097-8206002cc80b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130797,
+        "ovtr:id":"8d9b088a-25d5-4e01-9097-8206002cc80b",
         "wk:page":"Ilanlu"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242666885,
-    "wof:lastmodified":1566719488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilanlu",
     "wof:parent_id":1108720087,
     "wof:placetype":"locality",

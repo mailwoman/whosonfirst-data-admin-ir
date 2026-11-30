@@ -26,6 +26,12 @@
     "lbl:bbox":"51.28723,30.18419,51.32723,30.22419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185121295780: \"35a48d27-e666-47ac-8222-1415e751b7e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133969
+        "gn:id":133969,
+        "ovtr:id":"35a48d27-e666-47ac-8222-1415e751b7e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"f5bdef249cba2ca10a731a786ad63cc9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242964205,
-    "wof:lastmodified":1566719719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garrmish",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

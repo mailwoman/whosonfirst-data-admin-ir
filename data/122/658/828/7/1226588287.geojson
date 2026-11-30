@@ -26,6 +26,12 @@
     "lbl:bbox":"52.43173,36.46458,52.47173,36.50458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472352098454: \"f4817ff9-035b-4112-bdb5-7bbf94c1d5c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8832
+        "gn:id":8832,
+        "ovtr:id":"f4817ff9-035b-4112-bdb5-7bbf94c1d5c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"c2b5aae081743baef18a3576e51426d0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226588287,
-    "wof:lastmodified":1566720193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darvish Kheyl",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

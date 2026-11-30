@@ -26,6 +26,12 @@
     "lbl:bbox":"54.59772,37.07236,54.63772,37.11236",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668652265107: \"e8daca7f-1bb8-44cb-83e9-eaabfe57b56b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":138403,
+        "ovtr:id":"e8daca7f-1bb8-44cb-83e9-eaabfe57b56b",
         "wk:page":"Chin_Sebili"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1209767267,
-    "wof:lastmodified":1566717866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chin Suli",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

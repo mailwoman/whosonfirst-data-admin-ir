@@ -27,6 +27,12 @@
     "lbl:bbox":"45.1353,36.6144,45.1753,36.6544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000075121319: \"1faf6274-65ba-4655-8d87-7881a8f6ff34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3341
+        "gn:id":3341,
+        "ovtr:id":"1faf6274-65ba-4655-8d87-7881a8f6ff34"
     },
     "wof:country":"IR",
     "wof:geomhash":"4c49534d87dc04485ed1543b339618ad",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310115037,
-    "wof:lastmodified":1566718821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gargask",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

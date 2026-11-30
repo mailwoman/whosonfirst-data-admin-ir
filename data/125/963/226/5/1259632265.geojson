@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2399,38.6151,48.2799,38.6551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814931495159: \"9749addc-aef1-49d8-af97-5e914087f687\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38042
+        "gn:id":38042,
+        "ovtr:id":"9749addc-aef1-49d8-af97-5e914087f687"
     },
     "wof:country":"IR",
     "wof:geomhash":"c218e8a38f9d6b9a08ccea4163ce60ef",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259632265,
-    "wof:lastmodified":1566719847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Bolagh-e Pa'in",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

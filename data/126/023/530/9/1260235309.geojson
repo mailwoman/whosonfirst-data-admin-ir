@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1919,37.2218,47.2319,37.2618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398381442359: \"c9562f4e-a675-4225-923c-b4eddd875efc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22704,
+        "ovtr:id":"c9562f4e-a675-4225-923c-b4eddd875efc",
         "wk:page":"Gugala"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260235309,
-    "wof:lastmodified":1566718389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gu Ala",
     "wof:parent_id":1108720055,
     "wof:placetype":"locality",

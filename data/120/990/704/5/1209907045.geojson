@@ -26,6 +26,12 @@
     "lbl:bbox":"52.7456,30.05201,52.7856,30.09201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837767794195: \"986f1a0d-c3cb-40aa-881a-2a91ef2c0ee9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44881
+        "gn:id":44881,
+        "ovtr:id":"986f1a0d-c3cb-40aa-881a-2a91ef2c0ee9"
     },
     "wof:country":"IR",
     "wof:geomhash":"a9cf2135034030aa785715d7022a84b8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209907045,
-    "wof:lastmodified":1566717737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad Sar Tavileh",
     "wof:parent_id":1108720223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.37103,36.52735,52.41103,36.56735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113773544319: \"9bb52278-3aed-4240-b80f-56b4e28b67eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8638
+        "gn:id":8638,
+        "ovtr:id":"9bb52278-3aed-4240-b80f-56b4e28b67eb"
     },
     "wof:country":"IR",
     "wof:geomhash":"48f022c86b360cb8e5488d16429f6d52",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292945069,
-    "wof:lastmodified":1566716717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rafi`abad",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

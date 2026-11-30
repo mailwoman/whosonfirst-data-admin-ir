@@ -26,6 +26,12 @@
     "lbl:bbox":"56.37177,30.84114,56.41177,30.88114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600023942734: \"22421e5f-ab37-4880-bcb7-cb0b44733ab0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":35480
+        "gn:id":35480,
+        "ovtr:id":"22421e5f-ab37-4880-bcb7-cb0b44733ab0"
     },
     "wof:country":"IR",
     "wof:geomhash":"97b6fd5cd14e6344306a2116ab47d3ac",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225894679,
-    "wof:lastmodified":1566720251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Fayyaz",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

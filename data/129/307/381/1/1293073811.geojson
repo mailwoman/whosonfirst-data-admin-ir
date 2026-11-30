@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1166,30.5755,50.1566,30.6155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690704993657: \"d182ca9d-e614-4893-a168-3e461e00fda7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139553
+        "gn:id":139553,
+        "ovtr:id":"d182ca9d-e614-4893-a168-3e461e00fda7"
     },
     "wof:country":"IR",
     "wof:geomhash":"954a52296912e6196e347496be11bfae",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293073811,
-    "wof:lastmodified":1566716607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Marin",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

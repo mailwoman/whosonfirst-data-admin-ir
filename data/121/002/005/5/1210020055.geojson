@@ -26,6 +26,12 @@
     "lbl:bbox":"44.3903,39.2874,44.4303,39.3274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087468637110: \"ef477faf-50e6-4905-a697-b110e0422e0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13951
+        "gn:id":13951,
+        "ovtr:id":"ef477faf-50e6-4905-a697-b110e0422e0d"
     },
     "wof:country":"IR",
     "wof:geomhash":"3944559c157b3db607e1d84f146dd509",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1210020055,
-    "wof:lastmodified":1566718183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Kandi",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

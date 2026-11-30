@@ -26,6 +26,12 @@
     "lbl:bbox":"50.37768,30.97517,50.41768,31.01517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970612784369: \"c4532a8e-95b6-4e19-a2a7-a39ec10e9b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":433437
+        "gn:id":433437,
+        "ovtr:id":"c4532a8e-95b6-4e19-a2a7-a39ec10e9b4f"
     },
     "wof:country":"IR",
     "wof:geomhash":"a5604aa015b941022a059876229deea5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310599909,
-    "wof:lastmodified":1566718894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malmula-ye Pa'in",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

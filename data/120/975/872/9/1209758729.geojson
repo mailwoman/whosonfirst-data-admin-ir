@@ -26,6 +26,12 @@
     "lbl:bbox":"47.46144,36.5091,47.50144,36.5491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192074002760: \"1e3ceaec-6ad6-41d7-90c0-8b172ed51514\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124115
+        "gn:id":124115,
+        "ovtr:id":"1e3ceaec-6ad6-41d7-90c0-8b172ed51514"
     },
     "wof:country":"IR",
     "wof:geomhash":"e520aeece0fcb7bcc4879a7547420931",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209758729,
-    "wof:lastmodified":1566718142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mianaj",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

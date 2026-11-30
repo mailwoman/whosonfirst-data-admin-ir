@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0798,34.093,47.1198,34.133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277610409321: \"5b362da7-bd9f-4660-bfb4-6aba71178b91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23763
+        "gn:id":23763,
+        "ovtr:id":"5b362da7-bd9f-4660-bfb4-6aba71178b91"
     },
     "wof:country":"IR",
     "wof:geomhash":"15ca9a7b54c94563e912dba1e38243d1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309691373,
-    "wof:lastmodified":1566719256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karvaneh-ye `Olya",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

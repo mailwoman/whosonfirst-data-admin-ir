@@ -26,6 +26,12 @@
     "lbl:bbox":"51.43684,30.27094,51.47684,30.31094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265181411024: \"e37df4fb-1e97-495a-b543-26a0a13781e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":46754
+        "gn:id":46754,
+        "ovtr:id":"e37df4fb-1e97-495a-b543-26a0a13781e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"0980f349c59d9e69ef70752bb04b5f79",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310492383,
-    "wof:lastmodified":1566718683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khong-e Pir Sabz",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

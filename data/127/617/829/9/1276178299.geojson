@@ -26,6 +26,12 @@
     "lbl:bbox":"45.7628,37.8452,45.8028,37.8852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412098774593: \"ec42a1dc-0458-49a6-b995-784d42baf04c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127021,
+        "ovtr:id":"ec42a1dc-0458-49a6-b995-784d42baf04c",
         "wk:page":"Khorkhora"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276178299,
-    "wof:lastmodified":1566717180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowr Khowr",
     "wof:parent_id":1108720293,
     "wof:placetype":"locality",

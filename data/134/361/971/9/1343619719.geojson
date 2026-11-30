@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8942,33.6021,48.9342,33.6421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574647787654: \"21b90df7-46b2-4041-a99e-e36c35c36e71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126817
+        "gn:id":126817,
+        "ovtr:id":"21b90df7-46b2-4041-a99e-e36c35c36e71"
     },
     "wof:country":"IR",
     "wof:geomhash":"279b1c539cf593e4c15e8c988439b15f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343619719,
-    "wof:lastmodified":1566716327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galanganeh",
     "wof:parent_id":1108719973,
     "wof:placetype":"locality",

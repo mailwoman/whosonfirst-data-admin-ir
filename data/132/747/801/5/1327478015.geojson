@@ -26,6 +26,12 @@
     "lbl:bbox":"52.84053,36.52649,52.88053,36.56649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412648340755: \"a7f6c7d8-f86f-43f5-b4f4-766e49d11386\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11186
+        "gn:id":11186,
+        "ovtr:id":"a7f6c7d8-f86f-43f5-b4f4-766e49d11386"
     },
     "wof:country":"IR",
     "wof:geomhash":"5779949bfc6ea851a61fe2332c0e4eeb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327478015,
-    "wof:lastmodified":1566715702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

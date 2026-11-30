@@ -26,6 +26,12 @@
     "lbl:bbox":"44.6856,37.705,44.7256,37.745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693067372646: \"28ebcdf8-a33e-491e-a064-add7a6e930ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20950
+        "gn:id":20950,
+        "ovtr:id":"28ebcdf8-a33e-491e-a064-add7a6e930ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"f8ceeb3e7ccff69da410e4bfe278dee3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225848649,
-    "wof:lastmodified":1566720465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gondak-e Molla",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

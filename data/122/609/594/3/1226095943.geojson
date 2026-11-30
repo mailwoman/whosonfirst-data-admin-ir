@@ -26,6 +26,12 @@
     "lbl:bbox":"48.99131,33.88998,49.03131,33.92998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759352150775: \"186df089-7a94-4cac-9f22-22c280bde766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133072
+        "gn:id":133072,
+        "ovtr:id":"186df089-7a94-4cac-9f22-22c280bde766"
     },
     "wof:country":"IR",
     "wof:geomhash":"c5f26ed2bc9b39bfbe381920ef505af0",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226095943,
-    "wof:lastmodified":1566720441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolah Jub",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

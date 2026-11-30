@@ -26,6 +26,12 @@
     "lbl:bbox":"47.54209,36.48105,47.58209,36.52105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843135646919: \"bc8ea1f8-9a39-4f1b-8f5d-93133d7fca4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26703
+        "gn:id":26703,
+        "ovtr:id":"bc8ea1f8-9a39-4f1b-8f5d-93133d7fca4b"
     },
     "wof:country":"IR",
     "wof:geomhash":"f3091ca3f1d8cf6d0772ab03c058d7f4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209167259,
-    "wof:lastmodified":1566718021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khezer Shah",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

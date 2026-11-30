@@ -26,6 +26,12 @@
     "lbl:bbox":"60.13369,26.62291,60.17369,26.66291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344187666236: \"2313a4f1-4eb3-4f06-819a-8417b8bcfd2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161058
+        "gn:id":1161058,
+        "ovtr:id":"2313a4f1-4eb3-4f06-819a-8417b8bcfd2b"
     },
     "wof:country":"IR",
     "wof:geomhash":"e3aa231630ddfc8dbc9c212a69d90844",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1310429083,
-    "wof:lastmodified":1566718797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gushan",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.46913,35.22745,47.50913,35.26745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514890952341: \"5557a2fa-199c-4915-ab76-ed7a5c11eb37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":4360,
+        "ovtr:id":"5557a2fa-199c-4915-ab76-ed7a5c11eb37",
         "wk:page":"Tahmasb_Qoli"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1310287043,
-    "wof:lastmodified":1566718848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahmasb Qoli",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

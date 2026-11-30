@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3968,33.5413,52.4368,33.5813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923402384852: \"49a35876-84fc-4271-b834-669eb9dd64c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141489,
+        "ovtr:id":"49a35876-84fc-4271-b834-669eb9dd64c8",
         "wk:page":"Baqerabad,_Zavareh"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327381319,
-    "wof:lastmodified":1566715508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baqerabad",
     "wof:parent_id":1108719825,
     "wof:placetype":"locality",

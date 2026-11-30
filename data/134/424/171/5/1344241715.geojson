@@ -26,6 +26,12 @@
     "lbl:bbox":"50.12462,37.35824,50.16462,37.39824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627792551637: \"7ecb7aef-9917-43ff-8365-d39b714e1e45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28624,
+        "ovtr:id":"7ecb7aef-9917-43ff-8365-d39b714e1e45",
         "wk:page":"Mohsenabad-e_Pain"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1344241715,
-    "wof:lastmodified":1566716179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Mahalleh-ye Mohsenabad",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

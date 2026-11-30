@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8741,39.6375,47.9141,39.6775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218485639566: \"6b2369fa-a8bd-43c3-bae7-8c32b1714182\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388969
+        "gn:id":388969,
+        "ovtr:id":"6b2369fa-a8bd-43c3-bae7-8c32b1714182"
     },
     "wof:country":"IR",
     "wof:geomhash":"66bdba58bab6c28acc8081b07e27564b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259839081,
-    "wof:lastmodified":1566719883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Rezalu",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

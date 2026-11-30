@@ -26,6 +26,12 @@
     "lbl:bbox":"47.84158,35.04327,47.88158,35.08327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341349292110: \"084ce254-ae6f-4da9-804a-48db0d1f0f95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124161
+        "gn:id":124161,
+        "ovtr:id":"084ce254-ae6f-4da9-804a-48db0d1f0f95"
     },
     "wof:country":"IR",
     "wof:geomhash":"692bff7d6c9e85a53ccc2bf1244e0ea4",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259354857,
-    "wof:lastmodified":1566719960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohim-e `Olya",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.59195,32.28771,48.63195,32.32771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149802455079: \"2280c48f-ced6-4696-8080-f143be65bfcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117205
+        "gn:id":117205,
+        "ovtr:id":"2280c48f-ced6-4696-8080-f143be65bfcf"
     },
     "wof:country":"IR",
     "wof:geomhash":"f2365831e9a3e2a6b0b5827e4a08c03b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327203933,
-    "wof:lastmodified":1566716016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Bisheh",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

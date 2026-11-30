@@ -27,6 +27,12 @@
     "lbl:bbox":"47.0335,38.3666,47.0735,38.4066",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841386059985: \"dfffb1c0-886a-4933-a101-cb153b2e1f01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,6 +78,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13324,
+        "ovtr:id":"dfffb1c0-886a-4933-a101-cb153b2e1f01",
         "wk:page":"Kaqalaq"
     },
     "wof:country":"IR",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1276701299,
-    "wof:lastmodified":1566717483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaqaleq",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.48925,27.28346,54.52925,27.32346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286839656043: \"0be40445-0a75-40a1-88bb-cebc88d6d4f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132771
+        "gn:id":132771,
+        "ovtr:id":"0be40445-0a75-40a1-88bb-cebc88d6d4f7"
     },
     "wof:country":"IR",
     "wof:geomhash":"cefacec0fa8e09f20671afa2876686b6",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243251415,
-    "wof:lastmodified":1566719611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gowd Gaz",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

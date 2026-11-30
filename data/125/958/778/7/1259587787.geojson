@@ -26,6 +26,12 @@
     "lbl:bbox":"50.27788,30.94995,50.31788,30.98995",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600917994638: \"2d8cff61-68c8-4074-97e9-2b4945eac802\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729637
+        "gn:id":6729637,
+        "ovtr:id":"2d8cff61-68c8-4074-97e9-2b4945eac802"
     },
     "wof:country":"IR",
     "wof:geomhash":"6e68f64a22f4834c01f65fb0e955b7bc",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259587787,
-    "wof:lastmodified":1566719973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Rah-e `Ali Tayyeb",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

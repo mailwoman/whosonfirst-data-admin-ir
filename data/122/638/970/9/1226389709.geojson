@@ -26,6 +26,12 @@
     "lbl:bbox":"54.76706,33.48793,54.80706,33.52793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447102379765: \"f54db997-1d76-42b8-aa5a-3271f78332d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131089,
+        "ovtr:id":"f54db997-1d76-42b8-aa5a-3271f78332d8",
         "wk:page":"Hoseynabad,_Khur_and_Biabanak"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226389709,
-    "wof:lastmodified":1566720431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad-e Honar",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

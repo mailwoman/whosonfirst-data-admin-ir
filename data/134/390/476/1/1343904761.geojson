@@ -26,6 +26,12 @@
     "lbl:bbox":"56.34786,30.85871,56.38786,30.89871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128730928107: \"937bc83f-062c-4c20-8ad2-e43665007c96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7644574
+        "gn:id":7644574,
+        "ovtr:id":"937bc83f-062c-4c20-8ad2-e43665007c96"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc4aebb85b8c0e6dcf1254242f1f8519",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343904761,
-    "wof:lastmodified":1566716133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid Raja'i",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

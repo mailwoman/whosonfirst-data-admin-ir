@@ -26,6 +26,12 @@
     "lbl:bbox":"52.49482,36.53117,52.53482,36.57117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706263980910: \"79676137-5315-4851-aa24-7664e8fa8413\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11418
+        "gn:id":11418,
+        "ovtr:id":"79676137-5315-4851-aa24-7664e8fa8413"
     },
     "wof:country":"IR",
     "wof:geomhash":"9cea28db13f8ec8eb36f65fc71d0818f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360038801,
-    "wof:lastmodified":1566719106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muzi Goti-ye Pa'in",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.0305,36.8919,46.0705,36.9319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967573665592: \"306ba35f-9b98-421e-b3b0-860cdb91e9d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123400
+        "gn:id":123400,
+        "ovtr:id":"306ba35f-9b98-421e-b3b0-860cdb91e9d5"
     },
     "wof:country":"IR",
     "wof:geomhash":"2b0d5b0ea188d733cb23d02877e9be70",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276561741,
-    "wof:lastmodified":1566717268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molla Kandi",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

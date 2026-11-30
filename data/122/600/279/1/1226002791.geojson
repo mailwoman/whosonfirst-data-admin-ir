@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2493,33.6261,48.2893,33.6661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367852575895: \"16a426a3-5522-4b86-99e6-858727ee177a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111243,
+        "ovtr:id":"16a426a3-5522-4b86-99e6-858727ee177a",
         "wk:page":"Zarrin_Choqa-ye_Sofla"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1226002791,
-    "wof:lastmodified":1566720422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarrin Chogha-ye Pa'in",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

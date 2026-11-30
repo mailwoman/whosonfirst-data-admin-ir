@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1911,33.4803,47.2311,33.5203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059855308682: \"59d5dd78-2142-4dfe-97b0-e89aa1ea704c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28045
+        "gn:id":28045,
+        "ovtr:id":"59d5dd78-2142-4dfe-97b0-e89aa1ea704c"
     },
     "wof:country":"IR",
     "wof:geomhash":"9806f967f9508dcbd9a765ea79b36c55",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327302473,
-    "wof:lastmodified":1566715464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ra'isvand",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

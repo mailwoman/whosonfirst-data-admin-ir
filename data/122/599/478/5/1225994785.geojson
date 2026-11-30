@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0496,30.425,56.0896,30.465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215109043457: \"4ad7e52f-1cc7-4db5-a4d6-48774a9cae9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125134
+        "gn:id":125134,
+        "ovtr:id":"4ad7e52f-1cc7-4db5-a4d6-48774a9cae9a"
     },
     "wof:country":"IR",
     "wof:geomhash":"a6285a646882f2f1acad9a28b8714e9f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1225994785,
-    "wof:lastmodified":1566720262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malekabad-e `Olya",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

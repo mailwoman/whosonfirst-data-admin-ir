@@ -26,6 +26,12 @@
     "lbl:bbox":"51.4593,29.6241,51.4993,29.6641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082921817851: \"fbeca045-a8ac-4257-b366-59b824185920\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43925
+        "gn:id":43925,
+        "ovtr:id":"fbeca045-a8ac-4257-b366-59b824185920"
     },
     "wof:country":"IR",
     "wof:geomhash":"e6ef7cdcfe56a48e13deabbaf246955c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243168697,
-    "wof:lastmodified":1566719768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tangaki",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

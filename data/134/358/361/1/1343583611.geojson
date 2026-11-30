@@ -26,6 +26,12 @@
     "lbl:bbox":"51.61845,30.68598,51.65845,30.72598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164546989446: \"1e88f2aa-f331-4d8d-bc33-f4e45fea8611\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138590
+        "gn:id":138590,
+        "ovtr:id":"1e88f2aa-f331-4d8d-bc33-f4e45fea8611"
     },
     "wof:country":"IR",
     "wof:geomhash":"4482162ace4d2fcd488485c542f48908",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343583611,
-    "wof:lastmodified":1566716396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Chenar",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7122,39.0334,47.7522,39.0734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8537337214272: \"20724877-2245-44a5-8a60-a6933801fde3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":16976,
+        "ovtr:id":"20724877-2245-44a5-8a60-a6933801fde3",
         "wk:page":"Mollalor"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293832707,
-    "wof:lastmodified":1566716747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mollalar",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

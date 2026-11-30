@@ -26,6 +26,12 @@
     "lbl:bbox":"59.07362,32.43052,59.11362,32.47052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711770395385: \"92f46f88-b9f7-430a-af4c-e7eb74d7d0e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130117,
+        "ovtr:id":"92f46f88-b9f7-430a-af4c-e7eb74d7d0e4",
         "wk:page":"Jirg"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276472357,
-    "wof:lastmodified":1566717445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jirak",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

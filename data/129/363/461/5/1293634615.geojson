@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9081,37.6597,47.9481,37.6997",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385971375416: \"bef033ec-8251-4d4c-9d82-f1facfcfa964\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22947,
+        "ovtr:id":"bef033ec-8251-4d4c-9d82-f1facfcfa964",
         "wk:page":"Hesar-e_Meydan_Daghi"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293634615,
-    "wof:lastmodified":1566716694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

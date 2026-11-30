@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64667,36.04667,52.68667,36.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725452697024: \"06199c79-cc25-44bd-88d9-8990e4ddd0f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341
+        "gn:id":1341,
+        "ovtr:id":"06199c79-cc25-44bd-88d9-8990e4ddd0f1"
     },
     "wof:country":"IR",
     "wof:geomhash":"78934a3371335a7d24b77c1cf9b92044",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193081203,
-    "wof:lastmodified":1566718210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garivash",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

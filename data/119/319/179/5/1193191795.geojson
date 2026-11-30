@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4017,37.0946,47.4417,37.1346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590969433953: \"374cd9c5-75ee-4b97-830b-ebab8f363f91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22466
+        "gn:id":22466,
+        "ovtr:id":"374cd9c5-75ee-4b97-830b-ebab8f363f91"
     },
     "wof:country":"IR",
     "wof:geomhash":"67acc1472932d8e6b967ed5a4eb7be47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193191795,
-    "wof:lastmodified":1566718368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Guni-ye `Olya",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

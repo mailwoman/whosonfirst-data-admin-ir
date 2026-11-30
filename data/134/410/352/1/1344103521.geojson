@@ -26,6 +26,12 @@
     "lbl:bbox":"55.0723,30.4671,55.1123,30.5071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388509268962: \"472bcacd-59a9-4a0e-8421-86900ae0092c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140546
+        "gn:id":140546,
+        "ovtr:id":"472bcacd-59a9-4a0e-8421-86900ae0092c"
     },
     "wof:country":"IR",
     "wof:geomhash":"ba8c5ec81c1a185217280cb8907bd001",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344103521,
-    "wof:lastmodified":1566716446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darbidu'iyeh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.20796,31.30214,51.24796,31.34214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468379860806: \"9e0d3f7d-1622-46e5-95ec-7e8c58982ebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126663
+        "gn:id":126663,
+        "ovtr:id":"9e0d3f7d-1622-46e5-95ec-7e8c58982ebe"
     },
     "wof:country":"IR",
     "wof:geomhash":"2449f8f693d1a7ae79d564b74edd1e2b",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360092039,
-    "wof:lastmodified":1566719024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondar",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

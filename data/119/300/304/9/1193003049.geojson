@@ -26,6 +26,12 @@
     "lbl:bbox":"50.37554,36.71229,50.41554,36.75229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124705587913: \"042cc431-d875-42e3-a5c2-a423ddb2ef69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9857
+        "gn:id":9857,
+        "ovtr:id":"042cc431-d875-42e3-a5c2-a423ddb2ef69"
     },
     "wof:country":"IR",
     "wof:geomhash":"486aba76e6381e96e7878e468c88716b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193003049,
-    "wof:lastmodified":1566718195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takamjan",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4402,39.3557,47.4802,39.3957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104937082421: \"a6be7b0c-0a4a-4c2f-985f-dae9f1b1c9a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17449
+        "gn:id":17449,
+        "ovtr:id":"a6be7b0c-0a4a-4c2f-985f-dae9f1b1c9a0"
     },
     "wof:country":"IR",
     "wof:geomhash":"e1fde9f795a1666a97b04e24f1f24e9d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310046845,
-    "wof:lastmodified":1566718876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bujeh-ye Bala",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

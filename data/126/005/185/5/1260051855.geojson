@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9346,35.6431,47.9746,35.6831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140282258537: \"bb80f81b-5765-405d-8fb0-54a34e995321\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130684
+        "gn:id":130684,
+        "ovtr:id":"bb80f81b-5765-405d-8fb0-54a34e995321"
     },
     "wof:country":"IR",
     "wof:geomhash":"debf54447854a1430c17ba84b7df3275",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260051855,
-    "wof:lastmodified":1566718568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jebre'il",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

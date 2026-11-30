@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3229,31.1451,53.3629,31.1851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525679777960: \"6dfa0d21-44d1-409b-aa81-c079151a207d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":118875,
+        "ovtr:id":"6dfa0d21-44d1-409b-aa81-c079151a207d",
         "wk:page":"Raisabad,_Yazd"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343900541,
-    "wof:lastmodified":1566716134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ra'isabad",
     "wof:parent_id":1108719781,
     "wof:placetype":"locality",

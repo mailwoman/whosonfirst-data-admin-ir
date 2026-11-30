@@ -26,6 +26,12 @@
     "lbl:bbox":"51.16502,34.77756,51.20502,34.81756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247074705775: \"42c166e8-f50c-4ee6-8829-10d49f5ffef2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126368
+        "gn:id":126368,
+        "ovtr:id":"42c166e8-f50c-4ee6-8829-10d49f5ffef2"
     },
     "wof:country":"IR",
     "wof:geomhash":"d56d902854cfdec9ac4a90418d287c05",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310035317,
-    "wof:lastmodified":1566718870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuh-e Sefid",
     "wof:parent_id":1108720321,
     "wof:placetype":"locality",

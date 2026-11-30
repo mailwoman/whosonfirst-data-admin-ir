@@ -26,6 +26,12 @@
     "lbl:bbox":"61.10672,25.23901,61.14672,25.27901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153277632225: \"8739e9ef-4c61-41d9-95f5-cd3c2be39c7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7575591
+        "gn:id":7575591,
+        "ovtr:id":"8739e9ef-4c61-41d9-95f5-cd3c2be39c7d"
     },
     "wof:country":"IR",
     "wof:geomhash":"c474c718c0647535ba58a8a92347f399",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343359057,
-    "wof:lastmodified":1566716373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rudig-e Molla Mahmud",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

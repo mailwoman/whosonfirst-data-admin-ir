@@ -26,6 +26,12 @@
     "lbl:bbox":"50.9575,30.9025,50.9975,30.9425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694847382496: \"06e894eb-0b91-4e26-86ba-b16bd2d767d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45939
+        "gn:id":45939,
+        "ovtr:id":"06e894eb-0b91-4e26-86ba-b16bd2d767d6"
     },
     "wof:country":"IR",
     "wof:geomhash":"8fe8a4356b6ed85c9314802a5f9962dc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226346859,
-    "wof:lastmodified":1566720165,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Azizi-ye Bala",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

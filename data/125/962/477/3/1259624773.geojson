@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0128,39.3345,48.0528,39.3745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119887231529: \"08d74266-8289-4394-8ed5-e7586cebdd64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38186
+        "gn:id":38186,
+        "ovtr:id":"08d74266-8289-4394-8ed5-e7586cebdd64"
     },
     "wof:country":"IR",
     "wof:geomhash":"1a4e3b9e261f8c10545dfc1f718472a6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259624773,
-    "wof:lastmodified":1566719836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowr Khowr-e Sofla",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

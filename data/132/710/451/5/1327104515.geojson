@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3538,31.3054,48.3938,31.3454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947397148992: \"f5011ac4-723a-44ee-a4d1-360e6f2f3abc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133272
+        "gn:id":133272,
+        "ovtr:id":"f5011ac4-723a-44ee-a4d1-360e6f2f3abc"
     },
     "wof:country":"IR",
     "wof:geomhash":"f3458d43a637a0320a59b4fd0d543507",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1327104515,
-    "wof:lastmodified":1566715986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuheh",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

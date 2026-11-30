@@ -26,6 +26,12 @@
     "lbl:bbox":"50.7624,30.62106,50.8024,30.66106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331754547312: \"6046ef83-29fa-400f-a3eb-6948dd5acfcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45816
+        "gn:id":45816,
+        "ovtr:id":"6046ef83-29fa-400f-a3eb-6948dd5acfcc"
     },
     "wof:country":"IR",
     "wof:geomhash":"74aaca49948ca8d65b98d90467003f0f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327265107,
-    "wof:lastmodified":1566715951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deli Barik",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

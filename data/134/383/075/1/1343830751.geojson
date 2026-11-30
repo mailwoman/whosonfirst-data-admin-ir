@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8589,31.8301,48.8989,31.8701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481906147553: \"c402c138-3676-428f-97b4-0fef8c05c95e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6649344
+        "gn:id":6649344,
+        "ovtr:id":"c402c138-3676-428f-97b4-0fef8c05c95e"
     },
     "wof:country":"IR",
     "wof:geomhash":"8ee6aad7f66c064859ffb1601bf36a92",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343830751,
-    "wof:lastmodified":1566716240,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abd ol Amir",
     "wof:parent_id":1108720457,
     "wof:placetype":"locality",

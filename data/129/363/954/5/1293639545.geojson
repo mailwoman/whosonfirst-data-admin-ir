@@ -26,6 +26,12 @@
     "lbl:bbox":"56.47844,31.03082,56.51844,31.07082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258175808457: \"94cba1d2-5565-46f5-8b8c-024a7b5a7b31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142387,
+        "ovtr:id":"94cba1d2-5565-46f5-8b8c-024a7b5a7b31",
         "wk:page":"Bab_Abdan"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293639545,
-    "wof:lastmodified":1566716688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bab Abdan",
     "wof:parent_id":1108720155,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.38299,26.15843,61.42299,26.19843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113084564655: \"256749c4-70ab-4d80-80ef-58f8da88bb7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7319450
+        "gn:id":7319450,
+        "ovtr:id":"256749c4-70ab-4d80-80ef-58f8da88bb7f"
     },
     "wof:country":"IR",
     "wof:geomhash":"951b56b6125f9432a69f3c37503ac50d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209039099,
-    "wof:lastmodified":1566717935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dazan Darak",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

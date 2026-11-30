@@ -26,6 +26,12 @@
     "lbl:bbox":"49.73,34.83599,49.77,34.87599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300953005887: \"59854686-4e33-490a-85c2-222ed0c19fe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136117
+        "gn:id":136117,
+        "ovtr:id":"59854686-4e33-490a-85c2-222ed0c19fe2"
     },
     "wof:country":"IR",
     "wof:geomhash":"d78a053d4c7c8f7a904dde0dbaa3ab2c",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1326875003,
-    "wof:lastmodified":1566715580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dizak",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

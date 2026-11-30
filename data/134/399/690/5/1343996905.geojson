@@ -26,6 +26,12 @@
     "lbl:bbox":"48.22568,37.16097,48.26568,37.20097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483276558370: \"b8f36b10-b093-4333-81cc-64ee38a4b6a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37460
+        "gn:id":37460,
+        "ovtr:id":"b8f36b10-b093-4333-81cc-64ee38a4b6a2"
     },
     "wof:country":"IR",
     "wof:geomhash":"52699c9ead9dc22f2e9b823fe4dec5ef",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343996905,
-    "wof:lastmodified":1566716107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shalarabad",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

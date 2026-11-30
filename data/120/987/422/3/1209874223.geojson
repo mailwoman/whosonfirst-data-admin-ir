@@ -26,6 +26,12 @@
     "lbl:bbox":"47.78133,33.6788,47.82133,33.7188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776973654300: \"ca697c88-e341-48bc-8c3d-f855108043a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6727006,
+        "ovtr:id":"ca697c88-e341-48bc-8c3d-f855108043a5",
         "wk:page":"Cham_Khusheh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209874223,
-    "wof:lastmodified":1566718049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Khucheh",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

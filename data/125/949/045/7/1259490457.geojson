@@ -26,6 +26,12 @@
     "lbl:bbox":"51.10315,31.47253,51.14315,31.51253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829197830826: \"c9f00c8a-dd9a-49f1-a146-6db5b23f9499\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38536
+        "gn:id":38536,
+        "ovtr:id":"c9f00c8a-dd9a-49f1-a146-6db5b23f9499"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c141eb76b021ba5faed2a8a1c79dd05",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259490457,
-    "wof:lastmodified":1566719923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Torkha",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

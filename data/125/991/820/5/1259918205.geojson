@@ -26,6 +26,12 @@
     "lbl:bbox":"54.02681,32.23788,54.06681,32.27788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062970662284: \"e4a61304-ee2c-46a1-b420-cc665604eef0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7537109,
+        "ovtr:id":"e4a61304-ee2c-46a1-b420-cc665604eef0",
         "wk:page":"Shahediyeh"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1259918205,
-    "wof:lastmodified":1566719828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahidiyeh",
     "wof:parent_id":1108720239,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.85754,36.72447,50.89754,36.76447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150970715101: \"3cfaed2c-5ef6-425d-845d-1639522ce19c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625174
+        "gn:id":7625174,
+        "ovtr:id":"3cfaed2c-5ef6-425d-845d-1639522ce19c"
     },
     "wof:country":"IR",
     "wof:geomhash":"803fbcd122b6cbba3492fd0ecaa874f3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193190933,
-    "wof:lastmodified":1566718368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Sara",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.9946,27.5072,56.0346,27.5472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389273520977: \"11b9b34e-3019-489f-a415-92ac5106e3a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6984312
+        "gn:id":6984312,
+        "ovtr:id":"11b9b34e-3019-489f-a415-92ac5106e3a8"
     },
     "wof:country":"IR",
     "wof:geomhash":"4936e9bf902434b8b658219de207bbf9",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310689189,
-    "wof:lastmodified":1566718911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarband",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

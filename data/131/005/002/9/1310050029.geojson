@@ -26,6 +26,12 @@
     "lbl:bbox":"52.31138,36.5243,52.35138,36.5643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161988328597: \"dac3b7eb-f90a-449c-af93-2958111812f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7827
+        "gn:id":7827,
+        "ovtr:id":"dac3b7eb-f90a-449c-af93-2958111812f8"
     },
     "wof:country":"IR",
     "wof:geomhash":"11033c89d911dcdda3b5e0d1e7eb3e76",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310050029,
-    "wof:lastmodified":1566718933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sang-e Koti",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

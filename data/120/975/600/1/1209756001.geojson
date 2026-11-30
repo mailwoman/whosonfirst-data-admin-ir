@@ -26,6 +26,12 @@
     "lbl:bbox":"52.95966,36.066,52.99966,36.106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899793713717: \"05b6172a-28b7-4113-923a-7396324c7028\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123083,
+        "ovtr:id":"05b6172a-28b7-4113-923a-7396324c7028",
         "wk:page":"Mumej_Kheyl"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1209756001,
-    "wof:lastmodified":1566718146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Momjeh Kheyl",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.28962,35.994,58.32962,36.034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356993601184: \"b64f6925-6e58-4e31-b404-e698e6ef55c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":401423
+        "gn:id":401423,
+        "ovtr:id":"b64f6925-6e58-4e31-b404-e698e6ef55c7"
     },
     "wof:country":"IR",
     "wof:geomhash":"65e2efc0e2dd5e053ff1c1e872b887c4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193166833,
-    "wof:lastmodified":1566718348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar Sorkh",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

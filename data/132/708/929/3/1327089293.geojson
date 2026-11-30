@@ -26,6 +26,12 @@
     "lbl:bbox":"52.35895,35.16842,52.39895,35.20842",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860075735712: \"6e3c70fa-3e0c-4497-b934-58984b30b892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33011
+        "gn:id":33011,
+        "ovtr:id":"6e3c70fa-3e0c-4497-b934-58984b30b892"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfb3c45d588e3ab051fa50656e351f33",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327089293,
-    "wof:lastmodified":1566715473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malijan",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

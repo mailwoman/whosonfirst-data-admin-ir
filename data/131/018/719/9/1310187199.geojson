@@ -26,6 +26,12 @@
     "lbl:bbox":"47.39534,35.13266,47.43534,35.17266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660312924324: \"2136aca9-3ab3-4406-ace2-027ca951270f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117998
+        "gn:id":117998,
+        "ovtr:id":"2136aca9-3ab3-4406-ace2-027ca951270f"
     },
     "wof:country":"IR",
     "wof:geomhash":"a8b757659d3c380b45d80e57d39a0368",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310187199,
-    "wof:lastmodified":1566718818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadeqabad",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

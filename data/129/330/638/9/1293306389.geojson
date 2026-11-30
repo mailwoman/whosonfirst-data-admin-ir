@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1138,37.025,45.1538,37.065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563288649025: \"a5b79644-b031-4d61-9d99-bc2431df9236\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677329
+        "gn:id":6677329,
+        "ovtr:id":"a5b79644-b031-4d61-9d99-bc2431df9236"
     },
     "wof:country":"IR",
     "wof:geomhash":"458596c0f4d84e494fb8d6771cab87f8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293306389,
-    "wof:lastmodified":1566716659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorgabad",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.61157,36.16557,52.65157,36.20557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884015650236: \"24d97f7a-c874-44da-b8d3-c7aa122f003a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10971
+        "gn:id":10971,
+        "ovtr:id":"24d97f7a-c874-44da-b8d3-c7aa122f003a"
     },
     "wof:country":"IR",
     "wof:geomhash":"e19eb7573832d75fb535fa9e2a537ebb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226588295,
-    "wof:lastmodified":1566720192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sama' Kush Mahalleh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

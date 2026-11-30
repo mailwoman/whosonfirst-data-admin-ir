@@ -26,6 +26,12 @@
     "lbl:bbox":"51.42815,30.63552,51.46815,30.67552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098095146211: \"5b2e7a9b-d6b3-4664-9f09-7bfdc6b287b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47722
+        "gn:id":47722,
+        "ovtr:id":"5b2e7a9b-d6b3-4664-9f09-7bfdc6b287b7"
     },
     "wof:country":"IR",
     "wof:geomhash":"ef38060d85f5d034d5093d647b894e74",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326634651,
-    "wof:lastmodified":1566715900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Gerdu",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

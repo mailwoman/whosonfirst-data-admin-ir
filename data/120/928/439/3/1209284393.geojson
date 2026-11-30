@@ -26,6 +26,12 @@
     "lbl:bbox":"49.58485,32.21496,49.62485,32.25496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134756528611: \"991201df-a531-48e5-973c-4f9dbcca4e04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7542051
+        "gn:id":7542051,
+        "ovtr:id":"991201df-a531-48e5-973c-4f9dbcca4e04"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfbdc75d15e308c38f1ee1f422afa04e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209284393,
-    "wof:lastmodified":1566718111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Khar Zahreh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

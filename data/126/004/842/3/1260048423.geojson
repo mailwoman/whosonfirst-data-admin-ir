@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9147,33.6041,47.9547,33.6441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606990833630: \"2ee1c0ea-d193-4360-8196-4e3c57daa3b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28490
+        "gn:id":28490,
+        "ovtr:id":"2ee1c0ea-d193-4360-8196-4e3c57daa3b3"
     },
     "wof:country":"IR",
     "wof:geomhash":"2181b9a287eaae8ce60bbefcc79ed7e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260048423,
-    "wof:lastmodified":1566718540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boz Ab",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0156,29.922,51.0556,29.962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283942715124: \"2ba205ca-9113-4418-b6ec-5395be5ffff7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44122
+        "gn:id":44122,
+        "ovtr:id":"2ba205ca-9113-4418-b6ec-5395be5ffff7"
     },
     "wof:country":"IR",
     "wof:geomhash":"03018c3c7c377abbdee45b7199f04bf3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310698237,
-    "wof:lastmodified":1566718944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Anjir",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

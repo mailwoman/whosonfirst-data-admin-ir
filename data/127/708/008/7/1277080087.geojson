@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4845,31.0482,61.5245,31.0882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064323867544: \"662e70d5-32b8-4b55-8701-2dcee607bf11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161748
+        "gn:id":1161748,
+        "ovtr:id":"662e70d5-32b8-4b55-8701-2dcee607bf11"
     },
     "wof:country":"IR",
     "wof:geomhash":"040e6b888066d64f0ac1a35c968b9400",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277080087,
-    "wof:lastmodified":1566717129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Khaneh",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4418,39.0313,47.4818,39.0713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186099559674: \"a9003fc9-7f40-480c-ac74-106617eb3d2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17503,
+        "ovtr:id":"a9003fc9-7f40-480c-ac74-106617eb3d2a",
         "wk:page":"Aznab-e_Khaleseh"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1242622675,
-    "wof:lastmodified":1566719713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shekarlu Khaleseh",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

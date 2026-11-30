@@ -26,6 +26,12 @@
     "lbl:bbox":"58.70218,36.18575,58.74218,36.22575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104495147389: \"918c1055-4140-4bac-a108-0c36fe4894e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7081880,
+        "ovtr:id":"918c1055-4140-4bac-a108-0c36fe4894e8",
         "wk:page":"Ruhabad,_Rivand"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242806403,
-    "wof:lastmodified":1566719421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruhabad",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

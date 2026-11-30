@@ -26,6 +26,12 @@
     "lbl:bbox":"49.0569,33.50467,49.0969,33.54467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649519443891: \"b592e1e9-a6f8-4331-b2e8-d205aec58bdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113221
+        "gn:id":113221,
+        "ovtr:id":"b592e1e9-a6f8-4331-b2e8-d205aec58bdc"
     },
     "wof:country":"IR",
     "wof:geomhash":"adfd7ad0f714fa1478898bbc2de5e6c3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243221833,
-    "wof:lastmodified":1566719608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taqiabad",
     "wof:parent_id":1108719973,
     "wof:placetype":"locality",

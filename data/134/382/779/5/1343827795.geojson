@@ -26,6 +26,12 @@
     "lbl:bbox":"50.184,30.8052,50.224,30.8452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391070505213: \"291357dd-5a68-41fd-829a-5cd316ade32f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729522
+        "gn:id":6729522,
+        "ovtr:id":"291357dd-5a68-41fd-829a-5cd316ade32f"
     },
     "wof:country":"IR",
     "wof:geomhash":"ca97b21e085c00ff87f59009d07e69f9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343827795,
-    "wof:lastmodified":1566716300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarollah Shah-e Ghaleb",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

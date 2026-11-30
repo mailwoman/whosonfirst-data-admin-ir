@@ -26,6 +26,12 @@
     "lbl:bbox":"56.76044,30.91913,56.80044,30.95913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149886849847: \"2ae335d2-f0bf-48c3-bf13-9d397b09d5bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113544
+        "gn:id":113544,
+        "ovtr:id":"2ae335d2-f0bf-48c3-bf13-9d397b09d5bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"ab2e7701cddbbb9496c268735b95fc9f",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293639535,
-    "wof:lastmodified":1566716689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazarj",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

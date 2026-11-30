@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8601,31.8495,53.9001,31.8895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483245076901: \"2a5b43d4-e016-432a-b6ef-c28b4f5c7d4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129827,
+        "ovtr:id":"2a5b43d4-e016-432a-b6ef-c28b4f5c7d4e",
         "wk:page":"Kafiabad,_Yazd"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343809261,
-    "wof:lastmodified":1566716528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kafiabad",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

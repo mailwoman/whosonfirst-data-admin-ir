@@ -26,6 +26,12 @@
     "lbl:bbox":"50.32022,33.66705,50.36022,33.70705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406605539689: \"b29d5710-5049-4ccc-9a92-1bd1f635120d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130074,
+        "ovtr:id":"b29d5710-5049-4ccc-9a92-1bd1f635120d",
         "wk:page":"Jalmajerd-e_Jadid"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1243594743,
-    "wof:lastmodified":1566719616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalmajerd",
     "wof:parent_id":1108720137,
     "wof:placetype":"locality",

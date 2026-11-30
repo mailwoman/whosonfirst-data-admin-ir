@@ -26,6 +26,12 @@
     "lbl:bbox":"50.48283,30.63216,50.52283,30.67216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997786363907: \"ec84ef26-6ce8-456b-a755-03c4edad4502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139994
+        "gn:id":139994,
+        "ovtr:id":"ec84ef26-6ce8-456b-a755-03c4edad4502"
     },
     "wof:country":"IR",
     "wof:geomhash":"86b0fb3392f9d758cae6a00e35b3af08",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360107187,
-    "wof:lastmodified":1566719091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyeri",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

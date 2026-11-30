@@ -26,6 +26,12 @@
     "lbl:bbox":"47.10335,38.82805,47.14335,38.86805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155350296609: \"cd7d2533-7010-437b-aad4-d4205f6fa688\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35580,
+        "ovtr:id":"cd7d2533-7010-437b-aad4-d4205f6fa688",
         "wk:page":"Chay_Kandi,_Kaleybar"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209957827,
-    "wof:lastmodified":1566717904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chay Kandi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

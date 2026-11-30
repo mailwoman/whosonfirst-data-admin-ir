@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8639,33.491,46.9039,33.531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435415706170: \"8dd6acec-70de-4230-8221-e1389e289a0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28031
+        "gn:id":28031,
+        "ovtr:id":"8dd6acec-70de-4230-8221-e1389e289a0b"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a730857daeaafee096fabb3c80760b0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326486503,
-    "wof:lastmodified":1566715860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kushki",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

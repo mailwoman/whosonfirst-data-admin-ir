@@ -26,6 +26,12 @@
     "lbl:bbox":"47.195,39.1233,47.235,39.1633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637570025472: \"0c8e3957-2568-4c24-b30a-2099b4fc284c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17288
+        "gn:id":17288,
+        "ovtr:id":"0c8e3957-2568-4c24-b30a-2099b4fc284c"
     },
     "wof:country":"IR",
     "wof:geomhash":"705be87630259db93e5c4479593b9b1d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343803259,
-    "wof:lastmodified":1566716524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fath`ali-ye Soltanlu",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

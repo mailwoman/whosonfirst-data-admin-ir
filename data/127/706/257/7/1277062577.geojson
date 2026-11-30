@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5113,34.6364,46.5513,34.6764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591236731768: \"1fd3121a-7025-482c-a6aa-d25912267af1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24905
+        "gn:id":24905,
+        "ovtr:id":"1fd3121a-7025-482c-a6aa-d25912267af1"
     },
     "wof:country":"IR",
     "wof:geomhash":"457e31469843ea7f1f4f50f0376c9148",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277062577,
-    "wof:lastmodified":1566717125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuh Qal`eh Sefid",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8144,31.18634,50.8544,31.22634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620517008971: \"25530d4b-9557-4c7b-bdf0-5c14fcb20857\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529503
+        "gn:id":7529503,
+        "ovtr:id":"25530d4b-9557-4c7b-bdf0-5c14fcb20857"
     },
     "wof:country":"IR",
     "wof:geomhash":"cf9fc17a416af9e73e7bbbe50f54402e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259487843,
-    "wof:lastmodified":1566719876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katehzar",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

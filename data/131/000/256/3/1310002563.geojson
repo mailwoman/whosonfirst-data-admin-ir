@@ -26,6 +26,12 @@
     "lbl:bbox":"49.70609,37.42138,49.74609,37.46138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347069429661: \"1db44652-3c5a-4d29-b9e6-c16a5225e800\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29134,
+        "ovtr:id":"1db44652-3c5a-4d29-b9e6-c16a5225e800",
         "wk:page":"Chapar_Pord-e_Zaman"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1310002563,
-    "wof:lastmodified":1566718731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chapar Pord-e Zamani",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

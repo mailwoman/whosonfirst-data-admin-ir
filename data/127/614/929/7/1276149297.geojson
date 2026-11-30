@@ -26,6 +26,12 @@
     "lbl:bbox":"57.69003,34.14233,57.73003,34.18233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555184324473: \"1e6a4ce5-44bd-4483-900b-7f3b29b11b59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30294
+        "gn:id":30294,
+        "ovtr:id":"1e6a4ce5-44bd-4483-900b-7f3b29b11b59"
     },
     "wof:country":"IR",
     "wof:geomhash":"b17c8080db86fe3c7fc0577a89790653",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276149297,
-    "wof:lastmodified":1566717397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Palun",
     "wof:parent_id":1108720005,
     "wof:placetype":"locality",

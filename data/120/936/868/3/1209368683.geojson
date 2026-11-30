@@ -26,6 +26,12 @@
     "lbl:bbox":"50.39451,34.8704,50.43451,34.9104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837697594581: \"604e2d55-1b05-436a-bac4-3f6979756205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21983
+        "gn:id":21983,
+        "ovtr:id":"604e2d55-1b05-436a-bac4-3f6979756205"
     },
     "wof:country":"IR",
     "wof:geomhash":"43666b377fa5b2a5b72feb619d12e03c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209368683,
-    "wof:lastmodified":1566717628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq Hoseynabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

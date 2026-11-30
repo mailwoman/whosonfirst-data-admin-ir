@@ -26,6 +26,12 @@
     "lbl:bbox":"50.49635,31.12127,50.53635,31.16127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790200354976: \"c6befffd-4927-4996-973b-7a747a51990b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14517
+        "gn:id":14517,
+        "ovtr:id":"c6befffd-4927-4996-973b-7a747a51990b"
     },
     "wof:country":"IR",
     "wof:geomhash":"3edf5916866978761aeec7786b3d7be6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276226179,
-    "wof:lastmodified":1566717407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Talkh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

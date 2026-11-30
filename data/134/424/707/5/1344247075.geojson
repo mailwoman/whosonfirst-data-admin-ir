@@ -26,6 +26,12 @@
     "lbl:bbox":"50.35501,37.05649,50.39501,37.09649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359131330263: \"ffd0418f-84f5-478d-a2cd-82e3455b928f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125677
+        "gn:id":125677,
+        "ovtr:id":"ffd0418f-84f5-478d-a2cd-82e3455b928f"
     },
     "wof:country":"IR",
     "wof:geomhash":"5774060d2c730744c2a6d923eb41b9ab",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344247075,
-    "wof:lastmodified":1566716175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limanjub-e Sofla",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

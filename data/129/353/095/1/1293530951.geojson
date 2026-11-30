@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1221,38.3831,48.1621,38.4231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446449858086: \"b419121b-c03e-44a8-a577-975460b87c01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37666,
+        "ovtr:id":"b419121b-c03e-44a8-a577-975460b87c01",
         "wk:page":"Tazeh_Kand-e_Mohammadiyeh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1293530951,
-    "wof:lastmodified":1566716655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand-e Mohammadiyeh",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

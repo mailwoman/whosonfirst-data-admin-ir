@@ -26,6 +26,12 @@
     "lbl:bbox":"50.08045,37.24349,50.12045,37.28349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780415065024: \"26e5ba5e-e267-4066-993f-12d69ad0466d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28935
+        "gn:id":28935,
+        "ovtr:id":"26e5ba5e-e267-4066-993f-12d69ad0466d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e4bef7903cbbe250c5cf90a57fe6fef",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242662357,
-    "wof:lastmodified":1566719489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Mahalleh-ye Shir Ju Posht",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

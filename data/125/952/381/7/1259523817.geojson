@@ -26,6 +26,12 @@
     "lbl:bbox":"52.98741,35.9341,53.02741,35.9741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558683665149: \"a62c7d6d-bd2a-40f7-9202-23ae2c270705\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":113979,
+        "ovtr:id":"a62c7d6d-bd2a-40f7-9202-23ae2c270705",
         "wk:page":"Bagh-e_Sorkhabad"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259523817,
-    "wof:lastmodified":1566719869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorkhabad-e Rudbar",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

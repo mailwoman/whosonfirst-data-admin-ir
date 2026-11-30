@@ -26,6 +26,12 @@
     "lbl:bbox":"51.7017,35.3402,51.7417,35.3802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928820304028: \"98414151-5516-4e52-8e45-331a9bf407a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32841,
+        "ovtr:id":"98414151-5516-4e52-8e45-331a9bf407a1",
         "wk:page":"Tarand-e_Pain"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226803737,
-    "wof:lastmodified":1566720124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarand-e Pa'in",
     "wof:parent_id":1108720507,
     "wof:placetype":"locality",

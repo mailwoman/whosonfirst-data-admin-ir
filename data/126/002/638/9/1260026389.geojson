@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8044,28.5427,57.8444,28.5827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219549082006: \"550ad2f2-d83e-4468-bc4c-76ff350ba091\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":46168
+        "gn:id":46168,
+        "ovtr:id":"550ad2f2-d83e-4468-bc4c-76ff350ba091"
     },
     "wof:country":"IR",
     "wof:geomhash":"fa8f561ff777e082857b4e4a15d0cade",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260026389,
-    "wof:lastmodified":1566718574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miandeh",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

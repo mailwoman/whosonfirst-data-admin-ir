@@ -26,6 +26,12 @@
     "lbl:bbox":"55.0884,33.75812,55.1284,33.79812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211835860693: \"18e129be-f7af-419c-9544-c33caea14583\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125399
+        "gn:id":125399,
+        "ovtr:id":"18e129be-f7af-419c-9544-c33caea14583"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e69a85381b0e4cc5e239815a9f374f6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309673425,
-    "wof:lastmodified":1566719248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Mahin Dasht",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

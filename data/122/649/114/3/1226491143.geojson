@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4922,38.107,48.5322,38.147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594962676766: \"f3d49145-60d5-4dfe-8f8d-4a41f45bd276\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135832,
+        "ovtr:id":"f3d49145-60d5-4dfe-8f8d-4a41f45bd276",
         "wk:page":"Davil"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1226491143,
-    "wof:lastmodified":1566720306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davil",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

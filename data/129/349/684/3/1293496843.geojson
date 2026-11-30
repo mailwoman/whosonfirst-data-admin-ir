@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3133,36.6699,46.3533,36.7099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237859830243: \"4d7f107d-464b-4bb2-b01c-a624bcc0bc82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3286,
+        "ovtr:id":"4d7f107d-464b-4bb2-b01c-a624bcc0bc82",
         "wk:page":"Kani_Gorgeh"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1293496843,
-    "wof:lastmodified":1566716816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Gorgeh",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.71333,29.34667,55.75333,29.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123246849800: \"c27b6573-99b4-4134-885b-2fe0ead5651e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43380
+        "gn:id":43380,
+        "ovtr:id":"c27b6573-99b4-4134-885b-2fe0ead5651e"
     },
     "wof:country":"IR",
     "wof:geomhash":"d5989d1a66aacb3b17d6a4243c8ab1e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259644505,
-    "wof:lastmodified":1566719864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mozaffarabad",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

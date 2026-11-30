@@ -26,6 +26,12 @@
     "lbl:bbox":"60.67018,28.84376,60.71018,28.88376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153022558694: \"ff2eab19-8185-4e2e-9f60-0ef258ced219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161563,
+        "ovtr:id":"ff2eab19-8185-4e2e-9f60-0ef258ced219",
         "wk:page":"Chah-e_Nali"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310701625,
-    "wof:lastmodified":1566718654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Na`li",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

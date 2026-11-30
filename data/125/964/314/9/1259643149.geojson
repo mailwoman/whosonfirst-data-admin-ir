@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4326,38.1811,48.4726,38.2211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076010877703: \"afc170d5-3959-4729-aa71-06545321eece\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37667,
+        "ovtr:id":"afc170d5-3959-4729-aa71-06545321eece",
         "wk:page":"Tupraqlu"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259643149,
-    "wof:lastmodified":1566719863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turyakhlu",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

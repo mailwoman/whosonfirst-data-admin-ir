@@ -26,6 +26,12 @@
     "lbl:bbox":"49.1352,36.762,49.1752,36.802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907524980867: \"92ecb73a-e356-4b05-b84d-acda360ce0b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41109
+        "gn:id":41109,
+        "ovtr:id":"92ecb73a-e356-4b05-b84d-acda360ce0b5"
     },
     "wof:country":"IR",
     "wof:geomhash":"541d4cc3a322fcf31d55faa58ed77cd2",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309858735,
-    "wof:lastmodified":1566719204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meydan-e Motahhari",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

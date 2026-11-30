@@ -26,6 +26,12 @@
     "lbl:bbox":"58.56642,37.66758,58.60642,37.70758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754057138699: \"c987ca58-fb29-487f-898f-9672ee51ed95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26069
+        "gn:id":26069,
+        "ovtr:id":"c987ca58-fb29-487f-898f-9672ee51ed95"
     },
     "wof:country":"IR",
     "wof:geomhash":"44ad4a9f6ddba0f70651ec46adffbe9c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193045975,
-    "wof:lastmodified":1566718278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Vali Beyg",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

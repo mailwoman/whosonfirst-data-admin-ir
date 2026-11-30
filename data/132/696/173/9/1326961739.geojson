@@ -26,6 +26,12 @@
     "lbl:bbox":"50.70932,30.75663,50.74932,30.79663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871452254791: \"e4fb906c-1565-47d1-8720-62b0a124d076\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45892
+        "gn:id":45892,
+        "ovtr:id":"e4fb906c-1565-47d1-8720-62b0a124d076"
     },
     "wof:country":"IR",
     "wof:geomhash":"b03be296391db5a5fe4e2670cbf8307d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326961739,
-    "wof:lastmodified":1566715911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baladan",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

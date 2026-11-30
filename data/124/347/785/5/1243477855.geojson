@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5922,30.77745,61.6322,30.81745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474228659929: \"b1cd8417-c38e-4c2e-990e-1efbac82648e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160593
+        "gn:id":1160593,
+        "ovtr:id":"b1cd8417-c38e-4c2e-990e-1efbac82648e"
     },
     "wof:country":"IR",
     "wof:geomhash":"f0d48ad8abc7a9b7401647ade286c4e2",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243477855,
-    "wof:lastmodified":1566719594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaleq Dad",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

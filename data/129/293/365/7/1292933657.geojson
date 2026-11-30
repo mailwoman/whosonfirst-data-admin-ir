@@ -26,6 +26,12 @@
     "lbl:bbox":"58.97715,33.5985,59.01715,33.6385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492920229259: \"8d89afb7-346d-481f-b3be-cee192798f85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21448
+        "gn:id":21448,
+        "ovtr:id":"8d89afb7-346d-481f-b3be-cee192798f85"
     },
     "wof:country":"IR",
     "wof:geomhash":"ba273b31cf32b020af4be0cafa2f3aa7",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292933657,
-    "wof:lastmodified":1566716721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanjuk",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

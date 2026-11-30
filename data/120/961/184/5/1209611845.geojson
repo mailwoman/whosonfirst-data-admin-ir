@@ -26,6 +26,12 @@
     "lbl:bbox":"49.92215,37.04488,49.96215,37.08488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636086636747: \"5cfb3e6d-8001-49a0-bb11-a0efe120a2e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29055,
+        "ovtr:id":"5cfb3e6d-8001-49a0-bb11-a0efe120a2e8",
         "wk:page":"Deh_Jan,_Gilan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209611845,
-    "wof:lastmodified":1566717910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Jun",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.66552,33.15564,49.70552,33.19564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593162370027: \"09ce8d47-ac66-4339-9de5-bc3aa02a573b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13829,
+        "ovtr:id":"09ce8d47-ac66-4339-9de5-bc3aa02a573b",
         "wk:page":"Golbahar-e_Sofla"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327402461,
-    "wof:lastmodified":1566715692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golbahar-e Sofla",
     "wof:parent_id":1108719803,
     "wof:placetype":"locality",

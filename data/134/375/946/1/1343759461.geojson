@@ -26,6 +26,12 @@
     "lbl:bbox":"49.64956,37.33567,49.68956,37.37567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407393267605: \"7ca55f0a-4268-4d15-8aab-8a4b8fe0c48e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141234
+        "gn:id":141234,
+        "ovtr:id":"7ca55f0a-4268-4d15-8aab-8a4b8fe0c48e"
     },
     "wof:country":"IR",
     "wof:geomhash":"65466f618a7228f2c93076785bcf5bbf",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343759461,
-    "wof:lastmodified":1566716545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barmacheh",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

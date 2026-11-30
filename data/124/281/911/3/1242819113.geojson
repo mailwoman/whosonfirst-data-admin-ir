@@ -26,6 +26,12 @@
     "lbl:bbox":"49.5647,34.627,49.6047,34.667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384359269605: \"7d3918ca-5449-47da-a8fe-6c426ee04e27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114987
+        "gn:id":114987,
+        "ovtr:id":"7d3918ca-5449-47da-a8fe-6c426ee04e27"
     },
     "wof:country":"IR",
     "wof:geomhash":"1344370ac6a54c209cad8a669d7322d1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242819113,
-    "wof:lastmodified":1566719468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirinabad",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.44071,36.99248,50.48071,37.03248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650983782932: \"223ad4c0-1108-42c9-b896-defcd89fd963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119623,
+        "ovtr:id":"223ad4c0-1108-42c9-b896-defcd89fd963",
         "wk:page":"Bala_Mahalleh-ye_Qasemabad"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1327223789,
-    "wof:lastmodified":1566715676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasemabad-e Bala",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.94167,29.43667,51.98167,29.47667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587746957159: \"e80e5420-c5bb-4ab1-a5c2-1d678ba56250\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44012
+        "gn:id":44012,
+        "ovtr:id":"e80e5420-c5bb-4ab1-a5c2-1d678ba56250"
     },
     "wof:country":"IR",
     "wof:geomhash":"3bde4119d9907514703c833b097fd3f2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193128095,
-    "wof:lastmodified":1566718247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehbudi-ye Pa'in",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

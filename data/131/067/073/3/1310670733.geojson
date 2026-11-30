@@ -26,6 +26,12 @@
     "lbl:bbox":"48.22413,32.64462,48.26413,32.68462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384598900140: \"2697645c-1de0-4088-a5c1-cddf1d406374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135984
+        "gn:id":135984,
+        "ovtr:id":"2697645c-1de0-4088-a5c1-cddf1d406374"
     },
     "wof:country":"IR",
     "wof:geomhash":"eb407819364e31a0ea3f487155f0b289",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310670733,
-    "wof:lastmodified":1566718953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dokhtar Borji",
     "wof:parent_id":1108719811,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.05663,37.32671,49.09663,37.36671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186332199935: \"0a586884-8af8-4908-9ae8-e7607ec72f4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37282,
+        "ovtr:id":"0a586884-8af8-4908-9ae8-e7607ec72f4c",
         "wk:page":"Taskuh"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360082465,
-    "wof:lastmodified":1566719037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taskuh",
     "wof:parent_id":1108720225,
     "wof:placetype":"locality",

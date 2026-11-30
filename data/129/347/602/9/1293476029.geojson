@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9399,34.2963,46.9799,34.3363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839018810098: \"1f4d7c4b-ac37-446d-9ec7-896a357b49d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24978
+        "gn:id":24978,
+        "ovtr:id":"1f4d7c4b-ac37-446d-9ec7-896a357b49d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"3ce13e3daa65d8e55f164f4bec5112de",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293476029,
-    "wof:lastmodified":1566716819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darkeh-ye Mohammad `Ali",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

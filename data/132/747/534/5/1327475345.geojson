@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0718,38.9749,48.1118,39.0149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508402117995: \"6f5c0db9-4faf-46d7-bbda-52b0ecc7a3f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37704,
+        "ovtr:id":"6f5c0db9-4faf-46d7-bbda-52b0ecc7a3f1",
         "wk:page":"Sari_Daraq,_Ardabil"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327475345,
-    "wof:lastmodified":1566715695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sari Daraq",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.9685,26.982,62.0085,27.022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602334535701: \"2dddc723-ae39-449e-972b-f148be21b98c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114529
+        "gn:id":1114529,
+        "ovtr:id":"2dddc723-ae39-449e-972b-f148be21b98c"
     },
     "wof:country":"IR",
     "wof:geomhash":"a78003f3a21d8c1333a30ea1e8716480",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226348081,
-    "wof:lastmodified":1566720166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolu Kan",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.8697,27.8204,51.9097,27.8604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764856334766: \"9a52a3c6-9a14-46c9-a351-ebe010129aa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143933
+        "gn:id":143933,
+        "ovtr:id":"9a52a3c6-9a14-46c9-a351-ebe010129aa9"
     },
     "wof:country":"IR",
     "wof:geomhash":"0d891ccd5fc8bdf614946797d9127b0a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360141147,
-    "wof:lastmodified":1566719001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali-ye Shomali",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

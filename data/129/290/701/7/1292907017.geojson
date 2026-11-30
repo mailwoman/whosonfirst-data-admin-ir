@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4537,36.0983,45.4937,36.1383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278801449882: \"5e4a4907-cee5-41d0-adae-a4f1f2b657f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676997
+        "gn:id":6676997,
+        "ovtr:id":"5e4a4907-cee5-41d0-adae-a4f1f2b657f2"
     },
     "wof:country":"IR",
     "wof:geomhash":"8004b4e8d0ab0fc8f93ed62f1cb4f2c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292907017,
-    "wof:lastmodified":1566716988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Sib",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2679,37.8926,47.3079,37.9326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313855961431: \"f871f6c6-f00b-450a-834e-22f1d6d09acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22386,
+        "ovtr:id":"f871f6c6-f00b-450a-834e-22f1d6d09acc",
         "wk:page":"Qusheh_Gonbad"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259833741,
-    "wof:lastmodified":1566719885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qusheh Gonbad",
     "wof:parent_id":1108720385,
     "wof:placetype":"locality",

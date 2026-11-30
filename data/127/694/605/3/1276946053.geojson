@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8955,33.9335,48.9355,33.9735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626331495622: \"4c4171a4-f6cc-45f4-833d-36ae7e726711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117128
+        "gn:id":117128,
+        "ovtr:id":"4c4171a4-f6cc-45f4-833d-36ae7e726711"
     },
     "wof:country":"IR",
     "wof:geomhash":"1ca3d6edc2b34b01e0a476b3ae31a796",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276946053,
-    "wof:lastmodified":1566717270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Darreh",
     "wof:parent_id":1108719905,
     "wof:placetype":"locality",

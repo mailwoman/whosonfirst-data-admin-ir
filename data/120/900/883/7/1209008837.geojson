@@ -26,6 +26,12 @@
     "lbl:bbox":"50.53051,31.05938,50.57051,31.09938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424436492793: \"d0aafbf8-5a23-48d1-9e69-2d010b6407c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529549
+        "gn:id":7529549,
+        "ovtr:id":"d0aafbf8-5a23-48d1-9e69-2d010b6407c0"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc2c4d845043b7e4c74e97a9f6c6a650",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209008837,
-    "wof:lastmodified":1566717649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmad Salar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

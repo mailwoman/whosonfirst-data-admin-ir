@@ -26,6 +26,12 @@
     "lbl:bbox":"52.27394,36.49331,52.31394,36.53331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733794282863: \"0d2d475b-fb61-40a9-9be7-a5d27a3c84ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8581
+        "gn:id":8581,
+        "ovtr:id":"0d2d475b-fb61-40a9-9be7-a5d27a3c84ca"
     },
     "wof:country":"IR",
     "wof:geomhash":"89bdec6af26e31b837a0ed344d8215f4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226583965,
-    "wof:lastmodified":1566720190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajnik",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

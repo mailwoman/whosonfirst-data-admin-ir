@@ -26,6 +26,12 @@
     "lbl:bbox":"54.42547,36.93637,54.46547,36.97637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904685756825: \"d35c1d54-4874-4745-b5bf-a77a417792b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39256,
+        "ovtr:id":"d35c1d54-4874-4745-b5bf-a77a417792b3",
         "wk:page":"Hajji_Qareh"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1293441479,
-    "wof:lastmodified":1566717106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Qarah",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

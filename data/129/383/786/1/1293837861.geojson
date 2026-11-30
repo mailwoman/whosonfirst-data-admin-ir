@@ -26,6 +26,12 @@
     "lbl:bbox":"46.81671,38.40988,46.85671,38.44988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659061455351: \"8d6e8625-45b2-4684-a07d-5d8100b6d690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13203
+        "gn:id":13203,
+        "ovtr:id":"8d6e8625-45b2-4684-a07d-5d8100b6d690"
     },
     "wof:country":"IR",
     "wof:geomhash":"a7f9af53609450d2309f0679ef7966d7",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293837861,
-    "wof:lastmodified":1566716748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mollalar Mohammad Reza Kandi",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

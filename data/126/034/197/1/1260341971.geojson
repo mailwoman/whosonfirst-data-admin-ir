@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73739,36.53126,52.77739,36.57126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779601253902: \"f35c60f2-5d65-4dd0-baca-4a9613c6eda8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11420,
+        "ovtr:id":"f35c60f2-5d65-4dd0-baca-4a9613c6eda8",
         "wk:page":"Muzigaleh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260341971,
-    "wof:lastmodified":1566718555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muzigaleh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

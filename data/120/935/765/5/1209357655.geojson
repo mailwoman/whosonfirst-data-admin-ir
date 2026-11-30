@@ -26,6 +26,12 @@
     "lbl:bbox":"54.46569,36.84767,54.50569,36.88767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120978187901: \"e03f3c93-2d6e-4874-bb01-4944e01c1c98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39143,
+        "ovtr:id":"e03f3c93-2d6e-4874-bb01-4944e01c1c98",
         "wk:page":"Valikabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209357655,
-    "wof:lastmodified":1566717930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valikabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

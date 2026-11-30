@@ -26,6 +26,12 @@
     "lbl:bbox":"61.73828,31.11731,61.77828,31.15731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685745334551: \"729b92f4-8705-4366-a872-b5cb4b7a6901\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651111
+        "gn:id":6651111,
+        "ovtr:id":"729b92f4-8705-4366-a872-b5cb4b7a6901"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe9f9509599a6868daac347a90724c9f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327466483,
-    "wof:lastmodified":1566715737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Jama`",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

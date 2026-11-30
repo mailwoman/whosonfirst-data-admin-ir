@@ -26,6 +26,12 @@
     "lbl:bbox":"47.21717,36.90541,47.25717,36.94541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088437328883: \"6c483b95-efec-43dc-9c55-ae3f8a3e78b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143249
+        "gn:id":143249,
+        "ovtr:id":"6c483b95-efec-43dc-9c55-ae3f8a3e78b0"
     },
     "wof:country":"IR",
     "wof:geomhash":"90c0ada1e41023aba746caaff648c6b2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309751375,
-    "wof:lastmodified":1566719297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqbolagh-e Kuranlu",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

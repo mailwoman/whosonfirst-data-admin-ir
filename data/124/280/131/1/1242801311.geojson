@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2642,26.4532,61.3042,26.4932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525893195615: \"c549de33-e5d1-497c-bdb9-2fc2e37574ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1336288
+        "gn:id":1336288,
+        "ovtr:id":"c549de33-e5d1-497c-bdb9-2fc2e37574ca"
     },
     "wof:country":"IR",
     "wof:geomhash":"387abec91edb91a6bf046b4cd19a54af",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1242801311,
-    "wof:lastmodified":1566719418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramian",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

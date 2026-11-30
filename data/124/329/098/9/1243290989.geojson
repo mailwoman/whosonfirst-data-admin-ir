@@ -26,6 +26,12 @@
     "lbl:bbox":"57.64972,35.92934,57.68972,35.96934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546052250554: \"b049be47-6524-43e9-a0c9-cd834ec6cc77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15430
+        "gn:id":15430,
+        "ovtr:id":"b049be47-6524-43e9-a0c9-cd834ec6cc77"
     },
     "wof:country":"IR",
     "wof:geomhash":"e1fba2a6e39a66db633201846c1e4850",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243290989,
-    "wof:lastmodified":1566719763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghkheyrat",
     "wof:parent_id":1108720367,
     "wof:placetype":"locality",

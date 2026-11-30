@@ -26,6 +26,12 @@
     "lbl:bbox":"57.9061,27.3998,57.9461,27.4398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603902614345: \"14711f44-eee6-4005-b2a8-1c58435c3b8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6959782
+        "gn:id":6959782,
+        "ovtr:id":"14711f44-eee6-4005-b2a8-1c58435c3b8c"
     },
     "wof:country":"IR",
     "wof:geomhash":"2be9333cd093af108e164a16d06b8114",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343708403,
-    "wof:lastmodified":1566716256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamikh",
     "wof:parent_id":1108720029,
     "wof:placetype":"locality",

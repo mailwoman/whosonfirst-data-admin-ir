@@ -26,6 +26,12 @@
     "lbl:bbox":"56.69397,30.75395,56.73397,30.79395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371804615575: \"81b0c8b5-aae7-4820-a09a-f6eb76149851\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -82,7 +88,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138118
+        "gn:id":138118,
+        "ovtr:id":"81b0c8b5-aae7-4820-a09a-f6eb76149851"
     },
     "wof:country":"IR",
     "wof:geomhash":"87b40630345d8b2c61f3ad62f55dd45e",
@@ -96,7 +103,7 @@
         }
     ],
     "wof:id":1242934199,
-    "wof:lastmodified":1566719525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dahu",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

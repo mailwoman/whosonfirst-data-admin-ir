@@ -26,6 +26,12 @@
     "lbl:bbox":"48.43386,37.25443,48.47386,37.29443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383652199308: \"1a500430-e948-4a5f-a74d-0c995dc6fcbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":120982,
+        "ovtr:id":"1a500430-e948-4a5f-a74d-0c995dc6fcbc",
         "wk:page":"Pishgaman"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226585305,
-    "wof:lastmodified":1566720195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gollijeh",
     "wof:parent_id":1108720123,
     "wof:placetype":"locality",

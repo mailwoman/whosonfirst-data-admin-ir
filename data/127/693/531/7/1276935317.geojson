@@ -26,6 +26,12 @@
     "lbl:bbox":"50.9369,29.4397,50.9769,29.4797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889576782503: \"e2f5d20f-4dd1-47a5-8cda-c12bb1df4a4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139602,
+        "ovtr:id":"e2f5d20f-4dd1-47a5-8cda-c12bb1df4a4f",
         "wk:page":"Chah_Dul"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276935317,
-    "wof:lastmodified":1566717287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Dul",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

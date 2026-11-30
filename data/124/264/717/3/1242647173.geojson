@@ -26,6 +26,12 @@
     "lbl:bbox":"49.85528,31.69466,49.89528,31.73466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685148579919: \"925abdef-7bf2-401a-a681-9478fb2d9362\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8534726
+        "gn:id":8534726,
+        "ovtr:id":"925abdef-7bf2-401a-a681-9478fb2d9362"
     },
     "wof:country":"IR",
     "wof:geomhash":"11779d69b0e1b38fb7db4ba5fec615ae",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242647173,
-    "wof:lastmodified":1566719730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nashelil",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

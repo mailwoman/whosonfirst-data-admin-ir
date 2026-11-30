@@ -26,6 +26,12 @@
     "lbl:bbox":"49.88286,36.09712,49.92286,36.13712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840612727784: \"a21ff34d-0952-4014-ae38-77b61212f23f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132195
+        "gn:id":132195,
+        "ovtr:id":"a21ff34d-0952-4014-ae38-77b61212f23f"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ef29a4844e3b163b7ad7cf137adb3cf",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243010861,
-    "wof:lastmodified":1566719388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanamabad",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

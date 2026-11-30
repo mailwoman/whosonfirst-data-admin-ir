@@ -27,6 +27,12 @@
     "lbl:bbox":"45.8456,36.3547,45.8856,36.3947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323780836956: \"f6602b52-b5ca-401d-b261-4397ba974112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3437
+        "gn:id":3437,
+        "ovtr:id":"f6602b52-b5ca-401d-b261-4397ba974112"
     },
     "wof:country":"IR",
     "wof:geomhash":"c95439eb5a88b787eb0d8f0f73df68f2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259497079,
-    "wof:lastmodified":1566719922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalu Seydulan",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

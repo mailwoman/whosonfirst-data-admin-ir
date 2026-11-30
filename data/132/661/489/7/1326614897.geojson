@@ -26,6 +26,12 @@
     "lbl:bbox":"48.5936,38.3746,48.6336,38.4146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635295156589: \"d34b2a85-1ef1-4a40-b93c-6b7ef1641b41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6744365
+        "gn:id":6744365,
+        "ovtr:id":"d34b2a85-1ef1-4a40-b93c-6b7ef1641b41"
     },
     "wof:country":"IR",
     "wof:geomhash":"b907adae977d7977e2286cae8a81e34a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326614897,
-    "wof:lastmodified":1566715644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganji Kesh",
     "wof:parent_id":1108719835,
     "wof:placetype":"locality",

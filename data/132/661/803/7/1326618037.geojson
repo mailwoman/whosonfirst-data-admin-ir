@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2346,27.4346,57.2746,27.4746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357755487722: \"f8ea483e-0a61-48e2-a3ea-6bec1df6793c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48530
+        "gn:id":48530,
+        "ovtr:id":"f8ea483e-0a61-48e2-a3ea-6bec1df6793c"
     },
     "wof:country":"IR",
     "wof:geomhash":"5dcd4275cfb49dcd522f6fd4b71a4921",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326618037,
-    "wof:lastmodified":1566715642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Nama",
     "wof:parent_id":1108720357,
     "wof:placetype":"locality",

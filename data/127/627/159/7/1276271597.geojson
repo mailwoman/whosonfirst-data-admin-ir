@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7054,38.8493,47.7454,38.8893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056547620217: \"2057ace6-b22a-45b5-a37b-2932c2c9b112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13533
+        "gn:id":13533,
+        "ovtr:id":"2057ace6-b22a-45b5-a37b-2932c2c9b112"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a70b0da9c2208fd7a471e356169e638",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276271597,
-    "wof:lastmodified":1566717233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Ja`farlu",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

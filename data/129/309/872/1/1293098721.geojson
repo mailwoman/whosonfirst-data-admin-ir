@@ -26,6 +26,12 @@
     "lbl:bbox":"61.04851,26.51246,61.08851,26.55246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200252662187: \"f83e1547-f3c6-4931-9132-0281cae522c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1336305
+        "gn:id":1336305,
+        "ovtr:id":"f83e1547-f3c6-4931-9132-0281cae522c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"3fde847271742c307f2652c9adc6bb07",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293098721,
-    "wof:lastmodified":1566716622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Savarak",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

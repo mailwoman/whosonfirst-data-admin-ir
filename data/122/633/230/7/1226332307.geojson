@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8553,38.165,48.8953,38.205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667322655979: \"211273cb-4682-48c4-97c0-2d367e6c8f04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37723
+        "gn:id":37723,
+        "ovtr:id":"211273cb-4682-48c4-97c0-2d367e6c8f04"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4fe9314c368e41fc1fcc742161f9366",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226332307,
-    "wof:lastmodified":1566720162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rud Sara",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.53067,36.46125,52.57067,36.50125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861619564292: \"a8f0c8b5-3126-4cb1-aba7-6eda534e5a83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11658
+        "gn:id":11658,
+        "ovtr:id":"a8f0c8b5-3126-4cb1-aba7-6eda534e5a83"
     },
     "wof:country":"IR",
     "wof:geomhash":"e94c266c01460a8e3a3fdb19a8c2e9e5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209568757,
-    "wof:lastmodified":1566717980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Davod Kola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

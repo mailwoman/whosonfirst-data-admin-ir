@@ -26,6 +26,12 @@
     "lbl:bbox":"60.2448,36.4548,60.2848,36.4948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331009550803: \"aa1753a4-e273-407a-8fa4-5d85588585de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160696,
+        "ovtr:id":"aa1753a4-e273-407a-8fa4-5d85588585de",
         "wk:page":"Kal_Parandeh"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327163207,
-    "wof:lastmodified":1566716005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kal Parandeh",
     "wof:parent_id":1108720095,
     "wof:placetype":"locality",

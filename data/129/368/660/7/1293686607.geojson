@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7639,25.8674,61.8039,25.9074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233881826069: \"5c722077-779b-47e1-916f-e3620cb6681c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113494
+        "gn:id":1113494,
+        "ovtr:id":"5c722077-779b-47e1-916f-e3620cb6681c"
     },
     "wof:country":"IR",
     "wof:geomhash":"692174a9f78a225b1312a9f53bf1a638",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293686607,
-    "wof:lastmodified":1566716877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zardbun",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

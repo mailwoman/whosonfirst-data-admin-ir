@@ -26,6 +26,12 @@
     "lbl:bbox":"49.13498,31.13299,49.17498,31.17299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918738518963: \"dd43ffcd-43e3-43d5-92df-b08fae2306b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126257
+        "gn:id":126257,
+        "ovtr:id":"dd43ffcd-43e3-43d5-92df-b08fae2306b0"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b4e3554ea6ea1de3aa0c2438ca7fe37",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1242747929,
-    "wof:lastmodified":1566719427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Selibekhat-e Bozorg",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

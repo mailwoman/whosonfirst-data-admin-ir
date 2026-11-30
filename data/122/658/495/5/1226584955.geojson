@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7488,38.002,47.7888,38.042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133159624719: \"5f77c25c-bc05-4616-bb24-52949c446acd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35681,
+        "ovtr:id":"5f77c25c-bc05-4616-bb24-52949c446acd",
         "wk:page":"Idehlu,_Sarab"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226584955,
-    "wof:lastmodified":1566720196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idehlu",
     "wof:parent_id":1108720385,
     "wof:placetype":"locality",

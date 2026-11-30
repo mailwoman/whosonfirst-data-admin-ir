@@ -26,6 +26,12 @@
     "lbl:bbox":"57.16471,37.65394,57.20471,37.69394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276126891001: \"c1002a6e-3153-4876-a636-613054ed1059\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40697
+        "gn:id":40697,
+        "ovtr:id":"c1002a6e-3153-4876-a636-613054ed1059"
     },
     "wof:country":"IR",
     "wof:geomhash":"9336ee4c6af7633529ee93037941ef0c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293128655,
-    "wof:lastmodified":1566716791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tokhtamish",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

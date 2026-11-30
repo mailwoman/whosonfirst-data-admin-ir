@@ -26,6 +26,12 @@
     "lbl:bbox":"55.2732,30.2328,55.3132,30.2728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432467043426: \"c318605e-cd21-4b88-92dd-ed048741c39e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":145223,
+        "ovtr:id":"c318605e-cd21-4b88-92dd-ed048741c39e",
         "wk:page":"Abdar_Miyan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259433069,
-    "wof:lastmodified":1566720027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abdarmian",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

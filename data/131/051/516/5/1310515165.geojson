@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1941,37.6928,45.2341,37.7328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052210778365: \"36c88161-56c4-4e8a-b946-5e7706c00165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18494
+        "gn:id":18494,
+        "ovtr:id":"36c88161-56c4-4e8a-b946-5e7706c00165"
     },
     "wof:country":"IR",
     "wof:geomhash":"9a6502260b1ead15b5f373415e5222d5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310515165,
-    "wof:lastmodified":1566718949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owsalu-ye Allahverdi Khan",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.32329,36.51078,52.36329,36.55078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574115154655: \"8f381b4d-2e6b-4451-a1e8-866721aec20c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8034
+        "gn:id":8034,
+        "ovtr:id":"8f381b4d-2e6b-4451-a1e8-866721aec20c"
     },
     "wof:country":"IR",
     "wof:geomhash":"c9642b57d7b5bd7e8d876e0bc8c4bf6e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226588293,
-    "wof:lastmodified":1566720192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashki Mahalleh",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

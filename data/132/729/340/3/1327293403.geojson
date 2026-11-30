@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0362,38.3039,48.0762,38.3439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910721581423: \"ad5b4d82-33d5-43a6-a268-dc269a416216\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37827,
+        "ovtr:id":"ad5b4d82-33d5-43a6-a268-dc269a416216",
         "wk:page":"Qonsul_Kandi"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327293403,
-    "wof:lastmodified":1566716009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qonsul Kandi",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

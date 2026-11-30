@@ -26,6 +26,12 @@
     "lbl:bbox":"59.56129,35.20817,59.60129,35.24817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047953536927: \"e7f76aaa-5eb2-46ec-83ee-9f29ab956576\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115352
+        "gn:id":115352,
+        "ovtr:id":"e7f76aaa-5eb2-46ec-83ee-9f29ab956576"
     },
     "wof:country":"IR",
     "wof:geomhash":"f01fba02e8d5677031127ae00e59e9c7",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310234597,
-    "wof:lastmodified":1566718626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shabestan-e Bala",
     "wof:parent_id":1108720497,
     "wof:placetype":"locality",

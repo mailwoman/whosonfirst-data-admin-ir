@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3273,34.6913,46.3673,34.7313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780152499809: \"a574eb92-a7d7-4b96-b30a-0fbb9939431a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25706
+        "gn:id":25706,
+        "ovtr:id":"a574eb92-a7d7-4b96-b30a-0fbb9939431a"
     },
     "wof:country":"IR",
     "wof:geomhash":"04a0502ceffcdc1578c190a695a51298",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327419937,
-    "wof:lastmodified":1566715743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazehabad-e `Azizi",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

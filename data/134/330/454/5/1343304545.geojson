@@ -26,6 +26,12 @@
     "lbl:bbox":"49.59385,35.83933,49.63385,35.87933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253451335139: \"a1f290df-6f12-479c-bf55-48785ba994bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121553
+        "gn:id":121553,
+        "ovtr:id":"a1f290df-6f12-479c-bf55-48785ba994bc"
     },
     "wof:country":"IR",
     "wof:geomhash":"b7df3163a90db9802ac707a074d26ba6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343304545,
-    "wof:lastmodified":1566716093,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panahabad",
     "wof:parent_id":1108720479,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.09474,32.01159,54.13474,32.05159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811241835087: \"e78f37ba-e202-4728-9bb0-81d4c127c04c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140301
+        "gn:id":140301,
+        "ovtr:id":"e78f37ba-e202-4728-9bb0-81d4c127c04c"
     },
     "wof:country":"IR",
     "wof:geomhash":"eb43df88f6321c390aec489e378bf78c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209753767,
-    "wof:lastmodified":1566718143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bon Darabad",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

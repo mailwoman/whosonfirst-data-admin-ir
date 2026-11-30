@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2724,39.1447,47.3124,39.1847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248446062178: \"c1b494c8-c7a0-4556-8169-86b2edbe3fb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17241,
+        "ovtr:id":"c1b494c8-c7a0-4556-8169-86b2edbe3fb4",
         "wk:page":"Jigh_Jigh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243317553,
-    "wof:lastmodified":1566719353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jiq Jiq",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

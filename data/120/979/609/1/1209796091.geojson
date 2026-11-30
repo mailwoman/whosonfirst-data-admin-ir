@@ -26,6 +26,12 @@
     "lbl:bbox":"55.855,27.10667,55.895,27.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936226939878: \"f7d476f2-f8c7-43cf-b472-0504dbd8a9fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":48060,
+        "ovtr:id":"f7d476f2-f8c7-43cf-b472-0504dbd8a9fd",
         "wk:page":"Gachin-e_Bala"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1209796091,
-    "wof:lastmodified":1566717787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gachin-e Bala",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

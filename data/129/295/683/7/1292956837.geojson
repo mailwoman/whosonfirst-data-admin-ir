@@ -26,6 +26,12 @@
     "lbl:bbox":"47.53229,33.09929,47.57229,33.13929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397884090809: \"ef1ed052-0de7-4e6a-8550-e2ce25449073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139102,
+        "ovtr:id":"ef1ed052-0de7-4e6a-8550-e2ce25449073",
         "wk:page":"Cham_Mehr-e_Bala"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1292956837,
-    "wof:lastmodified":1566716714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham-e Mehr",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

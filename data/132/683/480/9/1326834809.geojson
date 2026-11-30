@@ -26,6 +26,12 @@
     "lbl:bbox":"50.46064,31.17825,50.50064,31.21825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396361417657: \"c11aed17-17c2-4dbe-bac3-386da4a3659b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8403312,
+        "ovtr:id":"c11aed17-17c2-4dbe-bac3-386da4a3659b",
         "wk:page":"Ab_Nuk"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326834809,
-    "wof:lastmodified":1566715846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Nuk",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

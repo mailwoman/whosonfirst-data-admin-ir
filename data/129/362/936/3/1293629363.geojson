@@ -26,6 +26,12 @@
     "lbl:bbox":"52.71559,36.39641,52.75559,36.43641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260411598184: \"48d49e2b-0a73-4e08-8988-4d661d5b1567\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11591,
+        "ovtr:id":"48d49e2b-0a73-4e08-8988-4d661d5b1567",
         "wk:page":"Halidasht"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1293629363,
-    "wof:lastmodified":1566716639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halidasht",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.15734,36.56672,48.19734,36.60672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093805646255: \"161069e5-0f1d-4420-829a-8d272b01352b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41283
+        "gn:id":41283,
+        "ovtr:id":"161069e5-0f1d-4420-829a-8d272b01352b"
     },
     "wof:country":"IR",
     "wof:geomhash":"950c25e6de5a0e8c2a06b011fb54d6ec",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293343159,
-    "wof:lastmodified":1566716948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goljeh",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.12734,34.4313,58.16734,34.4713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855187252522: \"32d0e0fb-b939-4c31-a8e2-940fa2fb1688\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30361
+        "gn:id":30361,
+        "ovtr:id":"32d0e0fb-b939-4c31-a8e2-940fa2fb1688"
     },
     "wof:country":"IR",
     "wof:geomhash":"a20527d242f21c7228ca0b5ab4d11965",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226675125,
-    "wof:lastmodified":1566720201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Chaq",
     "wof:parent_id":1108720037,
     "wof:placetype":"locality",

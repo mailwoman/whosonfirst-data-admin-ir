@@ -26,6 +26,12 @@
     "lbl:bbox":"49.82652,31.48919,49.86652,31.52919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423970471017: \"3ed9fae6-74bc-44b1-a956-34cd285b989f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8534725
+        "gn:id":8534725,
+        "ovtr:id":"3ed9fae6-74bc-44b1-a956-34cd285b989f"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ce0f5fbb225e6d9c92ebd23291f62e0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327316511,
-    "wof:lastmodified":1566715497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chal-e Mohammad Hoseyn",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

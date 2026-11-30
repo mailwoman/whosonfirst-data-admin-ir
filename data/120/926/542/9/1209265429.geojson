@@ -26,6 +26,12 @@
     "lbl:bbox":"51.48449,32.32651,51.52449,32.36651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324706022619: \"7894b221-9630-4426-91af-bf2926bcab9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -81,6 +87,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418625,
+        "ovtr:id":"7894b221-9630-4426-91af-bf2926bcab9a",
         "wk:page":"Mobarakeh"
     },
     "wof:country":"IR",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1209265429,
-    "wof:lastmodified":1566718088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mobarakeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

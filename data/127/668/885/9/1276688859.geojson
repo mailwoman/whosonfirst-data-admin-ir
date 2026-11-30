@@ -26,6 +26,12 @@
     "lbl:bbox":"60.4903,32.3232,60.5303,32.3632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922562241415: \"db4abc15-3ea8-4c0a-9e0d-b15ab6c0cf78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160750
+        "gn:id":1160750,
+        "ovtr:id":"db4abc15-3ea8-4c0a-9e0d-b15ab6c0cf78"
     },
     "wof:country":"IR",
     "wof:geomhash":"4bab4648f82f508d919f4ce3179ce12a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276688859,
-    "wof:lastmodified":1566717332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e Bala",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

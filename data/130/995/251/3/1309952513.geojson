@@ -26,6 +26,12 @@
     "lbl:bbox":"56.90463,28.28866,56.94463,28.32866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398126223084: \"eb5ae9ee-bc8c-483d-9a0d-a5f4460c53e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45182,
+        "ovtr:id":"eb5ae9ee-bc8c-483d-9a0d-a5f4460c53e7",
         "wk:page":"Sang_Cheshmeh-ye_Yek"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309952513,
-    "wof:lastmodified":1566719228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sang Cheshmeh Yek",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

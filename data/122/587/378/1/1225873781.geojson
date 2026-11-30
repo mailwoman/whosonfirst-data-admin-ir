@@ -26,6 +26,12 @@
     "lbl:bbox":"57.44959,33.74418,57.48959,33.78418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038357755502: \"e1a4da94-c77f-498d-91b7-b2b6e62693bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9805908
+        "gn:id":9805908,
+        "ovtr:id":"e1a4da94-c77f-498d-91b7-b2b6e62693bc"
     },
     "wof:country":"IR",
     "wof:geomhash":"ee01b6e3c287bc211c96439b0774a5eb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225873781,
-    "wof:lastmodified":1566720260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Shahid Qasem-e Pur",
     "wof:parent_id":1108720005,
     "wof:placetype":"locality",

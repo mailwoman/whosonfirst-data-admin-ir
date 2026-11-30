@@ -26,6 +26,12 @@
     "lbl:bbox":"52.76333,36.43,52.80333,36.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332963879810: \"c1a76d7b-1700-44cf-8fcc-5ef5c6e601b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11627
+        "gn:id":11627,
+        "ovtr:id":"c1a76d7b-1700-44cf-8fcc-5ef5c6e601b0"
     },
     "wof:country":"IR",
     "wof:geomhash":"97c459b84f6a155b4172f95e05db98ce",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193195957,
-    "wof:lastmodified":1566718361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fenderi-ye Nam Avar",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

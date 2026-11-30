@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73023,36.3026,52.77023,36.3426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675664683133: \"fad99f5a-ae82-4635-80f5-fadc7527acb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11517
+        "gn:id":11517,
+        "ovtr:id":"fad99f5a-ae82-4635-80f5-fadc7527acb9"
     },
     "wof:country":"IR",
     "wof:geomhash":"2f54aedf845591348c286b26e080db5c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326474743,
-    "wof:lastmodified":1566715819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khvajeh Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

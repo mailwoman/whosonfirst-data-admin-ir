@@ -26,6 +26,12 @@
     "lbl:bbox":"52.562,36.554,52.602,36.594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478197568188: \"ff0883f5-b648-4005-b1bb-200d87ae9231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385088
+        "gn:id":385088,
+        "ovtr:id":"ff0883f5-b648-4005-b1bb-200d87ae9231"
     },
     "wof:country":"IR",
     "wof:geomhash":"c49c0c35af1a3b263641e3b069da9d74",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276704727,
-    "wof:lastmodified":1566717486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talikaran",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.73,36.6478,47.77,36.6878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210302244582: \"44d14587-3bea-4610-b79e-ed1d9efb255c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130811,
+        "ovtr:id":"44d14587-3bea-4610-b79e-ed1d9efb255c",
         "wk:page":"Ili_Bolagh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1192961309,
-    "wof:lastmodified":1566718299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ili Bolagh",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

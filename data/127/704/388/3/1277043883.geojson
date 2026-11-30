@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0095,33.5667,48.0495,33.6067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025260018857: \"c50392ca-0df8-4acf-b6ba-9134ce592178\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32339
+        "gn:id":32339,
+        "ovtr:id":"c50392ca-0df8-4acf-b6ba-9134ce592178"
     },
     "wof:country":"IR",
     "wof:geomhash":"f360fbb217cc3ed9bdeab77855d23356",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277043883,
-    "wof:lastmodified":1566717393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golzar",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

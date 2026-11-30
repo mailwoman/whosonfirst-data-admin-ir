@@ -26,6 +26,12 @@
     "lbl:bbox":"59.74837,35.61266,59.78837,35.65266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505567033123: \"c75cf36b-440a-4cb8-b947-ae1f2454fe63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":34172,
+        "ovtr:id":"c75cf36b-440a-4cb8-b947-ae1f2454fe63",
         "wk:page":"Kalateh-ye_Akhund,_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243201929,
-    "wof:lastmodified":1566719747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Akhund",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

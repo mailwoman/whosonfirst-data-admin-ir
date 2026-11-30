@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7726,39.603,47.8126,39.643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909164192025: \"b9ca9038-7004-462d-9562-ed1eedd8146c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17049,
+        "ovtr:id":"b9ca9038-7004-462d-9562-ed1eedd8146c",
         "wk:page":"Pirayuvatlu"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1225786593,
-    "wof:lastmodified":1566720454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pareh Vanlu",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

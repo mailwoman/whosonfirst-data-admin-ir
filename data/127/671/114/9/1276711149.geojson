@@ -26,6 +26,12 @@
     "lbl:bbox":"56.73553,28.74091,56.77553,28.78091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730016880378: \"01362e9a-ea73-4730-83a0-fb52f6c28695\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126109,
+        "ovtr:id":"01362e9a-ea73-4730-83a0-fb52f6c28695",
         "wk:page":"Kushk,_Kerman"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276711149,
-    "wof:lastmodified":1566717442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kushk",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

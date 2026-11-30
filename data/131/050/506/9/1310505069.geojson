@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1051,37.6634,45.1451,37.7034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900735643989: \"b96ac097-1d75-4331-9867-b6eda8d9168a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18562
+        "gn:id":18562,
+        "ovtr:id":"b96ac097-1d75-4331-9867-b6eda8d9168a"
     },
     "wof:country":"IR",
     "wof:geomhash":"cd6d621eb50963a8dcfe0efadd4a2bc3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310505069,
-    "wof:lastmodified":1566718901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye `Aziz",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

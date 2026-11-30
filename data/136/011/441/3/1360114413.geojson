@@ -26,6 +26,12 @@
     "lbl:bbox":"59.64041,35.79206,59.68041,35.83206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932330588801: \"761615a7-d6ac-4385-b8d0-5fc0cbac0c10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":34230
+        "gn:id":34230,
+        "ovtr:id":"761615a7-d6ac-4385-b8d0-5fc0cbac0c10"
     },
     "wof:country":"IR",
     "wof:geomhash":"d29072a06ca0a5e0c9fdfc64df16b48e",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360114413,
-    "wof:lastmodified":1566719066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandab",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

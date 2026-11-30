@@ -26,6 +26,12 @@
     "lbl:bbox":"57.42467,27.17876,57.46467,27.21876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084894810636: \"acc5c08b-dbb5-4b3a-8f37-8aee7ce7cc3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138644
+        "gn:id":138644,
+        "ovtr:id":"acc5c08b-dbb5-4b3a-8f37-8aee7ce7cc3b"
     },
     "wof:country":"IR",
     "wof:geomhash":"6dd4e2acd1015c91cef5be8437739eb0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326518005,
-    "wof:lastmodified":1566715591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheraghabad",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

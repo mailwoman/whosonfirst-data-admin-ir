@@ -26,6 +26,12 @@
     "lbl:bbox":"48.04483,36.31772,48.08483,36.35772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504430286523: \"105bfcf8-f6d7-45c2-8a55-385908a1b685\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116525
+        "gn:id":116525,
+        "ovtr:id":"105bfcf8-f6d7-45c2-8a55-385908a1b685"
     },
     "wof:country":"IR",
     "wof:geomhash":"484120029e6d103f598836567369e8fa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209147985,
-    "wof:lastmodified":1566717882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefid Kamar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.81317,30.38691,57.85317,30.42691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651728181585: \"2b2a73e2-ea69-4787-b84a-85a0a157edff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131589
+        "gn:id":131589,
+        "ovtr:id":"2b2a73e2-ea69-4787-b84a-85a0a157edff"
     },
     "wof:country":"IR",
     "wof:geomhash":"2c2ecf128a4c4a7772e7e7d6db576124",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209465275,
-    "wof:lastmodified":1566717793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hemmatabad-e Pa`in",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

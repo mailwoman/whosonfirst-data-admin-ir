@@ -26,6 +26,12 @@
     "lbl:bbox":"53.70335,36.55522,53.74335,36.59522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031515826225: \"8ba6a174-8d2e-476f-b1f6-16e1e8e4ca55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385617
+        "gn:id":385617,
+        "ovtr:id":"8ba6a174-8d2e-476f-b1f6-16e1e8e4ca55"
     },
     "wof:country":"IR",
     "wof:geomhash":"632eb437f491806fd1bb17706c3b4036",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209960901,
-    "wof:lastmodified":1566717679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Mahalleh",
     "wof:parent_id":1108719887,
     "wof:placetype":"locality",

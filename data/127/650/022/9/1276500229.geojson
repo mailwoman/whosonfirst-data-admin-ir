@@ -26,6 +26,12 @@
     "lbl:bbox":"49.41498,34.03042,49.45498,34.07042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663099032348: \"eeb43c00-931b-4bbf-9afb-10ee6ed21da1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6746932
+        "gn:id":6746932,
+        "ovtr:id":"eeb43c00-931b-4bbf-9afb-10ee6ed21da1"
     },
     "wof:country":"IR",
     "wof:geomhash":"2256d2faf138eff1d5b82d881b4ae2f0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276500229,
-    "wof:lastmodified":1566717343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahajeran",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

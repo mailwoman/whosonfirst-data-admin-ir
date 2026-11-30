@@ -26,6 +26,12 @@
     "lbl:bbox":"46.098,37.0708,46.138,37.1108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673005207028: \"1b10f28d-db95-49f7-9934-a0bef8fd636d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17582
+        "gn:id":17582,
+        "ovtr:id":"1b10f28d-db95-49f7-9934-a0bef8fd636d"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d651f3855aad66fdb64cb8fbf90b8f1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260225815,
-    "wof:lastmodified":1566718420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tappeh-ye Esma`ilabad",
     "wof:parent_id":1108720207,
     "wof:placetype":"locality",

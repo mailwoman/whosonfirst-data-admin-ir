@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4234,31.1572,61.4634,31.1972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626581160475: \"9927c1da-b3e1-42d0-9d45-71b35aea6f47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113230
+        "gn:id":1113230,
+        "ovtr:id":"9927c1da-b3e1-42d0-9d45-71b35aea6f47"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4884dff2152cd533d82c1e194da82fe",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259583227,
-    "wof:lastmodified":1566719974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaz Anguri",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

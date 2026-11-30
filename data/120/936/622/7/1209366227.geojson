@@ -26,6 +26,12 @@
     "lbl:bbox":"49.58607,36.06574,49.62607,36.10574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450762528988: \"e903083d-a2a2-4993-9eb6-753c105e9c43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":115240,
+        "ovtr:id":"e903083d-a2a2-4993-9eb6-753c105e9c43",
         "wk:page":"Shanin,_Qazvin"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209366227,
-    "wof:lastmodified":1566717631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shenin",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.47806,35.35624,50.51806,35.39624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332028553949: \"45c83d8b-cdee-44d1-81ed-8daa77bb1fba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405075
+        "gn:id":405075,
+        "ovtr:id":"45c83d8b-cdee-44d1-81ed-8daa77bb1fba"
     },
     "wof:country":"IR",
     "wof:geomhash":"3da538068fab22ffa0e2140b6257ce1d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293828843,
-    "wof:lastmodified":1566716812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taqlidabad",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.97255,35.69121,48.01255,35.73121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245722924488: \"64a79363-2470-4208-8aaf-da299b7b1a4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129862
+        "gn:id":129862,
+        "ovtr:id":"64a79363-2470-4208-8aaf-da299b7b1a4a"
     },
     "wof:country":"IR",
     "wof:geomhash":"2df65d3bf0e690b4f7cd63a84c905fd8",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293671113,
-    "wof:lastmodified":1566716928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kacheh Gonbad-e Mir Tash",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

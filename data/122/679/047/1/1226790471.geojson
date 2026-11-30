@@ -26,6 +26,12 @@
     "lbl:bbox":"47.28542,38.95792,47.32542,38.99792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455261570992: \"7266f1c3-b76a-488c-a2aa-53b43a07021e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689650
+        "gn:id":6689650,
+        "ovtr:id":"7266f1c3-b76a-488c-a2aa-53b43a07021e"
     },
     "wof:country":"IR",
     "wof:geomhash":"41847e0ff0d0216ec347a2e4cf74cb4f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226790471,
-    "wof:lastmodified":1566720345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand Davudan",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

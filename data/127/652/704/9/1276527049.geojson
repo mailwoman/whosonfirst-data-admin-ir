@@ -26,6 +26,12 @@
     "lbl:bbox":"47.26333,33.89667,47.30333,33.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295054967590: \"c340e774-c961-4c5f-9e2b-e36181d94440\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28353
+        "gn:id":28353,
+        "ovtr:id":"c340e774-c961-4c5f-9e2b-e36181d94440"
     },
     "wof:country":"IR",
     "wof:geomhash":"469094c62190df20c1f47418b0b2f190",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276527049,
-    "wof:lastmodified":1566717515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darshirkhan",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.32067,36.69423,50.36067,36.73423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109540959863: \"f7dda834-424c-49f3-bb7a-a6129b34ff60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7620873
+        "gn:id":7620873,
+        "ovtr:id":"f7dda834-424c-49f3-bb7a-a6129b34ff60"
     },
     "wof:country":"IR",
     "wof:geomhash":"32aea2b3c6125d6e77424642a564c6df",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293282349,
-    "wof:lastmodified":1566717060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yatghag",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

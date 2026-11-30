@@ -26,6 +26,12 @@
     "lbl:bbox":"51.15613,31.23861,51.19613,31.27861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711713318916: \"4dedaf17-31d3-40e7-a690-4da0fc3180a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38557
+        "gn:id":38557,
+        "ovtr:id":"4dedaf17-31d3-40e7-a690-4da0fc3180a1"
     },
     "wof:country":"IR",
     "wof:geomhash":"acd00f671db7b23711b0ddba88fd9944",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327036847,
-    "wof:lastmodified":1566715783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dam Ab",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

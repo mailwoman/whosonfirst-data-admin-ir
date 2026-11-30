@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1464,37.7068,45.1864,37.7468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865527845937: \"fd15a86e-d5eb-4944-a10d-3ce72d771c84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18656,
+        "ovtr:id":"fd15a86e-d5eb-4944-a10d-3ce72d771c84",
         "wk:page":"Abajalu-ye_Sofla"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343574895,
-    "wof:lastmodified":1566716365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abajalu-ye Sofla",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

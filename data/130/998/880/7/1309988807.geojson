@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2068,31.3782,48.2468,31.4182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095985184277: \"8cd2dead-308f-46dc-84f4-44c9f8f9e477\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42233,
+        "ovtr:id":"8cd2dead-308f-46dc-84f4-44c9f8f9e477",
         "wk:page":"Sayyar_Ahmadabad"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1309988807,
-    "wof:lastmodified":1566719131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmad-e Mavali",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

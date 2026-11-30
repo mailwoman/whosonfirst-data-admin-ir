@@ -26,6 +26,12 @@
     "lbl:bbox":"49.26166,36.09054,49.30166,36.13054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355725378916: \"c49ef432-c881-4a32-a860-fc0d0d9bd8f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":121897,
+        "ovtr:id":"c49ef432-c881-4a32-a860-fc0d0d9bd8f4",
         "wk:page":"Nurin,_Iran"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310144669,
-    "wof:lastmodified":1566718665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nurin",
     "wof:parent_id":1108719787,
     "wof:placetype":"locality",

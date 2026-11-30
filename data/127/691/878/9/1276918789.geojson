@@ -26,6 +26,12 @@
     "lbl:bbox":"48.77307,37.10986,48.81307,37.14986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018311024303: \"630af694-2c59-4717-84de-f82ea72f25de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123944
+        "gn:id":123944,
+        "ovtr:id":"630af694-2c59-4717-84de-f82ea72f25de"
     },
     "wof:country":"IR",
     "wof:geomhash":"c7199a58ba28c06f79643a63f3516a91",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276918789,
-    "wof:lastmodified":1566717563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muyna",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.5219,36.5703,45.5619,36.6103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475816651373: \"de12c068-6780-4e20-bf4e-9c864ff18e91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686730
+        "gn:id":6686730,
+        "ovtr:id":"de12c068-6780-4e20-bf4e-9c864ff18e91"
     },
     "wof:country":"IR",
     "wof:geomhash":"ce8ae473e17438e0489c91c336094c2f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293102293,
-    "wof:lastmodified":1566717066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowcharman",
     "wof:parent_id":1108720193,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.31512,27.7673,61.35512,27.8073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424922393046: \"43637d1a-20f9-4467-8702-ddd1e8cfc390\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159492
+        "gn:id":1159492,
+        "ovtr:id":"43637d1a-20f9-4467-8702-ddd1e8cfc390"
     },
     "wof:country":"IR",
     "wof:geomhash":"a664a35965027aea359919e13ab0642a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293692713,
-    "wof:lastmodified":1566716909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siah Gah",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

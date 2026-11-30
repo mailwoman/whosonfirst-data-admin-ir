@@ -26,6 +26,12 @@
     "lbl:bbox":"50.28346,36.79654,50.32346,36.83654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147729384697: \"5befabc0-4e3d-4e2d-a8a5-5367c26daa3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":10042,
+        "ovtr:id":"5befabc0-4e3d-4e2d-a8a5-5367c26daa3b",
         "wk:page":"Parch_Kuh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1225928697,
-    "wof:lastmodified":1566720062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parchkuh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.72713,36.16528,58.76713,36.20528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689392300869: \"67465851-6407-43a6-9cab-89d280ede14a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123487,
+        "ovtr:id":"67465851-6407-43a6-9cab-89d280ede14a",
         "wk:page":"Mohitabad"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260008139,
-    "wof:lastmodified":1566718447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohitabad",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

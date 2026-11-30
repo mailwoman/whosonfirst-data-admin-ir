@@ -26,6 +26,12 @@
     "lbl:bbox":"48.37236,31.9647,48.41236,32.0047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768815863928: \"2b95950b-a95a-4541-87c0-3c8a1a39cfa7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6687831
+        "gn:id":6687831,
+        "ovtr:id":"2b95950b-a95a-4541-87c0-3c8a1a39cfa7"
     },
     "wof:country":"IR",
     "wof:geomhash":"68b7c6a0c25912ca09eb2b3ab4f6f0a4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293274931,
-    "wof:lastmodified":1566717017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Baqer",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

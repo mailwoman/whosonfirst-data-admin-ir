@@ -26,6 +26,12 @@
     "lbl:bbox":"49.72486,30.3054,49.76486,30.3454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293833615685: \"d88a3366-d31b-481f-842b-98159a456f25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45697
+        "gn:id":45697,
+        "ovtr:id":"d88a3366-d31b-481f-842b-98159a456f25"
     },
     "wof:country":"IR",
     "wof:geomhash":"73f5142831b3174378a389956009fc8c",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1192988415,
-    "wof:lastmodified":1566718294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehdiabad",
     "wof:parent_id":1108720057,
     "wof:placetype":"locality",

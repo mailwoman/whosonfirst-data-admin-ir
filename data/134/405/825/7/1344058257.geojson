@@ -26,6 +26,12 @@
     "lbl:bbox":"50.35205,31.51466,50.39205,31.55466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636131091974: \"abb6e460-f133-4707-9f2a-e67d1abca7e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115330
+        "gn:id":115330,
+        "ovtr:id":"abb6e460-f133-4707-9f2a-e67d1abca7e7"
     },
     "wof:country":"IR",
     "wof:geomhash":"1cf3feb4a99a725288e6b7da3bf628db",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344058257,
-    "wof:lastmodified":1566716479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shovarz",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

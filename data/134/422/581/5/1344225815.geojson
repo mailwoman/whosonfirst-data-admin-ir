@@ -26,6 +26,12 @@
     "lbl:bbox":"51.46425,28.73733,51.50425,28.77733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435664769818: \"a3decfd1-8f3d-4b27-a43e-95c8782767b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111939,
+        "ovtr:id":"a3decfd1-8f3d-4b27-a43e-95c8782767b5",
         "wk:page":"Yakh"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344225815,
-    "wof:lastmodified":1566716145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakh",
     "wof:parent_id":1108720481,
     "wof:placetype":"locality",

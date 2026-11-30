@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9789,39.0621,48.0189,39.1021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367278812862: \"aaea5725-3f52-470d-a409-804ac22c6909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17473,
+        "ovtr:id":"aaea5725-3f52-470d-a409-804ac22c6909",
         "wk:page":"Own_Bir_Beyglu"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1209775321,
-    "wof:lastmodified":1566717763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Own Bir Beyglu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

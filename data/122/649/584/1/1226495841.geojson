@@ -26,6 +26,12 @@
     "lbl:bbox":"52.46251,36.46897,52.50251,36.50897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133363252453: \"b66af7f2-ea53-43ba-8101-f3946dcde798\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7896,
+        "ovtr:id":"b66af7f2-ea53-43ba-8101-f3946dcde798",
         "wk:page":"Musa_Mahalleh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226495841,
-    "wof:lastmodified":1566720306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musa Mahalleh",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

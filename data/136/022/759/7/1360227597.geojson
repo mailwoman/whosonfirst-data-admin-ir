@@ -26,6 +26,12 @@
     "lbl:bbox":"54.27896,36.65555,54.31896,36.69555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920175563558: \"fa8ee809-8dd8-4f2e-b4d3-e2997422dd4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":118034,
+        "ovtr:id":"fa8ee809-8dd8-4f2e-b4d3-e2997422dd4d",
         "wk:page":"Sadabad,_Golestan"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1360227597,
-    "wof:lastmodified":1566719005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`dabad",
     "wof:parent_id":1108720165,
     "wof:placetype":"locality",

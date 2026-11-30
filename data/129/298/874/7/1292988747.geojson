@@ -26,6 +26,12 @@
     "lbl:bbox":"58.86353,25.66518,58.90353,25.70518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327311069050: \"b70e5d6b-3389-4d18-85e8-abbde6cbc32d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":43097,
+        "ovtr:id":"b70e5d6b-3389-4d18-85e8-abbde6cbc32d",
         "wk:page":"Petrowki"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1292988747,
-    "wof:lastmodified":1566716975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrowki",
     "wof:parent_id":1108720077,
     "wof:placetype":"locality",

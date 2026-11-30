@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4967,34.393,47.5367,34.433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005884769554: \"4347bb78-8aca-4902-aaee-a932a6be8c7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24030
+        "gn:id":24030,
+        "ovtr:id":"4347bb78-8aca-4902-aaee-a932a6be8c7d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7f633902b348e32cb78b240d835f9759",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310587295,
-    "wof:lastmodified":1566718960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaq Jan`ali",
     "wof:parent_id":1108720371,
     "wof:placetype":"locality",

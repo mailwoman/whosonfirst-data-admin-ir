@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7013,31.2624,61.7413,31.3024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693440255885: \"e1cd9256-168e-4275-84a6-14d9e76c5baf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651555
+        "gn:id":6651555,
+        "ovtr:id":"e1cd9256-168e-4275-84a6-14d9e76c5baf"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4a4130017a9a999fd4720d8c12f8dda",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226448371,
-    "wof:lastmodified":1566720088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandukeh",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

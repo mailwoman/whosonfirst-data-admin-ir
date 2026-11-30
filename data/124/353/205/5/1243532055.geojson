@@ -26,6 +26,12 @@
     "lbl:bbox":"54.65379,26.59118,54.69379,26.63118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289706336603: \"a02572d6-ce27-47c9-9264-d2e42935f246\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140834,
+        "ovtr:id":"a02572d6-ce27-47c9-9264-d2e42935f246",
         "wk:page":"Barisimu"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243532055,
-    "wof:lastmodified":1566719371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barimu",
     "wof:parent_id":1108719869,
     "wof:placetype":"locality",

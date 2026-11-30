@@ -26,6 +26,12 @@
     "lbl:bbox":"47.34417,34.35417,47.38417,34.39417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708492838611: \"617cc1fb-1014-4a4c-a0b9-d0a80ab15ae0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24696
+        "gn:id":24696,
+        "ovtr:id":"617cc1fb-1014-4a4c-a0b9-d0a80ab15ae0"
     },
     "wof:country":"IR",
     "wof:geomhash":"a80538751a6f526540888b3e80a14c7d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209887323,
-    "wof:lastmodified":1566718130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashrafabad",
     "wof:parent_id":1108720051,
     "wof:placetype":"locality",

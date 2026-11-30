@@ -26,6 +26,12 @@
     "lbl:bbox":"61.05264,35.89311,61.09264,35.93311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996107770870: \"8f3d09b2-3adb-4768-83ae-21179e33a107\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7319470
+        "gn:id":7319470,
+        "ovtr:id":"8f3d09b2-3adb-4768-83ae-21179e33a107"
     },
     "wof:country":"IR",
     "wof:geomhash":"f1fdfefd97f88ad1385591a8c591bb1d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327163279,
-    "wof:lastmodified":1566716005,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abbasiabad-e Khuk Ab",
     "wof:parent_id":1108720387,
     "wof:placetype":"locality",

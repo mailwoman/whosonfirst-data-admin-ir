@@ -26,6 +26,12 @@
     "lbl:bbox":"57.41451,36.49805,57.45451,36.53805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686101136230: \"c55adc1d-1319-4e9a-ab28-d8ba607c6ead\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140587,
+        "ovtr:id":"c55adc1d-1319-4e9a-ab28-d8ba607c6ead",
         "wk:page":"Bid_Khvor"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293128675,
-    "wof:lastmodified":1566716788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bid Khowr",
     "wof:parent_id":1108720367,
     "wof:placetype":"locality",

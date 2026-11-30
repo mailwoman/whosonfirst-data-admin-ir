@@ -26,6 +26,12 @@
     "lbl:bbox":"52.10346,36.47499,52.14346,36.51499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695464200553: \"10ea789d-e363-4de4-a56b-a84bda780886\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8728
+        "gn:id":8728,
+        "ovtr:id":"10ea789d-e363-4de4-a56b-a84bda780886"
     },
     "wof:country":"IR",
     "wof:geomhash":"95ce8ef4f96fa51b914c4c2518675852",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276812239,
-    "wof:lastmodified":1566717160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lesfijan",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

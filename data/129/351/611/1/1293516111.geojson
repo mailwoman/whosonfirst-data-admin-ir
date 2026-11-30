@@ -26,6 +26,12 @@
     "lbl:bbox":"61.00879,35.22303,61.04879,35.26303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934398861023: \"917d966d-9d94-4d38-b626-2b66a209f335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7069244
+        "gn:id":7069244,
+        "ovtr:id":"917d966d-9d94-4d38-b626-2b66a209f335"
     },
     "wof:country":"IR",
     "wof:geomhash":"ba3ddc7735da7ee9c70f686637f3360a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293516111,
-    "wof:lastmodified":1566716915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malu-ye Bala",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

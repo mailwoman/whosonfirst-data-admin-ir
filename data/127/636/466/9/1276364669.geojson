@@ -26,6 +26,12 @@
     "lbl:bbox":"59.42036,32.97899,59.46036,33.01899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575928045733: \"998f9834-a1fe-40c9-8a01-af61228e7ebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21537
+        "gn:id":21537,
+        "ovtr:id":"998f9834-a1fe-40c9-8a01-af61228e7ebc"
     },
     "wof:country":"IR",
     "wof:geomhash":"7c68f455aa68bb0c07b372d3806cd431",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276364669,
-    "wof:lastmodified":1566717603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozquch-e Sofla",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

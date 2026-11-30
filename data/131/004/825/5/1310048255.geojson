@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2383,36.3971,50.2783,36.4371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480125623438: \"c1dba24b-0377-48c9-9310-e2a5f1232a5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119152,
+        "ovtr:id":"c1dba24b-0377-48c9-9310-e2a5f1232a5a",
         "wk:page":"Qostin_Lar"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310048255,
-    "wof:lastmodified":1566718876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qostinlar",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

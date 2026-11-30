@@ -26,6 +26,12 @@
     "lbl:bbox":"61.87513,26.68464,61.91513,26.72464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595163990186: \"e6e2ef92-8b1c-40c1-bc21-d506c05fb6a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114580
+        "gn:id":1114580,
+        "ovtr:id":"e6e2ef92-8b1c-40c1-bc21-d506c05fb6a3"
     },
     "wof:country":"IR",
     "wof:geomhash":"b16b4693241366ad9c21fe4e753bf42f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226048403,
-    "wof:lastmodified":1566720204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazavar",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

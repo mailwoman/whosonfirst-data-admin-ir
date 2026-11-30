@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0027,33.6152,47.0427,33.6552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964337725656: \"5ed6130c-322a-43ef-9784-95f1d33b1694\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28460,
+        "ovtr:id":"5ed6130c-322a-43ef-9784-95f1d33b1694",
         "wk:page":"Cham_Bur-e_Farkhinvand"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1343657665,
-    "wof:lastmodified":1566716062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Bur",
     "wof:parent_id":1108720453,
     "wof:placetype":"locality",

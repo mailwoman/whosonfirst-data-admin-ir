@@ -26,6 +26,12 @@
     "lbl:bbox":"60.1649,36.0272,60.2049,36.0672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998000198344: \"5d95474a-839d-43a3-a575-e7d2ef95ba82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160572,
+        "ovtr:id":"5d95474a-839d-43a3-a575-e7d2ef95ba82",
         "wk:page":"Kharzar,_Fariman"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343388279,
-    "wof:lastmodified":1566716034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharzar",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

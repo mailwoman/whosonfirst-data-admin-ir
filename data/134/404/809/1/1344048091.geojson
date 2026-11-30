@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8608,28.2382,52.9008,28.2782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268165355715: \"f51e45fe-d1c6-484f-9603-c4d3e182392b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6907056
+        "gn:id":6907056,
+        "ovtr:id":"f51e45fe-d1c6-484f-9603-c4d3e182392b"
     },
     "wof:country":"IR",
     "wof:geomhash":"64e8b3f63ee050cdfd43b2c4addffefa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344048091,
-    "wof:lastmodified":1566716491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tang-e `Olya",
     "wof:parent_id":1108720319,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.2325,34.4576,49.2725,34.4976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889607548390: \"fd7b06ef-9b40-48cc-bc6e-f2d4090ad35f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14285,
+        "ovtr:id":"fd7b06ef-9b40-48cc-bc6e-f2d4090ad35f",
         "wk:page":"Qelich_Tappeh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226296599,
-    "wof:lastmodified":1566720150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qelich Tappeh",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

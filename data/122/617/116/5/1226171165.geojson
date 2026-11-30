@@ -26,6 +26,12 @@
     "lbl:bbox":"59.92107,33.71383,59.96107,33.75383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632703741544: \"c454a2df-4cfd-4a7e-a2e0-4374bfa62a56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7069163
+        "gn:id":7069163,
+        "ovtr:id":"c454a2df-4cfd-4a7e-a2e0-4374bfa62a56"
     },
     "wof:country":"IR",
     "wof:geomhash":"78cfaf3dcfebc9534bc628ba4b94f28f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226171165,
-    "wof:lastmodified":1566720101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esfad",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

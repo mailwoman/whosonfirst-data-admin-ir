@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9545,38.4972,44.9945,38.5372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964258564467: \"5bb49682-9878-4408-b47e-dabd9c883dc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40559
+        "gn:id":40559,
+        "ovtr:id":"5bb49682-9878-4408-b47e-dabd9c883dc9"
     },
     "wof:country":"IR",
     "wof:geomhash":"afd0d034c2cf7447b353adbd38cae3a1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276132417,
-    "wof:lastmodified":1566717400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fana'i",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

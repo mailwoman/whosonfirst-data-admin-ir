@@ -26,6 +26,12 @@
     "lbl:bbox":"50.75051,32.03834,50.79051,32.07834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915470610505: \"9284e5c3-3c25-41f3-903f-43b7cd3339d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137202
+        "gn:id":137202,
+        "ovtr:id":"9284e5c3-3c25-41f3-903f-43b7cd3339d4"
     },
     "wof:country":"IR",
     "wof:geomhash":"69b199b0d70592bb898ddbff348d73b3",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360191561,
-    "wof:lastmodified":1566719096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dastana",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

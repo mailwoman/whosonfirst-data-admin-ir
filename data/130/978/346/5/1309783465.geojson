@@ -26,6 +26,12 @@
     "lbl:bbox":"56.043,26.7607,56.083,26.8007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218966276902: \"15b20aab-fb5e-46da-b672-e636b6febda5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -79,6 +85,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":113684,
+        "ovtr:id":"15b20aab-fb5e-46da-b672-e636b6febda5",
         "wk:page":"Suza%2C_Iran"
     },
     "wof:country":"IR",
@@ -93,7 +100,7 @@
         }
     ],
     "wof:id":1309783465,
-    "wof:lastmodified":1566719195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sooza",
     "wof:parent_id":1108720317,
     "wof:placetype":"locality",

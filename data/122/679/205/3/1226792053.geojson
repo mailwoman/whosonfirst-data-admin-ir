@@ -26,6 +26,12 @@
     "lbl:bbox":"49.3299,35.5825,49.3699,35.6225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237138981545: \"e315bf15-ea97-497d-acb4-048ccad4a5a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35898,
+        "ovtr:id":"e315bf15-ea97-497d-acb4-048ccad4a5a4",
         "wk:page":"Emamzadeh,_Qazvin"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226792053,
-    "wof:lastmodified":1566720346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emamzadeh Qasem",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

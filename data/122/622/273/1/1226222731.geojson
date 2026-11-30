@@ -26,6 +26,12 @@
     "lbl:bbox":"55.06719,26.67797,55.10719,26.71797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870567274355: \"a207877b-87ed-4d15-8d6f-bd5598088fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573202
+        "gn:id":8573202,
+        "ovtr:id":"a207877b-87ed-4d15-8d6f-bd5598088fec"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e4a35be3d4a99bf06997d16070c2b12",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226222731,
-    "wof:lastmodified":1566720293,
+    "wof:lastmodified":1796066469,
     "wof:name":"Homeyran-e `Olya",
     "wof:parent_id":1108719869,
     "wof:placetype":"locality",

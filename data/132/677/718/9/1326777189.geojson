@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6826,29.0266,57.7226,29.0666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593201980618: \"0b14573e-e6bd-40da-b4dd-864e436308ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6927059
+        "gn:id":6927059,
+        "ovtr:id":"0b14573e-e6bd-40da-b4dd-864e436308ee"
     },
     "wof:country":"IR",
     "wof:geomhash":"f8bda9b1415f6dbe97ec2e4df93d2381",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326777189,
-    "wof:lastmodified":1566715858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qahin",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

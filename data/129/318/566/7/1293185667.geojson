@@ -26,6 +26,12 @@
     "lbl:bbox":"49.59476,37.36249,49.63476,37.40249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106923892297: \"b08ce934-60c9-444e-8c09-fcedb29132c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138320
+        "gn:id":138320,
+        "ovtr:id":"b08ce934-60c9-444e-8c09-fcedb29132c5"
     },
     "wof:country":"IR",
     "wof:geomhash":"ab7564fd8fe1d4db982af5ee67a06e74",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293185667,
-    "wof:lastmodified":1566717008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chowkam",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

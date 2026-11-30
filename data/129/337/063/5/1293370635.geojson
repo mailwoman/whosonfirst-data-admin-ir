@@ -26,6 +26,12 @@
     "lbl:bbox":"57.0052,27.202,57.0452,27.242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087747103304: \"b56a1e85-ae36-4c56-b7f5-43dd2e7fcd75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124281
+        "gn:id":124281,
+        "ovtr:id":"b56a1e85-ae36-4c56-b7f5-43dd2e7fcd75"
     },
     "wof:country":"IR",
     "wof:geomhash":"96aca5c9bb29606958984f1fc698c0b0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293370635,
-    "wof:lastmodified":1566716662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahraghan",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

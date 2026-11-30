@@ -26,6 +26,12 @@
     "lbl:bbox":"45.96817,34.44982,46.00817,34.48982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095883530324: \"68020896-293d-4228-9062-dbab83c88582\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":25743,
+        "ovtr:id":"68020896-293d-4228-9062-dbab83c88582",
         "wk:page":"Shahrak-e_Rijab"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310084803,
-    "wof:lastmodified":1566718776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rijab",
     "wof:parent_id":1108719933,
     "wof:placetype":"locality",

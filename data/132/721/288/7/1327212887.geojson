@@ -26,6 +26,12 @@
     "lbl:bbox":"45.94024,34.57054,45.98024,34.61054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465529820955: \"e5c00bd1-d3ff-4db2-9937-e6dab03a6079\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25126
+        "gn:id":25126,
+        "ovtr:id":"e5c00bd1-d3ff-4db2-9937-e6dab03a6079"
     },
     "wof:country":"IR",
     "wof:geomhash":"b302d753ad861591cb103ee567ac613f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327212887,
-    "wof:lastmodified":1566715962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramaki-ye Sofla",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

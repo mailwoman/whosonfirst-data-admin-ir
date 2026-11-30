@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4915,39.0135,47.5315,39.0535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474633562545: \"b8630792-dd7b-4fd1-ad97-fd1fe9fa31f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17424
+        "gn:id":17424,
+        "ovtr:id":"b8630792-dd7b-4fd1-ad97-fd1fe9fa31f1"
     },
     "wof:country":"IR",
     "wof:geomhash":"c373d6da2ebbc0d3cdc84e54e2a19d87",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293435175,
-    "wof:lastmodified":1566717108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chareghdayesh",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.9935,36.5537,46.0335,36.5937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465171776123: \"a8ae4bbe-c161-4913-b5a8-94f2bf90dc2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710058
+        "gn:id":6710058,
+        "ovtr:id":"a8ae4bbe-c161-4913-b5a8-94f2bf90dc2a"
     },
     "wof:country":"IR",
     "wof:geomhash":"7c48006300cd73956a2a4661a83475e4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225858677,
-    "wof:lastmodified":1566720452,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aziz Kandi",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

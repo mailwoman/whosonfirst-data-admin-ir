@@ -26,6 +26,12 @@
     "lbl:bbox":"47.23954,33.42055,47.27954,33.46055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424312118805: \"f21a91b5-c5d5-49f9-888b-dc86ce584455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142461
+        "gn:id":142461,
+        "ovtr:id":"f21a91b5-c5d5-49f9-888b-dc86ce584455"
     },
     "wof:country":"IR",
     "wof:geomhash":"694500f8da1c8d8b4ad29b4563c16115",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293547521,
-    "wof:lastmodified":1566716642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baba Gerd `Ali",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.24763,35.29292,48.28763,35.33292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021216012465: \"b6886562-12df-4a26-98cc-4e69a6707254\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119482
+        "gn:id":119482,
+        "ovtr:id":"b6886562-12df-4a26-98cc-4e69a6707254"
     },
     "wof:country":"IR",
     "wof:geomhash":"c5403aba45c250de56cdebe4d368bb3c",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260277729,
-    "wof:lastmodified":1566718488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qelij Baghi",
     "wof:parent_id":1108720087,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0117,38.2229,48.0517,38.2629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352614417991: \"f02aac80-b567-4409-9081-fd6ffa8fb2ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37664,
+        "ovtr:id":"f02aac80-b567-4409-9081-fd6ffa8fb2ca",
         "wk:page":"Tazeh_Kand-e_Sabalan"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293049883,
-    "wof:lastmodified":1566716897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazeh Kand",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

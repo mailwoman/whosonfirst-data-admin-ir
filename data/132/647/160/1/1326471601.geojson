@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9716,37.5433,48.0116,37.5833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063545387216: \"0f4bf57c-54eb-479b-af51-e6a58d8283f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111921,
+        "ovtr:id":"0f4bf57c-54eb-479b-af51-e6a58d8283f6",
         "wk:page":"Yaleh_Qarshow,_Meyaneh"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1326471601,
-    "wof:lastmodified":1566715815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaleh Qarshow",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

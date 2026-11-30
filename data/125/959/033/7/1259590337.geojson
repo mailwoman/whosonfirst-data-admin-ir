@@ -26,6 +26,12 @@
     "lbl:bbox":"51.19646,31.3938,51.23646,31.4338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898255081052: \"617bc090-9394-491d-b387-a6e7d48786e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114943
+        "gn:id":114943,
+        "ovtr:id":"617bc090-9394-491d-b387-a6e7d48786e0"
     },
     "wof:country":"IR",
     "wof:geomhash":"0b75264e35e94ab43e6356adf7c83347",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259590337,
-    "wof:lastmodified":1566719960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shir Mard",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

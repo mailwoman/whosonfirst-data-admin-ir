@@ -26,6 +26,12 @@
     "lbl:bbox":"51.03197,31.9177,51.07197,31.9577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927220609966: \"7210346e-94f3-4e57-a38e-5581a8af2fd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -81,6 +87,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140346,
+        "ovtr:id":"7210346e-94f3-4e57-a38e-5581a8af2fd3",
         "wk:page":"Boldaji"
     },
     "wof:country":"IR",
@@ -95,7 +102,7 @@
         }
     ],
     "wof:id":1326931787,
-    "wof:lastmodified":1566715627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boldaji",
     "wof:parent_id":1108719903,
     "wof:placetype":"locality",

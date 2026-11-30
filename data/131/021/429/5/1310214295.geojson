@@ -26,6 +26,12 @@
     "lbl:bbox":"44.821,38.0644,44.861,38.1044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635553505362: \"05225314-6836-4ccd-9543-fcc8a20849ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114628
+        "gn:id":114628,
+        "ovtr:id":"05225314-6836-4ccd-9543-fcc8a20849ea"
     },
     "wof:country":"IR",
     "wof:geomhash":"f70a2b151cb330a5d309ecf86bf6347d",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310214295,
-    "wof:lastmodified":1566718866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shur Gel",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

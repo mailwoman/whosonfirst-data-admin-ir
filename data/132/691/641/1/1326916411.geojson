@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6957,34.3723,47.7357,34.4123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792576946361: \"4cf7537c-ec46-4530-9cb0-688471df077b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24240
+        "gn:id":24240,
+        "ovtr:id":"4cf7537c-ec46-4530-9cb0-688471df077b"
     },
     "wof:country":"IR",
     "wof:geomhash":"8459a5eafddccefa2d9acf6abd5dccb4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326916411,
-    "wof:lastmodified":1566715916,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad-e Garus",
     "wof:parent_id":1108720371,
     "wof:placetype":"locality",

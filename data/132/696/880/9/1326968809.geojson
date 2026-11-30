@@ -26,6 +26,12 @@
     "lbl:bbox":"55.79113,37.6068,55.83113,37.6468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251091572871: \"0aaefdba-17f2-4a8e-b0c4-7de91eb99d6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9260814
+        "gn:id":9260814,
+        "ovtr:id":"0aaefdba-17f2-4a8e-b0c4-7de91eb99d6f"
     },
     "wof:country":"IR",
     "wof:geomhash":"d9bac7587ea514edab22af813029efbb",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326968809,
-    "wof:lastmodified":1566715910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boq Qacheh-ye Pa'in",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

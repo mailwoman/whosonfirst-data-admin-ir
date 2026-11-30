@@ -26,6 +26,12 @@
     "lbl:bbox":"58.1833,28.8394,58.2233,28.8794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550936031046: \"db798f34-a0c3-4b09-bf9e-a041eebe759b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46387,
+        "ovtr:id":"db798f34-a0c3-4b09-bf9e-a041eebe759b",
         "wk:page":"Bagh_Tak"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209275389,
-    "wof:lastmodified":1566718039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghestak",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

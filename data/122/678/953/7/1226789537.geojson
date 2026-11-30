@@ -26,6 +26,12 @@
     "lbl:bbox":"53.32169,36.57843,53.36169,36.61843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189187734086: \"349638e0-8bdf-4fee-9f51-df1bbb48d07e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385650
+        "gn:id":385650,
+        "ovtr:id":"349638e0-8bdf-4fee-9f51-df1bbb48d07e"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2411a93853c438530a3b72a2d0e5a15",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226789537,
-    "wof:lastmodified":1566720314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Zarandin",
     "wof:parent_id":1108720275,
     "wof:placetype":"locality",

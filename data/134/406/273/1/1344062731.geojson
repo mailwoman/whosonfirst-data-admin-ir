@@ -26,6 +26,12 @@
     "lbl:bbox":"61.38,26.57,61.42,26.61",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024258978338: \"d11b83d7-9e38-48cc-981b-3a910b970366\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114748
+        "gn:id":1114748,
+        "ovtr:id":"d11b83d7-9e38-48cc-981b-3a910b970366"
     },
     "wof:country":"IR",
     "wof:geomhash":"c145e5fe0180486c417d26d24235cb24",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344062731,
-    "wof:lastmodified":1566716191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charpanok",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

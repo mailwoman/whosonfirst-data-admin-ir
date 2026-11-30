@@ -26,6 +26,12 @@
     "lbl:bbox":"50.63564,31.42337,50.67564,31.46337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859590603172: \"546ba418-fc66-474a-b386-d23c6bab802f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121260
+        "gn:id":121260,
+        "ovtr:id":"546ba418-fc66-474a-b386-d23c6bab802f"
     },
     "wof:country":"IR",
     "wof:geomhash":"7a9c9750c0f32dbe8c20d8113f8400fc",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1276122701,
-    "wof:lastmodified":1566717465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pataveh",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

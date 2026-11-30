@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9356,36.976,46.9756,37.016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244539348403: \"fb1ac7c5-a71b-4866-95e5-ce8a0ae42778\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27191
+        "gn:id":27191,
+        "ovtr:id":"fb1ac7c5-a71b-4866-95e5-ce8a0ae42778"
     },
     "wof:country":"IR",
     "wof:geomhash":"accbf8e19911cffb374d33a9857925b1",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259737235,
-    "wof:lastmodified":1566720000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arasgona-ye Sofla",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

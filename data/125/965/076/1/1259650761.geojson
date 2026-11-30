@@ -26,6 +26,12 @@
     "lbl:bbox":"51.785,35.3692,51.825,35.4092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091985656316: \"a5f4d8b5-70db-49ea-83fb-5329606affc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128593,
+        "ovtr:id":"a5f4d8b5-70db-49ea-83fb-5329606affc4",
         "wk:page":"Karimabad-e_Muqufeh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259650761,
-    "wof:lastmodified":1566719825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karimabad",
     "wof:parent_id":1108720295,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1973,31.5673,48.2373,31.6073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832675178443: \"787bd123-87ab-4412-851a-ee8d809f61db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6687905
+        "gn:id":6687905,
+        "ovtr:id":"787bd123-87ab-4412-851a-ee8d809f61db"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8f49cbfc5812818b4a7bf3003edeece",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260062819,
-    "wof:lastmodified":1566718478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bon Deh",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

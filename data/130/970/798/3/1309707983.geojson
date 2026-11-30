@@ -26,6 +26,12 @@
     "lbl:bbox":"49.24228,37.08552,49.28228,37.12552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749684390889: \"959c5b0d-038e-4b78-8855-c04aa12dc408\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37353,
+        "ovtr:id":"959c5b0d-038e-4b78-8855-c04aa12dc408",
         "wk:page":"Heydar_Alat"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1309707983,
-    "wof:lastmodified":1566719181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heydar Alat",
     "wof:parent_id":1108720013,
     "wof:placetype":"locality",

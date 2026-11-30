@@ -26,6 +26,12 @@
     "lbl:bbox":"45.28,37.06333,45.32,37.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452528234593: \"36c0c5d6-d52a-403a-9341-cea9730f3b92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17875
+        "gn:id":17875,
+        "ovtr:id":"36c0c5d6-d52a-403a-9341-cea9730f3b92"
     },
     "wof:country":"IR",
     "wof:geomhash":"4f255cb140823ed05b93e0af6461b432",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225854051,
-    "wof:lastmodified":1566720453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ku'ik",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

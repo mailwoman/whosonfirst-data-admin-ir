@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4849,25.8264,61.5249,25.8664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790013954080: \"ceafb5b1-c2d6-4de4-aead-9d451539fec7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113522
+        "gn:id":1113522,
+        "ovtr:id":"ceafb5b1-c2d6-4de4-aead-9d451539fec7"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4acbe278b1bc6dca3959a1a05fdee15",
@@ -106,7 +113,7 @@
         }
     ],
     "wof:id":1309803599,
-    "wof:lastmodified":1566719275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dargaz",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

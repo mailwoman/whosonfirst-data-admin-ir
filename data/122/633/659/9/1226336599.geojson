@@ -27,6 +27,12 @@
     "lbl:bbox":"51.88111,29.42056,51.92111,29.46056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027313194608: \"5de0fb37-b8c9-4037-b9c2-65781016cccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43976
+        "gn:id":43976,
+        "ovtr:id":"5de0fb37-b8c9-4037-b9c2-65781016cccd"
     },
     "wof:country":"IR",
     "wof:geomhash":"128550071a6af716c39b1ae251d759ee",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226336599,
-    "wof:lastmodified":1566720160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nargeszar",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

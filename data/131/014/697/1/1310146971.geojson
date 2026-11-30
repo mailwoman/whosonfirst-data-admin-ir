@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7259,37.6295,47.7659,37.6695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901631984841: \"60afdda3-8f3c-47c5-b201-a03b2e803a68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22773,
+        "ovtr:id":"60afdda3-8f3c-47c5-b201-a03b2e803a68",
         "wk:page":"Chorur"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310146971,
-    "wof:lastmodified":1566718664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chorur",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.16304,37.10169,49.20304,37.14169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269430717763: \"b2d02bfa-d79d-4d9e-bc98-63c0dc316dc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11129658
+        "gn:id":11129658,
+        "ovtr:id":"b2d02bfa-d79d-4d9e-bc98-63c0dc316dc4"
     },
     "wof:country":"IR",
     "wof:geomhash":"232b9fc3ea97d9ee5dd1420f7859931f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326520221,
-    "wof:lastmodified":1566715879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerd Ulast",
     "wof:parent_id":1108720013,
     "wof:placetype":"locality",

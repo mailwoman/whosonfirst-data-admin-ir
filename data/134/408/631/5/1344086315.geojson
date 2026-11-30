@@ -26,6 +26,12 @@
     "lbl:bbox":"57.73,37.44667,57.77,37.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288982413504: \"c0cc91ea-0cf0-4515-a727-02c24bca8df7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140531,
+        "ovtr:id":"c0cc91ea-0cf0-4515-a727-02c24bca8df7",
         "wk:page":"Bigan"
     },
     "wof:country":"IR",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344086315,
-    "wof:lastmodified":1566716200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bigan",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

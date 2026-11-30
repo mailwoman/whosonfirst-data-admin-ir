@@ -26,6 +26,12 @@
     "lbl:bbox":"49.26582,31.43896,49.30582,31.47896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641821261470: \"9dfa291a-db0a-44a7-a00a-57002ecf2a3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144868
+        "gn:id":144868,
+        "ovtr:id":"9dfa291a-db0a-44a7-a00a-57002ecf2a3a"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d9a67ae8c43130a1f7f150b08bec173",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276853801,
-    "wof:lastmodified":1566717434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu `Alimeh",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.47252,35.82214,47.51252,35.86214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011324992580: \"72248527-9447-4fb7-aa8a-3191ec5a3e16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118039
+        "gn:id":118039,
+        "ovtr:id":"72248527-9447-4fb7-aa8a-3191ec5a3e16"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc97f7ecc82d7d407b1370690f68c536",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1343226019,
-    "wof:lastmodified":1566716318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadabad",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

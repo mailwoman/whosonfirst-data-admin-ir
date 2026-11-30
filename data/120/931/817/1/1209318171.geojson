@@ -26,6 +26,12 @@
     "lbl:bbox":"45.5438,36.8516,45.5838,36.8916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072578767923: \"92225dc2-c9c9-42ca-b7e7-92fbef6cb57b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686769
+        "gn:id":6686769,
+        "ovtr:id":"92225dc2-c9c9-42ca-b7e7-92fbef6cb57b"
     },
     "wof:country":"IR",
     "wof:geomhash":"bc21d25dce56960dafb9e175fd269819",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209318171,
-    "wof:lastmodified":1566717635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Shah-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

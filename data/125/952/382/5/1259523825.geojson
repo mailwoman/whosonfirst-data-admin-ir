@@ -26,6 +26,12 @@
     "lbl:bbox":"53.07857,36.00073,53.11857,36.04073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817989119907: \"069e8f09-49cf-4c41-8308-ad023ede7f9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11034
+        "gn:id":11034,
+        "ovtr:id":"069e8f09-49cf-4c41-8308-ad023ede7f9d"
     },
     "wof:country":"IR",
     "wof:geomhash":"01fe9e61f2548382d96531db0031251e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259523825,
-    "wof:lastmodified":1566719866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Herech",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.13971,37.33568,50.17971,37.37568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372062970002: \"f5520742-5229-4c1d-aff1-314db9793785\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29106
+        "gn:id":29106,
+        "ovtr:id":"f5520742-5229-4c1d-aff1-314db9793785"
     },
     "wof:country":"IR",
     "wof:geomhash":"5f1b54ffd6504ca692ed1642f829ddc9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343346251,
-    "wof:lastmodified":1566716422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Mahalleh-ye Hasan`ali Deh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.91264,35.99277,48.95264,36.03277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573101126426: \"435db4d8-60b4-4906-b9c0-7854bd1e4200\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133093
+        "gn:id":133093,
+        "ovtr:id":"435db4d8-60b4-4906-b9c0-7854bd1e4200"
     },
     "wof:country":"IR",
     "wof:geomhash":"99b4732915d5dfe150279b90d1f06d49",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1327372739,
-    "wof:lastmodified":1566715477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goli",
     "wof:parent_id":1108719787,
     "wof:placetype":"locality",

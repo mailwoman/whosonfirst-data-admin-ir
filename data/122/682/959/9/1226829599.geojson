@@ -26,6 +26,12 @@
     "lbl:bbox":"55.7598,28.24323,55.7998,28.28323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300126463084: \"a6b72858-d15b-440c-b415-3ce68fe3fe8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8476679
+        "gn:id":8476679,
+        "ovtr:id":"a6b72858-d15b-440c-b415-3ce68fe3fe8d"
     },
     "wof:country":"IR",
     "wof:geomhash":"f827d7aa2a6710ce785dc625e91e0fa4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226829599,
-    "wof:lastmodified":1566720299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Vali`asr",
     "wof:parent_id":1108720045,
     "wof:placetype":"locality",

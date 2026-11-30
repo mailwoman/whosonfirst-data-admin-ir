@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7446,38.9707,47.7846,39.0107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955237540205: \"f4990839-0d24-4e12-9850-d2f88e99132c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13707
+        "gn:id":13707,
+        "ovtr:id":"f4990839-0d24-4e12-9850-d2f88e99132c"
     },
     "wof:country":"IR",
     "wof:geomhash":"ae30b4e8073baec914d3ae231af73842",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243323131,
-    "wof:lastmodified":1566719631,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Asgar Khanlu",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.75994,37.16543,49.79994,37.20543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741163554517: \"9087285e-001f-44c5-824f-ac119e51eea4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122508,
+        "ovtr:id":"9087285e-001f-44c5-824f-ac119e51eea4",
         "wk:page":"Nasrollahabad,_Rasht"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226064755,
-    "wof:lastmodified":1566720397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasrollahabad",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

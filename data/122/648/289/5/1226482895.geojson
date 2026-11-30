@@ -26,6 +26,12 @@
     "lbl:bbox":"49.22421,33.69836,49.26421,33.73836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465587374764: \"c766fefe-b4f0-4e8b-b4d8-ba83d2724a0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128556
+        "gn:id":128556,
+        "ovtr:id":"c766fefe-b4f0-4e8b-b4d8-ba83d2724a0b"
     },
     "wof:country":"IR",
     "wof:geomhash":"223053b6236d48313910302a9d07a582",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226482895,
-    "wof:lastmodified":1566720366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkhaneh",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

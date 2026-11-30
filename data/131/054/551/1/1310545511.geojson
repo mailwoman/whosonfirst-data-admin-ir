@@ -26,6 +26,12 @@
     "lbl:bbox":"52.54237,36.48471,52.58237,36.52471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247883276970: \"1ac25b29-c33e-48bb-841b-837566997584\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11445,
+        "ovtr:id":"1ac25b29-c33e-48bb-841b-837566997584",
         "wk:page":"Matekeh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310545511,
-    "wof:lastmodified":1566718708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matekeh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

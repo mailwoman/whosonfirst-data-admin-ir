@@ -26,6 +26,12 @@
     "lbl:bbox":"54.26263,36.77275,54.30263,36.81275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548451942025: \"f4ea0ced-808b-465d-aaba-874986edf378\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8354790
+        "gn:id":8354790,
+        "ovtr:id":"f4ea0ced-808b-465d-aaba-874986edf378"
     },
     "wof:country":"IR",
     "wof:geomhash":"c62201ce7aa0423a6f2621f22a04897b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277119445,
-    "wof:lastmodified":1566717615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Kalateh",
     "wof:parent_id":1108720041,
     "wof:placetype":"locality",

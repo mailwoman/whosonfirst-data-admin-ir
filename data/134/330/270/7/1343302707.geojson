@@ -26,6 +26,12 @@
     "lbl:bbox":"49.22157,34.22076,49.26157,34.26076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895686502554: \"a738def2-1e7a-440f-ac16-121445875dfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126799
+        "gn:id":126799,
+        "ovtr:id":"a738def2-1e7a-440f-ac16-121445875dfb"
     },
     "wof:country":"IR",
     "wof:geomhash":"83e7e6be61992ff3223c570d44324b2c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343302707,
-    "wof:lastmodified":1566716095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolbid",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

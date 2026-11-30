@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1719,35.6716,50.2119,35.7116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065862910589: \"d570955f-2c0a-4290-bc9d-12381243b5db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":145399,
+        "ovtr:id":"d570955f-2c0a-4290-bc9d-12381243b5db",
         "wk:page":"Ab_Barik,_Qazvin"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310157089,
-    "wof:lastmodified":1566718628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Barik",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.96333,39.66333,48.00333,39.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340666377185: \"5277b43c-8d8c-4368-a581-b9edd52548aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17434
+        "gn:id":17434,
+        "ovtr:id":"5277b43c-8d8c-4368-a581-b9edd52548aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"62a8ff423428045048ad39f758e5161e",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1226549531,
-    "wof:lastmodified":1566720418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazehabad",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.32475,28.01188,56.36475,28.05188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187251592555: \"4f7b6943-040c-42db-8db9-ac296fce4534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122267
+        "gn:id":122267,
+        "ovtr:id":"4f7b6943-040c-42db-8db9-ac296fce4534"
     },
     "wof:country":"IR",
     "wof:geomhash":"a7ed91f80f4bcb1a65d7bc2723ed6343",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327211395,
-    "wof:lastmodified":1566715964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nezamabad",
     "wof:parent_id":1108720045,
     "wof:placetype":"locality",

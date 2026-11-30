@@ -26,6 +26,12 @@
     "lbl:bbox":"51.45293,30.62409,51.49293,30.66409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925615110235: \"326a4e5e-d12f-4cff-8201-44205423ec20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":46539
+        "gn:id":46539,
+        "ovtr:id":"326a4e5e-d12f-4cff-8201-44205423ec20"
     },
     "wof:country":"IR",
     "wof:geomhash":"93cb518b4a9b00b2a03d3b5e46f4a73b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326634657,
-    "wof:lastmodified":1566715900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaveh Badam",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.64667,34.28,47.68667,34.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318983045252: \"fe6a21c3-82f8-4a7f-8d0c-396b1bda95bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24404
+        "gn:id":24404,
+        "ovtr:id":"fe6a21c3-82f8-4a7f-8d0c-396b1bda95bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"4a19df3a3bcdb19994c6b7670a564541",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209486641,
-    "wof:lastmodified":1566717758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Juq",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

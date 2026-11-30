@@ -26,6 +26,12 @@
     "lbl:bbox":"48.76826,35.16281,48.80826,35.20281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061065296319: \"fdb27c13-6199-4219-8e19-3aa5b28cfeab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137964,
+        "ovtr:id":"fdb27c13-6199-4219-8e19-3aa5b28cfeab",
         "wk:page":"Daqdaqabad"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209298529,
-    "wof:lastmodified":1566718031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daqdaqabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

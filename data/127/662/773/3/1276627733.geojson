@@ -26,6 +26,12 @@
     "lbl:bbox":"49.32941,31.48144,49.36941,31.52144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440198766140: \"c91acbf8-00c8-44d2-aff5-fd4a90de7963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6661674
+        "gn:id":6661674,
+        "ovtr:id":"c91acbf8-00c8-44d2-aff5-fd4a90de7963"
     },
     "wof:country":"IR",
     "wof:geomhash":"9607a068f6d04b8e54391f1fecd44751",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276627733,
-    "wof:lastmodified":1566717553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandak-e Do",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

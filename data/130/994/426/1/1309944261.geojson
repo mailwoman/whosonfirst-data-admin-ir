@@ -26,6 +26,12 @@
     "lbl:bbox":"53.47222,32.26129,53.51222,32.30129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474023185384: \"926cff1f-69c2-4a75-a8f1-4ad3559d855a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7849888,
+        "ovtr:id":"926cff1f-69c2-4a75-a8f1-4ad3559d855a",
         "wk:page":"Hafthar"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309944261,
-    "wof:lastmodified":1566719251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hafthar",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8739,27.9001,57.9139,27.9401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046378139149: \"a1fa143d-3c68-4000-ad78-e6f7f0783b31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6961483
+        "gn:id":6961483,
+        "ovtr:id":"a1fa143d-3c68-4000-ad78-e6f7f0783b31"
     },
     "wof:country":"IR",
     "wof:geomhash":"8daf9fa5ae4e9665e88c59287fe7ae6c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293336877,
-    "wof:lastmodified":1566716956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulgi",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

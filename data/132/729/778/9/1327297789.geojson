@@ -26,6 +26,12 @@
     "lbl:bbox":"47.60889,36.28385,47.64889,36.32385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245156514427: \"cab785c2-1f33-4a78-9525-475530397930\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27055,
+        "ovtr:id":"cab785c2-1f33-4a78-9525-475530397930",
         "wk:page":"Amir_Aslan"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1327297789,
-    "wof:lastmodified":1566716009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amir Aslan",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3354,29.5102,51.3754,29.5502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521140307614: \"ba1040b3-0a74-4001-ad14-dc955fb8d50f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139855
+        "gn:id":139855,
+        "ovtr:id":"ba1040b3-0a74-4001-ad14-dc955fb8d50f"
     },
     "wof:country":"IR",
     "wof:geomhash":"ba12fea1c896a70a1ca0332671ba89a2",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242772019,
-    "wof:lastmodified":1566719685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buraki-ye Bala",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

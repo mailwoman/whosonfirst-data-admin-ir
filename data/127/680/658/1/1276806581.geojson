@@ -26,6 +26,12 @@
     "lbl:bbox":"47.70947,36.79747,47.74947,36.83747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931631769729: \"f41758a9-d343-4f2c-9557-65bff4733893\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26456
+        "gn:id":26456,
+        "ovtr:id":"f41758a9-d343-4f2c-9557-65bff4733893"
     },
     "wof:country":"IR",
     "wof:geomhash":"e0c74466a046c49e442f38fd10c7db7c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276806581,
-    "wof:lastmodified":1566717208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qezeljeh",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

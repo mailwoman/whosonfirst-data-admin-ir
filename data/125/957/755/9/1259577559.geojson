@@ -26,6 +26,12 @@
     "lbl:bbox":"52.6072,28.3745,52.6472,28.4145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522912714235: \"cbd940cb-e0c4-4bea-8563-54ce35cf452d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390404
+        "gn:id":390404,
+        "ovtr:id":"cbd940cb-e0c4-4bea-8563-54ce35cf452d"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e07e0d71d57ce82b4ef82f9b9536f05",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259577559,
-    "wof:lastmodified":1566719935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowabad",
     "wof:parent_id":1108720319,
     "wof:placetype":"locality",

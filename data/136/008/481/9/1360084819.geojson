@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7327,31.1386,61.7727,31.1786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665680915651: \"968846c4-8572-4057-a6c5-435566c420c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113135
+        "gn:id":1113135,
+        "ovtr:id":"968846c4-8572-4057-a6c5-435566c420c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"c23db9c7a5e033bd221570b00a8bd37e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360084819,
-    "wof:lastmodified":1566719037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karku",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

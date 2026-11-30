@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4059,31.0454,61.4459,31.0854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055222468378: \"1f7e322a-caa8-49db-9eb5-4fd59e7adf62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650909
+        "gn:id":6650909,
+        "ovtr:id":"1f7e322a-caa8-49db-9eb5-4fd59e7adf62"
     },
     "wof:country":"IR",
     "wof:geomhash":"811c294de4d7c9e7147cf3afb910bec2",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276878729,
-    "wof:lastmodified":1566717224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halim",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

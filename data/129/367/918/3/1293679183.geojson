@@ -26,6 +26,12 @@
     "lbl:bbox":"50.32178,36.68718,50.36178,36.72718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508007223621: \"5773c11f-91bb-4b2f-9610-6d0eac00c543\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7620870,
+        "ovtr:id":"5773c11f-91bb-4b2f-9610-6d0eac00c543",
         "wk:page":"Chakanak"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293679183,
-    "wof:lastmodified":1566716931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakanak",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

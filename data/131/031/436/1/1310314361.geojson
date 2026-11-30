@@ -27,6 +27,12 @@
     "lbl:bbox":"45.3909,36.1389,45.4309,36.1789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695454354260: \"c0be89e1-d6e8-4357-843b-bd931c1fe51d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3295,
+        "ovtr:id":"c0be89e1-d6e8-4357-843b-bd931c1fe51d",
         "wk:page":"Boyuran-e_Sofla"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1310314361,
-    "wof:lastmodified":1566718747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boyuran-e Sofla",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

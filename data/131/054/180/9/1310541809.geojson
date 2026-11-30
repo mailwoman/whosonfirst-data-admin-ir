@@ -26,6 +26,12 @@
     "lbl:bbox":"49.8052,33.78509,49.8452,33.82509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927407754184: \"90422586-6fbf-4ba9-a635-ba0ec909ded2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117769
+        "gn:id":117769,
+        "ovtr:id":"90422586-6fbf-4ba9-a635-ba0ec909ded2"
     },
     "wof:country":"IR",
     "wof:geomhash":"ac46fae4f61cbbbcfb447424beb12931",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310541809,
-    "wof:lastmodified":1566718713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saki-ye Bala",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

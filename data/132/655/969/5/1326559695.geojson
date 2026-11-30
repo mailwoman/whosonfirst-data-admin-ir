@@ -26,6 +26,12 @@
     "lbl:bbox":"61.05785,35.71912,61.09785,35.75912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817600436260: \"d8b3a33d-46cd-4dcc-a032-a783da33ddf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7319505,
+        "ovtr:id":"d8b3a33d-46cd-4dcc-a032-a783da33ddf6",
         "wk:page":"Jahanabad,_Salehabad"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326559695,
-    "wof:lastmodified":1566715872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jahanabad-e `Ali Ashraf",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

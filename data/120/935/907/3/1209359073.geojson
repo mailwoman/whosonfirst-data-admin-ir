@@ -26,6 +26,12 @@
     "lbl:bbox":"52.80503,36.33582,52.84503,36.37582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216672307719: \"429e0506-4f33-415c-9ac3-2fca4e71f6c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11814
+        "gn:id":11814,
+        "ovtr:id":"429e0506-4f33-415c-9ac3-2fca4e71f6c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b8985bb7adaea25fecc7854f73c2645",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209359073,
-    "wof:lastmodified":1566717929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Kola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.7237,35.8664,45.7637,35.9064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553328053131: \"cf0441ae-9c6f-453f-9ab7-b65792557f40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3140
+        "gn:id":3140,
+        "ovtr:id":"cf0441ae-9c6f-453f-9ab7-b65792557f40"
     },
     "wof:country":"IR",
     "wof:geomhash":"11356e875d31cdc5797a1c7b6e332824",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277140883,
-    "wof:lastmodified":1566717359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sisarag",
     "wof:parent_id":1108719875,
     "wof:placetype":"locality",

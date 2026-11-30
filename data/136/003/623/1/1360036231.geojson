@@ -26,6 +26,12 @@
     "lbl:bbox":"49.67685,32.95047,49.71685,32.99047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603161890552: \"8b49fc00-e9a4-4e0e-9169-42a67d778d05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":33397,
+        "ovtr:id":"8b49fc00-e9a4-4e0e-9169-42a67d778d05",
         "wk:page":"Khvosh_Miveh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1360036231,
-    "wof:lastmodified":1566719110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowshmiveh",
     "wof:parent_id":1108720007,
     "wof:placetype":"locality",

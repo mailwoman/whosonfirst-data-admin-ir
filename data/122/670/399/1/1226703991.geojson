@@ -26,6 +26,12 @@
     "lbl:bbox":"49.60003,34.52031,49.64003,34.56031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707059311417: \"ab2588d0-374f-4c2a-834f-95dca919e3aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22151
+        "gn:id":22151,
+        "ovtr:id":"ab2588d0-374f-4c2a-834f-95dca919e3aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"346d015d98724723ca9c14c3a333e6f7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226703991,
-    "wof:lastmodified":1566720350,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Araqiyeh",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

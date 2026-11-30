@@ -26,6 +26,12 @@
     "lbl:bbox":"48.15726,34.43469,48.19726,34.47469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595221095265: \"122bd746-13ec-4b5c-8664-1ec51fc6732c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123184
+        "gn:id":123184,
+        "ovtr:id":"122bd746-13ec-4b5c-8664-1ec51fc6732c"
     },
     "wof:country":"IR",
     "wof:geomhash":"02780cd90f3d414589f0288c4de9c71a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326919591,
-    "wof:lastmodified":1566715915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mo`tasemabad",
     "wof:parent_id":1108720505,
     "wof:placetype":"locality",

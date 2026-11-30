@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4558,33.3423,48.4958,33.3823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101410278096: \"21e2694c-af8c-43bd-aec5-29a36f063e43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31946
+        "gn:id":31946,
+        "ovtr:id":"21e2694c-af8c-43bd-aec5-29a36f063e43"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c77969cdc93af2498364f056edfda31",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327190223,
-    "wof:lastmodified":1566715957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darashekaft",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

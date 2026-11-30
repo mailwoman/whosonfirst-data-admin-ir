@@ -26,6 +26,12 @@
     "lbl:bbox":"53.64546,36.39411,53.68546,36.43411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782249557007: \"8c7e97bb-8e71-47d4-96ac-2df41458247d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11047
+        "gn:id":11047,
+        "ovtr:id":"8c7e97bb-8e71-47d4-96ac-2df41458247d"
     },
     "wof:country":"IR",
     "wof:geomhash":"9ff2d91cecbef040ff0333cc4c48d6ba",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326870339,
-    "wof:lastmodified":1566715584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachap Mahalleh",
     "wof:parent_id":1108720275,
     "wof:placetype":"locality",

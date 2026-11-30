@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1591,38.1185,48.1991,38.1585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027005038854: \"b451f1d9-e6b0-4157-ae2f-2da04d8f10b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38067,
+        "ovtr:id":"b451f1d9-e6b0-4157-ae2f-2da04d8f10b1",
         "wk:page":"Hakim_Qeshlaqi"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259431681,
-    "wof:lastmodified":1566720026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakim Qeshlaqi",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

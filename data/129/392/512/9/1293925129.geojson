@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7629,38.8345,47.8029,38.8745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185858186562: \"fdc1ba5b-6762-46c0-9b38-26623d698649\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13438
+        "gn:id":13438,
+        "ovtr:id":"fdc1ba5b-6762-46c0-9b38-26623d698649"
     },
     "wof:country":"IR",
     "wof:geomhash":"82833b625695754d182830149e84e387",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293925129,
-    "wof:lastmodified":1566716869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sari Qayah",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

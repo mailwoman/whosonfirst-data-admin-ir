@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3592,36.5096,45.3992,36.5496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525806714518: \"cb6f12c2-b819-4c16-a063-af8e2decca3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677132
+        "gn:id":6677132,
+        "ovtr:id":"cb6f12c2-b819-4c16-a063-af8e2decca3b"
     },
     "wof:country":"IR",
     "wof:geomhash":"37b1d4f423e77132da0ae66085ba9c13",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310505077,
-    "wof:lastmodified":1566718901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garmandar",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

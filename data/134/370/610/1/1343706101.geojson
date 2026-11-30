@@ -26,6 +26,12 @@
     "lbl:bbox":"52.76333,36.38,52.80333,36.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129578220406: \"a5af6a43-dcd9-4d68-a91e-b5b5d7ac50ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11564
+        "gn:id":11564,
+        "ovtr:id":"a5af6a43-dcd9-4d68-a91e-b5b5d7ac50ed"
     },
     "wof:country":"IR",
     "wof:geomhash":"e98c920fd450be1394d27eb027bfc017",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343706101,
-    "wof:lastmodified":1566716252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamangar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

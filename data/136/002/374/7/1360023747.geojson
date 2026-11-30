@@ -26,6 +26,12 @@
     "lbl:bbox":"55.96047,31.74167,56.00047,31.78167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156217153235: \"9db0586c-e83e-41ae-ba67-9af12a758bd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135100,
+        "ovtr:id":"9db0586c-e83e-41ae-ba67-9af12a758bd2",
         "wk:page":"Estakhruyeh,_Yazd"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1360023747,
-    "wof:lastmodified":1566719130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estakhruyeh",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

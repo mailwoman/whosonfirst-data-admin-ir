@@ -26,6 +26,12 @@
     "lbl:bbox":"47.06722,33.91472,47.10722,33.95472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576200292848: \"bab33f52-3bbc-492a-8c91-679d3faed234\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27575
+        "gn:id":27575,
+        "ovtr:id":"bab33f52-3bbc-492a-8c91-679d3faed234"
     },
     "wof:country":"IR",
     "wof:geomhash":"619e6cd5507be9230520ee139a504493",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343440149,
-    "wof:lastmodified":1566716566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaleh-ye `Ali Jan Khan",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

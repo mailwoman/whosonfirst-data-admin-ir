@@ -26,6 +26,12 @@
     "lbl:bbox":"58.86562,36.15713,58.90562,36.19713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205683652954: \"f180d521-673f-48b8-851d-a84f83682540\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30994
+        "gn:id":30994,
+        "ovtr:id":"f180d521-673f-48b8-851d-a84f83682540"
     },
     "wof:country":"IR",
     "wof:geomhash":"725e27e7482710a6b8fe11818ad8355c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360213225,
-    "wof:lastmodified":1566719101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Sa`di",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

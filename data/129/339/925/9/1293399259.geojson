@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3501,36.5025,45.3901,36.5425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510706165328: \"bb5f7391-06d3-4a47-8048-91a48c46e416\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677130
+        "gn:id":6677130,
+        "ovtr:id":"bb5f7391-06d3-4a47-8048-91a48c46e416"
     },
     "wof:country":"IR",
     "wof:geomhash":"7ac0dad283bef587c18bfc5edb83edf6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293399259,
-    "wof:lastmodified":1566716678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerd Na`leyn",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

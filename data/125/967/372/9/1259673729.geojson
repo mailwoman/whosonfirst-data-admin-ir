@@ -26,6 +26,12 @@
     "lbl:bbox":"50.28399,37.08441,50.32399,37.12441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310955770564: \"468afe92-aa7d-4703-9385-3a0a4fb64cd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29123,
+        "ovtr:id":"468afe92-aa7d-4703-9385-3a0a4fb64cd0",
         "wk:page":"Chavar_Kalayeh,_Rudsar"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1259673729,
-    "wof:lastmodified":1566719972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chapar Kalayeh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

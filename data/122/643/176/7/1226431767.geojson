@@ -26,6 +26,12 @@
     "lbl:bbox":"48.27009,34.21075,48.31009,34.25075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970412172984: \"d5fe3e63-d148-49c9-a270-8ac174d77f3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7389078
+        "gn:id":7389078,
+        "ovtr:id":"d5fe3e63-d148-49c9-a270-8ac174d77f3d"
     },
     "wof:country":"IR",
     "wof:geomhash":"dbe0a7da096bb4adf4949ce7e072fcb4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226431767,
-    "wof:lastmodified":1566720085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eslamabad-e Chulak",
     "wof:parent_id":1108720257,
     "wof:placetype":"locality",

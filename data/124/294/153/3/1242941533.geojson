@@ -26,6 +26,12 @@
     "lbl:bbox":"47.84083,33.65428,47.88083,33.69428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631135700144: \"be21faa9-93bd-45f2-b782-525553efb796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134852,
+        "ovtr:id":"be21faa9-93bd-45f2-b782-525553efb796",
         "wk:page":"Tashkan-e_Sadat"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1242941533,
-    "wof:lastmodified":1566719508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Anbar Qal`eh Rostam",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

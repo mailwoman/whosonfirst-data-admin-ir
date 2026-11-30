@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0146,36.9887,47.0546,37.0287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321648369245: \"bc7b2f2b-d41c-4e47-a385-bd17010bb3db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22574,
+        "ovtr:id":"bc7b2f2b-d41c-4e47-a385-bd17010bb3db",
         "wk:page":"Makhuleh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1193205207,
-    "wof:lastmodified":1566718319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makhuleh-ye `Olya",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

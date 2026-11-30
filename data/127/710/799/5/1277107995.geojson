@@ -26,6 +26,12 @@
     "lbl:bbox":"51.14033,30.71326,51.18033,30.75326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895453590187: \"f1d57e7a-e7dc-4c19-85e6-dc77a7e8473d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47091
+        "gn:id":47091,
+        "ovtr:id":"f1d57e7a-e7dc-4c19-85e6-dc77a7e8473d"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b1005cdf831dc2ee4905f1b133ad378",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277107995,
-    "wof:lastmodified":1566717604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Sheykh",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

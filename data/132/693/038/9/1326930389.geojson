@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7687,31.0066,61.8087,31.0466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062022775012: \"a3e212d2-96db-4a46-87e7-80815bf5138b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160904
+        "gn:id":1160904,
+        "ovtr:id":"a3e212d2-96db-4a46-87e7-80815bf5138b"
     },
     "wof:country":"IR",
     "wof:geomhash":"ce802691bdb33fa23dba3422cc58e034",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326930389,
-    "wof:lastmodified":1566715625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Jama`",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.08568,35.93555,48.12568,35.97555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545531454563: \"15c1bb9a-8019-436d-87a6-56678ba36106\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35834,
+        "ovtr:id":"15c1bb9a-8019-436d-87a6-56678ba36106",
         "wk:page":"Tatardeh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226395365,
-    "wof:lastmodified":1566720400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatardeh",
     "wof:parent_id":1108720135,
     "wof:placetype":"locality",

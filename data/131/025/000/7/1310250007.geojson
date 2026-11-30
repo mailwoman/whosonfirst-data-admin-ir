@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1713,38.6408,47.2113,38.6808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864887195379: \"2396c07b-18d1-48de-95ce-b47e21d26084\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144658
+        "gn:id":144658,
+        "ovtr:id":"2396c07b-18d1-48de-95ce-b47e21d26084"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d01725af3f82fe517bf94da84e96a15",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1310250007,
-    "wof:lastmodified":1566718670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqcheh Qeshlaq-e Sofla",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

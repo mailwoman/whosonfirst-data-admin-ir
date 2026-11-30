@@ -26,6 +26,12 @@
     "lbl:bbox":"50.37627,34.86421,50.41627,34.90421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789963125030: \"eca6f603-dd4a-42b8-a5c7-7c2c399fe521\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7471344
+        "gn:id":7471344,
+        "ovtr:id":"eca6f603-dd4a-42b8-a5c7-7c2c399fe521"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe0c45c8917c81cae9329570294d509f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326870813,
-    "wof:lastmodified":1566715582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Kordha",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

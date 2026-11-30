@@ -26,6 +26,12 @@
     "lbl:bbox":"53.98,31.63,54.02,31.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206179922187: \"f084b14b-9295-4e8f-b041-0e965cd198f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13088,
+        "ovtr:id":"f084b14b-9295-4e8f-b041-0e965cd198f0",
         "wk:page":"Ahrok"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259525951,
-    "wof:lastmodified":1566719864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahrok",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.5068,33.5294,48.5468,33.5694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072001986738: \"aa29001e-460f-4e16-b446-ae8176c71870\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136412
+        "gn:id":136412,
+        "ovtr:id":"aa29001e-460f-4e16-b446-ae8176c71870"
     },
     "wof:country":"IR",
     "wof:geomhash":"1a0455dcf1571b84c85e337839285f06",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293069541,
-    "wof:lastmodified":1566716671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Gul Namak",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

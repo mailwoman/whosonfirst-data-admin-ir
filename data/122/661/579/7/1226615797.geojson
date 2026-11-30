@@ -26,6 +26,12 @@
     "lbl:bbox":"48.9636,31.05021,49.0036,31.09021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921500975953: \"0075a817-5c5f-4975-9714-5394eb85aae0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":133476,
+        "ovtr:id":"0075a817-5c5f-4975-9714-5394eb85aae0",
         "wk:page":"Ghadir_Habseh"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1226615797,
-    "wof:lastmodified":1566720226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghadir-e Habseh",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.16333,39.33,48.20333,39.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725923519286: \"02022f53-7db0-4f69-85f5-f34733fdfa13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38121
+        "gn:id":38121,
+        "ovtr:id":"02022f53-7db0-4f69-85f5-f34733fdfa13"
     },
     "wof:country":"IR",
     "wof:geomhash":"f1eb4fb10ff8c99e5d6cff8e78e33da4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193226959,
-    "wof:lastmodified":1566718260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Qushdash Yashil",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.91291,34.55584,47.95291,34.59584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740538449788: \"62c0a374-87a8-4854-b1dc-20ed88e90b68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6727385
+        "gn:id":6727385,
+        "ovtr:id":"62c0a374-87a8-4854-b1dc-20ed88e90b68"
     },
     "wof:country":"IR",
     "wof:geomhash":"4534004297127ae067264f93af0e5161",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309792043,
-    "wof:lastmodified":1566719189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Emamzadeh Fash",
     "wof:parent_id":1108720103,
     "wof:placetype":"locality",

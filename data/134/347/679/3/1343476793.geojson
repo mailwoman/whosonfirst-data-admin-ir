@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2398,27.8297,57.2798,27.8697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612242303941: \"bee9f373-b4f4-4475-8628-6aa2e67824c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6988197
+        "gn:id":6988197,
+        "ovtr:id":"bee9f373-b4f4-4475-8628-6aa2e67824c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"2124e76a7d71b40a72c78e0663a44ba1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343476793,
-    "wof:lastmodified":1566716314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Labi",
     "wof:parent_id":1108720357,
     "wof:placetype":"locality",

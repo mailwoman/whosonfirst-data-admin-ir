@@ -26,6 +26,12 @@
     "lbl:bbox":"46.804,37.1922,46.844,37.2322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163158626847: \"a7f62014-6253-49a3-9bd9-5e611e83b9dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22545
+        "gn:id":22545,
+        "ovtr:id":"a7f62014-6253-49a3-9bd9-5e611e83b9dc"
     },
     "wof:country":"IR",
     "wof:geomhash":"782abd4905b63b21d3efcb7b8233d202",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225898439,
-    "wof:lastmodified":1566720246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niaz Kandi",
     "wof:parent_id":1108720055,
     "wof:placetype":"locality",

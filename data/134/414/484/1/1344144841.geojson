@@ -26,6 +26,12 @@
     "lbl:bbox":"55.7768,27.1241,55.8168,27.1641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111719973882: \"5e4c9d91-2785-4298-8af6-81cb0234098d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129125,
+        "ovtr:id":"5e4c9d91-2785-4298-8af6-81cb0234098d",
         "wk:page":"Kal_Matali"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1344144841,
-    "wof:lastmodified":1566716161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kal Matali",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

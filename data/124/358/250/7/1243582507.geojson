@@ -26,6 +26,12 @@
     "lbl:bbox":"60.06218,32.58799,60.10218,32.62799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612289975676: \"cf95b230-c517-457c-af31-420d73e5ef09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161498,
+        "ovtr:id":"cf95b230-c517-457c-af31-420d73e5ef09",
         "wk:page":"Chastak-e_Sofla"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243582507,
-    "wof:lastmodified":1566719643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chastak-e Sofla",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

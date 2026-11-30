@@ -26,6 +26,12 @@
     "lbl:bbox":"47.17242,38.92673,47.21242,38.96673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258719838714: \"344b7df1-35f6-4a72-a1c0-84f7264bbe8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13504,
+        "ovtr:id":"344b7df1-35f6-4a72-a1c0-84f7264bbe8e",
         "wk:page":"Pireh_Yusefian-e_Olya"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343903345,
-    "wof:lastmodified":1566716137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pir Yusefian-e `Olya",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

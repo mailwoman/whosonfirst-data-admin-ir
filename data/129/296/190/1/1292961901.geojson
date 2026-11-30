@@ -26,6 +26,12 @@
     "lbl:bbox":"56.60807,30.72222,56.64807,30.76222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273704875004: \"bad75214-6a97-40cd-88d8-bfecfd36c4ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142015
+        "gn:id":142015,
+        "ovtr:id":"bad75214-6a97-40cd-88d8-bfecfd36c4ac"
     },
     "wof:country":"IR",
     "wof:geomhash":"0f5c8a066c4876b2042e1d9774012e32",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1292961901,
-    "wof:lastmodified":1566716982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baha'abad",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

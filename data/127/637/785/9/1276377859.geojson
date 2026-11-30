@@ -26,6 +26,12 @@
     "lbl:bbox":"52.61665,36.30304,52.65665,36.34304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146822033389: \"03a0baa4-0e8a-4501-9acb-80255e480a68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1463,
+        "ovtr:id":"03a0baa4-0e8a-4501-9acb-80255e480a68",
         "wk:page":"Tahamtan_Kola"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276377859,
-    "wof:lastmodified":1566717535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahamtan Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

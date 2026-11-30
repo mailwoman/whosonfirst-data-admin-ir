@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3654,38.5525,48.4054,38.5925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492183642147: \"5b079c4a-7ca3-4c52-a5c0-02c8bbb18423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37778
+        "gn:id":37778,
+        "ovtr:id":"5b079c4a-7ca3-4c52-a5c0-02c8bbb18423"
     },
     "wof:country":"IR",
     "wof:geomhash":"da943cc090d3d8bb850eba002cf4273c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209965567,
-    "wof:lastmodified":1566717678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazar `Ali Kandi",
     "wof:parent_id":1108720263,
     "wof:placetype":"locality",

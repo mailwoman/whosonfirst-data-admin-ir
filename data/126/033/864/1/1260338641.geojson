@@ -26,6 +26,12 @@
     "lbl:bbox":"56.7426,29.0858,56.7826,29.1258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724499824296: \"d38813f7-e104-4cae-825f-0c318d316227\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6987047
+        "gn:id":6987047,
+        "ovtr:id":"d38813f7-e104-4cae-825f-0c318d316227"
     },
     "wof:country":"IR",
     "wof:geomhash":"93f5f3feefa8e26a1ace4d367a2b5bfc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260338641,
-    "wof:lastmodified":1566718563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mishgan",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

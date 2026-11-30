@@ -26,6 +26,12 @@
     "lbl:bbox":"58.53951,36.21012,58.57951,36.25012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938536388216: \"b33d1963-af51-428d-8326-f42058a91eeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30961
+        "gn:id":30961,
+        "ovtr:id":"b33d1963-af51-428d-8326-f42058a91eeb"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a6cdb00274bc22fec033af739cf1f52",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293913067,
-    "wof:lastmodified":1566716629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mo`tamadiyeh",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

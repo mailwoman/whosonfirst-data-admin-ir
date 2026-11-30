@@ -26,6 +26,12 @@
     "lbl:bbox":"52.7806,36.4921,52.8206,36.5321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265541516298: \"0e9c6b0b-00d1-4c53-a575-cb30f5c7b736\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":401071,
+        "ovtr:id":"0e9c6b0b-00d1-4c53-a575-cb30f5c7b736",
         "wk:page":"Estarabad_Mahalleh"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259920111,
-    "wof:lastmodified":1566719957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estarabad Mahalleh",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

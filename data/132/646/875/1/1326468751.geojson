@@ -26,6 +26,12 @@
     "lbl:bbox":"55.91572,31.70628,55.95572,31.74628",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860769446156: \"fa8fff57-06bb-460c-a916-64cc77f74e74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132088,
+        "ovtr:id":"fa8fff57-06bb-460c-a916-64cc77f74e74",
         "wk:page":"Hamsok"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326468751,
-    "wof:lastmodified":1566715829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamsuk",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

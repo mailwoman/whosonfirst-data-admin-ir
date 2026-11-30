@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1302,29.3941,51.1702,29.4341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869032713654: \"b310b4b2-1394-4dc2-b369-c85e1d882c7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":110965
+        "gn:id":110965,
+        "ovtr:id":"b310b4b2-1394-4dc2-b369-c85e1d882c7f"
     },
     "wof:country":"IR",
     "wof:geomhash":"0cd5de9cf58c926ab05aca28ec14778c",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1277145715,
-    "wof:lastmodified":1566717360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zir Rah",
     "wof:parent_id":1108719951,
     "wof:placetype":"locality",

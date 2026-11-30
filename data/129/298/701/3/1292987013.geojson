@@ -26,6 +26,12 @@
     "lbl:bbox":"45.93425,34.62035,45.97425,34.66035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582261857961: \"3b34438a-0780-4a63-9115-79163197e771\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25284
+        "gn:id":25284,
+        "ovtr:id":"3b34438a-0780-4a63-9115-79163197e771"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbff4d17010bc5f9cadfd26fe71c3c50",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292987013,
-    "wof:lastmodified":1566716974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anjireh-ye Ban Avareh",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

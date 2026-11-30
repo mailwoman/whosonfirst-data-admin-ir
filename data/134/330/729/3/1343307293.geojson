@@ -26,6 +26,12 @@
     "lbl:bbox":"48.20662,37.33982,48.24662,37.37982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866721043332: \"8206971e-a3b5-4f73-9ccf-75dbe7397f03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":124233,
+        "ovtr:id":"8206971e-a3b5-4f73-9ccf-75dbe7397f03",
         "wk:page":"Mendejin"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343307293,
-    "wof:lastmodified":1566716100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mendejin",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

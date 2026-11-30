@@ -26,6 +26,12 @@
     "lbl:bbox":"59.34161,25.56263,59.38161,25.60263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936233255239: \"d10bee8f-c04c-4bc3-b7dc-fa4f22e6e4f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111431
+        "gn:id":111431,
+        "ovtr:id":"d10bee8f-c04c-4bc3-b7dc-fa4f22e6e4f6"
     },
     "wof:country":"IR",
     "wof:geomhash":"379ee30769ccdc80865293346521a1ae",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226539937,
-    "wof:lastmodified":1566720415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarabad",
     "wof:parent_id":1108720163,
     "wof:placetype":"locality",

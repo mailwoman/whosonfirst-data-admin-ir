@@ -26,6 +26,12 @@
     "lbl:bbox":"51.38741,30.13244,51.42741,30.17244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064477283055: \"e2562165-4c9c-4d58-a597-3c68c0a9ee02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133963
+        "gn:id":133963,
+        "ovtr:id":"e2562165-4c9c-4d58-a597-3c68c0a9ee02"
     },
     "wof:country":"IR",
     "wof:geomhash":"ccc21bcff94278307ff358a6056f971b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243354333,
-    "wof:lastmodified":1566719635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Garmu",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

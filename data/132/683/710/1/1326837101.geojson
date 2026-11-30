@@ -26,6 +26,12 @@
     "lbl:bbox":"50.75966,31.84649,50.79966,31.88649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343622980442: \"1d371755-87e4-44e3-905a-815cda3cc4c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7529804
+        "gn:id":7529804,
+        "ovtr:id":"1d371755-87e4-44e3-905a-815cda3cc4c0"
     },
     "wof:country":"IR",
     "wof:geomhash":"58162cb4c181b3650ee2a652011d38ee",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326837101,
-    "wof:lastmodified":1566715847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gusheh",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

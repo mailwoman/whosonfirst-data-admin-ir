@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4522,37.0944,47.4922,37.1344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475316141143: \"fc817bf3-623a-4c0c-9337-198af44ac35e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22465
+        "gn:id":22465,
+        "ovtr:id":"fc817bf3-623a-4c0c-9337-198af44ac35e"
     },
     "wof:country":"IR",
     "wof:geomhash":"6fea0cdeeaf8a85dd4be7c05e6e9f2ca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193213419,
-    "wof:lastmodified":1566718379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Guni-ye Sofla",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

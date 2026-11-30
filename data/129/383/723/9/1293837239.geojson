@@ -26,6 +26,12 @@
     "lbl:bbox":"52.45112,36.56872,52.49112,36.60872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987143397185: \"0b0d973b-9cf0-4812-bc5c-a589f0975c62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8551
+        "gn:id":8551,
+        "ovtr:id":"0b0d973b-9cf0-4812-bc5c-a589f0975c62"
     },
     "wof:country":"IR",
     "wof:geomhash":"52a7ce9f77c62a8de4aa00658979db74",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293837239,
-    "wof:lastmodified":1566716746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaskas",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

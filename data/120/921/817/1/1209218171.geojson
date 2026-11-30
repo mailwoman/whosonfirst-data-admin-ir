@@ -26,6 +26,12 @@
     "lbl:bbox":"46.497,36.9354,46.537,36.9754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779487695476: \"512012d8-4cb2-48f1-9b62-e21f26dbc185\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27066,
+        "ovtr:id":"512012d8-4cb2-48f1-9b62-e21f26dbc185",
         "wk:page":"Ahmadabad-e_Qashqaguz"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209218171,
-    "wof:lastmodified":1566718099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

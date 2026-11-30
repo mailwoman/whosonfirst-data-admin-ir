@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8399,37.5907,44.8799,37.6307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291611157657: \"4eadbcfd-a4c2-4017-99a7-f0054a870c62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20911
+        "gn:id":20911,
+        "ovtr:id":"4eadbcfd-a4c2-4017-99a7-f0054a870c62"
     },
     "wof:country":"IR",
     "wof:geomhash":"d7ec7a4879edb2b7da8a65742d962c41",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310419487,
-    "wof:lastmodified":1566718644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerdah Belej",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

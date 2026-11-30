@@ -26,6 +26,12 @@
     "lbl:bbox":"50.45957,31.1943,50.49957,31.2343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282964266197: \"ccd9b035-b50b-4eda-bd77-4ebe90eb15ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7860961
+        "gn:id":7860961,
+        "ovtr:id":"ccd9b035-b50b-4eda-bd77-4ebe90eb15ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"fbaa3bafe41a1d5f7f9b00c776334212",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343660605,
-    "wof:lastmodified":1566716350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dul Abtar",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

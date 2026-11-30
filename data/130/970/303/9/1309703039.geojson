@@ -26,6 +26,12 @@
     "lbl:bbox":"52.0291,30.1572,52.0691,30.1972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694411567586: \"492cc761-a340-441b-8072-cc032a930792\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117212
+        "gn:id":117212,
+        "ovtr:id":"492cc761-a340-441b-8072-cc032a930792"
     },
     "wof:country":"IR",
     "wof:geomhash":"e67ba37f395e9ff1718ec5d8390f3daa",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309703039,
-    "wof:lastmodified":1566719184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Bast",
     "wof:parent_id":1108720421,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.69605,35.70572,60.73605,35.74572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134041010491: \"f55ac6c5-43b6-49d5-bd7d-a62b7d8a3b73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112637,
+        "ovtr:id":"f55ac6c5-43b6-49d5-bd7d-a62b7d8a3b73",
         "wk:page":"Mikhak,_Pain_Jam"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193166865,
-    "wof:lastmodified":1566718342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikhak",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

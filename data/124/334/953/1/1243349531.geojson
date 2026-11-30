@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4822,34.1855,47.5222,34.2255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161869972266: \"47a87cd2-d215-4b20-bee1-378c7839509c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23792
+        "gn:id":23792,
+        "ovtr:id":"47a87cd2-d215-4b20-bee1-378c7839509c"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4c4a35353220a6b4bc72b0144a3ee97",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243349531,
-    "wof:lastmodified":1566719651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalkowshavand-e Bala",
     "wof:parent_id":1108720051,
     "wof:placetype":"locality",

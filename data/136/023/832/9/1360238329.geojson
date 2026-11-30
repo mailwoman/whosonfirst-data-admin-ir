@@ -26,6 +26,12 @@
     "lbl:bbox":"53.30734,36.60293,53.34734,36.64293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032630672150: \"c84711c0-c40f-40a0-9f22-4ce6b96c663c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385648
+        "gn:id":385648,
+        "ovtr:id":"c84711c0-c40f-40a0-9f22-4ce6b96c663c"
     },
     "wof:country":"IR",
     "wof:geomhash":"78b55ca40c560436d48074399129169f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360238329,
-    "wof:lastmodified":1566718972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Zarandin",
     "wof:parent_id":1108720275,
     "wof:placetype":"locality",

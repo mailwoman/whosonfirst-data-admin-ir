@@ -26,6 +26,12 @@
     "lbl:bbox":"51.35135,36.53475,51.39135,36.57475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472465751103: \"e1fe0a6c-2c94-4414-b6ca-a53cfea8645d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8100
+        "gn:id":8100,
+        "ovtr:id":"e1fe0a6c-2c94-4414-b6ca-a53cfea8645d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d66ae70e5d09b160ac6f0525db101ec",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360038805,
-    "wof:lastmodified":1566719106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azarak-e Bala",
     "wof:parent_id":1108719925,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.374,26.2552,59.414,26.2952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841813239541: \"d40793a0-2db4-40d4-81de-ce1a73fb47b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134347
+        "gn:id":134347,
+        "ovtr:id":"d40793a0-2db4-40d4-81de-ce1a73fb47b9"
     },
     "wof:country":"IR",
     "wof:geomhash":"235945cc409fe68624fd192a843eaa04",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226342153,
-    "wof:lastmodified":1566720165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghadir Rapak",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

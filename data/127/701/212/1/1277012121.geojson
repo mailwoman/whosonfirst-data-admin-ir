@@ -26,6 +26,12 @@
     "lbl:bbox":"58.10563,37.18744,58.14563,37.22744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059222192089: \"b8c8d71c-91b4-4c54-aa6e-54b3aeeb2db3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114290
+        "gn:id":114290,
+        "ovtr:id":"b8c8d71c-91b4-4c54-aa6e-54b3aeeb2db3"
     },
     "wof:country":"IR",
     "wof:geomhash":"e2474b2e11830f8deeceabe50e2a5254",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277012121,
-    "wof:lastmodified":1566717121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sengeli",
     "wof:parent_id":1108720001,
     "wof:placetype":"locality",

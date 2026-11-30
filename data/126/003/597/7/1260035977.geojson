@@ -26,6 +26,12 @@
     "lbl:bbox":"48.9035,33.0269,48.9435,33.0669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629150639176: \"60e61758-c9a2-4077-a98b-2131b5f53cd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":124819,
+        "ovtr:id":"60e61758-c9a2-4077-a98b-2131b5f53cd7",
         "wk:page":"Marg_Sar"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260035977,
-    "wof:lastmodified":1566718535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marg Sar",
     "wof:parent_id":1108719803,
     "wof:placetype":"locality",

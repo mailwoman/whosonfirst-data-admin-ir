@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9926,31.3923,48.0326,31.4323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316993244060: \"3477b669-0e1c-4dc8-95f5-e0d51c5ccc05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6687791
+        "gn:id":6687791,
+        "ovtr:id":"3477b669-0e1c-4dc8-95f5-e0d51c5ccc05"
     },
     "wof:country":"IR",
     "wof:geomhash":"78cf08d406a202719a5239fab4f91311",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1326703065,
-    "wof:lastmodified":1566715836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamidiyeh",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

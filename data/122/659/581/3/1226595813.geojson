@@ -26,6 +26,12 @@
     "lbl:bbox":"55.26934,37.38834,55.30934,37.42834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736744806500: \"e4248802-3bdb-4585-96f6-00ee8dfb4fe8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125131,
+        "ovtr:id":"e4248802-3bdb-4585-96f6-00ee8dfb4fe8",
         "wk:page":"Malek_Ali_Tappeh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226595813,
-    "wof:lastmodified":1566720217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malek `Ali Tappeh",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

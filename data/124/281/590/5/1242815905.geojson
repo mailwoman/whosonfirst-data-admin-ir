@@ -26,6 +26,12 @@
     "lbl:bbox":"48.14644,37.91791,48.18644,37.95791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107778571867: \"d8826477-13b9-41a2-a4c1-bd844ee83369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144688,
+        "ovtr:id":"d8826477-13b9-41a2-a4c1-bd844ee83369",
         "wk:page":"Aqchay-e_Sofla"
     },
     "wof:country":"IR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1242815905,
-    "wof:lastmodified":1566719466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqchay-e Sofla",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

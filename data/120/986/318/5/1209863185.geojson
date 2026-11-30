@@ -26,6 +26,12 @@
     "lbl:bbox":"51.4344,34.0749,51.4744,34.1149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965711483229: \"ea8ad1aa-f8b2-4f8d-8620-9d851cb4bd41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":401343
+        "gn:id":401343,
+        "ovtr:id":"ea8ad1aa-f8b2-4f8d-8620-9d851cb4bd41"
     },
     "wof:country":"IR",
     "wof:geomhash":"7342d45d585fee9cc535900a76f1eaa6",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209863185,
-    "wof:lastmodified":1566718157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Dowlatabad",
     "wof:parent_id":1108719815,
     "wof:placetype":"locality",

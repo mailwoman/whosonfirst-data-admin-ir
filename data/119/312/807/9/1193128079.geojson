@@ -26,6 +26,12 @@
     "lbl:bbox":"53.127,27.3416,53.167,27.3816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834404606432: \"5fdf1210-6680-4f5a-90df-abc364aae187\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6916530
+        "gn:id":6916530,
+        "ovtr:id":"5fdf1210-6680-4f5a-90df-abc364aae187"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc9825ab1f7a16b2908cb2d0c50e5307",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193128079,
-    "wof:lastmodified":1566718246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Chah Hajji Abul",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

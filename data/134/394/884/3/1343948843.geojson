@@ -26,6 +26,12 @@
     "lbl:bbox":"51.55084,29.69434,51.59084,29.73434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621225544786: \"28700f9e-a9b5-4c28-adc8-f45b07e6d238\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130674,
+        "ovtr:id":"28700f9e-a9b5-4c28-adc8-f45b07e6d238",
         "wk:page":"Jades"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343948843,
-    "wof:lastmodified":1566716409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hadas",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

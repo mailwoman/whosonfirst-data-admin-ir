@@ -26,6 +26,12 @@
     "lbl:bbox":"60.0356,26.2081,60.0756,26.2481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155460858079: \"1d275119-fca7-4dfd-883f-efc218d7f578\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160633
+        "gn:id":1160633,
+        "ovtr:id":"1d275119-fca7-4dfd-883f-efc218d7f578"
     },
     "wof:country":"IR",
     "wof:geomhash":"978c851d291a18f60d6a3f1f4e4b7cce",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226651753,
-    "wof:lastmodified":1566720410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karidin",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

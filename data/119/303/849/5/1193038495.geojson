@@ -26,6 +26,12 @@
     "lbl:bbox":"53.54418,29.97909,53.58418,30.01909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050267101768: \"6bb196fa-bbac-4bf3-96a6-81acd765c782\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44513
+        "gn:id":44513,
+        "ovtr:id":"6bb196fa-bbac-4bf3-96a6-81acd765c782"
     },
     "wof:country":"IR",
     "wof:geomhash":"24974c8d09ca143f44d7754e9bcd31a8",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1193038495,
-    "wof:lastmodified":1566718272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beh Keh Dan",
     "wof:parent_id":1108719827,
     "wof:placetype":"locality",

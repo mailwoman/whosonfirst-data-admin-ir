@@ -26,6 +26,12 @@
     "lbl:bbox":"53.5342,27.3806,53.5742,27.4206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264613717358: \"245b68a6-d82f-4b51-9ff4-023a87f17b61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123505,
+        "ovtr:id":"245b68a6-d82f-4b51-9ff4-023a87f17b61",
         "wk:page":"Mohammad_Qasemi"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209211379,
-    "wof:lastmodified":1566718100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Qasemi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

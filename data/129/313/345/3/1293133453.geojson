@@ -26,6 +26,12 @@
     "lbl:bbox":"60.161,26.1411,60.201,26.1811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518517506338: \"f21283bf-dc79-47ff-9c40-c7822d388187\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160908
+        "gn:id":1160908,
+        "ovtr:id":"f21283bf-dc79-47ff-9c40-c7822d388187"
     },
     "wof:country":"IR",
     "wof:geomhash":"994d231dd85d241bf7a5da103484596c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293133453,
-    "wof:lastmodified":1566716832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jala'i Kalak",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

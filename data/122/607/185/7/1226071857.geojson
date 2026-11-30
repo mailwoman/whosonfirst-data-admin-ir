@@ -26,6 +26,12 @@
     "lbl:bbox":"57.904,37.66348,57.944,37.70348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082233676044: \"4b93741e-2da0-4ff1-9e21-da58de7c1210\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40786
+        "gn:id":40786,
+        "ovtr:id":"4b93741e-2da0-4ff1-9e21-da58de7c1210"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc4492c0bfa9ef0d55f200863ae815d0",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226071857,
-    "wof:lastmodified":1566720429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palkanlu-ye Sofla",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

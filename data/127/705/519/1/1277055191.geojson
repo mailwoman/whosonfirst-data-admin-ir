@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3584,34.798,46.3984,34.838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196270406547: \"b7ca8b7b-b684-489a-94bd-7b544594f807\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136463
+        "gn:id":136463,
+        "ovtr:id":"b7ca8b7b-b684-489a-94bd-7b544594f807"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4970dd2fa80ae64ab9c106ab5efaa33",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277055191,
-    "wof:lastmodified":1566717374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Tut-e `Olya",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

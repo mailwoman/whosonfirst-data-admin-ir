@@ -26,6 +26,12 @@
     "lbl:bbox":"49.11168,37.41072,49.15168,37.45072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024517711334: \"9483958a-003c-4730-a01f-ea722658742b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":416543,
+        "ovtr:id":"9483958a-003c-4730-a01f-ea722658742b",
         "wk:page":"Siah_Duleh"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1225835161,
-    "wof:lastmodified":1566720466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siah Valeh",
     "wof:parent_id":1108720225,
     "wof:placetype":"locality",

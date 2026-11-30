@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9784,33.4995,48.0184,33.5395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742318826664: \"343f25cf-9f1d-457f-bf27-20c2b13a57ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27932
+        "gn:id":27932,
+        "ovtr:id":"343f25cf-9f1d-457f-bf27-20c2b13a57ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"cc323a7dbdc1cac5ecdefa964abf2538",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225801217,
-    "wof:lastmodified":1566720254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tang Musa",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

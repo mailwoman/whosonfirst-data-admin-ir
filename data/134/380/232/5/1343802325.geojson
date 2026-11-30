@@ -26,6 +26,12 @@
     "lbl:bbox":"52.405,36.653,52.445,36.693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350059030382: \"c7e184d9-4f7e-4518-9010-e31d609ab129\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8831
+        "gn:id":8831,
+        "ovtr:id":"c7e184d9-4f7e-4518-9010-e31d609ab129"
     },
     "wof:country":"IR",
     "wof:geomhash":"6a698a0257c7d9c113a68b19458a4569",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343802325,
-    "wof:lastmodified":1566716522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darvishabad",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

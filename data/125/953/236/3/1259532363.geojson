@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3314,38.2528,48.3714,38.2928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172716688229: \"4b16bcff-cf04-4aef-bfdf-2577bcd77d23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38023,
+        "ovtr:id":"4b16bcff-cf04-4aef-bfdf-2577bcd77d23",
         "wk:page":"Aq_Bolagh-e_Aqajan_Khan"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1259532363,
-    "wof:lastmodified":1566719820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Bolagh-e Aqajan Khan",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

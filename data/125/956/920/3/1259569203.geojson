@@ -26,6 +26,12 @@
     "lbl:bbox":"45.84692,34.50875,45.88692,34.54875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754913717845: \"7e665168-1f02-4bf3-8f6b-b56a1d97de90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25623
+        "gn:id":25623,
+        "ovtr:id":"7e665168-1f02-4bf3-8f6b-b56a1d97de90"
     },
     "wof:country":"IR",
     "wof:geomhash":"158e11639a2fa8f616c4751987804e8d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259569203,
-    "wof:lastmodified":1566719985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bazgir",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

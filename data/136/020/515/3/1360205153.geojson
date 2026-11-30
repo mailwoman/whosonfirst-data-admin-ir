@@ -26,6 +26,12 @@
     "lbl:bbox":"54.48854,29.0397,54.52854,29.0797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836010915483: \"a8d133fe-37bd-438c-8c11-5c5c59c3ec51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9532754
+        "gn:id":9532754,
+        "ovtr:id":"a8d133fe-37bd-438c-8c11-5c5c59c3ec51"
     },
     "wof:country":"IR",
     "wof:geomhash":"5f0e5b14547e2ee9b4c207b55344116a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360205153,
-    "wof:lastmodified":1566719052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rah Juyan",
     "wof:parent_id":1108720277,
     "wof:placetype":"locality",

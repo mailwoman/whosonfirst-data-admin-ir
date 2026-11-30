@@ -26,6 +26,12 @@
     "lbl:bbox":"49.14279,33.87095,49.18279,33.91095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427257436312: \"87b1110a-cea3-4c7d-81b7-f81573975044\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131478,
+        "ovtr:id":"87b1110a-cea3-4c7d-81b7-f81573975044",
         "wk:page":"Hesar_Darreh"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276822615,
-    "wof:lastmodified":1566717419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar Darreh",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

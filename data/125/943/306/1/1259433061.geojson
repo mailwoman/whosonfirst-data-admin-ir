@@ -26,6 +26,12 @@
     "lbl:bbox":"57.607,27.8571,57.647,27.8971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415300776426: \"74eb5b18-7828-4b65-802f-46b383cc0509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126078
+        "gn:id":126078,
+        "ovtr:id":"74eb5b18-7828-4b65-802f-46b383cc0509"
     },
     "wof:country":"IR",
     "wof:geomhash":"5223b5d85d74f8cc5568834aa133bf25",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259433061,
-    "wof:lastmodified":1566720028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutak-e Pa'in",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

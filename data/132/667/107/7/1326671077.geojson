@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4381,37.2392,47.4781,37.2792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862362307830: \"9e6147c6-1453-44db-b187-67a6b8cd1403\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22432,
+        "ovtr:id":"9e6147c6-1453-44db-b187-67a6b8cd1403",
         "wk:page":"Qavaq-e_Olya,_East_Azerbaijan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326671077,
-    "wof:lastmodified":1566715618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaraq-e Pa'in",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.39566,31.88841,49.43566,31.92841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768842792784: \"9160cac1-9539-407c-81ee-0e1ba7f862a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42311,
+        "ovtr:id":"9160cac1-9539-407c-81ee-0e1ba7f862a4",
         "wk:page":"Meydan-e_Tayyareh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276732375,
-    "wof:lastmodified":1636495398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moradabad",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

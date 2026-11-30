@@ -26,6 +26,12 @@
     "lbl:bbox":"56.69928,37.88701,56.73928,37.92701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410194810094: \"f741afa0-985c-4366-97d9-e642cb397721\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9505
+        "gn:id":9505,
+        "ovtr:id":"f741afa0-985c-4366-97d9-e642cb397721"
     },
     "wof:country":"IR",
     "wof:geomhash":"833f7b10781b0a5e66165b9c6aa66713",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209343063,
-    "wof:lastmodified":1566718009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Hajji Gholamreza",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.456,29.6151,51.496,29.6551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011349879273: \"4c705d77-8ebb-4f6f-8921-4129cd11add7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":44101
+        "gn:id":44101,
+        "ovtr:id":"4c705d77-8ebb-4f6f-8921-4129cd11add7"
     },
     "wof:country":"IR",
     "wof:geomhash":"cdffb6d3e1c2fe0c3d4f54df6976fb86",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226163273,
-    "wof:lastmodified":1566720154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Kohneh",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.9933,36.0094,60.0333,36.0494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269792725185: \"d67db769-7ac0-4765-bc5d-845317a87fb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112230
+        "gn:id":1112230,
+        "ovtr:id":"d67db769-7ac0-4765-bc5d-845317a87fb5"
     },
     "wof:country":"IR",
     "wof:geomhash":"004c9a9f9b3c164e8a77cd46922bd1c1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360014583,
-    "wof:lastmodified":1566719044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abmadal",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3722,29.5444,51.4122,29.5844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196633857177: \"b01bc9ea-d891-4e96-80ec-5541e626f35d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125429
+        "gn:id":125429,
+        "ovtr:id":"b01bc9ea-d891-4e96-80ec-5541e626f35d"
     },
     "wof:country":"IR",
     "wof:geomhash":"88c88a1cf5ab15de130ac0c291a22abf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209334969,
-    "wof:lastmodified":1566718015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahall od Din",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

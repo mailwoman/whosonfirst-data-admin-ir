@@ -26,6 +26,12 @@
     "lbl:bbox":"54.18734,26.97218,54.22734,27.01218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133931691056: \"d1d57658-509e-405c-91fc-7d43dbf4e94d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129642,
+        "ovtr:id":"d1d57658-509e-405c-91fc-7d43dbf4e94d",
         "wk:page":"Kahtuiyeh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1360265785,
-    "wof:lastmodified":1566719096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gah Tuyeh",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

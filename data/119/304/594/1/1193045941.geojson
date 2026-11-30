@@ -26,6 +26,12 @@
     "lbl:bbox":"60.89852,35.11627,60.93852,35.15627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076794495538: \"ff352765-131c-40bc-b4c8-ce06f7923448\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112566
+        "gn:id":1112566,
+        "ovtr:id":"ff352765-131c-40bc-b4c8-ce06f7923448"
     },
     "wof:country":"IR",
     "wof:geomhash":"db64de5446de445d9b03b104d6cb0798",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193045941,
-    "wof:lastmodified":1566718273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Aman",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

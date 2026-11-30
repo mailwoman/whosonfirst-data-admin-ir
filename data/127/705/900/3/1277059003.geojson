@@ -26,6 +26,12 @@
     "lbl:bbox":"48.12025,32.38145,48.16025,32.42145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074125908602: \"472751c2-46d5-47cc-aa92-3e4d0ae9abbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113922
+        "gn:id":113922,
+        "ovtr:id":"472751c2-46d5-47cc-aa92-3e4d0ae9abbc"
     },
     "wof:country":"IR",
     "wof:geomhash":"e3fc37707529873d7055b27261db76c9",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1277059003,
-    "wof:lastmodified":1566717371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qods",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.15775,25.54923,61.19775,25.58923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993350244306: \"c0a1e81e-afb4-41ce-b151-990a8a8443d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113485
+        "gn:id":1113485,
+        "ovtr:id":"c0a1e81e-afb4-41ce-b151-990a8a8443d5"
     },
     "wof:country":"IR",
     "wof:geomhash":"e4999b4fc15080dbef1451c93188d0cb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293098727,
-    "wof:lastmodified":1566716622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adamabad",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

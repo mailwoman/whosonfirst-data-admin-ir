@@ -26,6 +26,12 @@
     "lbl:bbox":"49.61232,37.02657,49.65232,37.06657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137483890500: \"b5ded468-ce5d-44e2-ada6-0de67ecf0993\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126756,
+        "ovtr:id":"b5ded468-ce5d-44e2-ada6-0de67ecf0993",
         "wk:page":"Gol_Sarak"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310585941,
-    "wof:lastmodified":1566718955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golsarak",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

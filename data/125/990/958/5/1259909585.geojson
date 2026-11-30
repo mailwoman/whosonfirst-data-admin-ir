@@ -26,6 +26,12 @@
     "lbl:bbox":"56.3395,37.7993,56.3795,37.8393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500177484883: \"f97df3c1-cd9b-4b32-97ec-92054418dd53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9487
+        "gn:id":9487,
+        "ovtr:id":"f97df3c1-cd9b-4b32-97ec-92054418dd53"
     },
     "wof:country":"IR",
     "wof:geomhash":"41c4c8f2eda119c5ffedc24a726b0033",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259909585,
-    "wof:lastmodified":1566719859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obeh Mohammad Jan",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

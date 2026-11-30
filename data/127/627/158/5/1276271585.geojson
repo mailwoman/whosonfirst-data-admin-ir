@@ -26,6 +26,12 @@
     "lbl:bbox":"47.66333,39.09667,47.70333,39.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313059371810: \"39267f9f-4c43-4e66-bee6-91044429da5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17225
+        "gn:id":17225,
+        "ovtr:id":"39267f9f-4c43-4e66-bee6-91044429da5d"
     },
     "wof:country":"IR",
     "wof:geomhash":"9c2676700a39ffa8c2047628768b3890",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276271585,
-    "wof:lastmodified":1566717234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Hajji Papur",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

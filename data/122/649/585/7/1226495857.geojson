@@ -26,6 +26,12 @@
     "lbl:bbox":"52.85334,36.53112,52.89334,36.57112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243542583478: \"ed4e9ed8-faf9-4cf1-a9ec-001e7644c711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1631,
+        "ovtr:id":"ed4e9ed8-faf9-4cf1-a9ec-001e7644c711",
         "wk:page":"Laleh_Zar_Koti"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226495857,
-    "wof:lastmodified":1566720306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laleh Zar Koti",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

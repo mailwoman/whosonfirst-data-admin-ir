@@ -27,6 +27,12 @@
     "lbl:bbox":"59.78,26.04667,59.82,26.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341185956383: \"4b1cb5c4-7eb9-4e98-8639-068b6ca7434a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48978
+        "gn:id":48978,
+        "ovtr:id":"4b1cb5c4-7eb9-4e98-8639-068b6ca7434a"
     },
     "wof:country":"IR",
     "wof:geomhash":"40795f87f0cb1d18317b6adcb75cffbb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326930403,
-    "wof:lastmodified":1566715624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malek Zehi",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

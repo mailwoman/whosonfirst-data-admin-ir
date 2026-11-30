@@ -26,6 +26,12 @@
     "lbl:bbox":"48.42573,35.30169,48.46573,35.34169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737949737145: \"826a11fe-eec2-452b-8457-6b2f9f5d68d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122582
+        "gn:id":122582,
+        "ovtr:id":"826a11fe-eec2-452b-8457-6b2f9f5d68d8"
     },
     "wof:country":"IR",
     "wof:geomhash":"77d33b0653ac2170e0c88f1ed3da4235",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209599407,
-    "wof:lastmodified":1566717924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naser Abad Mehraban",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

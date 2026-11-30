@@ -26,6 +26,12 @@
     "lbl:bbox":"58.81617,36.0608,58.85617,36.1008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498000146924: \"c6d4c58d-b09e-4b34-b7b3-0d4339ec9422\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128583,
+        "ovtr:id":"c6d4c58d-b09e-4b34-b7b3-0d4339ec9422",
         "wk:page":"Karizak-e_Kenar_Kal"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243095949,
-    "wof:lastmodified":1566719347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karizak",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

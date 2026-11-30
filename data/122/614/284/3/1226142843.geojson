@@ -26,6 +26,12 @@
     "lbl:bbox":"60.81332,25.73046,60.85332,25.77046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582255187452: \"1cb38549-c1f5-446f-b522-5bc9fb71d588\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8184997
+        "gn:id":8184997,
+        "ovtr:id":"1cb38549-c1f5-446f-b522-5bc9fb71d588"
     },
     "wof:country":"IR",
     "wof:geomhash":"270059206577541497b461bf2fcc9629",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226142843,
-    "wof:lastmodified":1566720285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dashtiari",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

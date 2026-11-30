@@ -26,6 +26,12 @@
     "lbl:bbox":"52.23771,36.32663,52.27771,36.36663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932998758454: \"4c3ed0b8-3ea7-4709-ad46-6111f4d3d9a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":896,
+        "ovtr:id":"4c3ed0b8-3ea7-4709-ad46-6111f4d3d9a0",
         "wk:page":"Sang_Darka"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1242617737,
-    "wof:lastmodified":1566719500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sang Darka",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

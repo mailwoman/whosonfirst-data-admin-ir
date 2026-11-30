@@ -26,6 +26,12 @@
     "lbl:bbox":"48.03,39.14667,48.07,39.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8537903214403: \"c2b86790-e709-4c2e-a9ac-b0551f2dcf78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38153,
+        "ovtr:id":"c2b86790-e709-4c2e-a9ac-b0551f2dcf78",
         "wk:page":"Qater_Yuran-e_Sofla"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1293339133,
-    "wof:lastmodified":1566716957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qater Yuran-e Sofla",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

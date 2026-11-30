@@ -26,6 +26,12 @@
     "lbl:bbox":"52.12838,36.47318,52.16838,36.51318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311722770532: \"873fb31b-0a45-4537-ab94-2ceea0179dd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7968,
+        "ovtr:id":"873fb31b-0a45-4537-ab94-2ceea0179dd7",
         "wk:page":"Karat_Koti"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226686667,
-    "wof:lastmodified":1566720227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karatkati",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

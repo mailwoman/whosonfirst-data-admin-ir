@@ -26,6 +26,12 @@
     "lbl:bbox":"50.35843,32.36144,50.39843,32.40144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691111711696: \"1e4f6dbe-f8a8-4172-9425-4146a99dfedc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":404580
+        "gn:id":404580,
+        "ovtr:id":"1e4f6dbe-f8a8-4172-9425-4146a99dfedc"
     },
     "wof:country":"IR",
     "wof:geomhash":"8f9c24b509064391864bd334921be6da",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327340379,
-    "wof:lastmodified":1566715764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Sang",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

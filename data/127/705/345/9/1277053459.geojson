@@ -26,6 +26,12 @@
     "lbl:bbox":"57.3174,27.0447,57.3574,27.0847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824284302766: \"af97f166-9838-46d6-be7c-e59f126d7665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116861
+        "gn:id":116861,
+        "ovtr:id":"af97f166-9838-46d6-be7c-e59f126d7665"
     },
     "wof:country":"IR",
     "wof:geomhash":"162f0d9e24ffa47f37f93b5c392e706a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1277053459,
-    "wof:lastmodified":1566717376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e Sarney",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

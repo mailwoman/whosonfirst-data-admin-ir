@@ -26,6 +26,12 @@
     "lbl:bbox":"54.31344,29.76164,54.35344,29.80164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401604848434: \"18ad597c-07ed-4490-95e0-70ef8ef41e4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131719
+        "gn:id":131719,
+        "ovtr:id":"18ad597c-07ed-4490-95e0-70ef8ef41e4a"
     },
     "wof:country":"IR",
     "wof:geomhash":"489aacd1ef4076db6b4bc89f4b7630dc",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226787621,
-    "wof:lastmodified":1566720314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hashemabad",
     "wof:parent_id":1108720133,
     "wof:placetype":"locality",

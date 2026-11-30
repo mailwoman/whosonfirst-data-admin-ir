@@ -26,6 +26,12 @@
     "lbl:bbox":"50.81859,32.20347,50.85859,32.24347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688476029427: \"b42d21d5-5f11-467d-8f22-ff6c63850c0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,6 +80,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":110829,
+        "ovtr:id":"b42d21d5-5f11-467d-8f22-ff6c63850c0b",
         "wk:page":"Taqanak"
     },
     "wof:country":"IR",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1209107483,
-    "wof:lastmodified":1566718117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tufang",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

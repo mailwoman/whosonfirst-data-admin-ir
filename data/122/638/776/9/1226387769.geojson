@@ -26,6 +26,12 @@
     "lbl:bbox":"47.2186,37.571,47.2586,37.611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552882283671: \"10fd574d-ff4f-44b1-b030-832fce7d1c0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22847
+        "gn:id":22847,
+        "ovtr:id":"10fd574d-ff4f-44b1-b030-832fce7d1c0e"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b9ae2e9eeb0fc938d7a91e1db9ae26f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226387769,
-    "wof:lastmodified":1566720432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bajvan",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

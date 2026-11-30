@@ -26,6 +26,12 @@
     "lbl:bbox":"52.26216,36.48016,52.30216,36.52016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296331999038: \"40d212f8-e2f6-4106-9d1b-97fd5abd0d73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8770,
+        "ovtr:id":"40d212f8-e2f6-4106-9d1b-97fd5abd0d73",
         "wk:page":"Kaseb_Mahalleh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209459369,
-    "wof:lastmodified":1566718079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaseb Mahalleh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

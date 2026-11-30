@@ -26,6 +26,12 @@
     "lbl:bbox":"51.73034,28.04833,51.77034,28.08833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089951166438: \"84ede575-f38e-44f9-af3b-bd9f7aa887da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8549090
+        "gn:id":8549090,
+        "ovtr:id":"84ede575-f38e-44f9-af3b-bd9f7aa887da"
     },
     "wof:country":"IR",
     "wof:geomhash":"4e92db9661872124d95c120eedb3a3c1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276720115,
-    "wof:lastmodified":1566717148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malgeh",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

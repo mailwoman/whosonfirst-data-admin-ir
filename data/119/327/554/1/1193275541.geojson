@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5078,30.9937,61.5478,31.0337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375011882166: \"30fc6d32-b42b-436a-ae6b-a575f0abeb40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113018
+        "gn:id":1113018,
+        "ovtr:id":"30fc6d32-b42b-436a-ae6b-a575f0abeb40"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a03f9bb53e1688955444aa51c4bfadb",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193275541,
-    "wof:lastmodified":1566718336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golabad-e Sofla",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

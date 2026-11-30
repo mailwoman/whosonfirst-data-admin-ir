@@ -26,6 +26,12 @@
     "lbl:bbox":"59.607,36.4137,59.647,36.4537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295099040960: \"50fa34ed-a0c7-4198-84fe-59292095fc50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129514,
+        "ovtr:id":"50fa34ed-a0c7-4198-84fe-59292095fc50",
         "wk:page":"Kola_Kub"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1360213673,
-    "wof:lastmodified":1566719103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kola Kub",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

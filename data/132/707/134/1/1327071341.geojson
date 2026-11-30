@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0951,39.2493,47.1351,39.2893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063155427528: \"a9bd4e34-3edf-4dc5-8a45-02c9b42ae381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6689761,
+        "ovtr:id":"a9bd4e34-3edf-4dc5-8a45-02c9b42ae381",
         "wk:page":"Kadkhodalu-ye_Pain"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327071341,
-    "wof:lastmodified":1566715513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadkhodalu-ye Pa'in",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

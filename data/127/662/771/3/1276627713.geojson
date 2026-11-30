@@ -26,6 +26,12 @@
     "lbl:bbox":"49.54488,31.2938,49.58488,31.3338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907105748632: \"93425bcf-de53-4108-9afb-47b7c3a5d503\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388781
+        "gn:id":388781,
+        "ovtr:id":"93425bcf-de53-4108-9afb-47b7c3a5d503"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b18c00990d525a3cee28ae5824cf643",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276627713,
-    "wof:lastmodified":1566717551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayman-e `Ariyez",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

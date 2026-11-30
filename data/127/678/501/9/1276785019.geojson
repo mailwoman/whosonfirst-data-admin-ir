@@ -26,6 +26,12 @@
     "lbl:bbox":"48.32501,35.51985,48.36501,35.55985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813677318076: \"37ab350f-bb9f-47a9-bb8e-0e8ea4eaffdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":112365,
+        "ovtr:id":"37ab350f-bb9f-47a9-bb8e-0e8ea4eaffdc",
         "wk:page":"Ozundarreh,_Hamadan"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1276785019,
-    "wof:lastmodified":1566717451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozundarreh",
     "wof:parent_id":1108720087,
     "wof:placetype":"locality",

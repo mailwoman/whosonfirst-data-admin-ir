@@ -26,6 +26,12 @@
     "lbl:bbox":"54.22345,36.9848,54.26345,37.0248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823378071592: \"43b1adb3-580f-4de0-86d6-b81a10c8614d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40052,
+        "ovtr:id":"43b1adb3-580f-4de0-86d6-b81a10c8614d",
         "wk:page":"Kowslar"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209466603,
-    "wof:lastmodified":1566717791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kowslar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

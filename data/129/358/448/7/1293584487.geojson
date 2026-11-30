@@ -26,6 +26,12 @@
     "lbl:bbox":"49.39338,37.00004,49.43338,37.04004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658029079076: \"a5776106-b92a-42df-af0c-815786075952\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11189365
+        "gn:id":11189365,
+        "ovtr:id":"a5776106-b92a-42df-af0c-815786075952"
     },
     "wof:country":"IR",
     "wof:geomhash":"a0c6005bb9af93905eadbb4f1d00a6b5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293584487,
-    "wof:lastmodified":1566716923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Lasak",
     "wof:parent_id":1108720427,
     "wof:placetype":"locality",

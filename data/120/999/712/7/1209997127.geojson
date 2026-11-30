@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2667,26.3217,57.3067,26.3617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090566848316: \"7a9e1697-1fff-4172-8afb-db8bfba3a73d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133751
+        "gn:id":133751,
+        "ovtr:id":"7a9e1697-1fff-4172-8afb-db8bfba3a73d"
     },
     "wof:country":"IR",
     "wof:geomhash":"b3a4a155bfc49270036ca9098ea34998",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209997127,
-    "wof:lastmodified":1566717748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazan Bezin",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

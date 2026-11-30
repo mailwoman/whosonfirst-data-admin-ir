@@ -26,6 +26,12 @@
     "lbl:bbox":"56.78866,33.98254,56.82866,34.02254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377968523489: \"72454d05-b4db-4ef0-8add-d6a107a41a1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115000
+        "gn:id":115000,
+        "ovtr:id":"72454d05-b4db-4ef0-8add-d6a107a41a1c"
     },
     "wof:country":"IR",
     "wof:geomhash":"162150289096bb2140ee5eca8f8c7902",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343412411,
-    "wof:lastmodified":1566716233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Shir Gesht",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

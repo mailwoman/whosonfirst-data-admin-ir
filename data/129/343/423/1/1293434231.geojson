@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3885,36.51258,52.4285,36.55258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103716847424: \"404bdc36-6bd7-4f41-ab4c-cb41f620ae04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8650
+        "gn:id":8650,
+        "ovtr:id":"404bdc36-6bd7-4f41-ab4c-cb41f620ae04"
     },
     "wof:country":"IR",
     "wof:geomhash":"ee35bd1abe753df5d733c2ad0ffd1192",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293434231,
-    "wof:lastmodified":1566717108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pul Kiadeh",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

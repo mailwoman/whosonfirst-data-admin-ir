@@ -26,6 +26,12 @@
     "lbl:bbox":"54.90584,27.34923,54.94584,27.38923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792145413717: \"75fcef34-3145-47dd-9133-d375d078a94e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7596938
+        "gn:id":7596938,
+        "ovtr:id":"75fcef34-3145-47dd-9133-d375d078a94e"
     },
     "wof:country":"IR",
     "wof:geomhash":"7709cb4cf1bb8197fd0106f000d6d827",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309883393,
-    "wof:lastmodified":1566719285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Surmeh",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.56148,31.95216,49.60148,31.99216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064660126862: \"b99da5b8-8572-402d-954c-85b847c2cb7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120433
+        "gn:id":120433,
+        "ovtr:id":"b99da5b8-8572-402d-954c-85b847c2cb7a"
     },
     "wof:country":"IR",
     "wof:geomhash":"2924e074a0da34001d648df376f7b525",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260359475,
-    "wof:lastmodified":1566718550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Sefid",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8308,34.1398,47.8708,34.1798",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223650819094: \"613e8929-1506-4f2b-bbd2-e177cb6855fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6727157,
+        "ovtr:id":"613e8929-1506-4f2b-bbd2-e177cb6855fa",
         "wk:page":"Azadabad-e_Pir_Dusti"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276622897,
-    "wof:lastmodified":1566717549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azadabad",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

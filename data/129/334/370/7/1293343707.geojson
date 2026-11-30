@@ -26,6 +26,12 @@
     "lbl:bbox":"52.54982,36.58881,52.58982,36.62881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044094752725: \"2e48957b-f36c-4950-87b9-4842a69f3e44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11484,
+        "ovtr:id":"2e48957b-f36c-4950-87b9-4842a69f3e44",
         "wk:page":"Mian_Bal"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293343707,
-    "wof:lastmodified":1566716948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Bal",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

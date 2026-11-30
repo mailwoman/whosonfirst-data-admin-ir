@@ -26,6 +26,12 @@
     "lbl:bbox":"50.93438,32.76968,50.97438,32.80968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734753707973: \"926d2cd4-de9a-461b-9ffa-aa51995a83e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":33144,
+        "ovtr:id":"926d2cd4-de9a-461b-9ffa-aa51995a83e9",
         "wk:page":"Hasanabad-e_Vosta"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309767545,
-    "wof:lastmodified":1566719215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad-e Pa'in",
     "wof:parent_id":1108720493,
     "wof:placetype":"locality",

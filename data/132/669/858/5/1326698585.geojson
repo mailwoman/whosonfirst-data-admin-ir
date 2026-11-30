@@ -26,6 +26,12 @@
     "lbl:bbox":"47.91492,33.08711,47.95492,33.12711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797974863094: \"20e3255d-9483-4b75-b96b-a6d6b6342a54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8264101
+        "gn:id":8264101,
+        "ovtr:id":"20e3255d-9483-4b75-b96b-a6d6b6342a54"
     },
     "wof:country":"IR",
     "wof:geomhash":"397a55f5144865f212b0d891eb7b4b37",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326698585,
-    "wof:lastmodified":1566715594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salman Sheykhan",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

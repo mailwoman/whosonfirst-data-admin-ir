@@ -26,6 +26,12 @@
     "lbl:bbox":"59.14492,33.1869,59.18492,33.2269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814073725919: \"c5dd16e1-e361-42fd-a5fe-47133868f608\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135225
+        "gn:id":135225,
+        "ovtr:id":"c5dd16e1-e361-42fd-a5fe-47133868f608"
     },
     "wof:country":"IR",
     "wof:geomhash":"b3f4cfb291cd925760948c3b14dc20b2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243000279,
-    "wof:lastmodified":1566719337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye `Eshqabad",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

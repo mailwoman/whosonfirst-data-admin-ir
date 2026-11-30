@@ -26,6 +26,12 @@
     "lbl:bbox":"55.6416,30.4454,55.6816,30.4854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747705741262: \"6c901a84-0f52-4086-a55f-f2d34fd4f29a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144581,
+        "ovtr:id":"6c901a84-0f52-4086-a55f-f2d34fd4f29a",
         "wk:page":"Ahmadabad,_Anbarabad"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309955983,
-    "wof:lastmodified":1566719233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

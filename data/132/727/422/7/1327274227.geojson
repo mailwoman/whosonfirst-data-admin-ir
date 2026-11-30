@@ -26,6 +26,12 @@
     "lbl:bbox":"52.76333,36.41333,52.80333,36.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687485496323: \"7346a4c3-1a3e-4c57-b2c7-a6cbcdb6c13b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1679
+        "gn:id":1679,
+        "ovtr:id":"7346a4c3-1a3e-4c57-b2c7-a6cbcdb6c13b"
     },
     "wof:country":"IR",
     "wof:geomhash":"97cc49ccdcd7b8d70ef49f93a6bd91ed",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327274227,
-    "wof:lastmodified":1566716018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shumi Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

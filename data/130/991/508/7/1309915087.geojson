@@ -26,6 +26,12 @@
     "lbl:bbox":"47.09048,36.32926,47.13048,36.36926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581615832460: \"440d88ed-fd42-4ef4-a5a3-c5a9fd5f72e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26831
+        "gn:id":26831,
+        "ovtr:id":"440d88ed-fd42-4ef4-a5a3-c5a9fd5f72e2"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b6f461db40deb1e23a0dc4b4f0e6847",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309915087,
-    "wof:lastmodified":1566719136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajj Baba-ye Vosta",
     "wof:parent_id":1108720477,
     "wof:placetype":"locality",

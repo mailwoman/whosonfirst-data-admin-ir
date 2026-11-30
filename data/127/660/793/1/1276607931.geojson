@@ -26,6 +26,12 @@
     "lbl:bbox":"50.9741,35.599,51.0141,35.639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838820689682: \"e6d4c65a-5bbf-40d3-b58b-22a156426fdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42018,
+        "ovtr:id":"e6d4c65a-5bbf-40d3-b58b-22a156426fdf",
         "wk:page":"Yabarak"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276607931,
-    "wof:lastmodified":1566717277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yabarak",
     "wof:parent_id":1108720439,
     "wof:placetype":"locality",

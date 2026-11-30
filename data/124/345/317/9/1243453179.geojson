@@ -26,6 +26,12 @@
     "lbl:bbox":"50.90829,30.97153,50.94829,31.01153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102164119590: \"0a89544e-64c7-4795-bc54-45fd9652f84b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145414
+        "gn:id":145414,
+        "ovtr:id":"0a89544e-64c7-4795-bc54-45fd9652f84b"
     },
     "wof:country":"IR",
     "wof:geomhash":"a85590a1460072360dc6349e09c190d5",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243453179,
-    "wof:lastmodified":1566719776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Bahareh",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

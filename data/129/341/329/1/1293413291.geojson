@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4809,31.2023,61.5209,31.2423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587561206022: \"8c0e37d3-cffb-4ab8-bc7a-8f40c9078db8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112992
+        "gn:id":1112992,
+        "ovtr:id":"8c0e37d3-cffb-4ab8-bc7a-8f40c9078db8"
     },
     "wof:country":"IR",
     "wof:geomhash":"45d050b36e72aa1b4884cb3f89ea1b74",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293413291,
-    "wof:lastmodified":1566716741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Gholam-e Sharifabad",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

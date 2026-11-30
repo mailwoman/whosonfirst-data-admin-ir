@@ -26,6 +26,12 @@
     "lbl:bbox":"46.779,33.9792,46.819,34.0192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938997452865: \"5e423d51-7727-49c9-bd27-628319bdee6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27312,
+        "ovtr:id":"5e423d51-7727-49c9-bd27-628319bdee6e",
         "wk:page":"Khapgah"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1343632663,
-    "wof:lastmodified":1566716123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khapgah Shi'an",
     "wof:parent_id":1108719983,
     "wof:placetype":"locality",

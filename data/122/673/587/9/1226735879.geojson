@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3988,34.1618,47.4388,34.2018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750272114588: \"d3704086-99aa-430d-87dc-994de183ab6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24150
+        "gn:id":24150,
+        "ovtr:id":"d3704086-99aa-430d-87dc-994de183ab6d"
     },
     "wof:country":"IR",
     "wof:geomhash":"95d57792f9a84d91227556735c21bed2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226735879,
-    "wof:lastmodified":1566720129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baba `Ali",
     "wof:parent_id":1108720051,
     "wof:placetype":"locality",

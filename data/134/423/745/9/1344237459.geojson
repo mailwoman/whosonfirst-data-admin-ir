@@ -26,6 +26,12 @@
     "lbl:bbox":"53.5973,27.0433,53.6373,27.0833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105023494640: \"f51e1acc-116b-4607-8bb0-a05ddd34cd1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139924,
+        "ovtr:id":"f51e1acc-116b-4607-8bb0-a05ddd34cd1e",
         "wk:page":"Buchir"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344237459,
-    "wof:lastmodified":1566716183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buchir",
     "wof:parent_id":1108720025,
     "wof:placetype":"locality",

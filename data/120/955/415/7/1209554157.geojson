@@ -26,6 +26,12 @@
     "lbl:bbox":"54.7575,37.08528,54.7975,37.12528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588123340101: \"de3aebcb-18e3-4125-a616-21010dfd5f2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40100,
+        "ovtr:id":"de3aebcb-18e3-4125-a616-21010dfd5f2b",
         "wk:page":"Bahalkeh-ye_Sheykh_Musa"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209554157,
-    "wof:lastmodified":1566717753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahalkeh-ye Sheykh Musa",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

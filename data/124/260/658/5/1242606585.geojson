@@ -26,6 +26,12 @@
     "lbl:bbox":"59.07531,32.63457,59.11531,32.67457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301877388086: \"52a27855-0a11-4d0b-b154-bdcd8c2deac2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":133279,
+        "ovtr:id":"52a27855-0a11-4d0b-b154-bdcd8c2deac2",
         "wk:page":"Givshad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242606585,
-    "wof:lastmodified":1566719514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Givshad",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

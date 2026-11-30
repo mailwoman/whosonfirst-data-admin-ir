@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3536,36.9593,45.3936,36.9993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951291322712: \"69d9ad5a-00ad-43d6-a020-0831c5c84508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6677070,
+        "ovtr:id":"69d9ad5a-00ad-43d6-a020-0831c5c84508",
         "wk:page":"Aghcheh_Ziveh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260192085,
-    "wof:lastmodified":1566718526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghcheh Ziveh",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

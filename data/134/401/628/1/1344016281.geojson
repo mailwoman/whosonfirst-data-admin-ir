@@ -26,6 +26,12 @@
     "lbl:bbox":"47.98076,34.12127,48.02076,34.16127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787078232076: \"6de189fb-a357-48b0-9903-5748476cb313\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11226422
+        "gn:id":11226422,
+        "ovtr:id":"6de189fb-a357-48b0-9903-5748476cb313"
     },
     "wof:country":"IR",
     "wof:geomhash":"5e5472d8aa9c214a07c243be313b4192",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344016281,
-    "wof:lastmodified":1566716185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gashtivand",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.39968,32.79715,48.43968,32.83715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200786987655: \"ea6de208-6255-4eb1-9a46-ac6c09b96de5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6688078
+        "gn:id":6688078,
+        "ovtr:id":"ea6de208-6255-4eb1-9a46-ac6c09b96de5"
     },
     "wof:country":"IR",
     "wof:geomhash":"768d7b0a742aab7cab836f0f3154f424",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292983549,
-    "wof:lastmodified":1566716975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patakht-e Golzar",
     "wof:parent_id":1108719811,
     "wof:placetype":"locality",

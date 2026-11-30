@@ -26,6 +26,12 @@
     "lbl:bbox":"60.811,35.41171,60.851,35.45171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045167361073: \"fc3d5765-9a95-4ad4-b429-797f805d92aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112828
+        "gn:id":1112828,
+        "ovtr:id":"fc3d5765-9a95-4ad4-b429-797f805d92aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"e131704771db061a1ae313ffc4245f0d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309934825,
-    "wof:lastmodified":1566719241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baranqarib",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

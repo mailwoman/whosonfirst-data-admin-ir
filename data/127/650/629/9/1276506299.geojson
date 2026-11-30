@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7791,39.5151,47.8191,39.5551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207318674918: \"aaa20a6c-66fb-4341-be85-3fa05bdc7e78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17122,
+        "ovtr:id":"aaa20a6c-66fb-4341-be85-3fa05bdc7e78",
         "wk:page":"Luleh_Daraq-e_Hajj_Najaf"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1276506299,
-    "wof:lastmodified":1566717343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luleh Darreh",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

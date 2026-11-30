@@ -26,6 +26,12 @@
     "lbl:bbox":"50.71459,30.77812,50.75459,30.81812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722771469601: \"79502d6b-89e1-4b40-a1a8-b997295a85b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123105
+        "gn:id":123105,
+        "ovtr:id":"79502d6b-89e1-4b40-a1a8-b997295a85b8"
     },
     "wof:country":"IR",
     "wof:geomhash":"5ef3b7019ee6eabc42a7c8bd31f55b78",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343660597,
-    "wof:lastmodified":1566716350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mujer",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

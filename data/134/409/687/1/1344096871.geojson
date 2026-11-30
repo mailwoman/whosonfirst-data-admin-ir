@@ -26,6 +26,12 @@
     "lbl:bbox":"52.23598,36.53865,52.27598,36.57865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341386618224: \"b26176fd-4198-4cea-a0c1-a47d6aee4a69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114805,
+        "ovtr:id":"b26176fd-4198-4cea-a0c1-a47d6aee4a69",
         "wk:page":"Shumia"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344096871,
-    "wof:lastmodified":1566716202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shoomiya",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

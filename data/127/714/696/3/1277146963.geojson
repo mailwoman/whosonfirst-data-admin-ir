@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1137,30.6686,50.1537,30.7086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940852940349: \"d7f553ec-79d0-4087-84b4-ccd21d539d2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":45715,
+        "ovtr:id":"d7f553ec-79d0-4087-84b4-ccd21d539d2f",
         "wk:page":"Korreh_Siah-e_Shirin"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1277146963,
-    "wof:lastmodified":1566717360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korreh Siah-e Shirin",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

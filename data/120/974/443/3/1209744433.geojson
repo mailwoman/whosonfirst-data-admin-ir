@@ -26,6 +26,12 @@
     "lbl:bbox":"60.15753,34.41453,60.19753,34.45453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366317874803: \"56303c53-29d2-4518-9a1d-78148c25cb56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,6 +76,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160138,
+        "ovtr:id":"56303c53-29d2-4518-9a1d-78148c25cb56",
         "wk:page":"Nashtifan"
     },
     "wof:country":"IR",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1209744433,
-    "wof:lastmodified":1566718063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nashtifan",
     "wof:parent_id":1108720119,
     "wof:placetype":"locality",

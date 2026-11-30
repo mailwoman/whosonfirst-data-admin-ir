@@ -26,6 +26,12 @@
     "lbl:bbox":"50.39837,34.85851,50.43837,34.89851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105218847636: \"d558898e-aa5f-4d11-9276-44cd04c71507\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21996
+        "gn:id":21996,
+        "ovtr:id":"d558898e-aa5f-4d11-9276-44cd04c71507"
     },
     "wof:country":"IR",
     "wof:geomhash":"804cda3c5c2db07138bee08216310bb1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277028003,
-    "wof:lastmodified":1566717382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Shir Khan",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

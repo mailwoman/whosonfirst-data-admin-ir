@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3271,34.6114,46.3671,34.6514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208135019492: \"55a04a15-72a5-4cf5-b784-37a6721fc1a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25145
+        "gn:id":25145,
+        "ovtr:id":"55a04a15-72a5-4cf5-b784-37a6721fc1a0"
     },
     "wof:country":"IR",
     "wof:geomhash":"8af655af724ce6dc49d255e0e2871ead",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209895293,
-    "wof:lastmodified":1566718074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neyrazh-e `Olya",
     "wof:parent_id":1108720373,
     "wof:placetype":"locality",

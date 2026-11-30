@@ -26,6 +26,12 @@
     "lbl:bbox":"46.46333,34.61333,46.50333,34.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341088487579: \"fb708d03-400c-464f-9068-15c3b249a456\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25660
+        "gn:id":25660,
+        "ovtr:id":"fb708d03-400c-464f-9068-15c3b249a456"
     },
     "wof:country":"IR",
     "wof:geomhash":"0b24dd5c047547c1d7cca1d397d2e5bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326901633,
-    "wof:lastmodified":1566715889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amir Ra'is",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

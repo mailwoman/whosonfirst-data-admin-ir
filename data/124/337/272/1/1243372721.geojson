@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3903,36.2809,45.4303,36.3209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054313250660: \"81982bb1-d2af-4143-88bd-bd55d42d6e90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6676838,
+        "ovtr:id":"81982bb1-d2af-4143-88bd-bd55d42d6e90",
         "wk:page":"Nuchavan"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1243372721,
-    "wof:lastmodified":1566719380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuchavan",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

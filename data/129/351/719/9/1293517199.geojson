@@ -26,6 +26,12 @@
     "lbl:bbox":"57.31516,37.6939,57.35516,37.7339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929481013700: \"e53f373b-6a0f-4faa-8932-068e0953fafd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120514
+        "gn:id":120514,
+        "ovtr:id":"e53f373b-6a0f-4faa-8932-068e0953fafd"
     },
     "wof:country":"IR",
     "wof:geomhash":"887504434fb203d6d8f0bdcfa0f54af9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293517199,
-    "wof:lastmodified":1566716920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Joq-e Bozorg",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

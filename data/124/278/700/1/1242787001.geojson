@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2229,36.7672,45.2629,36.8072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928533683792: \"5c65a5ad-8034-40a2-bc9c-a0d2c329bd19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,7 +89,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677289
+        "gn:id":6677289,
+        "ovtr:id":"5c65a5ad-8034-40a2-bc9c-a0d2c329bd19"
     },
     "wof:country":"IR",
     "wof:geomhash":"0524a238ef519e917699441dff061e0b",
@@ -97,7 +104,7 @@
         }
     ],
     "wof:id":1242787001,
-    "wof:lastmodified":1566719688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaban",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

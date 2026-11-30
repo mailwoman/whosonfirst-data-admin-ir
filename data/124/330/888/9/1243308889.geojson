@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6092,38.7673,46.6492,38.8073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581311814579: \"60253afc-f4cd-4d4b-884b-05401906a78f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13391
+        "gn:id":13391,
+        "ovtr:id":"60253afc-f4cd-4d4b-884b-05401906a78f"
     },
     "wof:country":"IR",
     "wof:geomhash":"9c1f7f0504f212cef2993087f15ae39d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243308889,
-    "wof:lastmodified":1566719376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujaq Kandi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

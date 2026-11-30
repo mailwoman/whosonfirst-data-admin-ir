@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73316,36.07951,52.77316,36.11951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120644437403: \"72a0b82a-39f7-453b-999e-2cd07da3bdb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385132
+        "gn:id":385132,
+        "ovtr:id":"72a0b82a-39f7-453b-999e-2cd07da3bdb4"
     },
     "wof:country":"IR",
     "wof:geomhash":"0db8ca5b4063b863e6fc5df926ae6752",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226095565,
-    "wof:lastmodified":1566720441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefid Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

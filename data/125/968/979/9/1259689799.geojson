@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4566,31.0248,61.4966,31.0648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979041310738: \"08c1df59-8769-4f00-867c-f03cc4bf2503\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650903
+        "gn:id":6650903,
+        "ovtr:id":"08c1df59-8769-4f00-867c-f03cc4bf2503"
     },
     "wof:country":"IR",
     "wof:geomhash":"3098455533ff340451a99a9bb0672fe8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259689799,
-    "wof:lastmodified":1566719940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Saravani",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

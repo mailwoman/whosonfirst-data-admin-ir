@@ -26,6 +26,12 @@
     "lbl:bbox":"59.21392,32.79174,59.25392,32.83174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763062202374: \"caa798cc-7de9-49b2-9575-62c09b3dbb11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21774
+        "gn:id":21774,
+        "ovtr:id":"caa798cc-7de9-49b2-9575-62c09b3dbb11"
     },
     "wof:country":"IR",
     "wof:geomhash":"e77c191bacd24cc049771d65af2c2106",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193045267,
-    "wof:lastmodified":1566718276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Tak-e Samad",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

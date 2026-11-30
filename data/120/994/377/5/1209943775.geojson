@@ -26,6 +26,12 @@
     "lbl:bbox":"51.05722,36.1776,51.09722,36.2176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454523735481: \"b7e653e1-7442-4f11-a61a-94bf12dc1b68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142713
+        "gn:id":142713,
+        "ovtr:id":"b7e653e1-7442-4f11-a61a-94bf12dc1b68"
     },
     "wof:country":"IR",
     "wof:geomhash":"1411da5655dcc10baa811a0465ffc3b4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209943775,
-    "wof:lastmodified":1566717972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Askan",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

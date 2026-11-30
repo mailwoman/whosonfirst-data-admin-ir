@@ -26,6 +26,12 @@
     "lbl:bbox":"49.71255,31.82091,49.75255,31.86091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949512383780: \"ee0f674c-2a18-4884-a52c-a22999ac3ad0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15232
+        "gn:id":15232,
+        "ovtr:id":"ee0f674c-2a18-4884-a52c-a22999ac3ad0"
     },
     "wof:country":"IR",
     "wof:geomhash":"3cd0f2e12281cd8613f3edc86e8c7d2c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343331709,
-    "wof:lastmodified":1566716429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abeleh-ye `Olya",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

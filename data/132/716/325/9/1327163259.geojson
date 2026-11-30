@@ -26,6 +26,12 @@
     "lbl:bbox":"58.64495,36.26665,58.68495,36.30665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353154570715: \"3b914e9f-b1a2-4b43-bb2b-106cf8794f7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31386
+        "gn:id":31386,
+        "ovtr:id":"3b914e9f-b1a2-4b43-bb2b-106cf8794f7e"
     },
     "wof:country":"IR",
     "wof:geomhash":"eeb8cfea9f12ccff450726b950a33042",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1327163259,
-    "wof:lastmodified":1566716003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

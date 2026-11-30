@@ -26,6 +26,12 @@
     "lbl:bbox":"51.54923,36.59709,51.58923,36.63709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402184833337: \"659c6f05-cc5b-474f-9a55-44d89fcb26d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8604
+        "gn:id":8604,
+        "ovtr:id":"659c6f05-cc5b-474f-9a55-44d89fcb26d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"a59ac670da5db44dd5f0f425d61f0b8d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226395873,
-    "wof:lastmodified":1566720399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed `Ali-ye Kiasoltan",
     "wof:parent_id":1108720281,
     "wof:placetype":"locality",

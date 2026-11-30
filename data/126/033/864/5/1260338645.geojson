@@ -26,6 +26,12 @@
     "lbl:bbox":"56.4476,30.4392,56.4876,30.4792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469000342533: \"7ffcf295-ecaa-4e5c-bf7b-d4f6e9c38568\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7034312
+        "gn:id":7034312,
+        "ovtr:id":"7ffcf295-ecaa-4e5c-bf7b-d4f6e9c38568"
     },
     "wof:country":"IR",
     "wof:geomhash":"9c2248f8bf712695b20dbfd594928a82",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260338645,
-    "wof:lastmodified":1566718564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ra'isabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

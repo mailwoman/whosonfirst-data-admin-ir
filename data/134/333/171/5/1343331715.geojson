@@ -26,6 +26,12 @@
     "lbl:bbox":"49.33475,31.12057,49.37475,31.16057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234244101719: \"3dbb0dac-54e4-4497-9425-ac0c4a9d1687\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42320,
+        "ovtr:id":"3dbb0dac-54e4-4497-9425-ac0c4a9d1687",
         "wk:page":"Mazandeh"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343331715,
-    "wof:lastmodified":1566716430,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ud-e Taqi",
     "wof:parent_id":1108720335,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.23645,36.12484,51.27645,36.16484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792057359236: \"d0636437-6fc4-4f22-863f-fcbe3b10cfc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8101,
+        "ovtr:id":"d0636437-6fc4-4f22-863f-fcbe3b10cfc0",
         "wk:page":"Azadbar"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1260315473,
-    "wof:lastmodified":1566718460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azadbar",
     "wof:parent_id":1108720105,
     "wof:placetype":"locality",

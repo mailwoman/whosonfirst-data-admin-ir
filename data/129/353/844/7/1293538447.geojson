@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1315,37.9929,48.1715,38.0329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405920482284: \"b7d7a8f8-124a-48aa-9754-a22a0d9af923\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37997,
+        "ovtr:id":"b7d7a8f8-124a-48aa-9754-a22a0d9af923",
         "wk:page":"Owzan_Bolagh"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293538447,
-    "wof:lastmodified":1566716650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owzun Bolagh",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

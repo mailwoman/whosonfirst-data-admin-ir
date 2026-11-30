@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1753,39.0979,47.2153,39.1379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132029084765: \"b4ef1f67-7d4f-4b10-bc9a-5f46e61ed90a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17318
+        "gn:id":17318,
+        "ovtr:id":"b4ef1f67-7d4f-4b10-bc9a-5f46e61ed90a"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc6fdafe797bea70e6417a2603bea706",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193191805,
-    "wof:lastmodified":1566718363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykhlu",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

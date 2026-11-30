@@ -26,6 +26,12 @@
     "lbl:bbox":"52.53,36.04667,52.57,36.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782783929840: \"8fbf9a74-f9e9-43c3-bc13-c2b430bcae98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1369
+        "gn:id":1369,
+        "ovtr:id":"8fbf9a74-f9e9-43c3-bc13-c2b430bcae98"
     },
     "wof:country":"IR",
     "wof:geomhash":"b682b2cc1e568eff9bb48f3ae3434623",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344011587,
-    "wof:lastmodified":1566716184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kativak-e Bala",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

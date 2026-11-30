@@ -26,6 +26,12 @@
     "lbl:bbox":"48.80071,31.44277,48.84071,31.48277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823407758415: \"4f5f1a1a-f431-469d-9d61-e671b4101a74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42199
+        "gn:id":42199,
+        "ovtr:id":"4f5f1a1a-f431-469d-9d61-e671b4101a74"
     },
     "wof:country":"IR",
     "wof:geomhash":"709edc5c6430496e9ebefc853da1dcc5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310683865,
-    "wof:lastmodified":1566718913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Sharif",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

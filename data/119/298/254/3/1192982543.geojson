@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1601,35.4684,46.2001,35.5084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163065758661: \"2208d37b-e537-408d-b557-89934fffcd5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3233
+        "gn:id":3233,
+        "ovtr:id":"2208d37b-e537-408d-b557-89934fffcd5c"
     },
     "wof:country":"IR",
     "wof:geomhash":"a3335b06c9d9ccaded3c9d04786080e9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1192982543,
-    "wof:lastmodified":1566718294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Qal`eh",
     "wof:parent_id":1108720221,
     "wof:placetype":"locality",

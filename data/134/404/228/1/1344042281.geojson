@@ -26,6 +26,12 @@
     "lbl:bbox":"50.29417,36.68327,50.33417,36.72327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017178973992: \"741a6fdd-89ae-4a82-975e-2b37ce672d29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8719193
+        "gn:id":8719193,
+        "ovtr:id":"741a6fdd-89ae-4a82-975e-2b37ce672d29"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b02c53d8fe5548d0e89e7c108483cea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344042281,
-    "wof:lastmodified":1566716488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khamir Mahalleh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.78593,37.0214,48.82593,37.0614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752863859501: \"414d8878-7a08-499d-9138-9110575c5e83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742030
+        "gn:id":6742030,
+        "ovtr:id":"414d8878-7a08-499d-9138-9110575c5e83"
     },
     "wof:country":"IR",
     "wof:geomhash":"c0f5df1aef268038343bc3412e3426a5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259722517,
-    "wof:lastmodified":1566720044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamadasht",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44778,36.42856,52.48778,36.46856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075578347906: \"a4e7deb8-1796-49a3-9fb2-f8648230b882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8754,
+        "ovtr:id":"a4e7deb8-1796-49a3-9fb2-f8648230b882",
         "wk:page":"Khuni_Sar"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1326583083,
-    "wof:lastmodified":1566715607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaneh Sara",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6975,28.566,57.7375,28.606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897428682426: \"735827fc-102e-4c21-a730-bd30eccd71e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6925543
+        "gn:id":6925543,
+        "ovtr:id":"735827fc-102e-4c21-a730-bd30eccd71e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"0c6f7132b6378885af6ca41ede295d98",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293242705,
-    "wof:lastmodified":1566716770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalab-e `Olya",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.784,31.0208,61.824,31.0608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466118662512: \"3eaa3e5a-ef15-44ae-9d5a-ce627d8332fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113205
+        "gn:id":1113205,
+        "ovtr:id":"3eaa3e5a-ef15-44ae-9d5a-ce627d8332fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"235445bdded4de38491691da236d0896",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209620999,
-    "wof:lastmodified":1566717688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Hajj Baluch Khan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.16332,32.80513,59.20332,32.84513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281725937325: \"fc83439e-f9b9-44aa-ad6a-a7d66f1536c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":113497
+        "gn:id":113497,
+        "ovtr:id":"fc83439e-f9b9-44aa-ad6a-a7d66f1536c2"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d0a9b22a7077ab999b46b83ad5dba93",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260008637,
-    "wof:lastmodified":1566718448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tak Arkeni",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.01452,34.15757,49.05452,34.19757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318134231269: \"e3991d45-df2a-4d6c-8e82-3e4b5d29876c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144493,
+        "ovtr:id":"e3991d45-df2a-4d6c-8e82-3e4b5d29876c",
         "wk:page":"Ahmadiyeh,_Hamadan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242761795,
-    "wof:lastmodified":1566719695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadiyeh",
     "wof:parent_id":1108720205,
     "wof:placetype":"locality",

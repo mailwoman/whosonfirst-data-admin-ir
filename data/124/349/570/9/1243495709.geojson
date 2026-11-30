@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0443,38.7732,48.0843,38.8132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500932898893: \"604ff15c-94e9-4899-8921-67e19d82a1f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37694,
+        "ovtr:id":"604ff15c-94e9-4899-8921-67e19d82a1f6",
         "wk:page":"Seyyed_Beyglu"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1243495709,
-    "wof:lastmodified":1566719586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Beglu",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

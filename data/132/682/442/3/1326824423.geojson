@@ -26,6 +26,12 @@
     "lbl:bbox":"53.9467,29.8667,53.9867,29.9067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285397833430: \"712b3a72-394e-463b-b881-ec4988c094f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":117388,
+        "ovtr:id":"712b3a72-394e-463b-b881-ec4988c094f5",
         "wk:page":"Saghuyeh"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1326824423,
-    "wof:lastmodified":1566715796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saqu'iyeh",
     "wof:parent_id":1108719883,
     "wof:placetype":"locality",

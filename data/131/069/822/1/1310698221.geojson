@@ -26,6 +26,12 @@
     "lbl:bbox":"51.79536,29.71794,51.83536,29.75794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701201372003: \"2f2eb012-79b3-41b7-acfc-2e677507b75c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128878
+        "gn:id":128878,
+        "ovtr:id":"2f2eb012-79b3-41b7-acfc-2e677507b75c"
     },
     "wof:country":"IR",
     "wof:geomhash":"9b6f6d7eb879ad79f454d2f98bdc6502",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310698221,
-    "wof:lastmodified":1566718945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghestan-e Kandeh'i",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

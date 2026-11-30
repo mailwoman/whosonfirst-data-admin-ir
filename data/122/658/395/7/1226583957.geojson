@@ -26,6 +26,12 @@
     "lbl:bbox":"52.45144,36.49322,52.49144,36.53322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255897630275: \"c001c8cf-c424-4e60-ad2a-9f0627dfa895\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8721
+        "gn:id":8721,
+        "ovtr:id":"c001c8cf-c424-4e60-ad2a-9f0627dfa895"
     },
     "wof:country":"IR",
     "wof:geomhash":"fdf12e4fbb71c8b98b82064622f38ede",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226583957,
-    "wof:lastmodified":1566720194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Rud",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

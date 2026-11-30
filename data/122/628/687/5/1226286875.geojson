@@ -26,6 +26,12 @@
     "lbl:bbox":"51.29209,36.44253,51.33209,36.48253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172713917995: \"1f92475d-decd-4d7a-bd19-bc00baf47f0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8704
+        "gn:id":8704,
+        "ovtr:id":"1f92475d-decd-4d7a-bd19-bc00baf47f0d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7c774225d8db6c692f753d7fa33b27b1",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226286875,
-    "wof:lastmodified":1566720094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medekrudbar",
     "wof:parent_id":1108719925,
     "wof:placetype":"locality",

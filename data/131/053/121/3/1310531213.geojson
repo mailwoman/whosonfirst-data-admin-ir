@@ -26,6 +26,12 @@
     "lbl:bbox":"59.19118,33.87893,59.23118,33.91893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195268893133: \"5332c831-2e82-4fd5-bb6d-59d8ef933b16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132221
+        "gn:id":132221,
+        "ovtr:id":"5332c831-2e82-4fd5-bb6d-59d8ef933b16"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c02b4a2c42e969b6d28181004d764a2",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310531213,
-    "wof:lastmodified":1566718719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad-e `Alam",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

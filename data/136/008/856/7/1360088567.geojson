@@ -27,6 +27,12 @@
     "lbl:bbox":"45.5546,36.904,45.5946,36.944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313469457015: \"effbf5eb-5cf1-4b8f-969b-f2018c6aad54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3398
+        "gn:id":3398,
+        "ovtr:id":"effbf5eb-5cf1-4b8f-969b-f2018c6aad54"
     },
     "wof:country":"IR",
     "wof:geomhash":"c95301ee67504607756604cdfbefc0d0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360088567,
-    "wof:lastmodified":1566719036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurkhaneh",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

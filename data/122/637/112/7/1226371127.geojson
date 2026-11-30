@@ -26,6 +26,12 @@
     "lbl:bbox":"59.57046,32.65357,59.61046,32.69357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842471211599: \"2d0df46f-2958-463a-b84a-584b651574f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134649,
+        "ovtr:id":"2d0df46f-2958-463a-b84a-584b651574f2",
         "wk:page":"Kalateh-ye_Fathollahi"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226371127,
-    "wof:lastmodified":1566720387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Fath Elahi",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

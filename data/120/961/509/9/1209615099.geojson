@@ -26,6 +26,12 @@
     "lbl:bbox":"61.88606,26.68374,61.92606,26.72374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700925314625: \"c1818db5-6a5b-4c50-9b7b-49e44e85292f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159682
+        "gn:id":1159682,
+        "ovtr:id":"c1818db5-6a5b-4c50-9b7b-49e44e85292f"
     },
     "wof:country":"IR",
     "wof:geomhash":"1722d51df02f80f39c387ac2be79d2c4",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209615099,
-    "wof:lastmodified":1566717909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Qal`eh Dan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

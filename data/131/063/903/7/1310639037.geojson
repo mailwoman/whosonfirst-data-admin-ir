@@ -26,6 +26,12 @@
     "lbl:bbox":"55.93303,31.98287,55.97303,32.02287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708172596899: \"7b0fba7f-6923-49e1-9ce4-02428b9640c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143990,
+        "ovtr:id":"7b0fba7f-6923-49e1-9ce4-02428b9640c8",
         "wk:page":"Aliabad_Molla_Alireza"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310639037,
-    "wof:lastmodified":1566718759,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad Molla `Alireza",
     "wof:parent_id":1108719849,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.66205,35.57064,60.70205,35.61064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125517243581: \"ab05a5d3-4117-4e40-821f-fc60c5f2d228\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112721,
+        "ovtr:id":"ab05a5d3-4117-4e40-821f-fc60c5f2d228",
         "wk:page":"Jabbar_Beyg"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1242806885,
-    "wof:lastmodified":1566719416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jabbar Beyk",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

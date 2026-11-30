@@ -26,6 +26,12 @@
     "lbl:bbox":"45.9551,36.3265,45.9951,36.3665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280866218030: \"97489a19-f20a-4810-b424-5ae5e554d0c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686378
+        "gn:id":6686378,
+        "ovtr:id":"97489a19-f20a-4810-b424-5ae5e554d0c7"
     },
     "wof:country":"IR",
     "wof:geomhash":"20d3a13fb784193032f68dd9d61afcba",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259391925,
-    "wof:lastmodified":1566719840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qazantah",
     "wof:parent_id":1108720381,
     "wof:placetype":"locality",

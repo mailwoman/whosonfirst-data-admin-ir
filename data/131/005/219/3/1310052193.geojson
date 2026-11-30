@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6506,28.9295,57.6906,28.9695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421817568260: \"b7606340-adb9-4468-8417-40bfea0b62f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6925620
+        "gn:id":6925620,
+        "ovtr:id":"b7606340-adb9-4468-8417-40bfea0b62f1"
     },
     "wof:country":"IR",
     "wof:geomhash":"f95df53d299494dcb8d50cc237782c01",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310052193,
-    "wof:lastmodified":1566718928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seh Gidi",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

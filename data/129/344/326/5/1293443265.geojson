@@ -26,6 +26,12 @@
     "lbl:bbox":"52.35106,36.51164,52.39106,36.55164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588441988389: \"f7af31f1-d226-4a2a-b6a1-9b773bd7023e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8758
+        "gn:id":8758,
+        "ovtr:id":"f7af31f1-d226-4a2a-b6a1-9b773bd7023e"
     },
     "wof:country":"IR",
     "wof:geomhash":"23d5fb8c39dc83a3db77ba82874b441f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293443265,
-    "wof:lastmodified":1566717105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharabeh-ye Mian Rud",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

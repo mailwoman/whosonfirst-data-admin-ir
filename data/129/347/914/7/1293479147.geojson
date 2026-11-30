@@ -26,6 +26,12 @@
     "lbl:bbox":"48.10854,34.53268,48.14854,34.57268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091971600364: \"fd98d9c3-e51c-4934-b07d-877a86efc51f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128792
+        "gn:id":128792,
+        "ovtr:id":"fd98d9c3-e51c-4934-b07d-877a86efc51f"
     },
     "wof:country":"IR",
     "wof:geomhash":"3929676d8a0d0f17ad13d49f3da06874",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293479147,
-    "wof:lastmodified":1566716822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjvaran-e Sofla",
     "wof:parent_id":1108720505,
     "wof:placetype":"locality",

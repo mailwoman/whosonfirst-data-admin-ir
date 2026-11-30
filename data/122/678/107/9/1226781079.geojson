@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2531,30.9071,50.2931,30.9471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592657591148: \"256fdbff-050e-499c-91e2-93f76a0fc7d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130553,
+        "ovtr:id":"256fdbff-050e-499c-91e2-93f76a0fc7d5",
         "wk:page":"Jan_Khani"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1226781079,
-    "wof:lastmodified":1566720317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jan Khani",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

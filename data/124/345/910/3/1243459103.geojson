@@ -26,6 +26,12 @@
     "lbl:bbox":"49.99067,31.06312,50.03067,31.10312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790404886353: \"f32b3316-a6e4-4344-91eb-4fff2cbe55d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7380865
+        "gn:id":7380865,
+        "ovtr:id":"f32b3316-a6e4-4344-91eb-4fff2cbe55d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"4728c60398f334a600697a91f41f3085",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243459103,
-    "wof:lastmodified":1566719777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonbad Bardi-ye `Olya",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

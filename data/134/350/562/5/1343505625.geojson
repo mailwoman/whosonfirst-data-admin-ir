@@ -26,6 +26,12 @@
     "lbl:bbox":"52.499,36.57681,52.539,36.61681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182957362644: \"26a745b5-cc66-4d04-bfe6-cc9f7a8636c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11243,
+        "ovtr:id":"26a745b5-cc66-4d04-bfe6-cc9f7a8636c7",
         "wk:page":"Tuleh_Sara"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343505625,
-    "wof:lastmodified":1566716357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tul Sara",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

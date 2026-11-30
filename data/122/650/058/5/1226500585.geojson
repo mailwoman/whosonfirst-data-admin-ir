@@ -26,6 +26,12 @@
     "lbl:bbox":"48.24525,33.16031,48.28525,33.20031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524410239269: \"f446e464-770e-4f5f-bc2b-626aa8fafe56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7414556
+        "gn:id":7414556,
+        "ovtr:id":"f446e464-770e-4f5f-bc2b-626aa8fafe56"
     },
     "wof:country":"IR",
     "wof:geomhash":"57e497084b90b95028c7fd31b73e0734",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226500585,
-    "wof:lastmodified":1566720234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Takan",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

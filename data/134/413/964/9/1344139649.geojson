@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1097,30.6631,50.1497,30.7031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212332246645: \"226b7b74-fe27-4bf0-b42b-f08fa541ab6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45716
+        "gn:id":45716,
+        "ovtr:id":"226b7b74-fe27-4bf0-b42b-f08fa541ab6a"
     },
     "wof:country":"IR",
     "wof:geomhash":"6887cfefd975084995db219a5d737649",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1344139649,
-    "wof:lastmodified":1566716156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korreh Siah-e Hajj Mehdi",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

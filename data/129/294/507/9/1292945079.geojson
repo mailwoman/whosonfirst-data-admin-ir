@@ -26,6 +26,12 @@
     "lbl:bbox":"52.26703,36.4492,52.30703,36.4892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927140872073: \"204cbfd2-f8b9-4274-a640-bbe30767a369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8884
+        "gn:id":8884,
+        "ovtr:id":"204cbfd2-f8b9-4274-a640-bbe30767a369"
     },
     "wof:country":"IR",
     "wof:geomhash":"cae5aceca30f6306ac7b99417c304bcc",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1292945079,
-    "wof:lastmodified":1566716718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anjeh Pol",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

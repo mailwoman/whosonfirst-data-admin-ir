@@ -26,6 +26,12 @@
     "lbl:bbox":"61.31732,28.89397,61.35732,28.93397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142706930214: \"b36e8a56-945d-4ffb-a942-a41e4136f51f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160254
+        "gn:id":1160254,
+        "ovtr:id":"b36e8a56-945d-4ffb-a942-a41e4136f51f"
     },
     "wof:country":"IR",
     "wof:geomhash":"b5a1048374932b2a44abd9b4173d42ff",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310501395,
-    "wof:lastmodified":1566718902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Kuh",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

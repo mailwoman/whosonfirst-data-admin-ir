@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7026,26.6263,61.7426,26.6663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067364433911: \"3e4d2daa-4e22-4bff-a042-07eba1b17595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160774
+        "gn:id":1160774,
+        "ovtr:id":"3e4d2daa-4e22-4bff-a042-07eba1b17595"
     },
     "wof:country":"IR",
     "wof:geomhash":"78e24e5c643058e1528fa564eb861a2d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1326653657,
-    "wof:lastmodified":1566715918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keki",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

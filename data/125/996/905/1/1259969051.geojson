@@ -26,6 +26,12 @@
     "lbl:bbox":"49.08023,35.28954,49.12023,35.32954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512397692841: \"ff160696-b4e3-455d-b0f4-8894bc681351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -105,7 +111,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119160
+        "gn:id":119160,
+        "ovtr:id":"ff160696-b4e3-455d-b0f4-8894bc681351"
     },
     "wof:country":"IR",
     "wof:geomhash":"98e459cdcd3d0604d930d92a93ad467d",
@@ -119,7 +126,7 @@
         }
     ],
     "wof:id":1259969051,
-    "wof:lastmodified":1566719832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qorveh",
     "wof:parent_id":1108720349,
     "wof:placetype":"locality",

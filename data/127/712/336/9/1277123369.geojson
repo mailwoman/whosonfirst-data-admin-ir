@@ -26,6 +26,12 @@
     "lbl:bbox":"57.1455,29.4928,57.1855,29.5328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978836795067: \"0bbf95f6-f402-4ee8-90f6-b56a342db027\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":66222,
+        "ovtr:id":"0bbf95f6-f402-4ee8-90f6-b56a342db027",
         "wk:page":"Bab-e_Chenzuiyeh"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1277123369,
-    "wof:lastmodified":1566717365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bab-e Khenzu'iyeh",
     "wof:parent_id":1108719879,
     "wof:placetype":"locality",

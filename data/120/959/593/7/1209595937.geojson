@@ -26,6 +26,12 @@
     "lbl:bbox":"56.6188,27.1981,56.6588,27.2381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640945439733: \"db3008a7-1b66-46b9-b1d3-8361180bb678\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6649679
+        "gn:id":6649679,
+        "ovtr:id":"db3008a7-1b66-46b9-b1d3-8361180bb678"
     },
     "wof:country":"IR",
     "wof:geomhash":"7ecffea11fc58ee28b17249b136529ab",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209595937,
-    "wof:lastmodified":1566717922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulaqan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

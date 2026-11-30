@@ -26,6 +26,12 @@
     "lbl:bbox":"52.83585,36.48678,52.87585,36.52678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692647217378: \"e8cd15b6-08b9-47ed-bd29-98262015e604\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385318
+        "gn:id":385318,
+        "ovtr:id":"e8cd15b6-08b9-47ed-bd29-98262015e604"
     },
     "wof:country":"IR",
     "wof:geomhash":"6788f3589f59377931d0b756de4b0f69",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1192962581,
-    "wof:lastmodified":1566718297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Gerva-ye `Olya",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

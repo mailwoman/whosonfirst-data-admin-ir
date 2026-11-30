@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2581,30.108,50.2981,30.148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970625560592: \"cc928e41-dbcd-4b19-815f-f818de15dc8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140554
+        "gn:id":140554,
+        "ovtr:id":"cc928e41-dbcd-4b19-815f-f818de15dc8a"
     },
     "wof:country":"IR",
     "wof:geomhash":"d44bd4775f0c957d9a1d2aada189a231",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326786769,
-    "wof:lastmodified":1566715826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bidoo",
     "wof:parent_id":1108719967,
     "wof:placetype":"locality",

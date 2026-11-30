@@ -26,6 +26,12 @@
     "lbl:bbox":"57.01396,36.77688,57.05396,36.81688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794791042016: \"30dc680a-b835-4975-8293-9be16a3c8630\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7198,
+        "ovtr:id":"30dc680a-b835-4975-8293-9be16a3c8630",
         "wk:page":"Khoda_Shah"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277103377,
-    "wof:lastmodified":1566717604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Emam",
     "wof:parent_id":1108720367,
     "wof:placetype":"locality",

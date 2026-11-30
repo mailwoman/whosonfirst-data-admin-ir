@@ -26,6 +26,12 @@
     "lbl:bbox":"46.387,34.9219,46.427,34.9619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764390843223: \"0884210a-088b-492e-b3b4-c8b775bd3db4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25253
+        "gn:id":25253,
+        "ovtr:id":"0884210a-088b-492e-b3b4-c8b775bd3db4"
     },
     "wof:country":"IR",
     "wof:geomhash":"67c09d229a7979a5e042df77fa137280",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1210002731,
-    "wof:lastmodified":1566718160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalani-ye `Olya",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

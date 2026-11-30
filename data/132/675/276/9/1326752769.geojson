@@ -26,6 +26,12 @@
     "lbl:bbox":"50.62635,31.37666,50.66635,31.41666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613538674612: \"46a24708-1893-487f-aeb4-62cbf63d44ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11268116
+        "gn:id":11268116,
+        "ovtr:id":"46a24708-1893-487f-aeb4-62cbf63d44ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"560b5965dacedcec89c3e8479b9ea9b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326752769,
-    "wof:lastmodified":1566715538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziti-ye `Olya",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

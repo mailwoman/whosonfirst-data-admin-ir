@@ -26,6 +26,12 @@
     "lbl:bbox":"44.449,39.0905,44.489,39.1305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653101610670: \"8f5a61bc-5b7f-48b7-96c3-fb2e2c297704\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14072
+        "gn:id":14072,
+        "ovtr:id":"8f5a61bc-5b7f-48b7-96c3-fb2e2c297704"
     },
     "wof:country":"IR",
     "wof:geomhash":"deef3db3020ce22c01b7e7627b40fef9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226046085,
-    "wof:lastmodified":1566720204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reyhanlu-ye Vasat",
     "wof:parent_id":1108719923,
     "wof:placetype":"locality",

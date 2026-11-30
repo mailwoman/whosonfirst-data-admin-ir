@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1534,36.9952,46.1934,37.0352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263831700024: \"3d92e66d-bb32-4042-9c28-81e028cd2157\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18017
+        "gn:id":18017,
+        "ovtr:id":"3d92e66d-bb32-4042-9c28-81e028cd2157"
     },
     "wof:country":"IR",
     "wof:geomhash":"a4a3737ac32956df213506228c452a51",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209829089,
-    "wof:lastmodified":1566717854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godaklu",
     "wof:parent_id":1108720207,
     "wof:placetype":"locality",

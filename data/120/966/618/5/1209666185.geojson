@@ -26,6 +26,12 @@
     "lbl:bbox":"51.0637,32.3355,51.1037,32.3755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575930071516: \"c0363214-f5ff-4696-b04b-c44743e97e8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418722,
+        "ovtr:id":"c0363214-f5ff-4696-b04b-c44743e97e8e",
         "wk:page":"Kelishad-e_Rokh"
     },
     "wof:country":"IR",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209666185,
-    "wof:lastmodified":1566717915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelishad-e Rokh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

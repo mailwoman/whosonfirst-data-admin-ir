@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4836,38.0109,47.5236,38.0509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844558096609: \"c9484ad2-ad3d-43a8-952e-8773477efa2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6730895
+        "gn:id":6730895,
+        "ovtr:id":"c9484ad2-ad3d-43a8-952e-8773477efa2e"
     },
     "wof:country":"IR",
     "wof:geomhash":"946f87d8825c0b05315f3a24d467ecdb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293435181,
-    "wof:lastmodified":1566717108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Kuh-e Hajji",
     "wof:parent_id":1108720385,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.61366,30.87815,61.65366,30.91815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729261868021: \"8b285ee8-ce2f-42e3-ad6d-5c3a1483f273\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677869
+        "gn:id":6677869,
+        "ovtr:id":"8b285ee8-ce2f-42e3-ad6d-5c3a1483f273"
     },
     "wof:country":"IR",
     "wof:geomhash":"e137e343f513c50db50878044d2f46a7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243387101,
-    "wof:lastmodified":1566719336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Gol",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

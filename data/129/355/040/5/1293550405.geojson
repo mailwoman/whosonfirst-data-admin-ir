@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9735,29.3091,57.0135,29.3491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352921002796: \"7b065314-89ac-47f1-a1ee-3467bafc3595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6987020
+        "gn:id":6987020,
+        "ovtr:id":"7b065314-89ac-47f1-a1ee-3467bafc3595"
     },
     "wof:country":"IR",
     "wof:geomhash":"9a6fbdabb116545d822a74d1fc4d96e3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293550405,
-    "wof:lastmodified":1566716684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bab Galu'iyeh",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

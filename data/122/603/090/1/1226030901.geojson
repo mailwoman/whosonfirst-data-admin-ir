@@ -26,6 +26,12 @@
     "lbl:bbox":"45.73,34.54667,45.77,34.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505751995432: \"1fe4490a-f278-4a21-83f2-f92e01fbf4eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25458
+        "gn:id":25458,
+        "ovtr:id":"1fe4490a-f278-4a21-83f2-f92e01fbf4eb"
     },
     "wof:country":"IR",
     "wof:geomhash":"5d81f316699802f0a47e1de008e0ced7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226030901,
-    "wof:lastmodified":1566720206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majrulan",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1109,28.6017,53.1509,28.6417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259916369810: \"d933d6f0-4c44-453e-a43f-3e6de563de03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390178
+        "gn:id":390178,
+        "ovtr:id":"d933d6f0-4c44-453e-a43f-3e6de563de03"
     },
     "wof:country":"IR",
     "wof:geomhash":"73476cd39d2d8f50f9c99517ec33eb24",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276142575,
-    "wof:lastmodified":1566717393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshevan",
     "wof:parent_id":1108720069,
     "wof:placetype":"locality",

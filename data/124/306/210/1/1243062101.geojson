@@ -26,6 +26,12 @@
     "lbl:bbox":"51.37893,30.14898,51.41893,30.18898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053180127609: \"b59fcdc3-4533-4940-8584-adad78e9fd82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144971,
+        "ovtr:id":"b59fcdc3-4533-4940-8584-adad78e9fd82",
         "wk:page":"Ab_Morvarid"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243062101,
-    "wof:lastmodified":1566719393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Morvarid-e Bardangan",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.78017,34.25261,45.82017,34.29261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921311417784: \"bcda9910-0a5e-44d2-8c5a-4f3376cc893e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25214
+        "gn:id":25214,
+        "ovtr:id":"bcda9910-0a5e-44d2-8c5a-4f3376cc893e"
     },
     "wof:country":"IR",
     "wof:geomhash":"bcc9786863e9691356598e817f82e974",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209895291,
-    "wof:lastmodified":1566718074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Davud-e `Arab",
     "wof:parent_id":1108720031,
     "wof:placetype":"locality",

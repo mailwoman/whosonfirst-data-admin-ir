@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3566,32.3697,51.3966,32.4097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274838510571: \"76724be3-c9fb-4b93-aaa0-fa724a31af07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -96,6 +102,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418418,
+        "ovtr:id":"76724be3-c9fb-4b93-aaa0-fa724a31af07",
         "wk:page":"Zarrin_Shahr"
     },
     "wof:country":"IR",
@@ -110,7 +117,7 @@
         }
     ],
     "wof:id":1276281745,
-    "wof:lastmodified":1566717175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarrin Shahr",
     "wof:parent_id":1108720187,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.45488,36.47074,52.49488,36.51074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534956635323: \"6fb48da7-3f58-433a-bd1e-4094ede15710\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8769,
+        "ovtr:id":"6fb48da7-3f58-433a-bd1e-4094ede15710",
         "wk:page":"Kashi_Mahalleh"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209368315,
-    "wof:lastmodified":1566717633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kashi Mahalleh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

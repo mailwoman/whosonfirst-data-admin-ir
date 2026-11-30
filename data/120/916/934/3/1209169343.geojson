@@ -26,6 +26,12 @@
     "lbl:bbox":"55.01828,36.48509,55.05828,36.52509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425210595745: \"b3c86cfa-2ed3-4277-8961-afc2011691a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39858,
+        "ovtr:id":"b3c86cfa-2ed3-4277-8961-afc2011691a6",
         "wk:page":"Mianabad"
     },
     "wof:country":"IR",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209169343,
-    "wof:lastmodified":1566718023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mianabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8911,37.4192,44.9311,37.4592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515655162197: \"53662d4f-4cf6-4b32-aea0-3622aa0ccbd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20865
+        "gn:id":20865,
+        "ovtr:id":"53662d4f-4cf6-4b32-aea0-3622aa0ccbd8"
     },
     "wof:country":"IR",
     "wof:geomhash":"59dbbd69a2e46d1ec651ff09a46be76f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343472547,
-    "wof:lastmodified":1566716314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowleh Pasan",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

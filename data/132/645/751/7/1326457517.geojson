@@ -26,6 +26,12 @@
     "lbl:bbox":"57.72212,37.36713,57.76212,37.40713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345539850457: \"4a295a51-c510-475e-94c2-9e9518aeb261\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145240
+        "gn:id":145240,
+        "ovtr:id":"4a295a51-c510-475e-94c2-9e9518aeb261"
     },
     "wof:country":"IR",
     "wof:geomhash":"817afc9f17ad8af2f42169a28f17c7f7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326457517,
-    "wof:lastmodified":1566715557,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdabad",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

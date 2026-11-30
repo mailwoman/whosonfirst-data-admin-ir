@@ -26,6 +26,12 @@
     "lbl:bbox":"59.3569,35.9882,59.3969,36.0282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279181068863: \"77c31259-4880-4374-bfbd-d649c774928b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":31330,
+        "ovtr:id":"77c31259-4880-4374-bfbd-d649c774928b",
         "wk:page":"Derakht-e_Sefidar"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360114403,
-    "wof:lastmodified":1566719065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefid Dal",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

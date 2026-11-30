@@ -26,6 +26,12 @@
     "lbl:bbox":"47.43278,33.27541,47.47278,33.31541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866865164745: \"0c36e397-0a1c-4ead-abec-ff088fea522b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122437
+        "gn:id":122437,
+        "ovtr:id":"0c36e397-0a1c-4ead-abec-ff088fea522b"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8d2ac7a5ea3636f08be88c2acadb675",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326486497,
-    "wof:lastmodified":1566715862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazar `Alivand",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

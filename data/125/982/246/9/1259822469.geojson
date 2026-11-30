@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1495,36.0193,48.1895,36.0593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900916930703: \"dd8e6589-c55e-466f-825b-09475343cc01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":115678,
+        "ovtr:id":"dd8e6589-c55e-466f-825b-09475343cc01",
         "wk:page":"Peyghambarlu"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1259822469,
-    "wof:lastmodified":1566719926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peyghambarlu",
     "wof:parent_id":1108720135,
     "wof:placetype":"locality",

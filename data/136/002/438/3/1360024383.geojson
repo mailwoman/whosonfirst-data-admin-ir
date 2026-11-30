@@ -26,6 +26,12 @@
     "lbl:bbox":"48.04815,36.77094,48.08815,36.81094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690530243930: \"daa49768-13bc-44ed-b1cf-8073604e849b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139931,
+        "ovtr:id":"daa49768-13bc-44ed-b1cf-8073604e849b",
         "wk:page":"Bozusha"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1360024383,
-    "wof:lastmodified":1566719126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozusha",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.09694,32.42785,59.13694,32.46785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979317363739: \"2058097d-a101-4bbc-84d4-b05fb7d98cc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111704
+        "gn:id":111704,
+        "ovtr:id":"2058097d-a101-4bbc-84d4-b05fb7d98cc1"
     },
     "wof:country":"IR",
     "wof:geomhash":"87d7e701f97c437055e6d6eaa3e3086a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276903243,
-    "wof:lastmodified":1566717523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yush",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

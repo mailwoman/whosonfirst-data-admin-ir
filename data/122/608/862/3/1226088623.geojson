@@ -26,6 +26,12 @@
     "lbl:bbox":"55.99667,30.98,56.03667,31.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069120286143: \"d7c3caff-85f8-41d8-a77b-69bf2373b318\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38679
+        "gn:id":38679,
+        "ovtr:id":"d7c3caff-85f8-41d8-a77b-69bf2373b318"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d63e8fb031e023a897d0ea897c3f8d3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226088623,
-    "wof:lastmodified":1566720391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolombeh-ye Bahri",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

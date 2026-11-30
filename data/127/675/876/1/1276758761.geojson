@@ -26,6 +26,12 @@
     "lbl:bbox":"52.0316,29.2366,52.0716,29.2766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488358635208: \"85550c16-03d1-4252-9d1f-6e0752f03dc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122650,
+        "ovtr:id":"85550c16-03d1-4252-9d1f-6e0752f03dc9",
         "wk:page":"Nargesabad,_Fars"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276758761,
-    "wof:lastmodified":1566717153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narges Zar",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

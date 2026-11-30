@@ -26,6 +26,12 @@
     "lbl:bbox":"61.8672,27.3307,61.9072,27.3707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417612519823: \"70516ac7-06cb-4c84-97d3-53dbe0d2a0f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6978130
+        "gn:id":6978130,
+        "ovtr:id":"70516ac7-06cb-4c84-97d3-53dbe0d2a0f9"
     },
     "wof:country":"IR",
     "wof:geomhash":"687eb281b03f5a5ec82a07ef49e2c397",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292938373,
-    "wof:lastmodified":1566716726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naserabad-e Bala",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

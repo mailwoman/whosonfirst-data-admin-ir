@@ -26,6 +26,12 @@
     "lbl:bbox":"51.72993,29.54709,51.76993,29.58709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433276521842: \"feb605fd-5121-4e63-a0aa-adfe03a4c621\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144592,
+        "ovtr:id":"feb605fd-5121-4e63-a0aa-adfe03a4c621",
         "wk:page":"Ahmadabad-e_Pol_Abgineh"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310096201,
-    "wof:lastmodified":1566718737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1891,39.07,47.2291,39.11",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914766799084: \"9b3c2824-b5ca-4cdd-90b0-44ea7faf7509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17126,
+        "ovtr:id":"9b3c2824-b5ca-4cdd-90b0-44ea7faf7509",
         "wk:page":"Mohammad_Hasanlu"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209168395,
-    "wof:lastmodified":1566718026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Hasani",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

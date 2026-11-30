@@ -26,6 +26,12 @@
     "lbl:bbox":"59.41344,32.8084,59.45344,32.8484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318320119674: \"3a98df69-f075-4cf1-a896-aba20644cb33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143963
+        "gn:id":143963,
+        "ovtr:id":"3a98df69-f075-4cf1-a896-aba20644cb33"
     },
     "wof:country":"IR",
     "wof:geomhash":"7a4845da750eae774fc34e48ab12b71f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276363915,
-    "wof:lastmodified":1566717596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali Abad Nahaar Khan",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.1335,36.6371,60.1735,36.6771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059986134264: \"6b99bd38-de3f-49d0-aaa7-0ac773ea2cc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1337246
+        "gn:id":1337246,
+        "ovtr:id":"6b99bd38-de3f-49d0-aaa7-0ac773ea2cc5"
     },
     "wof:country":"IR",
     "wof:geomhash":"3c02e98a900f2d021fd9001faac71243",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293717007,
-    "wof:lastmodified":1566716797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olang-e Pa'in",
     "wof:parent_id":1108720095,
     "wof:placetype":"locality",

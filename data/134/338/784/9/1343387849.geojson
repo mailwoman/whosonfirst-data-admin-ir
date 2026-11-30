@@ -26,6 +26,12 @@
     "lbl:bbox":"59.1484,32.25157,59.1884,32.29157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089326546880: \"25026ac8-697b-4b30-bcf5-ee0e1413b99f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129804,
+        "ovtr:id":"25026ac8-697b-4b30-bcf5-ee0e1413b99f",
         "wk:page":"Kaftar_Milan"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343387849,
-    "wof:lastmodified":1566716038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaftar Milan",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

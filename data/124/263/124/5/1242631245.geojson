@@ -26,6 +26,12 @@
     "lbl:bbox":"50.06177,34.42188,50.10177,34.46188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359602769880: \"6c0a3ddb-4a2e-43e7-950b-67276fdb72bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127027,
+        "ovtr:id":"6c0a3ddb-4a2e-43e7-950b-67276fdb72bf",
         "wk:page":"Khvorakabad"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1242631245,
-    "wof:lastmodified":1566719744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowrakabad",
     "wof:parent_id":1108719831,
     "wof:placetype":"locality",

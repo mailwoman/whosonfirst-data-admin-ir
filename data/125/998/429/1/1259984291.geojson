@@ -26,6 +26,12 @@
     "lbl:bbox":"51.5134,30.74017,51.5534,30.78017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838885429350: \"d65d49c7-c4ef-4d92-b05d-e45a06a01c55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134131
+        "gn:id":134131,
+        "ovtr:id":"d65d49c7-c4ef-4d92-b05d-e45a06a01c55"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e7b19442324d8e9827fb7fe19712a9e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259984291,
-    "wof:lastmodified":1566719822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjeh Sariz",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

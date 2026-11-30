@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8123,28.0884,57.8523,28.1284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559742772716: \"d9492a77-b236-4549-ae1f-c8c1531cc8fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136550
+        "gn:id":136550,
+        "ovtr:id":"d9492a77-b236-4549-ae1f-c8c1531cc8fa"
     },
     "wof:country":"IR",
     "wof:geomhash":"05639778622d1975b2911c47dc536f88",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226188897,
-    "wof:lastmodified":1566720133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Deh Pish",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

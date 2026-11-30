@@ -26,6 +26,12 @@
     "lbl:bbox":"50.45596,34.84976,50.49596,34.88976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193695307786: \"003bae56-c596-4334-8c79-e17745b8bdb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22160
+        "gn:id":22160,
+        "ovtr:id":"003bae56-c596-4334-8c79-e17745b8bdb1"
     },
     "wof:country":"IR",
     "wof:geomhash":"ea1e3cc6accb18ba3910ebc5768ac8fd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293434709,
-    "wof:lastmodified":1566717108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seydabad-e Rudkhaneh",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

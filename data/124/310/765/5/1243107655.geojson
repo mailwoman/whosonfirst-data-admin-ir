@@ -26,6 +26,12 @@
     "lbl:bbox":"52.67935,36.1715,52.71935,36.2115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719367413771: \"06f554fd-da61-4919-ae0e-9a8e0c75b2e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385679
+        "gn:id":385679,
+        "ovtr:id":"06f554fd-da61-4919-ae0e-9a8e0c75b2e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"d2432b590f102227e204bc5831dda65e",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1243107655,
-    "wof:lastmodified":1566719781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

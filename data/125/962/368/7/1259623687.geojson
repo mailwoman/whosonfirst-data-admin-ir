@@ -26,6 +26,12 @@
     "lbl:bbox":"50.74546,36.80954,50.78546,36.84954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271371602356: \"4946c717-dae6-4688-a1ab-abfe36b63b78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7785288
+        "gn:id":7785288,
+        "ovtr:id":"4946c717-dae6-4688-a1ab-abfe36b63b78"
     },
     "wof:country":"IR",
     "wof:geomhash":"b763e6ae28047f0b829ca1c1593294e1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259623687,
-    "wof:lastmodified":1566719837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talusar Mahalleh",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

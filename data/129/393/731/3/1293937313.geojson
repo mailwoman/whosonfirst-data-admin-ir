@@ -26,6 +26,12 @@
     "lbl:bbox":"49.29573,33.70894,49.33573,33.74894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039410556199: \"1ea93433-b1f8-4327-b339-6e7d46f735f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125583
+        "gn:id":125583,
+        "ovtr:id":"1ea93433-b1f8-4327-b339-6e7d46f735f6"
     },
     "wof:country":"IR",
     "wof:geomhash":"f59b09904e71198778de581ff257abcd",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293937313,
-    "wof:lastmodified":1566716934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lowzdar-e `Olya",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

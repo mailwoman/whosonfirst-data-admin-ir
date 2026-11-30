@@ -26,6 +26,12 @@
     "lbl:bbox":"61.1626,26.48891,61.2026,26.52891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376712891852: \"fffa4c42-5db2-4280-b4ba-a078cc1ba38b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114601
+        "gn:id":1114601,
+        "ovtr:id":"fffa4c42-5db2-4280-b4ba-a078cc1ba38b"
     },
     "wof:country":"IR",
     "wof:geomhash":"31f1c61608eb8b75336cd4559788ae8c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276762183,
-    "wof:lastmodified":1566717413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahmash",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.75123,30.62248,50.79123,30.66248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512292387085: \"91da129c-12ea-44ab-98ba-77d187d0c3ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45785
+        "gn:id":45785,
+        "ovtr:id":"91da129c-12ea-44ab-98ba-77d187d0c3ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"3f8ad750fb76b5916b5879b6a5cdde0e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326734893,
-    "wof:lastmodified":1566715574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eslamabad",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

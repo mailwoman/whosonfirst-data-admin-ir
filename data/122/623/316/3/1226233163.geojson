@@ -26,6 +26,12 @@
     "lbl:bbox":"51.43741,30.20079,51.47741,30.24079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204058416369: \"7133c007-5e27-4fe4-92d2-c982f86cef74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130172,
+        "ovtr:id":"7133c007-5e27-4fe4-92d2-c982f86cef74",
         "wk:page":"Gardaneh-ye_Jenjan"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226233163,
-    "wof:lastmodified":1566720328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenjan",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

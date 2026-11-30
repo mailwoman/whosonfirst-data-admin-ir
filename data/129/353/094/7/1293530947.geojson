@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1489,39.05,48.1889,39.09",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553574765693: \"3b9f7701-3cc8-4585-9a84-865623484d05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":121879,
+        "ovtr:id":"3b9f7701-3cc8-4585-9a84-865623484d05",
         "wk:page":"Ojaq_Alazar"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1293530947,
-    "wof:lastmodified":1566716657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ojaq",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

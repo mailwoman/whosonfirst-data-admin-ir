@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8185,37.433,44.8585,37.473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774349360942: \"5fbf781b-002a-46bf-8f2a-9f985681f5d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20860
+        "gn:id":20860,
+        "ovtr:id":"5fbf781b-002a-46bf-8f2a-9f985681f5d6"
     },
     "wof:country":"IR",
     "wof:geomhash":"d7783dd08cfb3f43ef286f8dc1f1bbe8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293602783,
-    "wof:lastmodified":1566716946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tu'i",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

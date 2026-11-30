@@ -26,6 +26,12 @@
     "lbl:bbox":"53.62785,29.09127,53.66785,29.13127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480596441531: \"3ddba249-b2f4-4105-86cc-c637331c0baa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":110812,
+        "ovtr:id":"3ddba249-b2f4-4105-86cc-c637331c0baa",
         "wk:page":"Tang-e_Karam"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226362897,
-    "wof:lastmodified":1566720439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tang-e Karam",
     "wof:parent_id":1108720003,
     "wof:placetype":"locality",

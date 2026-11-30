@@ -26,6 +26,12 @@
     "lbl:bbox":"51.55602,29.75136,51.59602,29.79136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101105141614: \"98351f70-3223-4558-be6d-58761465affb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451206
+        "gn:id":7451206,
+        "ovtr:id":"98351f70-3223-4558-be6d-58761465affb"
     },
     "wof:country":"IR",
     "wof:geomhash":"2637111aa5ff8674e10a3072b6981b7b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360205133,
-    "wof:lastmodified":1566719052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Chamran",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.06775,35.42081,61.10775,35.46081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954876527179: \"fe381520-a6e8-400e-87b4-a9af26803f32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1160071,
+        "ovtr:id":"fe381520-a6e8-400e-87b4-a9af26803f32",
         "wk:page":"Ostay"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1277011029,
-    "wof:lastmodified":1566717118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osta-ye Bala",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

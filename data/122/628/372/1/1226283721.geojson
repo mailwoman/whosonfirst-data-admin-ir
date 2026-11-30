@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9317,38.7285,46.9717,38.7685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684254662547: \"e84953a0-8a95-4eeb-a784-9d0095d893fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13221
+        "gn:id":13221,
+        "ovtr:id":"e84953a0-8a95-4eeb-a784-9d0095d893fd"
     },
     "wof:country":"IR",
     "wof:geomhash":"220d07a2ed5778406ab0dc0130e5a0a6",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226283721,
-    "wof:lastmodified":1566720099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kowr-e Pa'in",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

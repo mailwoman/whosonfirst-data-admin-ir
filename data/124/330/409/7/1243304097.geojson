@@ -26,6 +26,12 @@
     "lbl:bbox":"53.09316,36.00768,53.13316,36.04768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368588313126: \"8592846e-e276-4149-aff3-8c27fdd21bb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385297
+        "gn:id":385297,
+        "ovtr:id":"8592846e-e276-4149-aff3-8c27fdd21bb1"
     },
     "wof:country":"IR",
     "wof:geomhash":"853b11633438026569ddfa712120cde0",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243304097,
-    "wof:lastmodified":1566719376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baye` Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

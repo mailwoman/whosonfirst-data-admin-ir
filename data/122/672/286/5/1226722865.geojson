@@ -26,6 +26,12 @@
     "lbl:bbox":"48.7594,32.6817,48.7994,32.7217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689224015731: \"939e648a-4435-41df-8398-378a5efa7335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121919
+        "gn:id":121919,
+        "ovtr:id":"939e648a-4435-41df-8398-378a5efa7335"
     },
     "wof:country":"IR",
     "wof:geomhash":"f0a9ab663330ca6005e8a5fd3c94ff79",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226722865,
-    "wof:lastmodified":1566720070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noor Abad",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

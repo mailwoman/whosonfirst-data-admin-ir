@@ -26,6 +26,12 @@
     "lbl:bbox":"59.36246,32.75462,59.40246,32.79462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932388388086: \"23d8b9f0-205a-47ec-9402-ae0641b58b6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141773,
+        "ovtr:id":"23d8b9f0-205a-47ec-9402-ae0641b58b6c",
         "wk:page":"Bahlgerd"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209644949,
-    "wof:lastmodified":1566717742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahlgerd",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

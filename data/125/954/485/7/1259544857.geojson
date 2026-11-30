@@ -26,6 +26,12 @@
     "lbl:bbox":"51.54414,30.96635,51.58414,31.00635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755650403117: \"47d1a7d4-fb09-489b-9fe2-427cc49209eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137266,
+        "ovtr:id":"47d1a7d4-fb09-489b-9fe2-427cc49209eb",
         "wk:page":"Dasht-e_Bal,_Isfahan"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259544857,
-    "wof:lastmodified":1566719811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dasht-e Bal",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.40986,37.25535,49.44986,37.29535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391829712190: \"f965c19d-56cc-4ff3-a154-ee4375e3fe82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37439
+        "gn:id":37439,
+        "ovtr:id":"f965c19d-56cc-4ff3-a154-ee4375e3fe82"
     },
     "wof:country":"IR",
     "wof:geomhash":"73326907734c57472db3a49672ef85f4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326614901,
-    "wof:lastmodified":1566715642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lasavandan",
     "wof:parent_id":1108720427,
     "wof:placetype":"locality",

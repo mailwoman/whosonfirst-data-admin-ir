@@ -26,6 +26,12 @@
     "lbl:bbox":"53.02414,36.09991,53.06414,36.13991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177832611432: \"f1161c8b-b2ee-41d5-92a2-427ee74eb643\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11476
+        "gn:id":11476,
+        "ovtr:id":"f1161c8b-b2ee-41d5-92a2-427ee74eb643"
     },
     "wof:country":"IR",
     "wof:geomhash":"cb27277c7cd9170e8cd6349a1414f63f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310640851,
-    "wof:lastmodified":1566718763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miar Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

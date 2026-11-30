@@ -26,6 +26,12 @@
     "lbl:bbox":"48.66405,34.38229,48.70405,34.42229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036371020517: \"7ebcb88b-d150-4519-b87b-deec0f68ad20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":14303,
+        "ovtr:id":"7ebcb88b-d150-4519-b87b-deec0f68ad20",
         "wk:page":"Golshir"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1327317805,
-    "wof:lastmodified":1566715503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golshir",
     "wof:parent_id":1108720205,
     "wof:placetype":"locality",

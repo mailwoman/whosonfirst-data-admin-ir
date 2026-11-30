@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5698,28.2328,57.6098,28.2728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256642854328: \"ef039599-0b9a-4630-86cf-59d0a33e83c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135129
+        "gn:id":135129,
+        "ovtr:id":"ef039599-0b9a-4630-86cf-59d0a33e83c7"
     },
     "wof:country":"IR",
     "wof:geomhash":"f2fc05e94dd14a8c33729829b2a0b6d5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242934217,
-    "wof:lastmodified":1566719525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esma`iliyeh-ye Sofla",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.18,37.76333,57.22,37.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663389406229: \"669eef80-cbf7-4955-9189-88ae3014806f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142969,
+        "ovtr:id":"669eef80-cbf7-4955-9189-88ae3014806f",
         "wk:page":"Arnaveh"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326559639,
-    "wof:lastmodified":1566715868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arnaveh",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

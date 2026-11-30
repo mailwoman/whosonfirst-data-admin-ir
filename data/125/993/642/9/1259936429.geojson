@@ -26,6 +26,12 @@
     "lbl:bbox":"51.4622,28.4525,51.5022,28.4925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659192831687: \"b05797b3-7a78-45f6-b845-047d457a92c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130935,
+        "ovtr:id":"b05797b3-7a78-45f6-b845-047d457a92c5",
         "wk:page":"Hoseyn-e_Zaeri"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1259936429,
-    "wof:lastmodified":1566719965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseyn-e Za'eri",
     "wof:parent_id":1108719953,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.42229,26.63441,61.46229,26.67441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378523259034: \"1d3effc7-169b-429f-8c87-4b4dcfe47297\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114633
+        "gn:id":1114633,
+        "ovtr:id":"1d3effc7-169b-429f-8c87-4b4dcfe47297"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a24a8916616f47a76bf91a4fcee63c5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293807369,
-    "wof:lastmodified":1566717051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nukandeh",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

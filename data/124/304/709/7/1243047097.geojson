@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9913,34.6927,47.0313,34.7327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516615071911: \"129c5a64-bec8-4387-9f1c-4f3237be7e9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24835
+        "gn:id":24835,
+        "ovtr:id":"129c5a64-bec8-4387-9f1c-4f3237be7e9e"
     },
     "wof:country":"IR",
     "wof:geomhash":"5911bdaff38f73ab1a7d9be56fd7b6d6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243047097,
-    "wof:lastmodified":1566719627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalvaz-e `Olya",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

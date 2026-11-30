@@ -26,6 +26,12 @@
     "lbl:bbox":"57.36283,27.20652,57.40283,27.24652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575926592754: \"3993ef5f-59db-4f26-9bc2-a7523398e9c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654758
+        "gn:id":6654758,
+        "ovtr:id":"3993ef5f-59db-4f26-9bc2-a7523398e9c9"
     },
     "wof:country":"IR",
     "wof:geomhash":"3d9152f3cecb992df94b7b4d3d9cc4a2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293089041,
-    "wof:lastmodified":1566716667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jomamba",
     "wof:parent_id":1108720357,
     "wof:placetype":"locality",

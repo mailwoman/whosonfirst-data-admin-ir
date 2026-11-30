@@ -26,6 +26,12 @@
     "lbl:bbox":"50.45133,34.79004,50.49133,34.83004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001665569360: \"fb50bbfa-ea4e-41a0-a40c-ae1bcae49eaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144064
+        "gn:id":144064,
+        "ovtr:id":"fb50bbfa-ea4e-41a0-a40c-ae1bcae49eaf"
     },
     "wof:country":"IR",
     "wof:geomhash":"9071c61f796a50f93bd5cc2251529358",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293418429,
-    "wof:lastmodified":1566716734,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad",
     "wof:parent_id":1108720321,
     "wof:placetype":"locality",

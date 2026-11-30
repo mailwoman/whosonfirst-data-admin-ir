@@ -26,6 +26,12 @@
     "lbl:bbox":"52.35268,36.55007,52.39268,36.59007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463363069367: \"0d8af94c-8e0b-487a-b42e-bb85921c9fe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8138
+        "gn:id":8138,
+        "ovtr:id":"0d8af94c-8e0b-487a-b42e-bb85921c9fe2"
     },
     "wof:country":"IR",
     "wof:geomhash":"359fa67f2d8b3e6f0b9b7a05d8068909",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259833007,
-    "wof:lastmodified":1566719882,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ur Dasht",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

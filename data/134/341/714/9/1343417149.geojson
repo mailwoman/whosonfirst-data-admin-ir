@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8713,34.1884,47.9113,34.2284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754874573886: \"a819d8e0-dcf4-46ba-a299-58aeb2c5da5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":24916,
+        "ovtr:id":"a819d8e0-dcf4-46ba-a299-58aeb2c5da5a",
         "wk:page":"Kamaneh-ye_Mirzabeygi"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343417149,
-    "wof:lastmodified":1566716231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamaneh-ye Mirzabeygi",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

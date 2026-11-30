@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0706,37.6164,45.1106,37.6564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952822457405: \"1f235992-03fb-4473-9df8-0436b892193c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18553
+        "gn:id":18553,
+        "ovtr:id":"1f235992-03fb-4473-9df8-0436b892193c"
     },
     "wof:country":"IR",
     "wof:geomhash":"042185c3922d3f1222307c67b6e2b1c8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225848655,
-    "wof:lastmodified":1566720465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaraguz-e Hajji Aqa",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3618,33.5609,48.4018,33.6009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046016930006: \"f068b6b7-979f-4dbb-b857-530d66e90948\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138705
+        "gn:id":138705,
+        "ovtr:id":"f068b6b7-979f-4dbb-b857-530d66e90948"
     },
     "wof:country":"IR",
     "wof:geomhash":"28fac444c7b075d19245da6f8eb40194",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326698599,
-    "wof:lastmodified":1566715593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chenar Hammam",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

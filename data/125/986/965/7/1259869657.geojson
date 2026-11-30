@@ -26,6 +26,12 @@
     "lbl:bbox":"49.89251,37.37039,49.93251,37.41039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591169353412: \"dd33322e-1e4f-4ad6-b9c2-315dd884e09d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28756,
+        "ovtr:id":"dd33322e-1e4f-4ad6-b9c2-315dd884e09d",
         "wk:page":"Mohsenabad,_Gilan"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1259869657,
-    "wof:lastmodified":1566720049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohsenabad",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

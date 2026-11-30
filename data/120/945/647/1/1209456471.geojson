@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2995,39.0386,48.3395,39.0786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985177468959: \"871c059f-25df-4f1d-9558-0e392c57623a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":38113
+        "gn:id":38113,
+        "ovtr:id":"871c059f-25df-4f1d-9558-0e392c57623a"
     },
     "wof:country":"IR",
     "wof:geomhash":"a42dfd12ed36e2391bea1e9c0bfb0141",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209456471,
-    "wof:lastmodified":1566718081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahimlu-ye Muran",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

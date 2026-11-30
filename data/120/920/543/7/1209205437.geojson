@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3482,29.4622,53.3882,29.5022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761875932134: \"09566bb1-122b-4154-a37b-04dfe903cef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123718
+        "gn:id":123718,
+        "ovtr:id":"09566bb1-122b-4154-a37b-04dfe903cef8"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d22f3edf90690cdf9d187244d8bc180",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209205437,
-    "wof:lastmodified":1566718035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mo`ezzabad-e Jaberi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

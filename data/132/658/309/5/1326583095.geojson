@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48565,36.59198,52.52565,36.63198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455722725247: \"011cbb28-16b5-4f57-9876-59c7eba4b63f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":385166,
+        "ovtr:id":"011cbb28-16b5-4f57-9876-59c7eba4b63f",
         "wk:page":"Bozorg_Bisheh-ye_Mahalleh"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326583095,
-    "wof:lastmodified":1566715606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozorg Bisheh-ye Mahalleh",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

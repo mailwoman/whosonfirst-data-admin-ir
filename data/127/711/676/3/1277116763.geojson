@@ -26,6 +26,12 @@
     "lbl:bbox":"52.603,36.59246,52.643,36.63246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470383589848: \"41fad3cd-84f5-4862-bf8f-d53f86ddbcfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11279
+        "gn:id":11279,
+        "ovtr:id":"41fad3cd-84f5-4862-bf8f-d53f86ddbcfc"
     },
     "wof:country":"IR",
     "wof:geomhash":"0479fe7d742b195ac5e52ed8dacf2cd5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277116763,
-    "wof:lastmodified":1566717614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Mahalleh",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.6936,29.2363,52.7336,29.2763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087281653815: \"8b4e0b7a-6736-4139-bc07-5969179a0c54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111792,
+        "ovtr:id":"8b4e0b7a-6736-4139-bc07-5969179a0c54",
         "wk:page":"Mahmudabad-e_Yek_Dang"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343656065,
-    "wof:lastmodified":1566716062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahmudabad-e Yek Dang",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

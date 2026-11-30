@@ -26,6 +26,12 @@
     "lbl:bbox":"52.77479,36.41108,52.81479,36.45108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403482357641: \"f983ad8d-ab21-43ee-bedb-0a871501edee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11250
+        "gn:id":11250,
+        "ovtr:id":"f983ad8d-ab21-43ee-bedb-0a871501edee"
     },
     "wof:country":"IR",
     "wof:geomhash":"5deaf7cd9a2cca9f7864d9848a3190de",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1192958479,
-    "wof:lastmodified":1566718227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.76146,36.74516,54.80146,36.78516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842553090835: \"04564f94-6ccf-46ad-83bc-921176018981\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":39659,
+        "ovtr:id":"04564f94-6ccf-46ad-83bc-921176018981",
         "wk:page":"Mahian"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226181185,
-    "wof:lastmodified":1566720134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahian",
     "wof:parent_id":1108719799,
     "wof:placetype":"locality",

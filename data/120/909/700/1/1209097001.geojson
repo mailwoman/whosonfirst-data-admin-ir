@@ -26,6 +26,12 @@
     "lbl:bbox":"51.56181,29.64329,51.60181,29.68329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204975650422: \"51a85621-f03f-4625-b24c-f2996628aab9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":44132,
+        "ovtr:id":"51a85621-f03f-4625-b24c-f2996628aab9",
         "wk:page":"Boneh-ye_Abed"
     },
     "wof:country":"IR",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209097001,
-    "wof:lastmodified":1566717620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boneh-ye `Abed",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

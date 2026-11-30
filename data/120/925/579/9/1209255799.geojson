@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1564,38.1302,46.1964,38.1702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304185092770: \"73620e0c-fe98-4d99-9ffa-3c417cb1cb4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143740,
+        "ovtr:id":"73620e0c-fe98-4d99-9ffa-3c417cb1cb4b",
         "wk:page":"Alvar-e_Olya"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209255799,
-    "wof:lastmodified":1566717876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alvar-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

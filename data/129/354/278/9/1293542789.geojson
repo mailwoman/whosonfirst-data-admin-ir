@@ -26,6 +26,12 @@
     "lbl:bbox":"52.75137,36.66131,52.79137,36.70131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211852397097: \"570864b9-2c32-4018-a8f0-e65c6dfbdeea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11680,
+        "ovtr:id":"570864b9-2c32-4018-a8f0-e65c6dfbdeea",
         "wk:page":"Darabdin-e_Rowshan"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293542789,
-    "wof:lastmodified":1566716647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darabdin-e Rowshan",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

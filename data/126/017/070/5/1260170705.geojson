@@ -26,6 +26,12 @@
     "lbl:bbox":"48.56483,35.00262,48.60483,35.04262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722272646702: \"e12dd1a3-7c18-46f8-a1f7-2086e82c0ced\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131061,
+        "ovtr:id":"e12dd1a3-7c18-46f8-a1f7-2086e82c0ced",
         "wk:page":"Hoseynabad-e_Latka"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1260170705,
-    "wof:lastmodified":1566718505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108719857,
     "wof:placetype":"locality",

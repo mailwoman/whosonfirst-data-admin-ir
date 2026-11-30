@@ -26,6 +26,12 @@
     "lbl:bbox":"48.27097,32.39284,48.31097,32.43284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466237621191: \"babd1562-17a9-4d26-928f-73b9b423a9aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140857
+        "gn:id":140857,
+        "ovtr:id":"babd1562-17a9-4d26-928f-73b9b423a9aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"f47148ba2396f6ff74d7bffb939eb48d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310388131,
-    "wof:lastmodified":1566718725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonvar-e Nazer",
     "wof:parent_id":1108719811,
     "wof:placetype":"locality",

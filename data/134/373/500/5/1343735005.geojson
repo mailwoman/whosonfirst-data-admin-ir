@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1375,30.7301,50.1775,30.7701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255159145194: \"b918687b-7525-4407-bec3-3290aa5e2aff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729476
+        "gn:id":6729476,
+        "ovtr:id":"b918687b-7525-4407-bec3-3290aa5e2aff"
     },
     "wof:country":"IR",
     "wof:geomhash":"5d66210dd7b04284698c499bb21145f4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343735005,
-    "wof:lastmodified":1566716516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahru'i",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.6625,29.9335,52.7025,29.9735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854390084038: \"8c962e0c-e98d-4249-bf7d-74d9ceade51a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119670,
+        "ovtr:id":"8c962e0c-e98d-4249-bf7d-74d9ceade51a",
         "wk:page":"Qasemabad,_Marvdasht"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293194887,
-    "wof:lastmodified":1566717071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasemabad",
     "wof:parent_id":1108720223,
     "wof:placetype":"locality",

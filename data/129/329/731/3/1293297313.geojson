@@ -26,6 +26,12 @@
     "lbl:bbox":"50.41976,30.50714,50.45976,30.54714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726659197856: \"dc582a5a-0453-481a-8155-e5610e87b0f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127496
+        "gn:id":127496,
+        "ovtr:id":"dc582a5a-0453-481a-8155-e5610e87b0f6"
     },
     "wof:country":"IR",
     "wof:geomhash":"08144d4369495112610a7d37c10487d6",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293297313,
-    "wof:lastmodified":1566717020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kheyrabad-e Sofla",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

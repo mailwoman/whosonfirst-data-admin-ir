@@ -26,6 +26,12 @@
     "lbl:bbox":"50.19049,37.23674,50.23049,37.27674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264475309326: \"4d3950fc-0bf3-4f6b-8fa7-9e557f8ba43b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139776,
+        "ovtr:id":"4d3950fc-0bf3-4f6b-8fa7-9e557f8ba43b",
         "wk:page":"Chaf-e_Bala"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1344241707,
-    "wof:lastmodified":1566716178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Chaf",
     "wof:parent_id":1108720183,
     "wof:placetype":"locality",

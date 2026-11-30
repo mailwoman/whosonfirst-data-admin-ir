@@ -26,6 +26,12 @@
     "lbl:bbox":"52.10746,36.482,52.14746,36.522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253944874209: \"d897c59a-b1dd-4105-9c75-77e5da039640\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":992
+        "gn:id":992,
+        "ovtr:id":"d897c59a-b1dd-4105-9c75-77e5da039640"
     },
     "wof:country":"IR",
     "wof:geomhash":"fb9ed54317d34c0d062ba478fa278052",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259422995,
-    "wof:lastmodified":1566720013,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abdollahabad",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

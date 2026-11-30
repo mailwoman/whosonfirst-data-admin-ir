@@ -26,6 +26,12 @@
     "lbl:bbox":"50.527,31.978,50.567,32.018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438117528348: \"b1e4aa5d-9a7a-40bf-a13d-7c17439d718b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":68628
+        "gn:id":68628,
+        "ovtr:id":"b1e4aa5d-9a7a-40bf-a13d-7c17439d718b"
     },
     "wof:country":"IR",
     "wof:geomhash":"08ea56f44bcd080df409acb038fc4db5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226754629,
-    "wof:lastmodified":1566720074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Maskuni-ye Davazdah Emam",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

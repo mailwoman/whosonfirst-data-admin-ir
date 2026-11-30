@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0743,37.7159,45.1143,37.7559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590365564379: \"c47b9134-b810-4316-ad70-084e0c4eb11b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18548
+        "gn:id":18548,
+        "ovtr:id":"c47b9134-b810-4316-ad70-084e0c4eb11b"
     },
     "wof:country":"IR",
     "wof:geomhash":"591326f51c49b4ee1d1b19ffd94c20a5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293296341,
-    "wof:lastmodified":1566717020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qelichlu",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

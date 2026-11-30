@@ -26,6 +26,12 @@
     "lbl:bbox":"60.042,26.1898,60.082,26.2298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243171449561: \"b86dd041-6503-48b3-a07a-6d82d225f177\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159955
+        "gn:id":1159955,
+        "ovtr:id":"b86dd041-6503-48b3-a07a-6d82d225f177"
     },
     "wof:country":"IR",
     "wof:geomhash":"3b726f7cd71e026f5dff36e1ac208f14",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1210016491,
-    "wof:lastmodified":1566718165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potan-e Vasat",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

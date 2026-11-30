@@ -26,6 +26,12 @@
     "lbl:bbox":"51.78436,30.57207,51.82436,30.61207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744301697828: \"b39be04d-0ed8-47a6-861b-48dbaef10984\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":66299
+        "gn:id":66299,
+        "ovtr:id":"b39be04d-0ed8-47a6-861b-48dbaef10984"
     },
     "wof:country":"IR",
     "wof:geomhash":"1a90fe7619d920fa18b652bcf8e3e093",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226141621,
-    "wof:lastmodified":1566720285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zard Khani",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

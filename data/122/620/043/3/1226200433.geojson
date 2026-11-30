@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7272,34.3286,47.7672,34.3686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741355498438: \"e69b8abf-7166-4297-aed9-d1f448ac3dd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139205
+        "gn:id":139205,
+        "ovtr:id":"e69b8abf-7166-4297-aed9-d1f448ac3dd3"
     },
     "wof:country":"IR",
     "wof:geomhash":"57507d92d9c40323e8659296b3df6061",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226200433,
-    "wof:lastmodified":1566720146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chamani-ye Ja`far Beyk",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

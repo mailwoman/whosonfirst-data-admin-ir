@@ -26,6 +26,12 @@
     "lbl:bbox":"61.11545,35.71022,61.15545,35.75022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983178214795: \"f466ed72-9a71-4ce6-924b-56e36d3c01c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7319521,
+        "ovtr:id":"f466ed72-9a71-4ce6-924b-56e36d3c01c8",
         "wk:page":"Sangab,_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276903273,
-    "wof:lastmodified":1566717526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangab",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

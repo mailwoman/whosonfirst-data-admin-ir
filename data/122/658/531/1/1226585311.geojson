@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5176,39.0289,47.5576,39.0689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361044516656: \"fd4c3cb2-1802-4fda-a918-6a9e3a3c882f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17447
+        "gn:id":17447,
+        "ovtr:id":"fd4c3cb2-1802-4fda-a918-6a9e3a3c882f"
     },
     "wof:country":"IR",
     "wof:geomhash":"dd25a4b97ee8901ed57612ee88cf6c0a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226585311,
-    "wof:lastmodified":1566720195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biryan",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

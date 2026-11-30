@@ -26,6 +26,12 @@
     "lbl:bbox":"48.96855,31.83046,49.00855,31.87046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783903386368: \"5bd67eaa-44a3-4270-b125-30ba14e2b79b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":42165,
+        "ovtr:id":"5bd67eaa-44a3-4270-b125-30ba14e2b79b",
         "wk:page":"Sufan-e_Sofla"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344027945,
-    "wof:lastmodified":1566716482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sufan-e Sofla",
     "wof:parent_id":1108720457,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.07049,37.13716,48.11049,37.17716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146330470203: \"ab2ab8b4-80f9-475e-982f-7e11a743ff43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":116988,
+        "ovtr:id":"ab2ab8b4-80f9-475e-982f-7e11a743ff43",
         "wk:page":"Sardaraq"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242721117,
-    "wof:lastmodified":1566719456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sardaraq",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

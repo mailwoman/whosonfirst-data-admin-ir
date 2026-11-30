@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5143,33.0541,46.5543,33.0941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868380783905: \"ab56468f-2d8d-4c66-81dc-c88d7fd0a357\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711207
+        "gn:id":6711207,
+        "ovtr:id":"ab56468f-2d8d-4c66-81dc-c88d7fd0a357"
     },
     "wof:country":"IR",
     "wof:geomhash":"16c3124ae44f65969c7a8e79fec03b8f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243062943,
-    "wof:lastmodified":1566719394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Changuleh",
     "wof:parent_id":1108720231,
     "wof:placetype":"locality",

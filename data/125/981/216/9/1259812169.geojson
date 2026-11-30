@@ -26,6 +26,12 @@
     "lbl:bbox":"60.0744,36.5162,60.1144,36.5562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319923397238: \"44a319e4-ee8e-4229-b89f-a01809545fb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161894,
+        "ovtr:id":"44a319e4-ee8e-4229-b89f-a01809545fb7",
         "wk:page":"Abgarm,_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259812169,
-    "wof:lastmodified":1566720033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abgarm",
     "wof:parent_id":1108720095,
     "wof:placetype":"locality",

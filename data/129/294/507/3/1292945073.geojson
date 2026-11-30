@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9,36.414,52.94,36.454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924463866743: \"40acf506-093b-44f9-890a-739431b9dcdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385519
+        "gn:id":385519,
+        "ovtr:id":"40acf506-093b-44f9-890a-739431b9dcdd"
     },
     "wof:country":"IR",
     "wof:geomhash":"bb83cf56eb9362e16b18c7ec8554c261",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1292945073,
-    "wof:lastmodified":1566716718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahangar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

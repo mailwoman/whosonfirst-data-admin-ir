@@ -26,6 +26,12 @@
     "lbl:bbox":"61.0485,25.56675,61.0885,25.60675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621714434440: \"1b3e699d-a75a-42af-be4d-e55d870724d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341576
+        "gn:id":1341576,
+        "ovtr:id":"1b3e699d-a75a-42af-be4d-e55d870724d1"
     },
     "wof:country":"IR",
     "wof:geomhash":"6a9211aa66e910f15bc21a04f732a79e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209010175,
-    "wof:lastmodified":1566717693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dad Rahman Bazar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

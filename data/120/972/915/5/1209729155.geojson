@@ -27,6 +27,12 @@
     "lbl:bbox":"45.14667,37.08,45.18667,37.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500184820698: \"9bfb256d-070d-4e83-8201-a0cd66ee4629\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18028
+        "gn:id":18028,
+        "ovtr:id":"9bfb256d-070d-4e83-8201-a0cd66ee4629"
     },
     "wof:country":"IR",
     "wof:geomhash":"c9f5d8a0ce2c88919bf9bed88a0db323",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209729155,
-    "wof:lastmodified":1566718147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjabad",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.63806,37.61611,58.67806,37.65611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838076346697: \"310408ed-68c7-446d-8ca4-33ea416a514b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26164
+        "gn:id":26164,
+        "ovtr:id":"310408ed-68c7-446d-8ca4-33ea416a514b"
     },
     "wof:country":"IR",
     "wof:geomhash":"012321bed9ef0a0649414568ad23b60c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259410115,
-    "wof:lastmodified":1566719901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasan Kadkhoda",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.1154,26.6292,57.1554,26.6692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189805708133: \"b10235b3-d6c0-459b-9cb8-f37ac33c3ec2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141629
+        "gn:id":141629,
+        "ovtr:id":"b10235b3-d6c0-459b-9cb8-f37ac33c3ec2"
     },
     "wof:country":"IR",
     "wof:geomhash":"e30aa72325fb127ca11d705b6678682a",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226626795,
-    "wof:lastmodified":1566720409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Band-e Gorman",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1103,38.6549,48.1503,38.6949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283874663082: \"bd4a5637-f1c5-4ac5-8b22-e4b509c8c39f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37881,
+        "ovtr:id":"bd4a5637-f1c5-4ac5-8b22-e4b509c8c39f",
         "wk:page":"Kazemlu"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226183897,
-    "wof:lastmodified":1566720138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazemlu",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

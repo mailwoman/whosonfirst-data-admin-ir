@@ -26,6 +26,12 @@
     "lbl:bbox":"47.895,33.74009,47.935,33.78009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399701841863: \"4cd258e1-eda8-4069-857d-34dec43290f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28162
+        "gn:id":28162,
+        "ovtr:id":"4cd258e1-eda8-4069-857d-34dec43290f5"
     },
     "wof:country":"IR",
     "wof:geomhash":"5e4ddfa9974389bcab8a4f9caf653f26",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209074699,
-    "wof:lastmodified":1566717647,
+    "wof:lastmodified":1796066469,
     "wof:name":"La`labad Qola'i",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

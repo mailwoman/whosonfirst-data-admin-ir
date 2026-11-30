@@ -26,6 +26,12 @@
     "lbl:bbox":"61.28296,28.55851,61.32296,28.59851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313759163785: \"73f8f1cf-9c38-442d-9df9-6eaed6fd083b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7105705
+        "gn:id":7105705,
+        "ovtr:id":"73f8f1cf-9c38-442d-9df9-6eaed6fd083b"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec2f427af03b982379cddfb346cf0c45",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327266295,
-    "wof:lastmodified":1566715949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazzak",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

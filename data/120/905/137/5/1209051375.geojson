@@ -27,6 +27,12 @@
     "lbl:bbox":"50.3461,35.4796,50.3861,35.5196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169625194048: \"fa978db7-de09-4a5a-99d5-e2bc22a78d01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5621
+        "gn:id":5621,
+        "ovtr:id":"fa978db7-de09-4a5a-99d5-e2bc22a78d01"
     },
     "wof:country":"IR",
     "wof:geomhash":"b5e71cc3ed04d9950ea27d8542019c4e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209051375,
-    "wof:lastmodified":1566718003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Sheykhlar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

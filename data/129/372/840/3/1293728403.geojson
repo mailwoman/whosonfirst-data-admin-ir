@@ -26,6 +26,12 @@
     "lbl:bbox":"52.56969,36.34029,52.60969,36.38029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546863246044: \"e4288a3a-29c4-46a7-93c8-a4f3d52073a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642011
+        "gn:id":7642011,
+        "ovtr:id":"e4288a3a-29c4-46a7-93c8-a4f3d52073a6"
     },
     "wof:country":"IR",
     "wof:geomhash":"d6ff75166edada8806394dde5ab92d35",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293728403,
-    "wof:lastmodified":1566717096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefid Tur-e Gharbi",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

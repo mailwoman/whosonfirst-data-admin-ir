@@ -26,6 +26,12 @@
     "lbl:bbox":"54.67795,37.22872,54.71795,37.26872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051894375375: \"d2937199-8fdf-465f-90f7-f5cd8774dc06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9998036,
+        "ovtr:id":"d2937199-8fdf-465f-90f7-f5cd8774dc06",
         "wk:page":"Eslamabad-e_Pain,_Golestan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1260022549,
-    "wof:lastmodified":1566718573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eslamabad-e Pa'in",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

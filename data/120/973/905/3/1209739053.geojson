@@ -26,6 +26,12 @@
     "lbl:bbox":"59.8786,26.4351,59.9186,26.4751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440841281923: \"d7c3ffd9-2bdd-4f89-a761-2df6f4b0e54d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":49024
+        "gn:id":49024,
+        "ovtr:id":"d7c3ffd9-2bdd-4f89-a761-2df6f4b0e54d"
     },
     "wof:country":"IR",
     "wof:geomhash":"a01901f763803dd9e5d264d717839faa",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209739053,
-    "wof:lastmodified":1566718058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziaratgah",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

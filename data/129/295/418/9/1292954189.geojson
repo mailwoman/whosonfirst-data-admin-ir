@@ -26,6 +26,12 @@
     "lbl:bbox":"52.03022,36.48225,52.07022,36.52225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278432161902: \"c8ab1614-4079-4245-9aba-699a0ec4024c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7637469
+        "gn:id":7637469,
+        "ovtr:id":"c8ab1614-4079-4245-9aba-699a0ec4024c"
     },
     "wof:country":"IR",
     "wof:geomhash":"5155c9fd538cc41df4b1143bd29522a7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1292954189,
-    "wof:lastmodified":1566716714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankuti",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.47354,27.28102,55.51354,27.32102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768633895471: \"12a45dbb-fcd8-4732-9d53-4397ff72c8bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8182926
+        "gn:id":8182926,
+        "ovtr:id":"12a45dbb-fcd8-4732-9d53-4397ff72c8bb"
     },
     "wof:country":"IR",
     "wof:geomhash":"519fc14e7a1847d04e7d5357f56471cf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343249969,
-    "wof:lastmodified":1566716268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pornimeh",
     "wof:parent_id":1108720127,
     "wof:placetype":"locality",

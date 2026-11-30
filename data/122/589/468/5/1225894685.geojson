@@ -26,6 +26,12 @@
     "lbl:bbox":"58.1752,28.8498,58.2152,28.8898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362785077641: \"cd449aa1-9f70-419d-85e2-4e3d682d0318\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46238,
+        "ovtr:id":"cd449aa1-9f70-419d-85e2-4e3d682d0318",
         "wk:page":"Gowdpadeh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1225894685,
-    "wof:lastmodified":1566720251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gowdpadeh",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

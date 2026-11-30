@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7433,33.6482,46.7833,33.6882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847243609733: \"5fd016c8-8ce4-42e9-9b9a-0f11bf9d039c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27369
+        "gn:id":27369,
+        "ovtr:id":"5fd016c8-8ce4-42e9-9b9a-0f11bf9d039c"
     },
     "wof:country":"IR",
     "wof:geomhash":"0bb1dabc27d6cd4fe05944488665a1e0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276435597,
-    "wof:lastmodified":1566717163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choqa Sabz",
     "wof:parent_id":1108720453,
     "wof:placetype":"locality",

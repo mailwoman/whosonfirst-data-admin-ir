@@ -26,6 +26,12 @@
     "lbl:bbox":"60.13913,35.47285,60.17913,35.51285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176677031720: \"1f814950-a393-4800-a710-d7cf4b03237d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112853,
+        "ovtr:id":"1f814950-a393-4800-a710-d7cf4b03237d",
         "wk:page":"Aghel_Kamar"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1260212299,
-    "wof:lastmodified":1566718527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghel Kamar",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

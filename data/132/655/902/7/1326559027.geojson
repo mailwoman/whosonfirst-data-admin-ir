@@ -26,6 +26,12 @@
     "lbl:bbox":"56.91769,37.48,56.95769,37.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905600850362: \"4e5d529c-0437-4e7d-81a8-17c6b4b76dec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":110890
+        "gn:id":110890,
+        "ovtr:id":"4e5d529c-0437-4e7d-81a8-17c6b4b76dec"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ee5473b12d1504e6f4728429a09fcd8",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326559027,
-    "wof:lastmodified":1566715872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zu-ye `Olya",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

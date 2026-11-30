@@ -26,6 +26,12 @@
     "lbl:bbox":"54.64439,36.95011,54.68439,36.99011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119334704837: \"095ee88e-c32b-4a79-b245-63ef5d8f2685\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5334
+        "gn:id":5334,
+        "ovtr:id":"095ee88e-c32b-4a79-b245-63ef5d8f2685"
     },
     "wof:country":"IR",
     "wof:geomhash":"de52fe74f3c8a639c9ba5816d8102387",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327077079,
-    "wof:lastmodified":1566715513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirvash-e Jorjaniyeh",
     "wof:parent_id":1108719813,
     "wof:placetype":"locality",

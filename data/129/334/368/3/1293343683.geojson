@@ -26,6 +26,12 @@
     "lbl:bbox":"52.48586,36.53103,52.52586,36.57103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912717072909: \"a4f39167-5b78-401c-866d-430ae9fd6f84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11335
+        "gn:id":11335,
+        "ovtr:id":"a4f39167-5b78-401c-866d-430ae9fd6f84"
     },
     "wof:country":"IR",
     "wof:geomhash":"19cfaa3fd34d753db2fdef4e2024d0de",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293343683,
-    "wof:lastmodified":1566716949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qura Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

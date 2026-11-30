@@ -26,6 +26,12 @@
     "lbl:bbox":"49.13367,37.29668,49.17367,37.33668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375686352511: \"a17807e7-f0d2-46ed-968c-afd29f57aed8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11056607
+        "gn:id":11056607,
+        "ovtr:id":"a17807e7-f0d2-46ed-968c-afd29f57aed8"
     },
     "wof:country":"IR",
     "wof:geomhash":"83a6b12f1b2238959ccaf9b5202b2edd",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293708757,
-    "wof:lastmodified":1566716759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazehabad-e Tanian",
     "wof:parent_id":1108720465,
     "wof:placetype":"locality",

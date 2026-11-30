@@ -26,6 +26,12 @@
     "lbl:bbox":"46.23,34.73,46.27,34.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265667388035: \"3f21369e-2698-4504-95f8-a91ebc5bb07f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":25842,
+        "ovtr:id":"3f21369e-2698-4504-95f8-a91ebc5bb07f",
         "wk:page":"Khomgaran"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310191301,
-    "wof:lastmodified":1566718862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khomgaran",
     "wof:parent_id":1108720373,
     "wof:placetype":"locality",

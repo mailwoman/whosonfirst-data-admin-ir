@@ -26,6 +26,12 @@
     "lbl:bbox":"52.54667,36.53,52.58667,36.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150890299165: \"4de19480-6dc0-4699-b947-7086e71edfd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1714
+        "gn:id":1714,
+        "ovtr:id":"4de19480-6dc0-4699-b947-7086e71edfd0"
     },
     "wof:country":"IR",
     "wof:geomhash":"b4b45990c6d9f2ce1c75f4022bec13ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209659659,
-    "wof:lastmodified":1566717666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalangah",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

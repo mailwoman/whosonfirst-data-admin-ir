@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6093,33.4103,48.6493,33.4503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215735889778: \"77ae0ca4-2173-456c-8e01-bb40e7325dec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31964
+        "gn:id":31964,
+        "ovtr:id":"77ae0ca4-2173-456c-8e01-bb40e7325dec"
     },
     "wof:country":"IR",
     "wof:geomhash":"74a9a27ee66e572525b6809e5789d46f",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1225801227,
-    "wof:lastmodified":1566720256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasehabad",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

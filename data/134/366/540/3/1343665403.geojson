@@ -26,6 +26,12 @@
     "lbl:bbox":"45.962,36.5407,46.002,36.5807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679256854798: \"21921283-c60d-477d-a0e4-1d5e01764b67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410279
+        "gn:id":410279,
+        "ovtr:id":"21921283-c60d-477d-a0e4-1d5e01764b67"
     },
     "wof:country":"IR",
     "wof:geomhash":"97a03db1b988095ae5c633c860906c66",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343665403,
-    "wof:lastmodified":1566716351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Gerdaleh",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

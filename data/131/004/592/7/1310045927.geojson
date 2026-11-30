@@ -26,6 +26,12 @@
     "lbl:bbox":"52.86037,36.52856,52.90037,36.56856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637942646383: \"17654cd9-ed12-450d-9865-96183a592864\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11785
+        "gn:id":11785,
+        "ovtr:id":"17654cd9-ed12-450d-9865-96183a592864"
     },
     "wof:country":"IR",
     "wof:geomhash":"2a15ba699d5475ef3d199b589a8b6aa1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310045927,
-    "wof:lastmodified":1566718874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salah Dar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

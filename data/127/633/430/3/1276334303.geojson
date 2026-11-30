@@ -26,6 +26,12 @@
     "lbl:bbox":"60.8623,25.264,60.9023,25.304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160106039092: \"14545f3f-abe5-4fef-81a6-fb132b1824fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161072,
+        "ovtr:id":"14545f3f-abe5-4fef-81a6-fb132b1824fe",
         "wk:page":"Gurankesh-e_Abd_ol_Rahman"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276334303,
-    "wof:lastmodified":1566717255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guran Kesh-e `Abd ol Rahman",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

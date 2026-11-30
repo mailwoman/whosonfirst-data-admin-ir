@@ -26,6 +26,12 @@
     "lbl:bbox":"52.78474,36.58172,52.82474,36.62172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058180537055: \"64c0ea8d-baa2-4c3a-bad7-a0a22f803557\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11411,
+        "ovtr:id":"64c0ea8d-baa2-4c3a-bad7-a0a22f803557",
         "wk:page":"Najjar_Kola-ye_Jadid"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1292945081,
-    "wof:lastmodified":1566716717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Najjar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

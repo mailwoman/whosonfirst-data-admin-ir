@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4771,38.2413,48.5171,38.2813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730020068973: \"d711f569-219f-415d-8df8-315307f6d68b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37841,
+        "ovtr:id":"d711f569-219f-415d-8df8-315307f6d68b",
         "wk:page":"Khalfehlu"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226391319,
-    "wof:lastmodified":1566720399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalfehlu",
     "wof:parent_id":1108720263,
     "wof:placetype":"locality",

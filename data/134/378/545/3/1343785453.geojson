@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6515,30.9596,61.6915,30.9996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023498902394: \"9b706e3d-cb39-450e-8826-b09c6c85db6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114171
+        "gn:id":1114171,
+        "ovtr:id":"9b706e3d-cb39-450e-8826-b09c6c85db6d"
     },
     "wof:country":"IR",
     "wof:geomhash":"7f97326a3ee63a2edf71b2689f8c9da2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343785453,
-    "wof:lastmodified":1566716316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammad Dadi",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.981,30.4301,50.021,30.4701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970799234211: \"f1103ee2-30a2-4c95-9c0d-e9de8dd421e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125613
+        "gn:id":125613,
+        "ovtr:id":"f1103ee2-30a2-4c95-9c0d-e9de8dd421e4"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276305223,
-    "wof:lastmodified":1706239899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Longir-e `Olya",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

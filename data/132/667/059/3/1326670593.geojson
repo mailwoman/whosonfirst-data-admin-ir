@@ -26,6 +26,12 @@
     "lbl:bbox":"49.52732,33.8344,49.56732,33.8744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855772298294: \"771833c2-3b96-4a72-b6e5-60706b8ee4e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131473
+        "gn:id":131473,
+        "ovtr:id":"771833c2-3b96-4a72-b6e5-60706b8ee4e9"
     },
     "wof:country":"IR",
     "wof:geomhash":"3843701fe096c26a7afffb28da2d4e52",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326670593,
-    "wof:lastmodified":1566715621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar-e Bozijan",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

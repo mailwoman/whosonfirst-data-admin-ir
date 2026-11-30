@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0467,30.3955,56.0867,30.4355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010571381375: \"e7e3c037-12ff-40ab-85c1-45dd305200c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140154
+        "gn:id":140154,
+        "ovtr:id":"e7e3c037-12ff-40ab-85c1-45dd305200c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"fab5bc54b99b720b4d8fab7f68139775",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209877303,
-    "wof:lastmodified":1566718049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bongeh-ye Fathabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

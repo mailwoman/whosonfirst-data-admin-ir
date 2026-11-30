@@ -26,6 +26,12 @@
     "lbl:bbox":"55.43862,37.27543,55.47862,37.31543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076704293944: \"dd382f67-1197-4b3c-a158-f5bccd4a420b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11169986
+        "gn:id":11169986,
+        "ovtr:id":"dd382f67-1197-4b3c-a158-f5bccd4a420b"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe8a4f5a980639808c226e229b01ab16",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209157411,
-    "wof:lastmodified":1566717805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khombarabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

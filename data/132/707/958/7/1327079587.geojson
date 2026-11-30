@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1486,38.6632,46.1886,38.7032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555425975259: \"a538fb18-0fda-4b31-b185-98e08d7d67e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127709
+        "gn:id":127709,
+        "ovtr:id":"a538fb18-0fda-4b31-b185-98e08d7d67e9"
     },
     "wof:country":"IR",
     "wof:geomhash":"b1b478e8c0a7d82c844066121601c87a",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327079587,
-    "wof:lastmodified":1566715517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharvanak",
     "wof:parent_id":1108720509,
     "wof:placetype":"locality",

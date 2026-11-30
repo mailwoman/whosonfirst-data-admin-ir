@@ -26,6 +26,12 @@
     "lbl:bbox":"50.29448,30.58928,50.33448,30.62928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710611842293: \"8ef3d16a-62f6-4e25-9a7b-253166dd59bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45663
+        "gn:id":45663,
+        "ovtr:id":"8ef3d16a-62f6-4e25-9a7b-253166dd59bc"
     },
     "wof:country":"IR",
     "wof:geomhash":"d010d686bed31fe721248b7e7700c860",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360257951,
-    "wof:lastmodified":1566719012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Qal`eh Seyyed",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1177,27.3359,53.1577,27.3759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595123458383: \"1aa2a807-db48-4c7b-99d1-910277b33a77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48752
+        "gn:id":48752,
+        "ovtr:id":"1aa2a807-db48-4c7b-99d1-910277b33a77"
     },
     "wof:country":"IR",
     "wof:geomhash":"f13a1d58c47c28f62dce7b7a01c85962",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243383989,
-    "wof:lastmodified":1566719333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Gowd-e Berkeh",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

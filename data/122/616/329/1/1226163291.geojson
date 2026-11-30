@@ -26,6 +26,12 @@
     "lbl:bbox":"52.0796,28.9842,52.1196,29.0242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925041152708: \"c639d823-07b9-446f-9306-427da5b146e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":44033,
+        "ovtr:id":"c639d823-07b9-446f-9306-427da5b146e1",
         "wk:page":"Khvosh_Ab,_Jahrom"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226163291,
-    "wof:lastmodified":1566720155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khvosh Ab",
     "wof:parent_id":1108719991,
     "wof:placetype":"locality",

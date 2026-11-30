@@ -26,6 +26,12 @@
     "lbl:bbox":"44.7883,37.8256,44.8283,37.8656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884245838393: \"bb438fa4-f56c-4a33-beab-6a28a0326116\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20995
+        "gn:id":20995,
+        "ovtr:id":"bb438fa4-f56c-4a33-beab-6a28a0326116"
     },
     "wof:country":"IR",
     "wof:geomhash":"c8595f59ec23eff9ea641fff8d870506",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310705399,
-    "wof:lastmodified":1566718654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nur od Dinabad",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

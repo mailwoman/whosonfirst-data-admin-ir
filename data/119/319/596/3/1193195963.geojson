@@ -26,6 +26,12 @@
     "lbl:bbox":"53.2727,36.65337,53.3127,36.69337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276232380367: \"0325ae94-6f3f-4066-bbcd-0fd851ecd7fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11416,
+        "ovtr:id":"0325ae94-6f3f-4066-bbcd-0fd851ecd7fa",
         "wk:page":"Nim_Chah"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1193195963,
-    "wof:lastmodified":1566718364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nim Chah",
     "wof:parent_id":1108720275,
     "wof:placetype":"locality",

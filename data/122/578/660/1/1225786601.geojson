@@ -26,6 +26,12 @@
     "lbl:bbox":"47.75285,38.44208,47.79285,38.48208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656998930513: \"aef8eb14-b549-4daf-94bf-87914f7cd6b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13259,
+        "ovtr:id":"aef8eb14-b549-4daf-94bf-87914f7cd6b9",
         "wk:page":"Jahadabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1225786601,
-    "wof:lastmodified":1566720454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jahadabad",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

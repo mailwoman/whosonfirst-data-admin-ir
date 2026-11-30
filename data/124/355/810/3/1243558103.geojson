@@ -26,6 +26,12 @@
     "lbl:bbox":"44.8695,38.9612,44.9095,39.0012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598878249016: \"5e07230d-00b5-47eb-b9f8-9ded69e0072a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40666
+        "gn:id":40666,
+        "ovtr:id":"5e07230d-00b5-47eb-b9f8-9ded69e0072a"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4ab3cf45e11342a1018ad749ad7364d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243558103,
-    "wof:lastmodified":1566719410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasan Kandi-ye Seyyed Lor",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

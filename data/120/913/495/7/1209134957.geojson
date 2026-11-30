@@ -26,6 +26,12 @@
     "lbl:bbox":"59.52192,35.62291,59.56192,35.66291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839720995857: \"77581f7b-8fa3-4919-b191-27ddc8de760e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":34332
+        "gn:id":34332,
+        "ovtr:id":"77581f7b-8fa3-4919-b191-27ddc8de760e"
     },
     "wof:country":"IR",
     "wof:geomhash":"6b038c1a6c77db124615bba36a775045",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209134957,
-    "wof:lastmodified":1566717881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Kamar-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

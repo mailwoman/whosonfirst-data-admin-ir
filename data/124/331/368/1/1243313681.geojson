@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8877,29.0106,57.9277,29.0506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015594256486: \"90ebda38-1047-4d65-8fc9-7d7a4ee195e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42771
+        "gn:id":42771,
+        "ovtr:id":"90ebda38-1047-4d65-8fc9-7d7a4ee195e9"
     },
     "wof:country":"IR",
     "wof:geomhash":"26ac5817f1ff114621849344054f1f11",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243313681,
-    "wof:lastmodified":1566719360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dimchu",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

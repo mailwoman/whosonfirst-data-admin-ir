@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2719,28.0291,57.3119,28.0691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540312391960: \"6a8e429c-fbe6-4a17-bc48-1568952c6f87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117075
+        "gn:id":117075,
+        "ovtr:id":"6a8e429c-fbe6-4a17-bc48-1568952c6f87"
     },
     "wof:country":"IR",
     "wof:geomhash":"2193ab37c5a4224cb30b85f703fe830c",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293253259,
-    "wof:lastmodified":1566716850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Barkheshu'iyeh",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

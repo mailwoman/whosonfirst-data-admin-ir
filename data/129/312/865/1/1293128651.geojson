@@ -26,6 +26,12 @@
     "lbl:bbox":"60.256,32.8979,60.296,32.9379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583103551340: \"37fca45b-0d81-41f5-929a-aae865409976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161186
+        "gn:id":1161186,
+        "ovtr:id":"37fca45b-0d81-41f5-929a-aae865409976"
     },
     "wof:country":"IR",
     "wof:geomhash":"b4a7f54f7cecc45bbe2862a0b946d3bf",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293128651,
-    "wof:lastmodified":1566716791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gavich",
     "wof:parent_id":1108719943,
     "wof:placetype":"locality",

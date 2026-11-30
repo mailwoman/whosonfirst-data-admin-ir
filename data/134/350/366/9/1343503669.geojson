@@ -26,6 +26,12 @@
     "lbl:bbox":"54.10527,31.59861,54.14527,31.63861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682255373641: \"5a95356a-e002-413b-b5cc-845798276989\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124421
+        "gn:id":124421,
+        "ovtr:id":"5a95356a-e002-413b-b5cc-845798276989"
     },
     "wof:country":"IR",
     "wof:geomhash":"0fb9fde368da83e76960ebbf5f4ccf56",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343503669,
-    "wof:lastmodified":1566716356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh `Alishah",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

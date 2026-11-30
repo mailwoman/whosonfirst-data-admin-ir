@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6711,38.7961,47.7111,38.8361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496828031209: \"0420ef68-35e8-42d8-9eaf-460c734da308\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13643,
+        "ovtr:id":"0420ef68-35e8-42d8-9eaf-460c734da308",
         "wk:page":"Dagh_Kandi"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226302351,
-    "wof:lastmodified":1566720392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dagh Kandi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

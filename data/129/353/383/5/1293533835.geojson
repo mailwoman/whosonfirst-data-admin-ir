@@ -26,6 +26,12 @@
     "lbl:bbox":"52.2953,36.44488,52.3353,36.48488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768923044782: \"7dbc2373-5621-4e9c-9307-1cecdfa7c9d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8580
+        "gn:id":8580,
+        "ovtr:id":"7dbc2373-5621-4e9c-9307-1cecdfa7c9d2"
     },
     "wof:country":"IR",
     "wof:geomhash":"393ac3b6e5a8cfd0100b0a28225a7a05",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293533835,
-    "wof:lastmodified":1566716652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajanjar-e Bala",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

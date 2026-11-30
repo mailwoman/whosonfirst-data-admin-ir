@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1934,36.488,47.2334,36.528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873372558103: \"0ea66ed8-c16a-4589-8956-2d02a494b1a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27098,
+        "ovtr:id":"0ea66ed8-c16a-4589-8956-2d02a494b1a4",
         "wk:page":"Aghbolagh-e_Hamadani"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1209927919,
-    "wof:lastmodified":1566717919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Bolagh-e Hamadani",
     "wof:parent_id":1108720477,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44036,36.59062,52.48036,36.63062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738802370233: \"e7600105-3679-4c42-8a93-b55756163acb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8783,
+        "ovtr:id":"e7600105-3679-4c42-8a93-b55756163acb",
         "wk:page":"Kachap-e_Sofla"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1344210609,
-    "wof:lastmodified":1566716441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kachab-e Pa'in",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

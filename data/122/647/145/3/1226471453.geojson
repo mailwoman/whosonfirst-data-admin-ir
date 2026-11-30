@@ -26,6 +26,12 @@
     "lbl:bbox":"56.4039,37.8026,56.4439,37.8426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995754737606: \"2dd7788f-b2ba-45c7-bc0e-c42ef4ad3a12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400891
+        "gn:id":400891,
+        "ovtr:id":"2dd7788f-b2ba-45c7-bc0e-c42ef4ad3a12"
     },
     "wof:country":"IR",
     "wof:geomhash":"344f171d039f75395c7693044e5fe59c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226471453,
-    "wof:lastmodified":1566720312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Incheh-ye Pa'in",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

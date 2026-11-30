@@ -26,6 +26,12 @@
     "lbl:bbox":"61.19975,26.57704,61.23975,26.61704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675254091245: \"262bdd27-9e1c-450b-a792-3adfe0e995ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160443
+        "gn:id":1160443,
+        "ovtr:id":"262bdd27-9e1c-450b-a792-3adfe0e995ab"
     },
     "wof:country":"IR",
     "wof:geomhash":"86ca1d676910355c3e64534518dee168",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1277109213,
-    "wof:lastmodified":1566717610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumtik",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

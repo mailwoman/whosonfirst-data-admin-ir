@@ -26,6 +26,12 @@
     "lbl:bbox":"51.38937,36.6218,51.42937,36.6618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459975004257: \"56dff2f3-5256-4643-ad67-b339c213e50e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11469816
+        "gn:id":11469816,
+        "ovtr:id":"56dff2f3-5256-4643-ad67-b339c213e50e"
     },
     "wof:country":"IR",
     "wof:geomhash":"83ebfa675547d3e86d7a75ad0d4956b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209970227,
-    "wof:lastmodified":1566717725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahr Ara",
     "wof:parent_id":1108719925,
     "wof:placetype":"locality",

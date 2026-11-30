@@ -26,6 +26,12 @@
     "lbl:bbox":"50.28442,36.73471,50.32442,36.77471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485056860722: \"5a2e96ef-4189-499c-a745-2980771c246d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7620671,
+        "ovtr:id":"5a2e96ef-4189-499c-a745-2980771c246d",
         "wk:page":"Talabon"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243544681,
-    "wof:lastmodified":1566719368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talabown",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.46102,31.47455,50.50102,31.51455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377620806029: \"034f1993-8da6-4840-b997-d606d3c2542f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8402499
+        "gn:id":8402499,
+        "ovtr:id":"034f1993-8da6-4840-b997-d606d3c2542f"
     },
     "wof:country":"IR",
     "wof:geomhash":"47040778a7f4af34e0f20d93634927c0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226349439,
-    "wof:lastmodified":1566720166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gowd Banashir",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"53.31336,35.62429,53.35336,35.66429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465592908168: \"f9f13315-a042-4d1c-9e86-ff64d7688aaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,6 +78,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137740,
+        "ovtr:id":"f9f13315-a042-4d1c-9e86-ff64d7688aaf",
         "wk:page":"Darjazin"
     },
     "wof:country":"IR",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1326898163,
-    "wof:lastmodified":1566715562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darjazin",
     "wof:parent_id":1108720419,
     "wof:placetype":"locality",

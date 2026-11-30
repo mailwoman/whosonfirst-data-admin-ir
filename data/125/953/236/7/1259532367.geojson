@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7083,39.0544,47.7483,39.0944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799728937245: \"7df54600-f853-437a-9f5e-ac3b3555fc0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17332
+        "gn:id":17332,
+        "ovtr:id":"7df54600-f853-437a-9f5e-ac3b3555fc0a"
     },
     "wof:country":"IR",
     "wof:geomhash":"77935e52be9f732e2d91755b8c861590",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259532367,
-    "wof:lastmodified":1566719820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sha`erlar",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.9532,30.4255,55.9932,30.4655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361040927255: \"2050618b-1bee-4270-9f05-879f3985c45c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128636
+        "gn:id":128636,
+        "ovtr:id":"2050618b-1bee-4270-9f05-879f3985c45c"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc077cefd58e1adb8f65ce957e383b26",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1242724631,
-    "wof:lastmodified":1566719454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karimabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

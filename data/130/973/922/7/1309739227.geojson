@@ -26,6 +26,12 @@
     "lbl:bbox":"59.30385,36.53058,59.34385,36.57058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225067795746: \"3dc15708-a11c-4ac9-b2f1-b2c4a51589b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":31099,
+        "ovtr:id":"3dc15708-a11c-4ac9-b2f1-b2c4a51589b0",
         "wk:page":"Jalali,_Razavi_Khorasan"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309739227,
-    "wof:lastmodified":1566719267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalali",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

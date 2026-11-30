@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5668,34.6018,46.6068,34.6418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301050155236: \"21571024-7944-4a57-ad49-92f55f846868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24958
+        "gn:id":24958,
+        "ovtr:id":"21571024-7944-4a57-ad49-92f55f846868"
     },
     "wof:country":"IR",
     "wof:geomhash":"5f73189b119419e7380edfda51ca0e43",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276303611,
-    "wof:lastmodified":1566717540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Farajollah Beyk",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4973,37.3324,46.5373,37.3724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944082322701: \"e9565b93-7e18-4212-855b-727255225bf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22474
+        "gn:id":22474,
+        "ovtr:id":"e9565b93-7e18-4212-855b-727255225bf4"
     },
     "wof:country":"IR",
     "wof:geomhash":"01c6533a8ee149ca27de9b9e609c60fe",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259537613,
-    "wof:lastmodified":1566719818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qater Gutran-e `Olya",
     "wof:parent_id":1108720217,
     "wof:placetype":"locality",

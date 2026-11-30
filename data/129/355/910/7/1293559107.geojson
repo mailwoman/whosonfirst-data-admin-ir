@@ -26,6 +26,12 @@
     "lbl:bbox":"49.56109,31.85514,49.60109,31.89514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049273852525: \"bc6477dc-2e0f-41bc-ac23-2c2eb216adc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14496
+        "gn:id":14496,
+        "ovtr:id":"bc6477dc-2e0f-41bc-ac23-2c2eb216adc7"
     },
     "wof:country":"IR",
     "wof:geomhash":"c1058ffafdf1af9de35605613695f5ad",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293559107,
-    "wof:lastmodified":1566716688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowbalutan-e Deh Kohneh",
     "wof:parent_id":1108720229,
     "wof:placetype":"locality",

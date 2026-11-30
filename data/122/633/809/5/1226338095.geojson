@@ -26,6 +26,12 @@
     "lbl:bbox":"48.70341,35.18924,48.74341,35.22924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855184788037: \"dc779fff-5973-49dd-8c0e-74b9bf46021a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129904,
+        "ovtr:id":"dc779fff-5973-49dd-8c0e-74b9bf46021a",
         "wk:page":"Kabudrahang"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226338095,
-    "wof:lastmodified":1566720161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabudarahang",
     "wof:parent_id":1108720087,
     "wof:placetype":"locality",

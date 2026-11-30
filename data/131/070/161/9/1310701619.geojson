@@ -26,6 +26,12 @@
     "lbl:bbox":"59.9046,26.08397,59.9446,26.12397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801114690899: \"bc97beb8-882e-42bd-8410-4450ec9bde60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9280131
+        "gn:id":9280131,
+        "ovtr:id":"bc97beb8-882e-42bd-8410-4450ec9bde60"
     },
     "wof:country":"IR",
     "wof:geomhash":"eaa03c56e52e1a0038862ebf9d650cd6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310701619,
-    "wof:lastmodified":1566718652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kol-e Chatuk",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

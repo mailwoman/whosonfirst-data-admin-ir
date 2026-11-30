@@ -26,6 +26,12 @@
     "lbl:bbox":"52.36939,36.41735,52.40939,36.45735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981238226289: \"132c54df-a000-4b1e-b520-0d40fa0f9fa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8768
+        "gn:id":8768,
+        "ovtr:id":"132c54df-a000-4b1e-b520-0d40fa0f9fa0"
     },
     "wof:country":"IR",
     "wof:geomhash":"ad300536a00e60c218c678b8759e6a74",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343414505,
-    "wof:lastmodified":1566716235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kateh Posht",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.6234,37.1923,47.6634,37.2323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926143581736: \"d178be7d-7b50-4383-9696-5fc75908bf18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22380
+        "gn:id":22380,
+        "ovtr:id":"d178be7d-7b50-4383-9696-5fc75908bf18"
     },
     "wof:country":"IR",
     "wof:geomhash":"7e81d92e3d3674c1825bffb0bcde9084",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327179471,
-    "wof:lastmodified":1566715971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quylar",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

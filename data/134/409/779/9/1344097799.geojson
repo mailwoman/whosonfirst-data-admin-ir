@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8466,37.5457,47.8866,37.5857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661171263161: \"32c2a528-2f3d-4109-827c-2e2c07ca2a66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22784
+        "gn:id":22784,
+        "ovtr:id":"32c2a528-2f3d-4109-827c-2e2c07ca2a66"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbcc11c973d26ca6727acf0d70fdbddd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344097799,
-    "wof:lastmodified":1566716203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cherkenlu",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

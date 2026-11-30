@@ -26,6 +26,12 @@
     "lbl:bbox":"48.18699,34.00721,48.22699,34.04721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129144308554: \"115caf87-4a7e-4b83-bdd2-451085e31ded\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14302
+        "gn:id":14302,
+        "ovtr:id":"115caf87-4a7e-4b83-bdd2-451085e31ded"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfda87d7c412b61a6ffaa7cfbfa1a2e1",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226400445,
-    "wof:lastmodified":1566720322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ja`far Bek-e `Olya",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

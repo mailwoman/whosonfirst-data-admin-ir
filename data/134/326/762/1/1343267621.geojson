@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6085,25.9604,61.6485,26.0004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382017661191: \"8ac02630-ece8-4aec-8611-c7c3bb7f62be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113502
+        "gn:id":1113502,
+        "ovtr:id":"8ac02630-ece8-4aec-8611-c7c3bb7f62be"
     },
     "wof:country":"IR",
     "wof:geomhash":"53ed403fce5e3bee667984462249bbc3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343267621,
-    "wof:lastmodified":1566716539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mowlaabad",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4434,30.9301,61.4834,30.9701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373920741194: \"4e23da03-3247-4564-806c-f8a74ed926ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114395
+        "gn:id":1114395,
+        "ovtr:id":"4e23da03-3247-4564-806c-f8a74ed926ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"0f399a926eb2fe4c5c3589afb6d44e87",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343393489,
-    "wof:lastmodified":1566716102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keykha",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

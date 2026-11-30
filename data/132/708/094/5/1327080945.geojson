@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0391,30.3747,56.0791,30.4147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831828298895: \"37e78e08-ecef-42e0-a06f-53c72adfec09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128597
+        "gn:id":128597,
+        "ovtr:id":"37e78e08-ecef-42e0-a06f-53c72adfec09"
     },
     "wof:country":"IR",
     "wof:geomhash":"70dbaae0c44b12127e0609d0d74793b4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327080945,
-    "wof:lastmodified":1566715473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karimabad-e Bala",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

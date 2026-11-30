@@ -26,6 +26,12 @@
     "lbl:bbox":"49.31048,36.61043,49.35048,36.65043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392655495356: \"1dd2edf3-5400-410d-acd5-3d33b4556e57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41088
+        "gn:id":41088,
+        "ovtr:id":"1dd2edf3-5400-410d-acd5-3d33b4556e57"
     },
     "wof:country":"IR",
     "wof:geomhash":"e592f5421b1b9256f8a93d7a1352b624",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343499621,
-    "wof:lastmodified":1566716303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valjak",
     "wof:parent_id":1108720315,
     "wof:placetype":"locality",

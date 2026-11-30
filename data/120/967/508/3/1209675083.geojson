@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5532,38.7667,47.5932,38.8067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320837576100: \"d02e4573-a05a-4d1d-bde8-c87ca1279ad6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731002
+        "gn:id":6731002,
+        "ovtr:id":"d02e4573-a05a-4d1d-bde8-c87ca1279ad6"
     },
     "wof:country":"IR",
     "wof:geomhash":"82b89ef4bdbdfe1d80f9a9b4d8c9e681",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209675083,
-    "wof:lastmodified":1566717953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandvalam",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

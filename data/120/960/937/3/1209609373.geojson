@@ -26,6 +26,12 @@
     "lbl:bbox":"55.15349,27.56285,55.19349,27.60285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341433270282: \"11fd93d1-9425-4353-8882-0d2d60790c6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598452
+        "gn:id":7598452,
+        "ovtr:id":"11fd93d1-9425-4353-8882-0d2d60790c6c"
     },
     "wof:country":"IR",
     "wof:geomhash":"442611c928736de9abf6c1b439f11a19",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209609373,
-    "wof:lastmodified":1566717964,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad-e Zad Mahmud",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

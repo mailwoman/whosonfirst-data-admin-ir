@@ -26,6 +26,12 @@
     "lbl:bbox":"56.44417,30.43611,56.48417,30.47611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850919352663: \"964cb8a8-626e-4c73-a8dc-8c4e64322828\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137120
+        "gn:id":137120,
+        "ovtr:id":"964cb8a8-626e-4c73-a8dc-8c4e64322828"
     },
     "wof:country":"IR",
     "wof:geomhash":"5287919455394968ded6f06fa7698a3a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343712061,
-    "wof:lastmodified":1566716291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davazdah Emam",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

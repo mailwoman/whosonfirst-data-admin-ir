@@ -26,6 +26,12 @@
     "lbl:bbox":"57.9028,29.0234,57.9428,29.0634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592413967423: \"624fecf0-5084-4ad7-aaa8-fd0fef73785b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400589
+        "gn:id":400589,
+        "ovtr:id":"624fecf0-5084-4ad7-aaa8-fd0fef73785b"
     },
     "wof:country":"IR",
     "wof:geomhash":"0c2cb8869f19882728cc4f8f21d5c002",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209662119,
-    "wof:lastmodified":1566717913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolestan",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

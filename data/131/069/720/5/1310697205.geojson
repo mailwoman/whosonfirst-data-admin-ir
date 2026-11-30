@@ -26,6 +26,12 @@
     "lbl:bbox":"49.71453,37.28159,49.75453,37.32159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764260907794: \"3c3e6260-fde8-4211-9ed8-39b77eaf325b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141249
+        "gn:id":141249,
+        "ovtr:id":"3c3e6260-fde8-4211-9ed8-39b77eaf325b"
     },
     "wof:country":"IR",
     "wof:geomhash":"d574009a901bca02637f8d59b204deaa",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310697205,
-    "wof:lastmodified":1566718947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Mahalleh-ye Barka Deh",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

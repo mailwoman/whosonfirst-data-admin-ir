@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2381,38.1052,48.2781,38.1452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545743303041: \"90f3623d-65bf-497f-a8d2-41b6ec7bcf5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37633,
+        "ovtr:id":"90f3623d-65bf-497f-a8d2-41b6ec7bcf5d",
         "wk:page":"Ziveh"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310461547,
-    "wof:lastmodified":1566718642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziveh",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

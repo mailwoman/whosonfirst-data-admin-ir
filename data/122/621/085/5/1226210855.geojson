@@ -26,6 +26,12 @@
     "lbl:bbox":"47.75068,33.41326,47.79068,33.45326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772908651799: \"c5fa7829-cd66-411f-885d-4fc25f86f467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8263380
+        "gn:id":8263380,
+        "ovtr:id":"c5fa7829-cd66-411f-885d-4fc25f86f467"
     },
     "wof:country":"IR",
     "wof:geomhash":"4bf6b70ee23a355168aac51589cbab99",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226210855,
-    "wof:lastmodified":1566720104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qar`alivand",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

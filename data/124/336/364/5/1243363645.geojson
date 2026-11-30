@@ -26,6 +26,12 @@
     "lbl:bbox":"61.06331,25.56061,61.10331,25.60061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936261354609: \"2ec2a7a6-eb5b-4fff-bb81-a14cab63e812\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113355
+        "gn:id":1113355,
+        "ovtr:id":"2ec2a7a6-eb5b-4fff-bb81-a14cab63e812"
     },
     "wof:country":"IR",
     "wof:geomhash":"b910888e33540a6cb2a863ed05446d5d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243363645,
-    "wof:lastmodified":1566719342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polgan",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

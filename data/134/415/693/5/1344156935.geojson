@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6574,30.8514,61.6974,30.8914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548045727602: \"fc7c0d70-5489-441f-8542-17f3979d2043\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677910
+        "gn:id":6677910,
+        "ovtr:id":"fc7c0d70-5489-441f-8542-17f3979d2043"
     },
     "wof:country":"IR",
     "wof:geomhash":"845a199775f08a193be337f25e075a67",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1344156935,
-    "wof:lastmodified":1566716166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maryan",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

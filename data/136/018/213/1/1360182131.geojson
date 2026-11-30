@@ -26,6 +26,12 @@
     "lbl:bbox":"49.51919,36.82114,49.55919,36.86114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888465030616: \"4076337a-0d3b-4739-88e4-0ecad18324f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7431953
+        "gn:id":7431953,
+        "ovtr:id":"4076337a-0d3b-4739-88e4-0ecad18324f1"
     },
     "wof:country":"IR",
     "wof:geomhash":"3664755c016f3a3588b6a027e2c9d5eb",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360182131,
-    "wof:lastmodified":1566719061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lafan Sara",
     "wof:parent_id":1108720361,
     "wof:placetype":"locality",

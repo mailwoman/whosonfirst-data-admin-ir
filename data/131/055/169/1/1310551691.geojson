@@ -26,6 +26,12 @@
     "lbl:bbox":"57.28036,28.17049,57.32036,28.21049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299494161955: \"b8348c5c-ed99-4897-9f7f-97019cbc0d84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":121332,
+        "ovtr:id":"b8348c5c-ed99-4897-9f7f-97019cbc0d84",
         "wk:page":"Pa_Sefid"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1310551691,
-    "wof:lastmodified":1566718753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa Sefid",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

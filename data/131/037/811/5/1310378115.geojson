@@ -27,6 +27,12 @@
     "lbl:bbox":"48.86333,31.63,48.90333,31.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564833803776: \"4de08d9a-56a4-46f1-9887-a73760bcc032\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141588,
+        "ovtr:id":"4de08d9a-56a4-46f1-9887-a73760bcc032",
         "wk:page":"Band-e_Qir"
     },
     "wof:concordances_alt":{
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1310378115,
-    "wof:lastmodified":1706239906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Band-e Qir",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

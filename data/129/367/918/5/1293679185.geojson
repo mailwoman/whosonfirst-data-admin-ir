@@ -26,6 +26,12 @@
     "lbl:bbox":"50.13073,37.21891,50.17073,37.25891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874204930646: \"deb0f5fb-d59d-4458-a048-82128e4d902c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7622092
+        "gn:id":7622092,
+        "ovtr:id":"deb0f5fb-d59d-4458-a048-82128e4d902c"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293679185,
-    "wof:lastmodified":1706239904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poshtaleh-ye Sarbargu Sara",
     "wof:parent_id":1108720183,
     "wof:placetype":"locality",

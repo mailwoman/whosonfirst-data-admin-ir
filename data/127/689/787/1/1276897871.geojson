@@ -26,6 +26,12 @@
     "lbl:bbox":"60.8196,25.4209,60.8596,25.4609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488596701741: \"79e37ce7-a638-46de-9fcb-66ba15792ea7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159326
+        "gn:id":1159326,
+        "ovtr:id":"79e37ce7-a638-46de-9fcb-66ba15792ea7"
     },
     "wof:country":"IR",
     "wof:geomhash":"b9197c927771648cfc9c015c960f6107",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276897871,
-    "wof:lastmodified":1566717208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vashnam-e Heydar",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

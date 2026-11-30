@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7863,33.4917,46.8263,33.5317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467858640057: \"a69615d9-8cea-40c5-b6e3-d45cc4efc599\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27338,
+        "ovtr:id":"a69615d9-8cea-40c5-b6e3-d45cc4efc599",
         "wk:page":"Sarab_Gur-e_Tuti"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1327451857,
-    "wof:lastmodified":1566715996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kur Tuti",
     "wof:parent_id":1108720453,
     "wof:placetype":"locality",

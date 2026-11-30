@@ -26,6 +26,12 @@
     "lbl:bbox":"52.58328,36.34108,52.62328,36.38108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254461197734: \"a20916f5-802e-45aa-bcc4-40d29a22fbe8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642010
+        "gn:id":7642010,
+        "ovtr:id":"a20916f5-802e-45aa-bcc4-40d29a22fbe8"
     },
     "wof:country":"IR",
     "wof:geomhash":"0f5430ac49a9c38cc917efdf331f6be6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276920213,
-    "wof:lastmodified":1566717312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefid Tur-e Sharqi",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

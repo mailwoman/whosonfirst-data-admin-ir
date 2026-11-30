@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1987,36.5911,47.2387,36.6311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533232112883: \"16204f62-4840-43ee-81f5-52637780bbc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122101,
+        "ovtr:id":"16204f62-4840-43ee-81f5-52637780bbc6",
         "wk:page":"Tazeh_Kand-e_Nosratabad"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1326939513,
-    "wof:lastmodified":1566715626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nosratabad",
     "wof:parent_id":1108720477,
     "wof:placetype":"locality",

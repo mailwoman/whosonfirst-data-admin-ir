@@ -26,6 +26,12 @@
     "lbl:bbox":"47.45377,36.46801,47.49377,36.50801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8537783924293: \"a3da829d-1c58-40bb-bc3b-4048024865d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11403752
+        "gn:id":11403752,
+        "ovtr:id":"a3da829d-1c58-40bb-bc3b-4048024865d4"
     },
     "wof:country":"IR",
     "wof:geomhash":"e0ac83945cb8cb8693d09fd2ecdf9e86",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343233997,
-    "wof:lastmodified":1566716273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Halab",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

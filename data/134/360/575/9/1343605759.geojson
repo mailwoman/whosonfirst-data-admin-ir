@@ -26,6 +26,12 @@
     "lbl:bbox":"51.97061,36.30717,52.01061,36.34717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628062161924: \"2cb4c509-c744-4a08-bbe4-b7a49ce54ca6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8220
+        "gn:id":8220,
+        "ovtr:id":"2cb4c509-c744-4a08-bbe4-b7a49ce54ca6"
     },
     "wof:country":"IR",
     "wof:geomhash":"554dbf41ead8dc4327e46ee1abc9bd28",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343605759,
-    "wof:lastmodified":1566716416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michka Khuni",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

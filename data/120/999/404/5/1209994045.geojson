@@ -26,6 +26,12 @@
     "lbl:bbox":"56.5407,27.4452,56.5807,27.4852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880493945826: \"e752a653-0b9e-4522-8c9b-53621e17e2a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654525
+        "gn:id":6654525,
+        "ovtr:id":"e752a653-0b9e-4522-8c9b-53621e17e2a7"
     },
     "wof:country":"IR",
     "wof:geomhash":"d10df84ee75b75a9dedfb0de82c22d71",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209994045,
-    "wof:lastmodified":1566717750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Gujian",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

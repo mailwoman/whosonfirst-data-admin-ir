@@ -26,6 +26,12 @@
     "lbl:bbox":"47.13528,34.63278,47.17528,34.67278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088982971443: \"417a798b-1d98-470b-a0ea-6ef6cdf8961a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -104,7 +110,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":137953
+        "gn:id":137953,
+        "ovtr:id":"417a798b-1d98-470b-a0ea-6ef6cdf8961a"
     },
     "wof:country":"IR",
     "wof:geomhash":"e8011be0031231a8da081c3b21935523",
@@ -118,7 +125,7 @@
         }
     ],
     "wof:id":1242944283,
-    "wof:lastmodified":1566719509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darab",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

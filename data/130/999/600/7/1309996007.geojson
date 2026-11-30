@@ -26,6 +26,12 @@
     "lbl:bbox":"49.51864,36.81656,49.55864,36.85656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332784308691: \"a3352ad8-05eb-4066-a68a-2e83f0d78cbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":10229,
+        "ovtr:id":"a3352ad8-05eb-4066-a68a-2e83f0d78cbb",
         "wk:page":"Khaseh_Kul"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1309996007,
-    "wof:lastmodified":1566719160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khas Kul",
     "wof:parent_id":1108720361,
     "wof:placetype":"locality",

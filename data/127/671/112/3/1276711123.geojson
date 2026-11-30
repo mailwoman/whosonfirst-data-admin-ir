@@ -26,6 +26,12 @@
     "lbl:bbox":"58.68287,28.94967,58.72287,28.98967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082445209957: \"19e0fee0-6d72-430b-a0da-d0c3f7d871bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9269975
+        "gn:id":9269975,
+        "ovtr:id":"19e0fee0-6d72-430b-a0da-d0c3f7d871bc"
     },
     "wof:country":"IR",
     "wof:geomhash":"82aec05794df51189d4d57a5467d71ab",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276711123,
-    "wof:lastmodified":1566717441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Za`imabad",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

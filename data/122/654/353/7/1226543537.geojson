@@ -27,6 +27,12 @@
     "lbl:bbox":"45.1432,36.5924,45.1832,36.6324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588800103631: \"d9ad7986-d564-405c-b247-b00dc65e9f7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3339
+        "gn:id":3339,
+        "ovtr:id":"d9ad7986-d564-405c-b247-b00dc65e9f7b"
     },
     "wof:country":"IR",
     "wof:geomhash":"5671d5734433257f97ac12acae553d87",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226543537,
-    "wof:lastmodified":1566720418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Tarash",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

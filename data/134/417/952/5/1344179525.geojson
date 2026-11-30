@@ -26,6 +26,12 @@
     "lbl:bbox":"50.8112,30.9695,50.8512,31.0095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216418502124: \"b2c332ba-b2c4-453b-9b0d-f6d8c9c9190a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45919
+        "gn:id":45919,
+        "ovtr:id":"b2c332ba-b2c4-453b-9b0d-f6d8c9c9190a"
     },
     "wof:country":"IR",
     "wof:geomhash":"7ffaf7252cbb9f24a1c8a783789f7d0a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344179525,
-    "wof:lastmodified":1566716443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Garmak",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

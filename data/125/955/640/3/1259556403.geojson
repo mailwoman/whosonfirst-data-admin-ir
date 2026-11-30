@@ -26,6 +26,12 @@
     "lbl:bbox":"50.04843,31.94664,50.08843,31.98664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021100575521: \"07c47464-7213-4962-8a9a-205fefa1ad43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7565862
+        "gn:id":7565862,
+        "ovtr:id":"07c47464-7213-4962-8a9a-205fefa1ad43"
     },
     "wof:country":"IR",
     "wof:geomhash":"a157c86a9d823fd03fb019a1185a2db7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259556403,
-    "wof:lastmodified":1566719873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Pas Chad",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

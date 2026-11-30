@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4108,30.0917,48.4508,30.1317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942931799842: \"10089252-9fed-45c9-b129-915fe1b20d71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":69242,
+        "ovtr:id":"10089252-9fed-45c9-b129-915fe1b20d71",
         "wk:page":"Abu_Direh"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1310670725,
-    "wof:lastmodified":1566718954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Direh",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

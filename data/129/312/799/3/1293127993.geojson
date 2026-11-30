@@ -26,6 +26,12 @@
     "lbl:bbox":"59.6911,32.2839,59.7311,32.3239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213991654452: \"86b2c2a8-4458-4de8-95f7-e74464f603b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126950,
+        "ovtr:id":"86b2c2a8-4458-4de8-95f7-e74464f603b0",
         "wk:page":"Kidosht"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293127993,
-    "wof:lastmodified":1566716785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keydasht",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

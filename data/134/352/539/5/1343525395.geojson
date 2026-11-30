@@ -26,6 +26,12 @@
     "lbl:bbox":"45.88,35.84667,45.92,35.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315215770130: \"bf819461-dce2-48e0-9389-2c36616958a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":435616
+        "gn:id":435616,
+        "ovtr:id":"bf819461-dce2-48e0-9389-2c36616958a0"
     },
     "wof:country":"IR",
     "wof:geomhash":"772f29dc9a75d19cceb3fee3f7d08f71",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343525395,
-    "wof:lastmodified":1566716112,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Asrabad",
     "wof:parent_id":1108719875,
     "wof:placetype":"locality",

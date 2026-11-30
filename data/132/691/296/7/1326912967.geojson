@@ -26,6 +26,12 @@
     "lbl:bbox":"49.35071,30.80818,49.39071,30.84818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144435953956: \"35dfa1c0-fbe0-41b0-912a-e37f7c4da037\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648055
+        "gn:id":6648055,
+        "ovtr:id":"35dfa1c0-fbe0-41b0-912a-e37f7c4da037"
     },
     "wof:country":"IR",
     "wof:geomhash":"7daf43a21910cc2ebf146c8498e2f3be",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326912967,
-    "wof:lastmodified":1566715917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abad Bayan",
     "wof:parent_id":1108720335,
     "wof:placetype":"locality",

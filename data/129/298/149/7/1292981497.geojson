@@ -26,6 +26,12 @@
     "lbl:bbox":"54.81044,27.21658,54.85044,27.25658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128635463053: \"7143c4c8-149b-4c28-af73-575de35208bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7596947
+        "gn:id":7596947,
+        "ovtr:id":"7143c4c8-149b-4c28-af73-575de35208bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"48175a382521c0989deee6bfd93ab18c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292981497,
-    "wof:lastmodified":1566716979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyyed Ahmad",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

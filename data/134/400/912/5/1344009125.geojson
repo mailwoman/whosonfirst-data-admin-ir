@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3271,33.4784,52.3671,33.5184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279614036842: \"94806d7e-4b20-4a5f-87b9-92c5435a2b1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6899836,
+        "ovtr:id":"94806d7e-4b20-4a5f-87b9-92c5435a2b1d",
         "wk:page":"Golzar-e_Mohammad"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344009125,
-    "wof:lastmodified":1566716211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golzar-e Mohammad",
     "wof:parent_id":1108719825,
     "wof:placetype":"locality",

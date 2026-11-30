@@ -26,6 +26,12 @@
     "lbl:bbox":"50.13551,37.28987,50.17551,37.32987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617725089710: \"4953e22d-e0b6-4e4c-b8ef-5e3798581dea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28724
+        "gn:id":28724,
+        "ovtr:id":"4953e22d-e0b6-4e4c-b8ef-5e3798581dea"
     },
     "wof:country":"IR",
     "wof:geomhash":"5ae8abdb977ed26f07395135d1ce9d10",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209805539,
-    "wof:lastmodified":1566718068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Mahalleh-ye Naser Kiadeh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

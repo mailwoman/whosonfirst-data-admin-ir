@@ -26,6 +26,12 @@
     "lbl:bbox":"47.523,33.494,47.563,33.534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457819022036: \"1bf1d4f3-ad3c-4705-b3d9-b1137ab446fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27305
+        "gn:id":27305,
+        "ovtr:id":"1bf1d4f3-ad3c-4705-b3d9-b1137ab446fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"81358c75891a83fc6b14f0a7cff56234",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276515709,
-    "wof:lastmodified":1566717266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komirmal Mir",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

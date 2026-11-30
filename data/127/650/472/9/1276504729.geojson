@@ -26,6 +26,12 @@
     "lbl:bbox":"47.74312,33.41328,47.78312,33.45328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847125723547: \"cff6ca47-e726-4ef8-afd4-c839e0147d2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138727
+        "gn:id":138727,
+        "ovtr:id":"cff6ca47-e726-4ef8-afd4-c839e0147d2e"
     },
     "wof:country":"IR",
     "wof:geomhash":"20615665550ff30eb1494c8cf813f29d",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276504729,
-    "wof:lastmodified":1566717345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chenar Domchehr",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

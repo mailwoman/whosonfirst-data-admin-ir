@@ -26,6 +26,12 @@
     "lbl:bbox":"52.87128,36.499,52.91128,36.539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051369197129: \"a308c503-ea90-4d24-a677-299045c82d87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385316
+        "gn:id":385316,
+        "ovtr:id":"a308c503-ea90-4d24-a677-299045c82d87"
     },
     "wof:country":"IR",
     "wof:geomhash":"e779ad87f7303ddbbbd0627d5afc3325",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344210631,
-    "wof:lastmodified":1566716439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zahed Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

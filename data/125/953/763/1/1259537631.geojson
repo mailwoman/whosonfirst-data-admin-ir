@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3975,39.199,47.4375,39.239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724812397349: \"43ccb77b-cc6d-4660-8eed-dc22fa6b1501\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689729
+        "gn:id":6689729,
+        "ovtr:id":"43ccb77b-cc6d-4660-8eed-dc22fa6b1501"
     },
     "wof:country":"IR",
     "wof:geomhash":"d74d319973ad77dd131d78f51f57a735",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259537631,
-    "wof:lastmodified":1566719814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akh Mat",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.2408,32.8847,60.2808,32.9247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174987758626: \"837a05cc-ef60-4a3c-8c9a-7be72b581f5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161896
+        "gn:id":1161896,
+        "ovtr:id":"837a05cc-ef60-4a3c-8c9a-7be72b581f5a"
     },
     "wof:country":"IR",
     "wof:geomhash":"5d8615c479ce3b90e59111049eb81ac0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193045911,
-    "wof:lastmodified":1566718279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Garm",
     "wof:parent_id":1108719943,
     "wof:placetype":"locality",

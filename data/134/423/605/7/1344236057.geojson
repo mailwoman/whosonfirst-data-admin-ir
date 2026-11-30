@@ -26,6 +26,12 @@
     "lbl:bbox":"45.93556,34.48056,45.97556,34.52056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893349081022: \"db07a70b-9f47-4abf-8481-bb2bcb87316c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25508
+        "gn:id":25508,
+        "ovtr:id":"db07a70b-9f47-4abf-8481-bb2bcb87316c"
     },
     "wof:country":"IR",
     "wof:geomhash":"7efe360b80508f28530f108beef2be94",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344236057,
-    "wof:lastmodified":1566716180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Sorkheh",
     "wof:parent_id":1108719933,
     "wof:placetype":"locality",

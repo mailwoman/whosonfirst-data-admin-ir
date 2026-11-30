@@ -26,6 +26,12 @@
     "lbl:bbox":"59.44675,32.71515,59.48675,32.75515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062030653089: \"a2e0b922-5586-479b-9578-5aefcc545d4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -87,7 +93,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":448303
+        "gn:id":448303,
+        "ovtr:id":"a2e0b922-5586-479b-9578-5aefcc545d4a"
     },
     "wof:country":"IR",
     "wof:geomhash":"5dbeb06c99277b6ddf53abb3cf056e39",
@@ -101,7 +108,7 @@
         }
     ],
     "wof:id":1243096435,
-    "wof:lastmodified":1636495434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bijar",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

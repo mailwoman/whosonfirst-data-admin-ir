@@ -26,6 +26,12 @@
     "lbl:bbox":"58.07197,26.89617,58.11197,26.93617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999702710494: \"14a5b97c-025a-4267-a2fa-3a54b0c2bc7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082734
+        "gn:id":7082734,
+        "ovtr:id":"14a5b97c-025a-4267-a2fa-3a54b0c2bc7c"
     },
     "wof:country":"IR",
     "wof:geomhash":"9a38d7848b17a4ba8c7ce7ad23c9294c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209053211,
-    "wof:lastmodified":1566718005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Kalat",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

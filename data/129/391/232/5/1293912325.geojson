@@ -26,6 +26,12 @@
     "lbl:bbox":"59.84028,36.66056,59.88028,36.70056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083330387744: \"89986315-ad42-43fe-9794-cfbb57687a29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127117
+        "gn:id":127117,
+        "ovtr:id":"89986315-ad42-43fe-9794-cfbb57687a29"
     },
     "wof:country":"IR",
     "wof:geomhash":"468481d0973f18bd03a168743f237bf6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293912325,
-    "wof:lastmodified":1566716630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowr-e Meyani",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

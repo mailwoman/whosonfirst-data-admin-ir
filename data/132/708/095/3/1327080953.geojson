@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8807,28.0366,57.9207,28.0766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311851489361: \"de5444cd-e413-4042-8197-fada01793e44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129624
+        "gn:id":129624,
+        "ovtr:id":"de5444cd-e413-4042-8197-fada01793e44"
     },
     "wof:country":"IR",
     "wof:geomhash":"b26fb69bd9d49c842b7cdd20ab7c44ce",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327080953,
-    "wof:lastmodified":1566715471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abuzarabad",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

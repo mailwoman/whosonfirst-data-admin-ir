@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4397,34.7834,46.4797,34.8234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472719025989: \"f9b99834-c98e-43a4-9946-e059b07fc366\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25297
+        "gn:id":25297,
+        "ovtr:id":"f9b99834-c98e-43a4-9946-e059b07fc366"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec6c83845c82c88580e3e96dd02fb45c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259369051,
-    "wof:lastmodified":1566719805,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Azizabad",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

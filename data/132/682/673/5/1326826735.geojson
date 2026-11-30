@@ -26,6 +26,12 @@
     "lbl:bbox":"49.6237,37.39455,49.6637,37.43455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739250262422: \"38ee4a28-0c69-4085-9546-6d53271382e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29207
+        "gn:id":29207,
+        "ovtr:id":"38ee4a28-0c69-4085-9546-6d53271382e5"
     },
     "wof:country":"IR",
     "wof:geomhash":"06898cc4e6ebab6bc29c60e72c96a4a4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326826735,
-    "wof:lastmodified":1566715793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poshtestan",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.53414,36.56222,52.57414,36.60222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110470839776: \"4eba88f1-790a-43ce-a6ab-bc256bb3e237\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11267
+        "gn:id":11267,
+        "ovtr:id":"4eba88f1-790a-43ce-a6ab-bc256bb3e237"
     },
     "wof:country":"IR",
     "wof:geomhash":"ac42483b04d102410228d2648f1ae96c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343701907,
-    "wof:lastmodified":1566716255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shari`at Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

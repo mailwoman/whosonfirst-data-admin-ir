@@ -26,6 +26,12 @@
     "lbl:bbox":"55.18187,36.90932,55.22187,36.94932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308270196255: \"23006d8c-af7a-4014-87ae-62eed563947b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39729
+        "gn:id":39729,
+        "ovtr:id":"23006d8c-af7a-4014-87ae-62eed563947b"
     },
     "wof:country":"IR",
     "wof:geomhash":"682b13961de71c60f2c7c26f9e9d602b",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209353397,
-    "wof:lastmodified":1566717930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viru",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

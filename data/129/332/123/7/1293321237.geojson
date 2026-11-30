@@ -26,6 +26,12 @@
     "lbl:bbox":"59.6404,33.07191,59.6804,33.11191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423988625259: \"10d602e9-ea58-4672-b69a-b2136278750a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134421
+        "gn:id":134421,
+        "ovtr:id":"10d602e9-ea58-4672-b69a-b2136278750a"
     },
     "wof:country":"IR",
     "wof:geomhash":"30c238c079d7c5ba24a60b1f73f7a364",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293321237,
-    "wof:lastmodified":1566716902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fur Khas",
     "wof:parent_id":1108719943,
     "wof:placetype":"locality",

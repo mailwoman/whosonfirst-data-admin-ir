@@ -26,6 +26,12 @@
     "lbl:bbox":"49.62913,35.58711,49.66913,35.62711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471139906583: \"05e46cc1-68d6-4d2d-b280-72bfeb0c6ca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119903,
+        "ovtr:id":"05e46cc1-68d6-4d2d-b280-72bfeb0c6ca9",
         "wk:page":"Qareh_Aghaj,_Qazvin"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1193184919,
-    "wof:lastmodified":1566718328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qar Aqaj",
     "wof:parent_id":1108719913,
     "wof:placetype":"locality",

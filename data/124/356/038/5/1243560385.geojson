@@ -26,6 +26,12 @@
     "lbl:bbox":"60.1461,26.0391,60.1861,26.0791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042878988988: \"9de51859-f96b-471d-bdac-b3f8a9f5018b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160108
+        "gn:id":1160108,
+        "ovtr:id":"9de51859-f96b-471d-bdac-b3f8a9f5018b"
     },
     "wof:country":"IR",
     "wof:geomhash":"a42346ee7f9ce026bb09514aba9f7dc8",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243560385,
-    "wof:lastmodified":1566719636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niku Jahan",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

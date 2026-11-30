@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9999,39.0458,48.0399,39.0858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978606529394: \"966b1b43-62a3-4bc5-a668-2a0886edcd57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388997
+        "gn:id":388997,
+        "ovtr:id":"966b1b43-62a3-4bc5-a668-2a0886edcd57"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e743b3b40131f4bef41bfb74b540d84",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360026935,
-    "wof:lastmodified":1566719126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bashirlu-ye Bala",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.75536,36.22211,58.79536,36.26211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362157316224: \"54ab3db3-2d3f-43b0-bce1-8a4d5f97a647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31687
+        "gn:id":31687,
+        "ovtr:id":"54ab3db3-2d3f-43b0-bce1-8a4d5f97a647"
     },
     "wof:country":"IR",
     "wof:geomhash":"c1d7c99a064940a4b6a59644beb92026",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327059055,
-    "wof:lastmodified":1566715754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Now Farub Raman",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

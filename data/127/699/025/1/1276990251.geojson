@@ -26,6 +26,12 @@
     "lbl:bbox":"44.7606,37.7264,44.8006,37.7664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880285467125: \"ceb7ecc5-0760-4dd4-86ed-2ac230d882c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":20948,
+        "ovtr:id":"ceb7ecc5-0760-4dd4-86ed-2ac230d882c3",
         "wk:page":"Sufi_Kani"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1276990251,
-    "wof:lastmodified":1566717511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sufi Kanun",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

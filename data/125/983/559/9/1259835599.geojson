@@ -26,6 +26,12 @@
     "lbl:bbox":"47.83623,33.15747,47.87623,33.19747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079635861727: \"0b6fad59-19d7-4b46-9796-dd85e9286f11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28494
+        "gn:id":28494,
+        "ovtr:id":"0b6fad59-19d7-4b46-9796-dd85e9286f11"
     },
     "wof:country":"IR",
     "wof:geomhash":"8f97c51ac8b87cc2ead9e7cca28c2a79",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259835599,
-    "wof:lastmodified":1566719882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bon Asheh",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

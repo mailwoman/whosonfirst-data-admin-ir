@@ -26,6 +26,12 @@
     "lbl:bbox":"48.77225,31.36489,48.81225,31.40489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307315571200: \"e1841793-7769-4e33-80ab-d8be4eba2278\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648631
+        "gn:id":6648631,
+        "ovtr:id":"e1841793-7769-4e33-80ab-d8be4eba2278"
     },
     "wof:country":"IR",
     "wof:geomhash":"2c7d5e91c49951e7335f654d4eb83743",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293662023,
-    "wof:lastmodified":1566716870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatt or Ravvas",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

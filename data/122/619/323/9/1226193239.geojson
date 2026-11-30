@@ -26,6 +26,12 @@
     "lbl:bbox":"52.2828,32.2527,52.3228,32.2927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840972404724: \"00a2d36d-3a5c-43eb-a7c0-1d4c6acad337\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418790,
+        "ovtr:id":"00a2d36d-3a5c-43eb-a7c0-1d4c6acad337",
         "wk:page":"Heydarabad,_Kuhpayeh"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226193239,
-    "wof:lastmodified":1566720109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heydarabad",
     "wof:parent_id":1108719977,
     "wof:placetype":"locality",

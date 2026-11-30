@@ -26,6 +26,12 @@
     "lbl:bbox":"50.35392,32.94016,50.39392,32.98016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389710118240: \"c8cdfeb5-db95-4124-90b8-bbd3e9e32df7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":122391,
+        "ovtr:id":"c8cdfeb5-db95-4124-90b8-bbd3e9e32df7",
         "wk:page":"Nemagerd"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327081523,
-    "wof:lastmodified":1566715469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nemagerd",
     "wof:parent_id":1108719993,
     "wof:placetype":"locality",

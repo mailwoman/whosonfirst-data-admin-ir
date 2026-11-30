@@ -26,6 +26,12 @@
     "lbl:bbox":"49.9448,31.43887,49.9848,31.47887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036308138424: \"afc64100-aaf7-433e-8487-a75db91c3be5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14960
+        "gn:id":14960,
+        "ovtr:id":"afc64100-aaf7-433e-8487-a75db91c3be5"
     },
     "wof:country":"IR",
     "wof:geomhash":"681251046bbcb9ba538c06e0f41a5bbf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310583931,
-    "wof:lastmodified":1566718958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karbala Qasem`ali",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

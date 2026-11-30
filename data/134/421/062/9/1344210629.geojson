@@ -26,6 +26,12 @@
     "lbl:bbox":"53.03336,35.98098,53.07336,36.02098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357815810063: \"6226baa6-2e7b-41ae-a3dc-de61aa628010\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7101390
+        "gn:id":7101390,
+        "ovtr:id":"6226baa6-2e7b-41ae-a3dc-de61aa628010"
     },
     "wof:country":"IR",
     "wof:geomhash":"9b80836886d854a60582d6f95ae12201",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344210629,
-    "wof:lastmodified":1566716439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Do Ab",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

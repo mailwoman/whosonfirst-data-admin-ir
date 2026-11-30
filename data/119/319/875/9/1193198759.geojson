@@ -26,6 +26,12 @@
     "lbl:bbox":"48.65062,37.01518,48.69062,37.05518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031728211551: \"bd8c1e1a-1e10-4b8c-a738-e486c4fe33bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128537,
+        "ovtr:id":"bd8c1e1a-1e10-4b8c-a738-e486c4fe33bc",
         "wk:page":"Kamar_Kuh"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1193198759,
-    "wof:lastmodified":1566718362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karmalim",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.30343,27.38261,54.34343,27.42261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210567613691: \"94226df1-22e3-4c6a-b427-eccecdb9f5f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140455,
+        "ovtr:id":"94226df1-22e3-4c6a-b427-eccecdb9f5f7",
         "wk:page":"Biseh"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1209094127,
-    "wof:lastmodified":1566717622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biseh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

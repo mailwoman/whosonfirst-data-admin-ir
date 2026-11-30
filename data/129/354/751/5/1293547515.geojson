@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0376,33.5762,48.0776,33.6162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057660651976: \"6223e26d-acae-4923-9152-78c21d2451bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123829
+        "gn:id":123829,
+        "ovtr:id":"6223e26d-acae-4923-9152-78c21d2451bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"d7e96e2e3de89ea6b748ea2f4aa7ccb4",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1293547515,
-    "wof:lastmodified":1566716645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirzavand",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

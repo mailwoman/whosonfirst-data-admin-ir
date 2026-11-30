@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0364,38.9891,47.0764,39.0291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134151701765: \"b8a57bda-95f4-4d53-8bce-5f3b4af1d620\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17517,
+        "ovtr:id":"b8a57bda-95f4-4d53-8bce-5f3b4af1d620",
         "wk:page":"Avarsin"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276285227,
-    "wof:lastmodified":1566717179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avarsin",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

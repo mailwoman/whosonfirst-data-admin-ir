@@ -26,6 +26,12 @@
     "lbl:bbox":"52.50922,36.39339,52.54922,36.43339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179977639535: \"cc55ea59-504a-470f-b198-103b6e955c4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11748,
+        "ovtr:id":"cc55ea59-504a-470f-b198-103b6e955c4d",
         "wk:page":"Bala_Bazyar"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293737335,
-    "wof:lastmodified":1566717043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Baziar",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

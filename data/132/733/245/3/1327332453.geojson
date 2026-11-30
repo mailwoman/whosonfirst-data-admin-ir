@@ -26,6 +26,12 @@
     "lbl:bbox":"50.58255,31.2729,50.62255,31.3129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845710583412: \"01a18410-8dde-4871-85c2-8db60f64b4c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124191
+        "gn:id":124191,
+        "ovtr:id":"01a18410-8dde-4871-85c2-8db60f64b4c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"edc6477fcf47fabd074c0cdb3dd3fd4b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327332453,
-    "wof:lastmodified":1566715767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meydan",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

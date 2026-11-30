@@ -26,6 +26,12 @@
     "lbl:bbox":"46.2941,37.1633,46.3341,37.2033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799593980103: \"b968af56-f520-42d5-8dbb-5becb0a4a069\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":18209,
+        "ovtr:id":"b968af56-f520-42d5-8dbb-5becb0a4a069",
         "wk:page":"Aghcheh_Mashhad-e_Char_Dowli"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1326583779,
-    "wof:lastmodified":1566715610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghcheh Mashhad-e Chahar Dowli",
     "wof:parent_id":1108720207,
     "wof:placetype":"locality",

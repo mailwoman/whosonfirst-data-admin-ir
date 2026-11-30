@@ -26,6 +26,12 @@
     "lbl:bbox":"56.87703,33.5074,56.91703,33.5474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476588931317: \"1fe2d164-7697-4fef-aac3-cf66b5a5bf97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":136589,
+        "ovtr:id":"1fe2d164-7697-4fef-aac3-cf66b5a5bf97",
         "wk:page":"Dehnow-ye_Fatemeh_Barat"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226293985,
-    "wof:lastmodified":1566720148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehnow-ye Fatemeh Barat",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

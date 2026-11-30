@@ -26,6 +26,12 @@
     "lbl:bbox":"55.4584,30.2407,55.4984,30.2807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699130731984: \"d52b2573-b306-4fe2-b391-f89dc02f28fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121490
+        "gn:id":121490,
+        "ovtr:id":"d52b2573-b306-4fe2-b391-f89dc02f28fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"684852470e1a124f297a444a5f5a8109",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309966975,
-    "wof:lastmodified":1566719143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa Qal`eh",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

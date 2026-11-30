@@ -26,6 +26,12 @@
     "lbl:bbox":"51.9284,27.8895,51.9684,27.9295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782295447747: \"cdac2cf9-51ac-4619-912d-7dacf2beb35f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":112706,
+        "ovtr:id":"cdac2cf9-51ac-4619-912d-7dacf2beb35f",
         "wk:page":"Tal-e_Reis"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1243321971,
-    "wof:lastmodified":1566719632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tal-e Re'isi",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

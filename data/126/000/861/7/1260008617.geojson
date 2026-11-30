@@ -26,6 +26,12 @@
     "lbl:bbox":"61.1598,35.6011,61.1998,35.6411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236448391829: \"7e3d44df-c70f-41e4-9cb8-f17a1e2e64e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112829,
+        "ovtr:id":"7e3d44df-c70f-41e4-9cb8-f17a1e2e64e3",
         "wk:page":"Kalateh-ye_Baqi_Khan"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260008617,
-    "wof:lastmodified":1566718444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Baghi Khan",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

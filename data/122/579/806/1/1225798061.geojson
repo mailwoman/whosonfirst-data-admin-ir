@@ -26,6 +26,12 @@
     "lbl:bbox":"48.76851,36.70917,48.80851,36.74917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832225387545: \"8704f423-46f1-40f9-bb86-18d062f13191\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127952,
+        "ovtr:id":"8704f423-46f1-40f9-bb86-18d062f13191",
         "wk:page":"Sulichay"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1225798061,
-    "wof:lastmodified":1566720462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sulu Chay",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

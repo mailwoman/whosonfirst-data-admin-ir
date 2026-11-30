@@ -26,6 +26,12 @@
     "lbl:bbox":"51.17362,31.29076,51.21362,31.33076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200513607868: \"647ea35f-cac3-4a8a-8cde-a328cdaded3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136774
+        "gn:id":136774,
+        "ovtr:id":"647ea35f-cac3-4a8a-8cde-a328cdaded3f"
     },
     "wof:country":"IR",
     "wof:geomhash":"84eb3cb353680df1df50924e30c51664",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243370679,
-    "wof:lastmodified":1566719380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Golabi",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

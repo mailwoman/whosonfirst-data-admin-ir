@@ -26,6 +26,12 @@
     "lbl:bbox":"47.073,38.4959,47.113,38.5359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591299771550: \"93eb2764-620d-42dd-81ff-e7a88e04031a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35602,
+        "ovtr:id":"93eb2764-620d-42dd-81ff-e7a88e04031a",
         "wk:page":"Pesteh_Beyglu"
     },
     "wof:country":"IR",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1360026613,
-    "wof:lastmodified":1566719127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pesteh Beyg",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

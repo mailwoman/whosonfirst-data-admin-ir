@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7662,38.8748,46.8062,38.9148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592701854430: \"0cd3a216-4393-4617-a1c5-a295dbd4ea7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13682,
+        "ovtr:id":"0cd3a216-4393-4617-a1c5-a295dbd4ea7f",
         "wk:page":"Ayenehlu"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226287797,
-    "wof:lastmodified":1566720096,
+    "wof:lastmodified":1796066469,
     "wof:name":"A'inehlu",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.93,39.48,47.97,39.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390165434668: \"cb5b8ade-bae3-40b9-878f-29d707f5241b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17256,
+        "ovtr:id":"cb5b8ade-bae3-40b9-878f-29d707f5241b",
         "wk:page":"Qeshlaq_Amir_Khanlu-ye_Pol-e_Rahman"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326671409,
-    "wof:lastmodified":1566715622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq Amir Khanlu-ye Pol-e Rahman",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

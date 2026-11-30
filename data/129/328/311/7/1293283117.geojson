@@ -26,6 +26,12 @@
     "lbl:bbox":"53.6163,28.9741,53.6563,29.0141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924842030517: \"ac5a5adc-ecae-42b9-8644-53db1b6c67a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6680886,
+        "ovtr:id":"ac5a5adc-ecae-42b9-8644-53db1b6c67a0",
         "wk:page":"Akbarabad-e_Sardasht"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1293283117,
-    "wof:lastmodified":1566717062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akbarabad-e Sardasht",
     "wof:parent_id":1108720003,
     "wof:placetype":"locality",

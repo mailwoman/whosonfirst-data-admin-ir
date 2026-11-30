@@ -26,6 +26,12 @@
     "lbl:bbox":"55.2777,30.3846,55.3177,30.4246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763451877409: \"cc3d52d2-f611-4380-8495-12e81a406837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":49293
+        "gn:id":49293,
+        "ovtr:id":"cc3d52d2-f611-4380-8495-12e81a406837"
     },
     "wof:country":"IR",
     "wof:geomhash":"59dda1b4d25729f2ac5233c41a127b5f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309752723,
-    "wof:lastmodified":1566719293,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Gerdu",
     "wof:parent_id":1108720433,
     "wof:placetype":"locality",

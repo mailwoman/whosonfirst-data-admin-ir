@@ -26,6 +26,12 @@
     "lbl:bbox":"56.93994,30.51439,56.97994,30.55439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363424376984: \"901b6540-50d9-42e7-b732-9c2e8428136a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":117249,
+        "ovtr:id":"901b6540-50d9-42e7-b732-9c2e8428136a",
         "wk:page":"Sar_Asiab-e_Shesh"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226203411,
-    "wof:lastmodified":1566720144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Asiab-e Shesh",
     "wof:parent_id":1108720115,
     "wof:placetype":"locality",

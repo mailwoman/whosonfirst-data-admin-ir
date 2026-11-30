@@ -26,6 +26,12 @@
     "lbl:bbox":"57.1969,27.61,57.2369,27.65",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100011610763: \"d61d234e-e30b-41e9-ba1b-e5fa57bbfbc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114425,
+        "ovtr:id":"d61d234e-e30b-41e9-ba1b-e5fa57bbfbc6",
         "wk:page":"Siah_Moghan-e_Bala"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209083785,
-    "wof:lastmodified":1566717713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siah Moghan-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

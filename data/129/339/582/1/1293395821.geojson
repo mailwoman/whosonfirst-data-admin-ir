@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6258,31.2684,61.6658,31.3084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296204025618: \"50d1229b-019b-49fd-aefa-25eeedb359b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651545
+        "gn:id":6651545,
+        "ovtr:id":"50d1229b-019b-49fd-aefa-25eeedb359b6"
     },
     "wof:country":"IR",
     "wof:geomhash":"7ce45b42c9c7c21f2227fc3b4450f751",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293395821,
-    "wof:lastmodified":1566716679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karakh Shah Jan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

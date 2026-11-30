@@ -26,6 +26,12 @@
     "lbl:bbox":"52.63222,36.59865,52.67222,36.63865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021432097244: \"1206464d-acbd-4eaf-a7f1-52d824ec16ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1716
+        "gn:id":1716,
+        "ovtr:id":"1206464d-acbd-4eaf-a7f1-52d824ec16ab"
     },
     "wof:country":"IR",
     "wof:geomhash":"9868025df4a1d8c5f94f3518bbd9f59c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209259007,
-    "wof:lastmodified":1566717871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`id Kola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

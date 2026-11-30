@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3269,36.9741,46.3669,37.0141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392083043516: \"0387d1d8-288c-4aaa-91f2-83af24eb4731\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6709929
+        "gn:id":6709929,
+        "ovtr:id":"0387d1d8-288c-4aaa-91f2-83af24eb4731"
     },
     "wof:country":"IR",
     "wof:geomhash":"9e98bdfb3032e2d5ad8f745cf85d91a3",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1293004239,
-    "wof:lastmodified":1566716614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamid",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

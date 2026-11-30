@@ -26,6 +26,12 @@
     "lbl:bbox":"52.75416,35.98553,52.79416,36.02553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427804192117: \"60e865f8-ffb1-4ae4-a8de-452617f20fd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385282
+        "gn:id":385282,
+        "ovtr:id":"60e865f8-ffb1-4ae4-a8de-452617f20fd1"
     },
     "wof:country":"IR",
     "wof:geomhash":"ecd595dc0ddec2b5269365a4d2807da2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310345583,
-    "wof:lastmodified":1566718913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baranganan",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

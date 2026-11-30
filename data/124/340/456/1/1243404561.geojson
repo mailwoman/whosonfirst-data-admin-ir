@@ -26,6 +26,12 @@
     "lbl:bbox":"55.7973,28.9491,55.8373,28.9891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413658724448: \"a4176afc-9cd9-4850-8eb6-1a2e0db96a75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45126
+        "gn:id":45126,
+        "ovtr:id":"a4176afc-9cd9-4850-8eb6-1a2e0db96a75"
     },
     "wof:country":"IR",
     "wof:geomhash":"045c722fee3d0deb11e4a6dcc2902c06",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243404561,
-    "wof:lastmodified":1566719592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Javadiyeh",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

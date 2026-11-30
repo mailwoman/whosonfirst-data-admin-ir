@@ -26,6 +26,12 @@
     "lbl:bbox":"51.29444,36.66615,51.33444,36.70615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195426488797: \"3e8ff594-7380-4e20-9542-c42d13f76f4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7987
+        "gn:id":7987,
+        "ovtr:id":"3e8ff594-7380-4e20-9542-c42d13f76f4f"
     },
     "wof:country":"IR",
     "wof:geomhash":"063d9bd78fbc0ff7c0d6863c66b0c048",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209259001,
-    "wof:lastmodified":1566717871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kia Kola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

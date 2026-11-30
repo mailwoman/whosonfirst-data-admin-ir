@@ -26,6 +26,12 @@
     "lbl:bbox":"55.45556,37.34544,55.49556,37.38544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379295787509: \"ed088f7e-b060-4978-9dd1-a5b84dae4ed3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11169230,
+        "ovtr:id":"ed088f7e-b060-4978-9dd1-a5b84dae4ed3",
         "wk:page":"Khambarabad,_Galikash"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1360024165,
-    "wof:lastmodified":1566719129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khambarabad",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

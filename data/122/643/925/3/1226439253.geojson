@@ -26,6 +26,12 @@
     "lbl:bbox":"50.10047,37.09663,50.14047,37.13663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445028007190: \"db319011-4cae-40b7-b56e-8343a83e2a25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7622077
+        "gn:id":7622077,
+        "ovtr:id":"db319011-4cae-40b7-b56e-8343a83e2a25"
     },
     "wof:country":"IR",
     "wof:geomhash":"422050721b803f1d7988fe28af6da880",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226439253,
-    "wof:lastmodified":1566720082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lisheh Posht",
     "wof:parent_id":1108720183,
     "wof:placetype":"locality",

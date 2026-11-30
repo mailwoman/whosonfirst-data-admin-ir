@@ -26,6 +26,12 @@
     "lbl:bbox":"50.47112,31.00294,50.51112,31.04294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696944360567: \"7a1ecfe4-7b9a-41c0-8066-ff65dd4f9977\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14578
+        "gn:id":14578,
+        "ovtr:id":"7a1ecfe4-7b9a-41c0-8066-ff65dd4f9977"
     },
     "wof:country":"IR",
     "wof:geomhash":"25fd2ec768ffc7d5f2675d47eb6f704c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293222981,
-    "wof:lastmodified":1566716846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boneh `Ali Alyari",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

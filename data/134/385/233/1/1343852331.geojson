@@ -26,6 +26,12 @@
     "lbl:bbox":"52.9028,29.9706,52.9428,30.0106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176664195857: \"205b7f5c-78ce-44bc-8701-a1e9fc589342\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132371
+        "gn:id":132371,
+        "ovtr:id":"205b7f5c-78ce-44bc-8701-a1e9fc589342"
     },
     "wof:country":"IR",
     "wof:geomhash":"3081298a5de4454d16fdcd0a17259d92",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343852331,
-    "wof:lastmodified":1566716280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haji Abad Khafrak",
     "wof:parent_id":1108720223,
     "wof:placetype":"locality",

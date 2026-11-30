@@ -26,6 +26,12 @@
     "lbl:bbox":"52.2449,27.8576,52.2849,27.8976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907213595298: \"9a8fcd0d-7f92-4a13-9eb7-c45c1c5d3a0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131199,
+        "ovtr:id":"9a8fcd0d-7f92-4a13-9eb7-c45c1c5d3a0b",
         "wk:page":"Hoseynabad,_Riz"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293852677,
-    "wof:lastmodified":1566716792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108720075,
     "wof:placetype":"locality",

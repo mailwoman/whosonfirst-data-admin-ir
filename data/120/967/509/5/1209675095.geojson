@@ -26,6 +26,12 @@
     "lbl:bbox":"47.63006,38.88442,47.67006,38.92442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390459512694: \"934e30e3-5047-495e-bab6-9875f8e59fd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13251,
+        "ovtr:id":"934e30e3-5047-495e-bab6-9875f8e59fd4",
         "wk:page":"Kalim_Bolagh"
     },
     "wof:country":"IR",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209675095,
-    "wof:lastmodified":1566717954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galin Bolaghi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

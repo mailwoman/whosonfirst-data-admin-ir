@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2424,28.0959,57.2824,28.1359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858498042314: \"33beb545-6792-4430-920b-6043aff8ace3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":46346
+        "gn:id":46346,
+        "ovtr:id":"33beb545-6792-4430-920b-6043aff8ace3"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b84db205ff38d7d86c2dfa58549567b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209161137,
-    "wof:lastmodified":1566718028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh-e Melli",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

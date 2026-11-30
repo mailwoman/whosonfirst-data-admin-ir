@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9682,38.7255,45.0082,38.7655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355310927301: \"fbe84904-bf82-41f7-ae37-eeac1bff2fbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40531
+        "gn:id":40531,
+        "ovtr:id":"fbe84904-bf82-41f7-ae37-eeac1bff2fbb"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d75c21cd9411880ca55e0c7b49fa0f5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276983915,
-    "wof:lastmodified":1566717570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ja`farabad",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.45828,31.57792,51.49828,31.61792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854918938562: \"5136339e-9037-4d31-a7cd-7cb338dc2931\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7510056,
+        "ovtr:id":"5136339e-9037-4d31-a7cd-7cb338dc2931",
         "wk:page":"Nurabad,_Semirom"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293151701,
-    "wof:lastmodified":1566716783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nurabad-e Qermezi",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

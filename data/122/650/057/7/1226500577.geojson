@@ -26,6 +26,12 @@
     "lbl:bbox":"48.57166,33.36426,48.61166,33.40426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232489576025: \"6ab9d43a-284a-498a-a92b-ba1362d38711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116302
+        "gn:id":116302,
+        "ovtr:id":"6ab9d43a-284a-498a-a92b-ba1362d38711"
     },
     "wof:country":"IR",
     "wof:geomhash":"5d9e3f4ed8e84e2d4c0ff216a0c14e28",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226500577,
-    "wof:lastmodified":1566720233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyfabad",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

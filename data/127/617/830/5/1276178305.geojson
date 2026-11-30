@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6777,37.6137,46.7177,37.6537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663971482824: \"d7631b86-b295-4057-8fb5-94da737621ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22442
+        "gn:id":22442,
+        "ovtr:id":"d7631b86-b295-4057-8fb5-94da737621ce"
     },
     "wof:country":"IR",
     "wof:geomhash":"4443ccf93eb25d32b590f9888085a6cb",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276178305,
-    "wof:lastmodified":1566717187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qareh Chay-e Hajj`ali",
     "wof:parent_id":1108719907,
     "wof:placetype":"locality",

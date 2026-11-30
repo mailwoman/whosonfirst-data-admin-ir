@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4915,30.1725,48.5315,30.2125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213215460351: \"7a07e2db-bf72-4ec1-a964-abadc845f816\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142565
+        "gn:id":142565,
+        "ovtr:id":"7a07e2db-bf72-4ec1-a964-abadc845f816"
     },
     "wof:country":"IR",
     "wof:geomhash":"eb152640ce757d3aca0d7d547433fcf2",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1193107073,
-    "wof:lastmodified":1566718358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tongeh-ye Seh",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

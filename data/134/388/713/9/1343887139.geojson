@@ -26,6 +26,12 @@
     "lbl:bbox":"56.3334,37.8139,56.3734,37.8539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585478425592: \"2f2f7057-d5c9-49c4-9c0d-c975c3af9921\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9527
+        "gn:id":9527,
+        "ovtr:id":"2f2f7057-d5c9-49c4-9c0d-c975c3af9921"
     },
     "wof:country":"IR",
     "wof:geomhash":"05e22430c29281c21d0f943c5cf3aca7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343887139,
-    "wof:lastmodified":1566716576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Qorban",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.57643,32.88557,49.61643,32.92557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688893493726: \"2266bb83-6bd1-4099-893a-2a4f696b5bbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116846
+        "gn:id":116846,
+        "ovtr:id":"2266bb83-6bd1-4099-893a-2a4f696b5bbf"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b6cbbee6228823c0464351518bf9490",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242736015,
-    "wof:lastmodified":1566719435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Qal`eh-ye Sofla",
     "wof:parent_id":1108719803,
     "wof:placetype":"locality",

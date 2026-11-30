@@ -26,6 +26,12 @@
     "lbl:bbox":"56.1043,26.8255,56.1443,26.8655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684900700092: \"a4e235b2-8f3f-412d-b758-e2e3121433da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":142024,
+        "ovtr:id":"a4e235b2-8f3f-412d-b758-e2e3121433da",
         "wk:page":"Riku,_Hormozgan"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259661269,
-    "wof:lastmodified":1566719951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rigu",
     "wof:parent_id":1108720317,
     "wof:placetype":"locality",

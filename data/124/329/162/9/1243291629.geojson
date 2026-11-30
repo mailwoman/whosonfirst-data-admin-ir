@@ -26,6 +26,12 @@
     "lbl:bbox":"60.05921,31.29058,60.09921,31.33058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618094693767: \"09f8d26e-136c-4dcd-b484-5a2b4bc54c6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1161262,
+        "ovtr:id":"09f8d26e-136c-4dcd-b484-5a2b4bc54c6e",
         "wk:page":"Estand"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243291629,
-    "wof:lastmodified":1566719764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Istin",
     "wof:parent_id":1108720259,
     "wof:placetype":"locality",

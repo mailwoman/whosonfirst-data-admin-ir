@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5676,39.3397,47.6076,39.3797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216427000544: \"0f7f60e0-607e-49d3-a3c1-6efe5415003e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,7 +94,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17427
+        "gn:id":17427,
+        "ovtr:id":"0f7f60e0-607e-49d3-a3c1-6efe5415003e"
     },
     "wof:country":"IR",
     "wof:geomhash":"34a466119f0b3ba98035960537e7904d",
@@ -99,7 +106,7 @@
         }
     ],
     "wof:id":1209155995,
-    "wof:lastmodified":1566717805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalu",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

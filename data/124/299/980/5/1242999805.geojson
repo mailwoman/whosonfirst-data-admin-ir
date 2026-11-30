@@ -26,6 +26,12 @@
     "lbl:bbox":"59.5278,32.76211,59.5678,32.80211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202544513310: \"0c4f469b-b0cf-40d5-9e71-72e8998cc22c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":21588,
+        "ovtr:id":"0c4f469b-b0cf-40d5-9e71-72e8998cc22c",
         "wk:page":"Kalateh-ye_Boshgazi"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1242999805,
-    "wof:lastmodified":1566719746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Boshgazi",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64374,36.36729,52.68374,36.40729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501528852398: \"8db54820-36ec-4cd7-acdb-770f9b67fc62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11503
+        "gn:id":11503,
+        "ovtr:id":"8db54820-36ec-4cd7-acdb-770f9b67fc62"
     },
     "wof:country":"IR",
     "wof:geomhash":"d9a3673b7dbf3e4d2cadbb0378418b65",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327378337,
-    "wof:lastmodified":1566715479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kord Mahalleh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

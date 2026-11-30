@@ -26,6 +26,12 @@
     "lbl:bbox":"49.99469,37.05949,50.03469,37.09949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398234855259: \"d97009af-4669-4269-a331-58f7548bd042\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28787
+        "gn:id":28787,
+        "ovtr:id":"d97009af-4669-4269-a331-58f7548bd042"
     },
     "wof:country":"IR",
     "wof:geomhash":"81ab832f96793e8cf0d3dbbe88be25da",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327124371,
-    "wof:lastmodified":1566715711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salarjan Lotf `Ali Gavar",
     "wof:parent_id":1108720183,
     "wof:placetype":"locality",

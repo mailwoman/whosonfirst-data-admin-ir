@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5113,34.3938,46.5513,34.4338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443213042487: \"664709e4-14ea-434f-807a-219dca375bbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118067
+        "gn:id":118067,
+        "ovtr:id":"664709e4-14ea-434f-807a-219dca375bbb"
     },
     "wof:country":"IR",
     "wof:geomhash":"a85490cb7469af94ea98274253cc24b1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259850845,
-    "wof:lastmodified":1566719920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabz `Ali Khan",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

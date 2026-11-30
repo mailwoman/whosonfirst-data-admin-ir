@@ -26,6 +26,12 @@
     "lbl:bbox":"50.33497,31.35627,50.37497,31.39627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070330348564: \"76ad0d2c-9a53-43f7-bcdb-d59a0a2d8822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125670
+        "gn:id":125670,
+        "ovtr:id":"76ad0d2c-9a53-43f7-bcdb-d59a0a2d8822"
     },
     "wof:country":"IR",
     "wof:geomhash":"0d9295e6d977ae0c1f0aaab6f6bb2ab6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225942999,
-    "wof:lastmodified":1566720056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tang La",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

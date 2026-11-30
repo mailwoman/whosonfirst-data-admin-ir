@@ -26,6 +26,12 @@
     "lbl:bbox":"48.22956,37.03801,48.26956,37.07801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140464210887: \"1aeea95b-d297-4650-b9b3-9d0450819e95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141926,
+        "ovtr:id":"1aeea95b-d297-4650-b9b3-9d0450819e95",
         "wk:page":"Bahram_Beyk"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209257629,
-    "wof:lastmodified":1566717872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahram Beyg",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

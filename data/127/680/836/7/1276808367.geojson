@@ -26,6 +26,12 @@
     "lbl:bbox":"48.9476,34.3844,48.9876,34.4244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558747060920: \"1861baa5-22c3-4ac4-9efd-c4a8656ecf3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115358
+        "gn:id":115358,
+        "ovtr:id":"1861baa5-22c3-4ac4-9efd-c4a8656ecf3f"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276808367,
-    "wof:lastmodified":1706239901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamar Ab",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

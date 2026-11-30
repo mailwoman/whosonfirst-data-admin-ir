@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1497,30.7032,50.1897,30.7432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356025634016: \"82eff5d6-f441-47d6-b27c-1e7ea7e4c216\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136032
+        "gn:id":136032,
+        "ovtr:id":"82eff5d6-f441-47d6-b27c-1e7ea7e4c216"
     },
     "wof:country":"IR",
     "wof:geomhash":"5960303e49a8bf0edb03cb703130fbc9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310583941,
-    "wof:lastmodified":1566718958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Do Dangeh-ye Kuchek",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

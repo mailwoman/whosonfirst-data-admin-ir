@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8312,36.9407,46.8712,36.9807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083178479427: \"b5054aaf-e6bb-496c-9f92-0e852413a774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":26872,
+        "ovtr:id":"b5054aaf-e6bb-496c-9f92-0e852413a774",
         "wk:page":"Guy_Dash"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1260225839,
-    "wof:lastmodified":1566718424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guy Dash",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.78322,36.83035,50.82322,36.87035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247896050533: \"f4baefab-1416-41b0-84c2-aa9e6c093133\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114242
+        "gn:id":114242,
+        "ovtr:id":"f4baefab-1416-41b0-84c2-aa9e6c093133"
     },
     "wof:country":"IR",
     "wof:geomhash":"4a4ae0d79846f0966ac47fb5a33f17f5",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226482415,
-    "wof:lastmodified":1566720369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirud",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

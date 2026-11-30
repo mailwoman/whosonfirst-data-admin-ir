@@ -26,6 +26,12 @@
     "lbl:bbox":"60.07412,26.77506,60.11412,26.81506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559839326616: \"57412b29-14dd-4f2f-b113-21ba1b40b117\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114759
+        "gn:id":1114759,
+        "ovtr:id":"57412b29-14dd-4f2f-b113-21ba1b40b117"
     },
     "wof:country":"IR",
     "wof:geomhash":"50aaae98fe5cb864e86ff9216e458f98",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327035725,
-    "wof:lastmodified":1566715782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hapuram",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

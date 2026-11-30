@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6383,33.6225,48.6783,33.6625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003217032141: \"c5f97023-6fac-4baf-af0b-fe81efa803b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127396
+        "gn:id":127396,
+        "ovtr:id":"c5f97023-6fac-4baf-af0b-fe81efa803b3"
     },
     "wof:country":"IR",
     "wof:geomhash":"a2fe9dac35701d6969f7e13a4bf6f02d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242746521,
-    "wof:lastmodified":1566719427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khomsianeh Maziar",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

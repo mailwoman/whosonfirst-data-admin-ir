@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1486,33.6469,47.1886,33.6869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253179215629: \"17e3f1cc-4044-4932-a101-4624a8a68b23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28266
+        "gn:id":28266,
+        "ovtr:id":"17e3f1cc-4044-4932-a101-4624a8a68b23"
     },
     "wof:country":"IR",
     "wof:geomhash":"3feefe6b20e1453ddb7d59db86578c0d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1193236465,
-    "wof:lastmodified":1566718239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gumeleh",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

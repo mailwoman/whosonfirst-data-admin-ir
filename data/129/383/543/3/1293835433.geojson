@@ -26,6 +26,12 @@
     "lbl:bbox":"55.85184,37.56298,55.89184,37.60298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360403760742: \"864dfa94-64ce-4956-8c2d-97a76707777a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9431,
+        "ovtr:id":"864dfa94-64ce-4956-8c2d-97a76707777a",
         "wk:page":"Yel_Cheshmeh-ye_Olya"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1293835433,
-    "wof:lastmodified":1566716746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yel Cheshmeh-ye `Olya",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

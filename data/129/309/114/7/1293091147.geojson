@@ -26,6 +26,12 @@
     "lbl:bbox":"48.71341,37.56055,48.75341,37.60055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653695684562: \"ec9da0fc-9606-499c-b0aa-45c3828b99fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":69239
+        "gn:id":69239,
+        "ovtr:id":"ec9da0fc-9606-499c-b0aa-45c3828b99fd"
     },
     "wof:country":"IR",
     "wof:geomhash":"c78ae8df73324e90470d28cf7185375d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293091147,
-    "wof:lastmodified":1566716625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anladi",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

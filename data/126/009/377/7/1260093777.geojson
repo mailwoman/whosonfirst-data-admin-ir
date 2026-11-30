@@ -27,6 +27,12 @@
     "lbl:bbox":"45.7982,36.2245,45.8382,36.2645",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354371066642: \"18bd0ebc-4f3e-4ccf-8956-358eec41c191\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3448,
+        "ovtr:id":"18bd0ebc-4f3e-4ccf-8956-358eec41c191",
         "wk:page":"Sard_Kuhestan"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1260093777,
-    "wof:lastmodified":1566718451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sard Kuhestan",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

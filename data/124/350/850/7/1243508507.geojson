@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6987,37.2747,46.7387,37.3147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336309744976: \"a6e5278e-bac9-451b-a94a-c9aa0973e5f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22560,
+        "ovtr:id":"a6e5278e-bac9-451b-a94a-c9aa0973e5f1",
         "wk:page":"Meshkabad-e_Qadim"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243508507,
-    "wof:lastmodified":1566719619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meshgabad-e Qadim",
     "wof:parent_id":1108720055,
     "wof:placetype":"locality",

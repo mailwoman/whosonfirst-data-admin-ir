@@ -26,6 +26,12 @@
     "lbl:bbox":"52.97473,36.15571,53.01473,36.19571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385550018354: \"eb0c7616-b91f-4c1f-87ad-e4695b33c726\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11822
+        "gn:id":11822,
+        "ovtr:id":"eb0c7616-b91f-4c1f-87ad-e4695b33c726"
     },
     "wof:country":"IR",
     "wof:geomhash":"414a210135fe10656d9ae14a5fdcb0e4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293633667,
-    "wof:lastmodified":1566716692,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

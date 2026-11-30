@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7475,38.9886,47.7875,39.0286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848097595273: \"38c4b481-be13-43ff-b28f-47f8d8838e6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17092,
+        "ovtr:id":"38c4b481-be13-43ff-b28f-47f8d8838e6f",
         "wk:page":"Yelsui"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1276721373,
-    "wof:lastmodified":1566717148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelsu'i",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

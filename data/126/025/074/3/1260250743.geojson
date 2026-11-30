@@ -26,6 +26,12 @@
     "lbl:bbox":"48.26333,33.84667,48.30333,33.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779386045059: \"de48011b-0788-47d9-9a8f-c9734bfb2da1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32240
+        "gn:id":32240,
+        "ovtr:id":"de48011b-0788-47d9-9a8f-c9734bfb2da1"
     },
     "wof:country":"IR",
     "wof:geomhash":"59c937379577dd1c82ef72d870151540",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260250743,
-    "wof:lastmodified":1566718429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasemabad",
     "wof:parent_id":1108720411,
     "wof:placetype":"locality",

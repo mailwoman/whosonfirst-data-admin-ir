@@ -26,6 +26,12 @@
     "lbl:bbox":"59.34639,36.49722,59.38639,36.53722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625669377183: \"dfdc83b6-b20d-44bd-aa58-f710e909f3ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31350
+        "gn:id":31350,
+        "ovtr:id":"dfdc83b6-b20d-44bd-aa58-f710e909f3ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"d1d9dd5adc230626fda340b46ff2e467",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360314067,
-    "wof:lastmodified":1566719027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Sa`adat",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

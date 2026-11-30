@@ -26,6 +26,12 @@
     "lbl:bbox":"51.1398,35.6524,51.1798,35.6924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898140693971: \"782a48b7-124b-4791-962b-8fa6af146420\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111276
+        "gn:id":111276,
+        "ovtr:id":"782a48b7-124b-4791-962b-8fa6af146420"
     },
     "wof:country":"IR",
     "wof:geomhash":"92fc11faa58ec8dfee849bb1953288c9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243410721,
-    "wof:lastmodified":1566719544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarnan-e Pa'in",
     "wof:parent_id":1108720439,
     "wof:placetype":"locality",

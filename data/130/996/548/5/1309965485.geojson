@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3421,37.9161,48.3821,37.9561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457162001864: \"fd61a603-e0f7-401d-a5f6-e857ae839fab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37561,
+        "ovtr:id":"fd61a603-e0f7-401d-a5f6-e857ae839fab",
         "wk:page":"Narlu"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309965485,
-    "wof:lastmodified":1566719144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narlu",
     "wof:parent_id":1108720167,
     "wof:placetype":"locality",

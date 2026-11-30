@@ -26,6 +26,12 @@
     "lbl:bbox":"51.00123,30.40986,51.04123,30.44986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278167364578: \"25ea0f23-b4cb-4685-a4b0-1c0c7e9b03c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47013
+        "gn:id":47013,
+        "ovtr:id":"25ea0f23-b4cb-4685-a4b0-1c0c7e9b03c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"11889b4fcae5cab3c8dfbf1964b66ba0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344261493,
-    "wof:lastmodified":1566716437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kala Gun",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

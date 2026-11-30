@@ -26,6 +26,12 @@
     "lbl:bbox":"46.996,39.12,47.036,39.16",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916649408005: \"88d1b3e7-d75b-4f30-abe3-6d51c19ba985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":388882,
+        "ovtr:id":"88d1b3e7-d75b-4f30-abe3-6d51c19ba985",
         "wk:page":"Lalan-e_Olya"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209355871,
-    "wof:lastmodified":1566717932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Larijan-e Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

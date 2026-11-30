@@ -26,6 +26,12 @@
     "lbl:bbox":"57.38791,28.07242,57.42791,28.11242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336915836364: \"e5e69469-6434-4551-be39-868aafb522fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125286
+        "gn:id":125286,
+        "ovtr:id":"e5e69469-6434-4551-be39-868aafb522fe"
     },
     "wof:country":"IR",
     "wof:geomhash":"d0a2a9e0a67cd2a8b11a36e06b6f90d4",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276292537,
-    "wof:lastmodified":1566717244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehru'iyeh-ye Pa'in",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

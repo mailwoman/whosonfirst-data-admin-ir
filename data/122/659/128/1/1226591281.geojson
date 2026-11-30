@@ -26,6 +26,12 @@
     "lbl:bbox":"52.159,33.3721,52.199,33.4121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667289848784: \"3132340a-acbc-4093-8b9f-afbfc6a976a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116959
+        "gn:id":116959,
+        "ovtr:id":"3132340a-acbc-4093-8b9f-afbfc6a976a2"
     },
     "wof:country":"IR",
     "wof:geomhash":"743ac45236565e112939b3def4930a68",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226591281,
-    "wof:lastmodified":1566720218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sari Jahan",
     "wof:parent_id":1108719825,
     "wof:placetype":"locality",

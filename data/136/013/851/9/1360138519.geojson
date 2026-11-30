@@ -26,6 +26,12 @@
     "lbl:bbox":"49.1572,34.7895,49.1972,34.8295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065963423727: \"3f01c793-f02f-4950-843a-330e8fa688b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114351
+        "gn:id":114351,
+        "ovtr:id":"3f01c793-f02f-4950-843a-330e8fa688b7"
     },
     "wof:country":"IR",
     "wof:geomhash":"b273f38e6d89ecf5c87c464cc3ac9dae",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360138519,
-    "wof:lastmodified":1566718991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyjan",
     "wof:parent_id":1108720159,
     "wof:placetype":"locality",

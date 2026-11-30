@@ -26,6 +26,12 @@
     "lbl:bbox":"52.58294,36.51093,52.62294,36.55093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634879694507: \"2b26c4ff-fa57-4e0c-8996-8dc1da4a229e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11566
+        "gn:id":11566,
+        "ovtr:id":"2b26c4ff-fa57-4e0c-8996-8dc1da4a229e"
     },
     "wof:country":"IR",
     "wof:geomhash":"304de7e8d37bc570bb23d421d9afed8c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310455293,
-    "wof:lastmodified":1566718801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamangar",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

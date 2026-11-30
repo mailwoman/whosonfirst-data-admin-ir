@@ -26,6 +26,12 @@
     "lbl:bbox":"50.19654,36.75245,50.23654,36.79245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321938003826: \"6ea81673-9da0-4c8b-b757-fca7ba3d4c3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9886,
+        "ovtr:id":"6ea81673-9da0-4c8b-b757-fca7ba3d4c3f",
         "wk:page":"Sukhteh_Kosh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1292896051,
-    "wof:lastmodified":1566716706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukhteh Kosh",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

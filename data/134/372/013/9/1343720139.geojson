@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0924,33.4698,48.1324,33.5098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125336940735: \"921c200e-9adf-456d-8e8d-54f35b0e9d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127786
+        "gn:id":127786,
+        "ovtr:id":"921c200e-9adf-456d-8e8d-54f35b0e9d48"
     },
     "wof:country":"IR",
     "wof:geomhash":"d619f75b1c0771d162c143058ad5c968",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343720139,
-    "wof:lastmodified":1566716562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karfaleh-ye Ladan",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

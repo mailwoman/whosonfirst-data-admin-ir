@@ -26,6 +26,12 @@
     "lbl:bbox":"61.13334,25.30711,61.17334,25.34711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530971635458: \"a30f6b28-c6dc-497d-8305-6f5a2e8233e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113328
+        "gn:id":1113328,
+        "ovtr:id":"a30f6b28-c6dc-497d-8305-6f5a2e8233e5"
     },
     "wof:country":"IR",
     "wof:geomhash":"e9a0d6c24cd8707a6c1a0f537201effa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310601031,
-    "wof:lastmodified":1566718960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sammach-e Garag",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

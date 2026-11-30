@@ -26,6 +26,12 @@
     "lbl:bbox":"48.01039,33.3656,48.05039,33.4056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042080310632: \"9c8ee66f-2243-4663-9ee5-97b7d2be6a00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32130,
+        "ovtr:id":"9c8ee66f-2243-4663-9ee5-97b7d2be6a00",
         "wk:page":"Taq-e_Pol"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1193105563,
-    "wof:lastmodified":1566718355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taq-e Pol",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

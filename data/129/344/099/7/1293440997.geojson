@@ -26,6 +26,12 @@
     "lbl:bbox":"53.6463,32.4166,53.6863,32.4566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979364224721: \"e0d21a43-169b-41af-8d6b-98c75d631b15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115510
+        "gn:id":115510,
+        "ovtr:id":"e0d21a43-169b-41af-8d6b-98c75d631b15"
     },
     "wof:country":"IR",
     "wof:geomhash":"cadf0d4b949df622ea970ed650958ab9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293440997,
-    "wof:lastmodified":1566717100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shamsabad-e `Aqda",
     "wof:parent_id":1108719817,
     "wof:placetype":"locality",

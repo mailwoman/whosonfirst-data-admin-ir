@@ -26,6 +26,12 @@
     "lbl:bbox":"50.23819,37.00918,50.27819,37.04918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267646564844: \"048e959b-9ac7-49dd-8169-9865d632dcdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8356179,
+        "ovtr:id":"048e959b-9ac7-49dd-8169-9865d632dcdd",
         "wk:page":"Bala_Holu_Sara"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1343545995,
-    "wof:lastmodified":1566716076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Holu Sara",
     "wof:parent_id":1108719805,
     "wof:placetype":"locality",

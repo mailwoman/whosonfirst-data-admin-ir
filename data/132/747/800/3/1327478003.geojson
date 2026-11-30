@@ -26,6 +26,12 @@
     "lbl:bbox":"51.9576,36.39356,51.9976,36.43356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867958042533: \"38ec27d7-df6a-474a-b619-2fb47fb36b5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7806
+        "gn:id":7806,
+        "ovtr:id":"38ec27d7-df6a-474a-b619-2fb47fb36b5b"
     },
     "wof:country":"IR",
     "wof:geomhash":"a028b83a26bd120e1d6b3b2b1fabb692",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327478003,
-    "wof:lastmodified":1566715701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surdar",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

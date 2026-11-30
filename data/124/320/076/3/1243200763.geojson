@@ -26,6 +26,12 @@
     "lbl:bbox":"57.78568,35.92621,57.82568,35.96621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635781954055: \"38f750a9-10b2-4432-9141-ede59daa5f1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15440
+        "gn:id":15440,
+        "ovtr:id":"38f750a9-10b2-4432-9141-ede59daa5f1b"
     },
     "wof:country":"IR",
     "wof:geomhash":"f6887c6e7c2d217fbb00c551e821f487",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243200763,
-    "wof:lastmodified":1566719748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad-e Deh Zamin",
     "wof:parent_id":1108720367,
     "wof:placetype":"locality",

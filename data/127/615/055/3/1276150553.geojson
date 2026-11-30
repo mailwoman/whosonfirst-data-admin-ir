@@ -26,6 +26,12 @@
     "lbl:bbox":"57.57271,37.62611,57.61271,37.66611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843007252240: \"464e24e6-5814-4f0f-bb9c-b9f12d5f3f2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7367560
+        "gn:id":7367560,
+        "ovtr:id":"464e24e6-5814-4f0f-bb9c-b9f12d5f3f2d"
     },
     "wof:country":"IR",
     "wof:geomhash":"fc771aa601a64a1dae1a39aa8967732a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276150553,
-    "wof:lastmodified":1566717466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Emam Sajjad",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

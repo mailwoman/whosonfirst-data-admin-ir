@@ -26,6 +26,12 @@
     "lbl:bbox":"58.26962,34.24832,58.30962,34.28832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086282803180: \"f1c1da91-8354-4191-8aaf-a9b18e77c019\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30397
+        "gn:id":30397,
+        "ovtr:id":"f1c1da91-8354-4191-8aaf-a9b18e77c019"
     },
     "wof:country":"IR",
     "wof:geomhash":"7d23648ee391634d5f28b8b83fb5d848",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242999815,
-    "wof:lastmodified":1566719747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagri-ye Pa'in",
     "wof:parent_id":1108720005,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.05744,34.18479,46.09744,34.22479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839011819576: \"d224f238-4acd-43b0-a12e-183fa8585b9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25797
+        "gn:id":25797,
+        "ovtr:id":"d224f238-4acd-43b0-a12e-183fa8585b9b"
     },
     "wof:country":"IR",
     "wof:geomhash":"117c1d27b1ca440acef953fbaf7a9a8b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209193489,
-    "wof:lastmodified":1566718094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadi-ye `Olya",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.93007,36.21248,58.97007,36.25248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208263042368: \"f6da86a8-cb83-4744-aeac-35da0df36ec2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31364
+        "gn:id":31364,
+        "ovtr:id":"f6da86a8-cb83-4744-aeac-35da0df36ec2"
     },
     "wof:country":"IR",
     "wof:geomhash":"3f9ce261603da3d77cd01fa1d6e8a9d7",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293321707,
-    "wof:lastmodified":1566716902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar-e Buzhan",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

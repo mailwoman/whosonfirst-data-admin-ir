@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5408,29.4774,52.5808,29.5174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076098985900: \"1852066d-c622-4b77-84c1-bdd607dff19c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":134377,
+        "ovtr:id":"1852066d-c622-4b77-84c1-bdd607dff19c",
         "wk:page":"Gachi,_Fars"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344177461,
-    "wof:lastmodified":1566716444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gachi",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

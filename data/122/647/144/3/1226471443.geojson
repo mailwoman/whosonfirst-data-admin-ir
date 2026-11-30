@@ -26,6 +26,12 @@
     "lbl:bbox":"59.45169,32.29395,59.49169,32.33395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296610100196: \"3eeffe5e-4c8e-4a68-a2a4-02a4707892f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111123
+        "gn:id":111123,
+        "ovtr:id":"3eeffe5e-4c8e-4a68-a2a4-02a4707892f0"
     },
     "wof:country":"IR",
     "wof:geomhash":"10c6b349057a3cc63253cef926e9b7dd",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226471443,
-    "wof:lastmodified":1566720312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeydar",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1661,39.1796,47.2061,39.2196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614718484052: \"cfd87e01-de78-4f9b-8242-1fce27c763f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17300,
+        "ovtr:id":"cfd87e01-de78-4f9b-8242-1fce27c763f4",
         "wk:page":"Alikhanlu"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1360230085,
-    "wof:lastmodified":1566718973,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Alikhanlu",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

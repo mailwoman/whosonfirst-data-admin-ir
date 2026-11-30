@@ -26,6 +26,12 @@
     "lbl:bbox":"49.607,31.24407,49.647,31.28407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393849912063: \"4765e9be-60e8-429f-b73d-e460d7f3c303\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144350
+        "gn:id":144350,
+        "ovtr:id":"4765e9be-60e8-429f-b73d-e460d7f3c303"
     },
     "wof:country":"IR",
     "wof:geomhash":"7323db70f4885b48e7bfc5bb61b72d20",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226315623,
-    "wof:lastmodified":1566720437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boneh-ye Akhund",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

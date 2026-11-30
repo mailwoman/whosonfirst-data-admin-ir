@@ -26,6 +26,12 @@
     "lbl:bbox":"48.87623,36.77188,48.91623,36.81188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166766352925: \"307b409a-44f5-4d9b-ba27-6cdcd909f3ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130201,
+        "ovtr:id":"307b409a-44f5-4d9b-ba27-6cdcd909f3ac",
         "wk:page":"Jozvenaq"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1259822463,
-    "wof:lastmodified":1566719926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jazvanaq",
     "wof:parent_id":1108720483,
     "wof:placetype":"locality",

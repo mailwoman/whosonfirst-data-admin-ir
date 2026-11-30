@@ -26,6 +26,12 @@
     "lbl:bbox":"51.39059,30.24582,51.43059,30.28582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245847593333: \"a0b8d91c-d14a-45bd-b151-70bb6352a7e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490485
+        "gn:id":7490485,
+        "ovtr:id":"a0b8d91c-d14a-45bd-b151-70bb6352a7e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"860eab786b200f9b23f0c6298df3b816",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326450739,
-    "wof:lastmodified":1566715559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Aftab",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

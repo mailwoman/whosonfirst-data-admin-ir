@@ -27,6 +27,12 @@
     "lbl:bbox":"47.3134,38.806,47.3534,38.846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649972951604: \"3ca370e9-a44d-413b-afa4-541b194ecd8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13329
+        "gn:id":13329,
+        "ovtr:id":"3ca370e9-a44d-413b-afa4-541b194ecd8a"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbf6290dd86edaf98e48e0c0138e92e9",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276164601,
-    "wof:lastmodified":1566717251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buznian",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

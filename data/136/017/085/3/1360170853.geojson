@@ -26,6 +26,12 @@
     "lbl:bbox":"46.0725,34.87194,46.1125,34.91194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598096713809: \"45c0ba5c-cce1-4465-a731-4ca3c7f8ee20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25501
+        "gn:id":25501,
+        "ovtr:id":"45c0ba5c-cce1-4465-a731-4ca3c7f8ee20"
     },
     "wof:country":"IR",
     "wof:geomhash":"ecf4aa8ef11262ea40d169c3de7d71b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360170853,
-    "wof:lastmodified":1566719082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karmadreh Aq Dagh",
     "wof:parent_id":1108720373,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3613,37.4064,47.4013,37.4464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577580156147: \"a680e030-7b22-4d45-aba1-65738e94b58a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":22590
+        "gn:id":22590,
+        "ovtr:id":"a680e030-7b22-4d45-aba1-65738e94b58a"
     },
     "wof:country":"IR",
     "wof:geomhash":"0c1167dd9f1376481a1e049fb33bb15c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242918725,
-    "wof:lastmodified":1566719721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolujeh-ye Ghami",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

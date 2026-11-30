@@ -26,6 +26,12 @@
     "lbl:bbox":"55.4308,37.32396,55.4708,37.36396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804115637239: \"ccf13411-f5cc-4bbf-a480-f21e1e59c5c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11133527
+        "gn:id":11133527,
+        "ovtr:id":"ccf13411-f5cc-4bbf-a480-f21e1e59c5c5"
     },
     "wof:country":"IR",
     "wof:geomhash":"ce0c69689417981d9cd6f6338ef8ffae",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327272743,
-    "wof:lastmodified":1566716019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Doktor Chamran",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

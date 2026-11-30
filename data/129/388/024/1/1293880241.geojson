@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8366,30.3458,53.8766,30.3858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131095377352: \"f8a17c3c-0b13-4883-90f6-9e70d006a1fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":67496
+        "gn:id":67496,
+        "ovtr:id":"f8a17c3c-0b13-4883-90f6-9e70d006a1fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"63dcc995cff73f37bc96696ff0919867",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293880241,
-    "wof:lastmodified":1566717114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Henduyeh",
     "wof:parent_id":1108719883,
     "wof:placetype":"locality",

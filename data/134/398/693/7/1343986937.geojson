@@ -26,6 +26,12 @@
     "lbl:bbox":"57.71812,37.4867,57.75812,37.5267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553486768679: \"bc3f8d85-4a12-4e01-9806-d78869d41a01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40822
+        "gn:id":40822,
+        "ovtr:id":"bc3f8d85-4a12-4e01-9806-d78869d41a01"
     },
     "wof:country":"IR",
     "wof:geomhash":"dd89d99d27994cd1580443e2452aa201",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343986937,
-    "wof:lastmodified":1566716080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khattab-e Bala",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

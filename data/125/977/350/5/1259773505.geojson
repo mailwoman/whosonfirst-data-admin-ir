@@ -26,6 +26,12 @@
     "lbl:bbox":"50.02084,37.16689,50.06084,37.20689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471941371905: \"35a718d6-d270-47b9-a8c0-1adbbf479c49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7622054,
+        "ovtr:id":"35a718d6-d270-47b9-a8c0-1adbbf479c49",
         "wk:page":"Amir_Kalayeh"
     },
     "wof:concordances_alt":{
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259773505,
-    "wof:lastmodified":1706239896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amir Kola",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

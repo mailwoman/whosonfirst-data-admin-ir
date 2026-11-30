@@ -26,6 +26,12 @@
     "lbl:bbox":"52.8838,32.7222,52.9238,32.7622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073654351314: \"5f6830c5-a7e3-4288-8714-ab2f28d3c12a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405432
+        "gn:id":405432,
+        "ovtr:id":"5f6830c5-a7e3-4288-8714-ab2f28d3c12a"
     },
     "wof:country":"IR",
     "wof:geomhash":"c99eb0e40ee78b1eefab40d8d49b28d6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309867059,
-    "wof:lastmodified":1566719303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Bad",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.954,37.6603,44.994,37.7003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653173370434: \"1ea75e38-4389-4519-afa4-e6c7f775b125\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676350
+        "gn:id":6676350,
+        "ovtr:id":"1ea75e38-4389-4519-afa4-e6c7f775b125"
     },
     "wof:country":"IR",
     "wof:geomhash":"fd3dd32aec9b4936dfa182a3206d94f5",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293592711,
-    "wof:lastmodified":1566716861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazlu",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

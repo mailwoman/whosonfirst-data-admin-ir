@@ -26,6 +26,12 @@
     "lbl:bbox":"52.53294,27.59905,52.57294,27.63905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728591413073: \"4587cc6b-e9b2-4b8d-b538-c2ac7e714789\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8375841
+        "gn:id":8375841,
+        "ovtr:id":"4587cc6b-e9b2-4b8d-b538-c2ac7e714789"
     },
     "wof:country":"IR",
     "wof:geomhash":"db0f1e4d410b2a6577ea1ef9db6bb125",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293458457,
-    "wof:lastmodified":1566717035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mantaqeh-ye Lavar",
     "wof:parent_id":1108720101,
     "wof:placetype":"locality",

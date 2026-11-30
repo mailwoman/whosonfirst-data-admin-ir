@@ -26,6 +26,12 @@
     "lbl:bbox":"50.04492,34.14976,50.08492,34.18976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637885339221: \"98e23079-1db7-43d6-bbca-e3fc54ef9c87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143531
+        "gn:id":143531,
+        "ovtr:id":"98e23079-1db7-43d6-bbca-e3fc54ef9c87"
     },
     "wof:country":"IR",
     "wof:geomhash":"17849f4ef75489198e35ff57d87c5384",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293041509,
-    "wof:lastmodified":1566716889,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Omarabad",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

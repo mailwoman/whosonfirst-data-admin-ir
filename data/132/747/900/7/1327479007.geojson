@@ -26,6 +26,12 @@
     "lbl:bbox":"47.14667,38.99667,47.18667,39.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611021594569: \"b6403459-1bf1-452b-bcf9-73e1353879de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17487
+        "gn:id":17487,
+        "ovtr:id":"b6403459-1bf1-452b-bcf9-73e1353879de"
     },
     "wof:country":"IR",
     "wof:geomhash":"6c11c822f1364e95fe9848161d80710d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327479007,
-    "wof:lastmodified":1566715695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elyurdi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

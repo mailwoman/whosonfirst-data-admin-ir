@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8445,28.412,57.8845,28.452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601162223641: \"f252c13c-de99-4a64-a51f-7082fe9145b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":399837,
+        "ovtr:id":"f252c13c-de99-4a64-a51f-7082fe9145b0",
         "wk:page":"Hojjatabad,_Anbarabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310152433,
-    "wof:lastmodified":1566718631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hojjatabad",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

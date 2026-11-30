@@ -26,6 +26,12 @@
     "lbl:bbox":"60.7827,28.5449,60.8227,28.5849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136898722068: \"ac3ce132-eb4f-4bcd-8a6c-f1b140c1de1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113873
+        "gn:id":1113873,
+        "ovtr:id":"ac3ce132-eb4f-4bcd-8a6c-f1b140c1de1c"
     },
     "wof:country":"IR",
     "wof:geomhash":"94d797f572ac67a72477dbd65fb41132",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276980123,
-    "wof:lastmodified":1566717571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konag",
     "wof:parent_id":1108720131,
     "wof:placetype":"locality",

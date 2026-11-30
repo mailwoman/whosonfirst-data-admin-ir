@@ -26,6 +26,12 @@
     "lbl:bbox":"47.635,38.8261,47.675,38.8661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482948826290: \"23e13fa0-1bb7-497d-9932-9446ae3937db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":35767
+        "gn:id":35767,
+        "ovtr:id":"23e13fa0-1bb7-497d-9932-9446ae3937db"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfc213a56469a1a7193884fa0e877d9a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343817613,
-    "wof:lastmodified":1566716553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dash Bolagh Kandeh",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

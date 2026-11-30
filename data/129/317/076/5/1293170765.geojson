@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1205,31.5023,48.1605,31.5423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552501334424: \"b1ecbb46-c6d2-4e64-91b1-3e8b2d263341\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42469
+        "gn:id":42469,
+        "ovtr:id":"b1ecbb46-c6d2-4e64-91b1-3e8b2d263341"
     },
     "wof:country":"IR",
     "wof:geomhash":"69ad2a20edf9513b7d110915635d7063",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293170765,
-    "wof:lastmodified":1566717063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Albu `Afri-ye Jonubi",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

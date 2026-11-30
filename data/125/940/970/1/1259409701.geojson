@@ -26,6 +26,12 @@
     "lbl:bbox":"59.5957,36.4051,59.6357,36.4451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873197445556: \"9f771226-41de-4a8b-8447-ff7d0a8d4773\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":125973
+        "gn:id":125973,
+        "ovtr:id":"9f771226-41de-4a8b-8447-ff7d0a8d4773"
     },
     "wof:country":"IR",
     "wof:geomhash":"f484b5b7a77eac9499a401adb0f44756",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259409701,
-    "wof:lastmodified":1566719903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lak Lak",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

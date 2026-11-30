@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5349,36.51338,52.5749,36.55338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974901829126: \"70bd649e-7ef2-420b-8ef0-89b05020117f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11481,
+        "ovtr:id":"70bd649e-7ef2-420b-8ef0-89b05020117f",
         "wk:page":"Miandasteh"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1193222473,
-    "wof:lastmodified":1566718263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miandasteh",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

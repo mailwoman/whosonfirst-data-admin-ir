@@ -26,6 +26,12 @@
     "lbl:bbox":"59.56946,32.63724,59.60946,32.67724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600965117785: \"87ea2cbd-cb72-4ace-93ed-a91e0c83f9e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121158
+        "gn:id":121158,
+        "ovtr:id":"87ea2cbd-cb72-4ace-93ed-a91e0c83f9e4"
     },
     "wof:country":"IR",
     "wof:geomhash":"6a488191b24976bc68a58a0d053fe335",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243483401,
-    "wof:lastmodified":1566719548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Peyvand-e `Olya",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

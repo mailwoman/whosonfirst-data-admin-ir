@@ -26,6 +26,12 @@
     "lbl:bbox":"53.19268,36.13139,53.23268,36.17139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989047060541: \"07b37359-5a2f-4534-a558-d3edfdb0dca6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11038,
+        "ovtr:id":"07b37359-5a2f-4534-a558-d3edfdb0dca6",
         "wk:page":"Kelich_Kola"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327474079,
-    "wof:lastmodified":1566715699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelij Kola",
     "wof:parent_id":1108720401,
     "wof:placetype":"locality",

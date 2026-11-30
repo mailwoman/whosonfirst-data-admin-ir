@@ -26,6 +26,12 @@
     "lbl:bbox":"48.53862,31.85626,48.57862,31.89626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343986775282: \"1f3e3de7-536c-4b8b-b6b8-18a0379991fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8355774
+        "gn:id":8355774,
+        "ovtr:id":"1f3e3de7-536c-4b8b-b6b8-18a0379991fe"
     },
     "wof:country":"IR",
     "wof:geomhash":"40882cdc0e3f592b9ee61fa19d343e56",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310075599,
-    "wof:lastmodified":1566718726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahu Dasht",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

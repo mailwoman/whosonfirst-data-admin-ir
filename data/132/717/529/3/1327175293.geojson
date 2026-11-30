@@ -26,6 +26,12 @@
     "lbl:bbox":"45.9713,37.1592,46.0113,37.1992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750909764235: \"5c9e6866-a6dc-4a31-8ce3-b62a4b4dbb30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -75,7 +81,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18182
+        "gn:id":18182,
+        "ovtr:id":"5c9e6866-a6dc-4a31-8ce3-b62a4b4dbb30"
     },
     "wof:country":"IR",
     "wof:geomhash":"950b1a7e0f2689d4daff0c146c95017a",
@@ -89,7 +96,7 @@
         }
     ],
     "wof:id":1327175293,
-    "wof:lastmodified":1566715971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad",
     "wof:parent_id":1108720207,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.58,34.01333,47.62,34.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036941194851: \"5476c1c6-6d4f-42b6-a9f0-ff29a1f8a666\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24866
+        "gn:id":24866,
+        "ovtr:id":"5476c1c6-6d4f-42b6-a9f0-ff29a1f8a666"
     },
     "wof:country":"IR",
     "wof:geomhash":"af953e5768acb33db1d360c7d117e7bf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276932747,
-    "wof:lastmodified":1566717285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Shukeh",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.468,30.25064,51.508,30.29064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115529428207: \"b7de4fcb-9558-44f0-8061-28b7c0581ebb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47263
+        "gn:id":47263,
+        "ovtr:id":"b7de4fcb-9558-44f0-8061-28b7c0581ebb"
     },
     "wof:country":"IR",
     "wof:geomhash":"eeb199b47afa46855e45ae8735edfb12",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226640211,
-    "wof:lastmodified":1566720378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baba Meydan",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

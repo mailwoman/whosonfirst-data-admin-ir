@@ -26,6 +26,12 @@
     "lbl:bbox":"46.39139,34.65694,46.43139,34.69694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271497214385: \"46661a01-2c28-4734-bd1c-b7af7873fd20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25466
+        "gn:id":25466,
+        "ovtr:id":"46661a01-2c28-4734-bd1c-b7af7873fd20"
     },
     "wof:country":"IR",
     "wof:geomhash":"75c176ce8c78f38d7dc18f7b1e2088e9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327001291,
-    "wof:lastmodified":1566715523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mileh Lugeh",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

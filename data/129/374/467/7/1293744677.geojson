@@ -26,6 +26,12 @@
     "lbl:bbox":"57.3089,27.3401,57.3489,27.3801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890278230524: \"15cf6db2-03c7-45e4-899f-d18f7c4cf5e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654644
+        "gn:id":6654644,
+        "ovtr:id":"15cf6db2-03c7-45e4-899f-d18f7c4cf5e7"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e68f1dc0df08cbdc51ceb32802817b5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293744677,
-    "wof:lastmodified":1566717056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godar-e Jonga",
     "wof:parent_id":1108720213,
     "wof:placetype":"locality",

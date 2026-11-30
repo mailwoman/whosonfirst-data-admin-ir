@@ -26,6 +26,12 @@
     "lbl:bbox":"44.866,37.1962,44.906,37.2362",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207555918890: \"1eed1418-c0ef-414e-9fe2-4e024e4380c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,6 +77,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":20836,
+        "ovtr:id":"1eed1418-c0ef-414e-9fe2-4e024e4380c4",
         "wk:page":"Zharazhi"
     },
     "wof:country":"IR",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1292912593,
-    "wof:lastmodified":1566716984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zharazhi",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

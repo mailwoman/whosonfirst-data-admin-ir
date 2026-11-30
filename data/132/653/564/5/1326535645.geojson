@@ -26,6 +26,12 @@
     "lbl:bbox":"61.6337,30.9533,61.6737,30.9933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730440546540: \"6f1bd162-e1cb-40a9-9de1-7c6f01a91435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161852
+        "gn:id":1161852,
+        "ovtr:id":"6f1bd162-e1cb-40a9-9de1-7c6f01a91435"
     },
     "wof:country":"IR",
     "wof:geomhash":"e1e38dd1a371a0156a28c34717abbde3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326535645,
-    "wof:lastmodified":1566715935,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ali Akhund",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

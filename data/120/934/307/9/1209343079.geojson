@@ -26,6 +26,12 @@
     "lbl:bbox":"56.38639,37.60377,56.42639,37.64377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544642756717: \"20451f7a-ec9a-4a2c-947a-43a17a455086\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130769
+        "gn:id":130769,
+        "ovtr:id":"20451f7a-ec9a-4a2c-947a-43a17a455086"
     },
     "wof:country":"IR",
     "wof:geomhash":"7c8164d8f21c675bd3df9b950276f3b5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209343079,
-    "wof:lastmodified":1566718008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Incheh-ye Bala",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

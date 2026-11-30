@@ -26,6 +26,12 @@
     "lbl:bbox":"51.95615,29.73731,51.99615,29.77731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761659887601: \"b6e295fb-6f01-47f1-a99a-0fb405a866f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":111485,
+        "ovtr:id":"b6e295fb-6f01-47f1-a99a-0fb405a866f9",
         "wk:page":"Zangeneh-ye_Bon_Rud"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360276183,
-    "wof:lastmodified":1566719056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangeneh-ye Bon Rud",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

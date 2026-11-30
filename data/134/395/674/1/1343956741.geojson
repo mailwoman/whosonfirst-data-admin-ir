@@ -26,6 +26,12 @@
     "lbl:bbox":"50.30964,30.91737,50.34964,30.95737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698838002837: \"f257a84b-23e5-41d9-a01f-a53c2a2245b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45593
+        "gn:id":45593,
+        "ovtr:id":"f257a84b-23e5-41d9-a01f-a53c2a2245b8"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d72329fa3bfd964b71852f9886a202f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343956741,
-    "wof:lastmodified":1566716332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roch-e Sofla",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

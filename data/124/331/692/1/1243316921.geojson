@@ -26,6 +26,12 @@
     "lbl:bbox":"50.81742,36.628,50.85742,36.668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068482887349: \"10021d72-9782-4f2e-96fe-405bbcd81795\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625156
+        "gn:id":7625156,
+        "ovtr:id":"10021d72-9782-4f2e-96fe-405bbcd81795"
     },
     "wof:country":"IR",
     "wof:geomhash":"0044e4f6b8c296cd4b2d8dfb3eb20bff",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243316921,
-    "wof:lastmodified":1566719358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yan Dasht-e Sofla",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

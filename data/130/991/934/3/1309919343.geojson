@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2662,36.9884,45.3062,37.0284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760955871540: \"fcb2aa18-bf9b-4bf9-88c4-31a55987c157\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18629
+        "gn:id":18629,
+        "ovtr:id":"fcb2aa18-bf9b-4bf9-88c4-31a55987c157"
     },
     "wof:country":"IR",
     "wof:geomhash":"50efb000fc2bff29580b093c33d00f8c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309919343,
-    "wof:lastmodified":1566719137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dilanchi Arkhi-ye `Olya",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

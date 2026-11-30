@@ -26,6 +26,12 @@
     "lbl:bbox":"52.39667,36.41333,52.43667,36.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146541806780: \"83d67c9e-c9ff-43bf-855f-ba055a2f9a0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8027
+        "gn:id":8027,
+        "ovtr:id":"83d67c9e-c9ff-43bf-855f-ba055a2f9a0f"
     },
     "wof:country":"IR",
     "wof:geomhash":"3e95320cad9fea694a48ace6240b0bbe",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343802331,
-    "wof:lastmodified":1566716522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Firuz Kola-ye `Olya",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

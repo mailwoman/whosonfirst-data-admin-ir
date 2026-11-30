@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9338,34.3006,47.9738,34.3406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462807652356: \"7d31e226-d670-4b4c-8835-3a3bba92570b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126081,
+        "ovtr:id":"7d31e226-d670-4b4c-8835-3a3bba92570b",
         "wk:page":"Kutah_Darreh"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243438347,
-    "wof:lastmodified":1566719802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutah Darreh",
     "wof:parent_id":1108720257,
     "wof:placetype":"locality",

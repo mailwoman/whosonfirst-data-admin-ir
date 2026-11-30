@@ -27,6 +27,12 @@
     "lbl:bbox":"50.11083,30.66,50.15083,30.7",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264328505898: \"829dc695-9c72-45ae-9602-3cc805929b48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45713
+        "gn:id":45713,
+        "ovtr:id":"829dc695-9c72-45ae-9602-3cc805929b48"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e7809c6da910a00c311d80ba946c4a6",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226415353,
-    "wof:lastmodified":1566720337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutak-e Hajj Aqa",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

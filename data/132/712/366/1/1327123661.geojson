@@ -26,6 +26,12 @@
     "lbl:bbox":"48.24864,34.80244,48.28864,34.84244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576254732391: \"fc2bd772-7bbd-4ef4-b270-50a0d4d7fe60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131450,
+        "ovtr:id":"fc2bd772-7bbd-4ef4-b270-50a0d4d7fe60",
         "wk:page":"Hesar-e_Qarah_Baghi"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1327123661,
-    "wof:lastmodified":1566715713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar Qareh Baghi",
     "wof:parent_id":1108719857,
     "wof:placetype":"locality",

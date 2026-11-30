@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1926,38.9841,48.2326,39.0241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161541466846: \"0e1e534d-db97-4e3b-85f0-90b22dfd95e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":38238,
+        "ovtr:id":"0e1e534d-db97-4e3b-85f0-90b22dfd95e5",
         "wk:page":"Alileh_Sar"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310054441,
-    "wof:lastmodified":1566718932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alileh Sar",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

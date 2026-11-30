@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4944,25.7848,61.5344,25.8248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180986256604: \"6765cae5-be0a-4b2d-93ba-a12b535541f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113514
+        "gn:id":1113514,
+        "ovtr:id":"6765cae5-be0a-4b2d-93ba-a12b535541f3"
     },
     "wof:country":"IR",
     "wof:geomhash":"03b037a18275f0dc060995d8ba33f2c4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209515185,
-    "wof:lastmodified":1566717994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sargat",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

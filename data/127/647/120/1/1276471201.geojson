@@ -26,6 +26,12 @@
     "lbl:bbox":"58.35471,37.10388,58.39471,37.14388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741634492104: \"343a2bc4-1b77-425a-a1ec-8a6d40e81bea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134487
+        "gn:id":134487,
+        "ovtr:id":"343a2bc4-1b77-425a-a1ec-8a6d40e81bea"
     },
     "wof:country":"IR",
     "wof:geomhash":"f3521e67bf01f2146769d077284d38e2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276471201,
-    "wof:lastmodified":1566717446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Firuzabad",
     "wof:parent_id":1108720327,
     "wof:placetype":"locality",

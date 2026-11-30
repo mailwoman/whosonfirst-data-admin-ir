@@ -26,6 +26,12 @@
     "lbl:bbox":"49.60232,36.80205,49.64232,36.84205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894731148347: \"3ffbd4e7-a458-40dd-8b72-3af684d6a03f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":139246
+        "gn:id":139246,
+        "ovtr:id":"3ffbd4e7-a458-40dd-8b72-3af684d6a03f"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2cfdcefbfdac4f809735b863a72f966",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242963429,
-    "wof:lastmodified":1566719719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalkaser",
     "wof:parent_id":1108720361,
     "wof:placetype":"locality",

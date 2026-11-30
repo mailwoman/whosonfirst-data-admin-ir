@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5142,33.5011,47.5542,33.5411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314620050836: \"79abc016-a7ea-4213-b4a5-31cabf8a9488\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138102
+        "gn:id":138102,
+        "ovtr:id":"79abc016-a7ea-4213-b4a5-31cabf8a9488"
     },
     "wof:country":"IR",
     "wof:geomhash":"37eec195c45c4698f327eb87497bb966",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259539699,
-    "wof:lastmodified":1566719818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalab-e Pa'in",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

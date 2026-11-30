@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9508,33.4993,46.9908,33.5393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890266029113: \"e90359ed-7903-4d9e-b794-f5a50effec91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28084
+        "gn:id":28084,
+        "ovtr:id":"e90359ed-7903-4d9e-b794-f5a50effec91"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d46414649e83c4db825f61ccccb0a97",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226110727,
-    "wof:lastmodified":1566720158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pacheh Sureh",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

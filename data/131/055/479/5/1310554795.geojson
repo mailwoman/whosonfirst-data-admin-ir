@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44085,36.46488,52.48085,36.50488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214381047769: \"a4eb849c-3c79-4005-aa27-befb83246a20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8552
+        "gn:id":8552,
+        "ovtr:id":"a4eb849c-3c79-4005-aa27-befb83246a20"
     },
     "wof:country":"IR",
     "wof:geomhash":"e2b126f6256e5700be952e0935507b67",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310554795,
-    "wof:lastmodified":1566718754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaskal",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

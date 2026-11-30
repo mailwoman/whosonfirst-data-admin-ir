@@ -26,6 +26,12 @@
     "lbl:bbox":"46.56333,34.61333,46.60333,34.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769190104161: \"18bddfa5-1a95-43b7-a478-f4447df578ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24493
+        "gn:id":24493,
+        "ovtr:id":"18bddfa5-1a95-43b7-a478-f4447df578ec"
     },
     "wof:country":"IR",
     "wof:geomhash":"d8898e856dfc0d4de83c70f586f488c7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276427155,
-    "wof:lastmodified":1566717201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoram",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

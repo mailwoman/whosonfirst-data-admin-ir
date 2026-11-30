@@ -26,6 +26,12 @@
     "lbl:bbox":"54.72666,27.19183,54.76666,27.23183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552815442653: \"cba451ec-4508-4648-a0f5-3791e724ffd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":139580,
+        "ovtr:id":"cba451ec-4508-4648-a0f5-3791e724ffd9",
         "wk:page":"Chah_Dozdan,_Hormozgan"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343448885,
-    "wof:lastmodified":1566716567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Dozdan",
     "wof:parent_id":1108719881,
     "wof:placetype":"locality",

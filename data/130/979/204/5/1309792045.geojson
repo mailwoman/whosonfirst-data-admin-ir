@@ -26,6 +26,12 @@
     "lbl:bbox":"46.48,34.74667,46.52,34.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739870260442: \"af644cb3-7f0d-43e2-acc3-fcdbb0b6b982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":24763
+        "gn:id":24763,
+        "ovtr:id":"af644cb3-7f0d-43e2-acc3-fcdbb0b6b982"
     },
     "wof:country":"IR",
     "wof:geomhash":"60bbce8e5439f25ef57a6325871b04ca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309792045,
-    "wof:lastmodified":1566719189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torkeh-ye `Olya",
     "wof:parent_id":1108720079,
     "wof:placetype":"locality",

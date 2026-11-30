@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1434,38.7175,48.1834,38.7575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054802577374: \"bbf8ab13-a9ca-4e66-8988-fa4545789f47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37757,
+        "ovtr:id":"bbf8ab13-a9ca-4e66-8988-fa4545789f47",
         "wk:page":"Post_Kandi"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327492961,
-    "wof:lastmodified":1566715706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Post Kandi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

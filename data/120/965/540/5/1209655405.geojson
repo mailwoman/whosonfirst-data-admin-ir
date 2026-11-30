@@ -26,6 +26,12 @@
     "lbl:bbox":"50.73045,36.84071,50.77045,36.88071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366247722843: \"c87f9425-f0d0-4474-958e-cd6a28146d24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625501
+        "gn:id":7625501,
+        "ovtr:id":"c87f9425-f0d0-4474-958e-cd6a28146d24"
     },
     "wof:country":"IR",
     "wof:geomhash":"aedf1aff7cc5a8b16e0b5746ac6cc6b2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209655405,
-    "wof:lastmodified":1566717671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahmorad Mahalleh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

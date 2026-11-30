@@ -26,6 +26,12 @@
     "lbl:bbox":"60.64663,27.15339,60.68663,27.19339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430923134272: \"e3222a38-d4c5-4934-898c-f95d3624f718\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114859
+        "gn:id":1114859,
+        "ovtr:id":"e3222a38-d4c5-4934-898c-f95d3624f718"
     },
     "wof:country":"IR",
     "wof:geomhash":"9889cfc3c309a62c0aa48f84ca0a2792",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209949061,
-    "wof:lastmodified":1566717970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kur-e Kelkelian",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

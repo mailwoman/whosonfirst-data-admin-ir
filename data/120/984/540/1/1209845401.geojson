@@ -26,6 +26,12 @@
     "lbl:bbox":"57.98181,37.26731,58.02181,37.30731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507232600476: \"dad5a45a-37e6-4f09-931e-d7c1674bf05b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117170
+        "gn:id":117170,
+        "ovtr:id":"dad5a45a-37e6-4f09-931e-d7c1674bf05b"
     },
     "wof:country":"IR",
     "wof:geomhash":"8ce9eb98000602267c563819beb6eecd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209845401,
-    "wof:lastmodified":1566717776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Cheshmeh",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.32411,36.38033,58.36411,36.42033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666464059721: \"92117898-1fb5-460a-8dc8-86c4cf93b7b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":141088,
+        "ovtr:id":"92117898-1fb5-460a-8dc8-86c4cf93b7b4",
         "wk:page":"Batu,_Iran"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1225873403,
-    "wof:lastmodified":1566720260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Betu",
     "wof:parent_id":1108720279,
     "wof:placetype":"locality",

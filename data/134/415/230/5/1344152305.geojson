@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9626,33.587,47.0026,33.627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719911290714: \"94fa24f2-ee07-43d1-bac0-9e5556422d95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28209
+        "gn:id":28209,
+        "ovtr:id":"94fa24f2-ee07-43d1-bac0-9e5556422d95"
     },
     "wof:country":"IR",
     "wof:geomhash":"f4c50ae64b4faa999d5fe615dfb17923",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344152305,
-    "wof:lastmodified":1566716168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamul-e Baba Khani",
     "wof:parent_id":1108720453,
     "wof:placetype":"locality",

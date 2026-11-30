@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3006,36.52734,52.3406,36.56734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654233665862: \"e51471d7-ce87-4135-9dd4-0c541ed6a619\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8773
+        "gn:id":8773,
+        "ovtr:id":"e51471d7-ce87-4135-9dd4-0c541ed6a619"
     },
     "wof:country":"IR",
     "wof:geomhash":"316e414ca16304efffd0d66295f363f8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326674149,
-    "wof:lastmodified":1566715614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karchak-e Nava'i",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

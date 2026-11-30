@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8318,27.0413,57.8718,27.0813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834011356645: \"feba499f-2221-48e5-a534-843c60bbc892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,7 +76,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132811
+        "gn:id":132811,
+        "ovtr:id":"feba499f-2221-48e5-a534-843c60bbc892"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a1948da33320ab64c8c20ada191f87c",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1327080939,
-    "wof:lastmodified":1566715472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gur",
     "wof:parent_id":1108720213,
     "wof:placetype":"locality",

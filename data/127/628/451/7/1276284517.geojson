@@ -26,6 +26,12 @@
     "lbl:bbox":"52.49667,36.43,52.53667,36.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285415854208: \"6bc3a90a-d169-4604-a11d-8de2f2c480f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11287
+        "gn:id":11287,
+        "ovtr:id":"6bc3a90a-d169-4604-a11d-8de2f2c480f8"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ed608b693d21439c050b345864a6f74",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276284517,
-    "wof:lastmodified":1566717178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teraqichi Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

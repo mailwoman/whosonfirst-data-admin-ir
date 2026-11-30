@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9779,32.83338,48.0179,32.87338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969405888010: \"f0c41f1e-bba2-40a5-8ad8-f5c7ff53d1f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116003
+        "gn:id":116003,
+        "ovtr:id":"f0c41f1e-bba2-40a5-8ad8-f5c7ff53d1f0"
     },
     "wof:country":"IR",
     "wof:geomhash":"d557c1fed5baabff7f6bbdfe95edd365",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327092591,
-    "wof:lastmodified":1566715485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pol Tang",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.69376,30.72632,50.73376,30.76632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330207195508: \"496bb2f1-b954-4a69-a887-4e17b4c053e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":135949
+        "gn:id":135949,
+        "ovtr:id":"496bb2f1-b954-4a69-a887-4e17b4c053e9"
     },
     "wof:country":"IR",
     "wof:geomhash":"30c698c5f7a08941ee38d12595cbc067",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293685549,
-    "wof:lastmodified":1566716879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damdarreh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

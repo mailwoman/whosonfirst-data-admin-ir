@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1906,27.4094,53.2306,27.4494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845169621832: \"221347bc-e37c-4a78-b9f7-e74a13f313c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48739
+        "gn:id":48739,
+        "ovtr:id":"221347bc-e37c-4a78-b9f7-e74a13f313c2"
     },
     "wof:country":"IR",
     "wof:geomhash":"f20f6d6279243ddb4a9ec32484a7b3a1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343948811,
-    "wof:lastmodified":1566716405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalifehha",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

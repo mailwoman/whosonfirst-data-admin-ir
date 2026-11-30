@@ -26,6 +26,12 @@
     "lbl:bbox":"51.62828,30.17403,51.66828,30.21403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533211482092: \"d8455ce0-d8ff-416a-a46b-54f3072846c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47019
+        "gn:id":47019,
+        "ovtr:id":"d8455ce0-d8ff-416a-a46b-54f3072846c5"
     },
     "wof:country":"IR",
     "wof:geomhash":"63c7c357ea58662d1cb68971afcb378e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360279669,
-    "wof:lastmodified":1566719056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fazileh'i",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

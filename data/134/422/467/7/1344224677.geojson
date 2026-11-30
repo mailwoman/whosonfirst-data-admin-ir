@@ -26,6 +26,12 @@
     "lbl:bbox":"52.46584,35.17588,52.50584,35.21588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407966329542: \"1f9d0006-d2c6-421d-b99b-869f31a0649f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32861
+        "gn:id":32861,
+        "ovtr:id":"1f9d0006-d2c6-421d-b99b-869f31a0649f"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e20c37d9c923826455a0218bec2da5d",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1344224677,
-    "wof:lastmodified":1566716148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zolmabad",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

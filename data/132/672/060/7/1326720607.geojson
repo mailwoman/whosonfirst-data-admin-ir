@@ -26,6 +26,12 @@
     "lbl:bbox":"49.81456,37.33223,49.85456,37.37223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063062281095: \"ee709a1f-4f82-4e27-8273-bc860cbdbc46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28653,
+        "ovtr:id":"ee709a1f-4f82-4e27-8273-bc860cbdbc46",
         "wk:page":"Estalak"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326720607,
-    "wof:lastmodified":1566715532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estalak",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

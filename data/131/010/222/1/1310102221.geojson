@@ -26,6 +26,12 @@
     "lbl:bbox":"51.49134,29.92478,51.53134,29.96478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914183949555: \"a35b083a-ad47-4e6f-8fbc-ab25b0a8ebd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451183
+        "gn:id":7451183,
+        "ovtr:id":"a35b083a-ad47-4e6f-8fbc-ab25b0a8ebd8"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e7b76a05394efa4adad28e50e79f457",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310102221,
-    "wof:lastmodified":1566718854,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abbasabad-e Quri",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

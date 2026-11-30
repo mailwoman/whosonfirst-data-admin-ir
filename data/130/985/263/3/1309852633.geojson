@@ -26,6 +26,12 @@
     "lbl:bbox":"57.4338,27.4917,57.4738,27.5317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547232618114: \"46df5edb-dc0d-44ea-bfc9-4b6062a247e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48464
+        "gn:id":48464,
+        "ovtr:id":"46df5edb-dc0d-44ea-bfc9-4b6062a247e8"
     },
     "wof:country":"IR",
     "wof:geomhash":"4005a9b187c6ec9eb610a2b1d941b9c9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309852633,
-    "wof:lastmodified":1566719209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dahaneh Now Dezh",
     "wof:parent_id":1108720213,
     "wof:placetype":"locality",

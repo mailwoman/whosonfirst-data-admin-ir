@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1917,37.6908,45.2317,37.7308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662092952761: \"88c1830a-611f-4aed-be91-8ce1af392a7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17565
+        "gn:id":17565,
+        "ovtr:id":"88c1830a-611f-4aed-be91-8ce1af392a7e"
     },
     "wof:country":"IR",
     "wof:geomhash":"de2b490240db2737592660b0fbfd18af",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326539197,
-    "wof:lastmodified":1566715938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owsalu-ye Kazem",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

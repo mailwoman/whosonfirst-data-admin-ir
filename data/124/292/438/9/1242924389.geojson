@@ -26,6 +26,12 @@
     "lbl:bbox":"52.7636,32.8513,52.8036,32.8913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939089861892: \"46203dce-49ea-43cd-ab13-99311c83f266\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2591,
+        "ovtr:id":"46203dce-49ea-43cd-ab13-99311c83f266",
         "wk:page":"Mazikcheh"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242924389,
-    "wof:lastmodified":1566719480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maziyeh Kacheh",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

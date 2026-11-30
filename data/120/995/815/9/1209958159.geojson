@@ -26,6 +26,12 @@
     "lbl:bbox":"47.63942,38.69814,47.67942,38.73814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285220768915: \"8a4ba809-a394-461b-b8b4-bafebd7bf595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11197149
+        "gn:id":11197149,
+        "ovtr:id":"8a4ba809-a394-461b-b8b4-bafebd7bf595"
     },
     "wof:country":"IR",
     "wof:geomhash":"cc6a0d8f49a5c4a835527d396a87fecf",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209958159,
-    "wof:lastmodified":1566717905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chenar",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

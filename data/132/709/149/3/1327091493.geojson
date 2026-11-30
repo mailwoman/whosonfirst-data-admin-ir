@@ -26,6 +26,12 @@
     "lbl:bbox":"52.28457,35.18653,52.32457,35.22653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257134809472: \"fdc9235c-6b8b-49d7-a9c0-cffa13308d19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":133411
+        "gn:id":133411,
+        "ovtr:id":"fdc9235c-6b8b-49d7-a9c0-cffa13308d19"
     },
     "wof:country":"IR",
     "wof:geomhash":"faf21957a76ab75281f1721e26599cc3",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327091493,
-    "wof:lastmodified":1566715489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qiasabad",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

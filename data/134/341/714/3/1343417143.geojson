@@ -26,6 +26,12 @@
     "lbl:bbox":"47.98538,33.21436,48.02538,33.25436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870403914504: \"8262435b-19a9-40ee-add3-ea8bc541ef52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32156,
+        "ovtr:id":"8262435b-19a9-40ee-add3-ea8bc541ef52",
         "wk:page":"Asad_Koshteh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1343417143,
-    "wof:lastmodified":1566716231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asad Koshteh",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

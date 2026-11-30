@@ -26,6 +26,12 @@
     "lbl:bbox":"52.33901,36.51809,52.37901,36.55809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809740587662: \"8335b4be-d3d5-47df-9234-6dd8b7616c06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8626
+        "gn:id":8626,
+        "ovtr:id":"8335b4be-d3d5-47df-9234-6dd8b7616c06"
     },
     "wof:country":"IR",
     "wof:geomhash":"5aebc0452fb95c7871d9e11fd19ae05b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293533839,
-    "wof:lastmodified":1566716652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa`din Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

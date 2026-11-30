@@ -26,6 +26,12 @@
     "lbl:bbox":"47.64345,38.63745,47.68345,38.67745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081524632854: \"b0d3f55c-1e08-4282-8326-a51731831a1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13455
+        "gn:id":13455,
+        "ovtr:id":"b0d3f55c-1e08-4282-8326-a51731831a1f"
     },
     "wof:country":"IR",
     "wof:geomhash":"d0648e5dbd2984be09397069ed5cbd36",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209256205,
-    "wof:lastmodified":1566717872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Kahli",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

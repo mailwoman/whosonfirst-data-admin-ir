@@ -26,6 +26,12 @@
     "lbl:bbox":"60.87409,26.97194,60.91409,27.01194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547628071622: \"d4c19d51-8242-4b0f-a0c2-e309fd9c83e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7027283
+        "gn:id":7027283,
+        "ovtr:id":"d4c19d51-8242-4b0f-a0c2-e309fd9c83e1"
     },
     "wof:country":"IR",
     "wof:geomhash":"5239a20a5d9f7d4ea49797ac5301fb3e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209106025,
-    "wof:lastmodified":1566718115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaderabad-e Zardkuh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

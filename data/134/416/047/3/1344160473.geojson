@@ -26,6 +26,12 @@
     "lbl:bbox":"44.5396,38.1403,44.5796,38.1803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836855975802: \"44501ba7-3924-42de-b782-dacfb3f30cf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40485,
+        "ovtr:id":"44501ba7-3924-42de-b782-dacfb3f30cf3",
         "wk:page":"Lilus"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1344160473,
-    "wof:lastmodified":1566716460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lilus",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

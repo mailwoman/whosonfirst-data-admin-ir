@@ -26,6 +26,12 @@
     "lbl:bbox":"50.02413,37.24419,50.06413,37.28419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675647859680: \"748d7b33-cbbf-45f8-b9d6-3d0690c160fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29226
+        "gn:id":29226,
+        "ovtr:id":"748d7b33-cbbf-45f8-b9d6-3d0690c160fb"
     },
     "wof:country":"IR",
     "wof:geomhash":"9f7e4ce9b7162105c456fb765d1392e2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193037703,
-    "wof:lastmodified":1566718271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Mahalleh-ye Rudboneh",
     "wof:parent_id":1108720173,
     "wof:placetype":"locality",

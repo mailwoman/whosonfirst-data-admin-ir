@@ -26,6 +26,12 @@
     "lbl:bbox":"52.49372,36.42682,52.53372,36.46682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200582519657: \"98cc553d-f074-4e4e-97be-44720d8ea315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11048
+        "gn:id":11048,
+        "ovtr:id":"98cc553d-f074-4e4e-97be-44720d8ea315"
     },
     "wof:country":"IR",
     "wof:geomhash":"ea91d11f6656bf78eca9d8f96a3469e0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259723725,
-    "wof:lastmodified":1566720048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazem Beki",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

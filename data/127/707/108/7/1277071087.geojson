@@ -26,6 +26,12 @@
     "lbl:bbox":"53.22187,29.49589,53.26187,29.53589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929523676843: \"22e8e6da-7036-4d89-a000-b3d80794a007\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9261616
+        "gn:id":9261616,
+        "ovtr:id":"22e8e6da-7036-4d89-a000-b3d80794a007"
     },
     "wof:country":"IR",
     "wof:geomhash":"defe37f6bc69fccad87a49aa3b831596",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277071087,
-    "wof:lastmodified":1566717136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Bonku-ye Zamani",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

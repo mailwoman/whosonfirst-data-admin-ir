@@ -26,6 +26,12 @@
     "lbl:bbox":"61.41131,28.87439,61.45131,28.91439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685124882147: \"a2ffe582-ae24-4bda-8379-52f4642dcf79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113911
+        "gn:id":1113911,
+        "ovtr:id":"a2ffe582-ae24-4bda-8379-52f4642dcf79"
     },
     "wof:country":"IR",
     "wof:geomhash":"1fcf100ecce6ca70655ad28520054aea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242577439,
-    "wof:lastmodified":1566719471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorrabad",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

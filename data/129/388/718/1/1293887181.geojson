@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9136,38.0486,44.9536,38.0886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886078118735: \"4a7f37b2-b871-4ee8-9589-4e97b386195d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40367
+        "gn:id":40367,
+        "ovtr:id":"4a7f37b2-b871-4ee8-9589-4e97b386195d"
     },
     "wof:country":"IR",
     "wof:geomhash":"2c5347e8b416dd80727d9f612caac0e3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293887181,
-    "wof:lastmodified":1566717117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taz Kharab",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

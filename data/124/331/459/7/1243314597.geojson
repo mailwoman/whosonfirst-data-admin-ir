@@ -26,6 +26,12 @@
     "lbl:bbox":"53.90306,31.81944,53.94306,31.85944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163725925426: \"d54d1530-c4c9-4977-a50e-6eb2c28ab6ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13030
+        "gn:id":13030,
+        "ovtr:id":"d54d1530-c4c9-4977-a50e-6eb2c28ab6ad"
     },
     "wof:country":"IR",
     "wof:geomhash":"4fe72740ddca246b9dd42b734ab026d2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243314597,
-    "wof:lastmodified":1566719363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bowz",
     "wof:parent_id":1108720369,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.94444,31.52689,49.98444,31.56689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162177194448: \"931e41cc-2310-487e-8e53-8652d31fb9c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123355
+        "gn:id":123355,
+        "ovtr:id":"931e41cc-2310-487e-8e53-8652d31fb9c4"
     },
     "wof:country":"IR",
     "wof:geomhash":"75b47e0a56637b368048c0d9951cc8ed",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242747939,
-    "wof:lastmodified":1566719425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu ol `Abbas",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

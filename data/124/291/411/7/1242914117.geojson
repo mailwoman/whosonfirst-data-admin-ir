@@ -26,6 +26,12 @@
     "lbl:bbox":"49.77524,35.08648,49.81524,35.12648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849803563714: \"b1717930-c57d-4841-a512-0732fb00c7b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41756
+        "gn:id":41756,
+        "ovtr:id":"b1717930-c57d-4841-a512-0732fb00c7b5"
     },
     "wof:country":"IR",
     "wof:geomhash":"ca46178318ecadaf73f6bc90e101cc11",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242914117,
-    "wof:lastmodified":1566719723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Kahriz",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

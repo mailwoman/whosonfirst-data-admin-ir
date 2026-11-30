@@ -26,6 +26,12 @@
     "lbl:bbox":"47.04398,33.53114,47.08398,33.57114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872203347051: \"3d41a90b-99c9-4c02-b634-cd4eac8152f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28396
+        "gn:id":28396,
+        "ovtr:id":"3d41a90b-99c9-4c02-b634-cd4eac8152f3"
     },
     "wof:country":"IR",
     "wof:geomhash":"aa50deb5a973946724699b1587ec5c26",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276827229,
-    "wof:lastmodified":1566717420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Sefid",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

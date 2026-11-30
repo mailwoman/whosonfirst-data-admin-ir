@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2102,36.9375,45.2502,36.9775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737970604038: \"e1adc18b-98a1-4d32-a551-20606195a867\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677281
+        "gn:id":6677281,
+        "ovtr:id":"e1adc18b-98a1-4d32-a551-20606195a867"
     },
     "wof:country":"IR",
     "wof:geomhash":"cfaa4964abcd1510ecf76523be44d49d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242877637,
-    "wof:lastmodified":1566719436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar But",
     "wof:parent_id":1108720291,
     "wof:placetype":"locality",

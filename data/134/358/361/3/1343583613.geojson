@@ -26,6 +26,12 @@
     "lbl:bbox":"50.57463,30.64603,50.61463,30.68603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442635588461: \"d3202b02-a911-4441-8004-fe67c6988f19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490341
+        "gn:id":7490341,
+        "ovtr:id":"d3202b02-a911-4441-8004-fe67c6988f19"
     },
     "wof:country":"IR",
     "wof:geomhash":"e7ea964be9d668c9669e2b5b142805b4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343583613,
-    "wof:lastmodified":1566716396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baral Bisheh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

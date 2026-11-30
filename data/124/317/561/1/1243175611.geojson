@@ -26,6 +26,12 @@
     "lbl:bbox":"44.6419,39.2738,44.6819,39.3138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627429196320: \"09c2a476-a9ce-41ac-96ef-2c4e9d9cfcec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13911
+        "gn:id":13911,
+        "ovtr:id":"09c2a476-a9ce-41ac-96ef-2c4e9d9cfcec"
     },
     "wof:country":"IR",
     "wof:geomhash":"1d6c93b07d229010d9c661466aeb3644",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243175611,
-    "wof:lastmodified":1566719779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ya`qub`ali Kandi",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

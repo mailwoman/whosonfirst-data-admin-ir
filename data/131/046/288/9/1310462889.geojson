@@ -26,6 +26,12 @@
     "lbl:bbox":"55.45366,29.55283,55.49366,29.59283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496744530452: \"bb89ca48-479b-4efc-b45b-886d50bbbfb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":405576
+        "gn:id":405576,
+        "ovtr:id":"bb89ca48-479b-4efc-b45b-886d50bbbfb9"
     },
     "wof:country":"IR",
     "wof:geomhash":"d53e5dba6ff8a57d13cd698b1725572a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310462889,
-    "wof:lastmodified":1566718641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh Now-e Bala",
     "wof:parent_id":1108720461,
     "wof:placetype":"locality",

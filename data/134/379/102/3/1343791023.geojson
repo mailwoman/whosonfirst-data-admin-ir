@@ -26,6 +26,12 @@
     "lbl:bbox":"58.8631,37.224,58.9031,37.264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708753944204: \"c92af3f0-477a-4090-86fb-1c44480e5777\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26146
+        "gn:id":26146,
+        "ovtr:id":"c92af3f0-477a-4090-86fb-1c44480e5777"
     },
     "wof:country":"IR",
     "wof:geomhash":"a7f7ead98df9b7d0f4f231c53990d0a5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343791023,
-    "wof:lastmodified":1566716223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darband-e Pa'in",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.62413,34.22526,59.66413,34.26526",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977345528917: \"d50daa4a-3adf-4b09-b39b-b1821fedcad4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":401123,
+        "ovtr:id":"d50daa4a-3adf-4b09-b39b-b1821fedcad4",
         "wk:page":"Khaltabad-e_Now_Sazi"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310134415,
-    "wof:lastmodified":1566718658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaltabad",
     "wof:parent_id":1108720119,
     "wof:placetype":"locality",

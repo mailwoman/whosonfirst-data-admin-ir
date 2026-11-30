@@ -26,6 +26,12 @@
     "lbl:bbox":"54.06525,36.96979,54.10525,37.00979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575846142808: \"c45d5bca-0b96-4983-9e49-100bdce6c938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39563
+        "gn:id":39563,
+        "ovtr:id":"c45d5bca-0b96-4983-9e49-100bdce6c938"
     },
     "wof:country":"IR",
     "wof:geomhash":"3949db7ba46b64766c69378a5f194fd6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276918549,
-    "wof:lastmodified":1566717564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamishli",
     "wof:parent_id":1108720501,
     "wof:placetype":"locality",

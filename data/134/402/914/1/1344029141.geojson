@@ -26,6 +26,12 @@
     "lbl:bbox":"45.84994,34.32738,45.88994,34.36738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186018186039: \"bec36cce-7fc7-4331-99d2-e3e36c2454b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25758
+        "gn:id":25758,
+        "ovtr:id":"bec36cce-7fc7-4331-99d2-e3e36c2454b0"
     },
     "wof:country":"IR",
     "wof:geomhash":"fd8a1d35e450f45367c3334c416e4096",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344029141,
-    "wof:lastmodified":1566716481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sang Dar Meydan-e `Olya",
     "wof:parent_id":1108720031,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.87312,36.168,50.91312,36.208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815557542950: \"ac1507d3-cacf-4f08-a228-e12ee048adb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":130037,
+        "ovtr:id":"ac1507d3-cacf-4f08-a228-e12ee048adb0",
         "wk:page":"Jovestan"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1293716335,
-    "wof:lastmodified":1566716797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jovestan",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

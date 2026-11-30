@@ -26,6 +26,12 @@
     "lbl:bbox":"48.72365,37.7672,48.76365,37.8072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882265626638: \"c1dd78d7-29e7-4dc2-bd70-f383d5c8cd7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":416747,
+        "ovtr:id":"c1dd78d7-29e7-4dc2-bd70-f383d5c8cd7c",
         "wk:page":"Dulah_Sar"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1343551211,
-    "wof:lastmodified":1566716116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duli Sar",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

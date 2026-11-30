@@ -26,6 +26,12 @@
     "lbl:bbox":"54.4262,28.5277,54.4662,28.5677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554530265962: \"efbffb2f-44fa-4493-9691-b2d4873e80d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6927262,
+        "ovtr:id":"efbffb2f-44fa-4493-9691-b2d4873e80d8",
         "wk:page":"Shahrak-e_Khalilabad"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276754935,
-    "wof:lastmodified":1566717154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalilabad",
     "wof:parent_id":1108720527,
     "wof:placetype":"locality",

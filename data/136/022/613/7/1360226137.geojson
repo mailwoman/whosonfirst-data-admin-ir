@@ -26,6 +26,12 @@
     "lbl:bbox":"48.34297,37.92559,48.38297,37.96559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256519964387: \"66de332c-bd58-4ca8-a7fb-43709065ec6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37579,
+        "ovtr:id":"66de332c-bd58-4ca8-a7fb-43709065ec6e",
         "wk:page":"Tarkeh_Deh"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1360226137,
-    "wof:lastmodified":1566719005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarkdeh",
     "wof:parent_id":1108720167,
     "wof:placetype":"locality",

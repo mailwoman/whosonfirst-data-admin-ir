@@ -26,6 +26,12 @@
     "lbl:bbox":"50.40858,37.02149,50.44858,37.06149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023352464595: \"d294cdfd-eb60-4d61-a82e-2071235307ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29014
+        "gn:id":29014,
+        "ovtr:id":"d294cdfd-eb60-4d61-a82e-2071235307ef"
     },
     "wof:country":"IR",
     "wof:geomhash":"764e7be6a6f6ddd5a03e88dcdf41cac3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343948041,
-    "wof:lastmodified":1566716406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Sar",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

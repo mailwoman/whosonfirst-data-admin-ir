@@ -26,6 +26,12 @@
     "lbl:bbox":"49.39672,35.29956,49.43672,35.33956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080076367125: \"4204d2c5-4972-49f5-8500-cf811795e0c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6756292
+        "gn:id":6756292,
+        "ovtr:id":"4204d2c5-4972-49f5-8500-cf811795e0c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"d6cf5cf31471382603e0074cc8a80deb",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309959681,
-    "wof:lastmodified":1566719230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gezel Darreh",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

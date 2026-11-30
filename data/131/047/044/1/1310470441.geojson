@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9793,33.9432,48.0193,33.9832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271768606007: \"d12de1d1-8d10-4b50-9123-6b21caba5472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130638
+        "gn:id":130638,
+        "ovtr:id":"d12de1d1-8d10-4b50-9123-6b21caba5472"
     },
     "wof:country":"IR",
     "wof:geomhash":"84696541d2b11f2f4c69e393b5b37974",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310470441,
-    "wof:lastmodified":1566718690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ja`farabad-e Sofla",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

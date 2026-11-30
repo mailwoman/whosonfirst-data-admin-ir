@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3363,36.5467,45.3763,36.5867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485909887610: \"de4a1626-84a2-4428-8c6a-64111dd52040\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677142
+        "gn:id":6677142,
+        "ovtr:id":"de4a1626-84a2-4428-8c6a-64111dd52040"
     },
     "wof:country":"IR",
     "wof:geomhash":"8c37e779fdf3d38c8958010d395a6181",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360188191,
-    "wof:lastmodified":1566719060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Misheh Deh Bala",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

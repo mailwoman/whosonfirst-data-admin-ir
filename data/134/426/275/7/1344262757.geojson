@@ -26,6 +26,12 @@
     "lbl:bbox":"61.9149,27.2955,61.9549,27.3355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434941137077: \"84c15a1d-9989-4523-8dc0-6620a7672975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160798
+        "gn:id":1160798,
+        "ovtr:id":"84c15a1d-9989-4523-8dc0-6620a7672975"
     },
     "wof:country":"IR",
     "wof:geomhash":"d0b7c01cbefecd5fedbf645dda8b92a1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344262757,
-    "wof:lastmodified":1566716434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahn-e Karam Shah",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

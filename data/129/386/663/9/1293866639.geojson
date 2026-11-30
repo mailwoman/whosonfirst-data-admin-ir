@@ -26,6 +26,12 @@
     "lbl:bbox":"49.21907,31.57983,49.25907,31.61983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776398840533: \"c0bdd08f-a0bb-4685-9ac0-a7602eada427\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":144813
+        "gn:id":144813,
+        "ovtr:id":"c0bdd08f-a0bb-4685-9ac0-a7602eada427"
     },
     "wof:country":"IR",
     "wof:geomhash":"d14b3a91aeafaadd87818a2f5cb4339d",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293866639,
-    "wof:lastmodified":1566717092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Tabareh-ye Yek",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

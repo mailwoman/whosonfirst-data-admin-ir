@@ -26,6 +26,12 @@
     "lbl:bbox":"56.95847,27.08314,56.99847,27.12314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704081758251: \"8fa2ce0e-2c66-4c6b-afec-ccf61e172f3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":381542,
+        "ovtr:id":"8fa2ce0e-2c66-4c6b-afec-ccf61e172f3a",
         "wk:page":"Tombak-e_Bala"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1259661265,
-    "wof:lastmodified":1566719951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tombak-e Bala",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

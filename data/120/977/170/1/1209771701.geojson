@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9459,33.4455,46.9859,33.4855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128931189232: \"c720a703-9602-489f-98e1-337b794646a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":28058,
+        "ovtr:id":"c720a703-9602-489f-98e1-337b794646a5",
         "wk:page":"Qabr-e_Mohammad"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1209771701,
-    "wof:lastmodified":1566717766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Sukhteh",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.73,25.91333,61.77,25.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682374277378: \"ef5034e8-4dad-4aea-b6c4-a360b5836b92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113521
+        "gn:id":1113521,
+        "ovtr:id":"ef5034e8-4dad-4aea-b6c4-a360b5836b92"
     },
     "wof:country":"IR",
     "wof:geomhash":"2428e6dd8a617a15f2b4137d786f6163",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276340777,
-    "wof:lastmodified":1566717259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorug",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

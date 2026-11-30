@@ -26,6 +26,12 @@
     "lbl:bbox":"48.12444,33.82139,48.16444,33.86139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908042473727: \"64a490a5-3b46-47fc-a3f7-df1c5997b3e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32230
+        "gn:id":32230,
+        "ovtr:id":"64a490a5-3b46-47fc-a3f7-df1c5997b3e6"
     },
     "wof:country":"IR",
     "wof:geomhash":"8d75fdc719ab47a33a7cb8c872b2dba0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259938153,
-    "wof:lastmodified":1566719968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rostamabad",
     "wof:parent_id":1108720411,
     "wof:placetype":"locality",

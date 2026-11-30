@@ -26,6 +26,12 @@
     "lbl:bbox":"52.43425,36.47801,52.47425,36.51801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760473021784: \"fc534ab5-5443-4aa7-b179-67908941b6c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8782,
+        "ovtr:id":"fc534ab5-5443-4aa7-b179-67908941b6c4",
         "wk:page":"Kalik_Sar"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209555663,
-    "wof:lastmodified":1566717751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalik Sar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

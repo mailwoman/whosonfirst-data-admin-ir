@@ -26,6 +26,12 @@
     "lbl:bbox":"59.74278,33.15511,59.78278,33.19511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659742200287: \"48424291-4434-428f-a678-d7c864059115\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21539
+        "gn:id":21539,
+        "ovtr:id":"48424291-4434-428f-a678-d7c864059115"
     },
     "wof:country":"IR",
     "wof:geomhash":"ced49862eee982a326d26facf04ba5d2",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293812911,
-    "wof:lastmodified":1566717088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Babrik",
     "wof:parent_id":1108719943,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5983,30.9614,61.6383,31.0014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234986916126: \"da83238e-eb52-4f0b-9ea6-726fcb379b87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677886
+        "gn:id":6677886,
+        "ovtr:id":"da83238e-eb52-4f0b-9ea6-726fcb379b87"
     },
     "wof:country":"IR",
     "wof:geomhash":"de42a5541c2c6384dc37b81b93f52d47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293493421,
-    "wof:lastmodified":1566716817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamankhan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

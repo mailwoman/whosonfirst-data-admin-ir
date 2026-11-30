@@ -26,6 +26,12 @@
     "lbl:bbox":"57.22239,28.12702,57.26239,28.16702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528009254114: \"084d8687-00b1-4bfd-9596-d391ae5d5c1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10187825
+        "gn:id":10187825,
+        "ovtr:id":"084d8687-00b1-4bfd-9596-d391ae5d5c1d"
     },
     "wof:country":"IR",
     "wof:geomhash":"e4a400fb2c939caaecee281aac461ee6",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1243210497,
-    "wof:lastmodified":1566719791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamalabad",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

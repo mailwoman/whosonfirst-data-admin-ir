@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3639,30.33906,51.4039,30.37906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715542175650: \"49575414-cfc2-42ad-b242-c9b588dd9d01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490457
+        "gn:id":7490457,
+        "ovtr:id":"49575414-cfc2-42ad-b242-c9b588dd9d01"
     },
     "wof:country":"IR",
     "wof:geomhash":"56c32879b6f72eb0a12e6fd7a564a075",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343978405,
-    "wof:lastmodified":1566716121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balangu-ye `Olya",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

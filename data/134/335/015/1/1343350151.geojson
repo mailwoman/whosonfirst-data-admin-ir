@@ -26,6 +26,12 @@
     "lbl:bbox":"46.538,33.6603,46.578,33.7003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319800940407: \"39bcf9db-535c-42ca-a727-22315f321793\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28407
+        "gn:id":28407,
+        "ovtr:id":"39bcf9db-535c-42ca-a727-22315f321793"
     },
     "wof:country":"IR",
     "wof:geomhash":"96043d55d4587248988baf8867f452b4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343350151,
-    "wof:lastmodified":1566716372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Chahi-ye Vosta",
     "wof:parent_id":1108720453,
     "wof:placetype":"locality",

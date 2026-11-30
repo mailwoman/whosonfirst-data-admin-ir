@@ -26,6 +26,12 @@
     "lbl:bbox":"49.28538,37.31814,49.32538,37.35814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639123378470: \"e04093ce-4379-4221-87fb-aaab55bbe9e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128429,
+        "ovtr:id":"e04093ce-4379-4221-87fb-aaab55bbe9e4",
         "wk:page":"Kasma"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1293197159,
-    "wof:lastmodified":1566717070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Mahalleh-ye Kasma'",
     "wof:parent_id":1108720465,
     "wof:placetype":"locality",

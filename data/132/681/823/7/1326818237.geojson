@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5738,26.4956,57.6138,26.5356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787803210913: \"0d80b5d2-158e-4e84-beba-a97196365519\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6958647
+        "gn:id":6958647,
+        "ovtr:id":"0d80b5d2-158e-4e84-beba-a97196365519"
     },
     "wof:country":"IR",
     "wof:geomhash":"3aed6af1a3c221eed620df6de69fc5e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326818237,
-    "wof:lastmodified":1566715544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dastgerd Shiku",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

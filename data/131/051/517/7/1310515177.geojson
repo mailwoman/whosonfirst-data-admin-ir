@@ -26,6 +26,12 @@
     "lbl:bbox":"44.6773,37.7368,44.7173,37.7768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732834270746: \"bcf12538-2fa8-492c-842a-f4e9763a85b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20970
+        "gn:id":20970,
+        "ovtr:id":"bcf12538-2fa8-492c-842a-f4e9763a85b6"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a1bc3eaef8fb78c6820d450e70925f8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310515177,
-    "wof:lastmodified":1566718948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golah Gani",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.07363,36.95938,48.11363,36.99938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950661482416: \"81f1d801-b0da-4603-9bea-1cb4c27579d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":120685,
+        "ovtr:id":"81f1d801-b0da-4603-9bea-1cb4c27579d6",
         "wk:page":"Kahab"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1226481277,
-    "wof:lastmodified":1566720367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahab",
     "wof:parent_id":1108720519,
     "wof:placetype":"locality",

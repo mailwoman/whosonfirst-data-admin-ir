@@ -26,6 +26,12 @@
     "lbl:bbox":"54.8439,28.5179,54.8839,28.5579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657106991779: \"e4eccfea-bc2b-4e66-985c-8e4950b1d73f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6976565
+        "gn:id":6976565,
+        "ovtr:id":"e4eccfea-bc2b-4e66-985c-8e4950b1d73f"
     },
     "wof:country":"IR",
     "wof:geomhash":"940410f8b522a970dfc256c24c146744",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276464281,
-    "wof:lastmodified":1566717473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shohada",
     "wof:parent_id":1108719939,
     "wof:placetype":"locality",

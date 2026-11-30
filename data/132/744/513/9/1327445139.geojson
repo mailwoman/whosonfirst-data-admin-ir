@@ -26,6 +26,12 @@
     "lbl:bbox":"45.414,36.1916,45.454,36.2316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241964589260: \"0856d0b4-cd03-44c1-b11a-e9a6881b13ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6676975,
+        "ovtr:id":"0856d0b4-cd03-44c1-b11a-e9a6881b13ed",
         "wk:page":"Salkatan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327445139,
-    "wof:lastmodified":1566715941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salkatan",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

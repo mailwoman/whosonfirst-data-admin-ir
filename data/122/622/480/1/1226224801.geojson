@@ -26,6 +26,12 @@
     "lbl:bbox":"48.7588,32.23279,48.7988,32.27279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057322887604: \"b095f921-26e8-485a-afc5-33cacf372ebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10976252
+        "gn:id":10976252,
+        "ovtr:id":"b095f921-26e8-485a-afc5-33cacf372ebe"
     },
     "wof:country":"IR",
     "wof:geomhash":"1191ff363a8b71b19e5045e4a10f7f04",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226224801,
-    "wof:lastmodified":1566720295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid Bani Najjar",
     "wof:parent_id":1108720043,
     "wof:placetype":"locality",

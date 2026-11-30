@@ -26,6 +26,12 @@
     "lbl:bbox":"48.401,33.442,48.441,33.482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183012496039: \"d6803456-0786-451b-ac64-a2cf0197ed92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32043
+        "gn:id":32043,
+        "ovtr:id":"d6803456-0786-451b-ac64-a2cf0197ed92"
     },
     "wof:country":"IR",
     "wof:geomhash":"f01046d24a182167f557491a34f8a9a1",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276730895,
-    "wof:lastmodified":1566717220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haft Cheshmeh",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

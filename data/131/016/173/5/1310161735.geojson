@@ -26,6 +26,12 @@
     "lbl:bbox":"48.73562,33.61484,48.77562,33.65484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490649273899: \"5df911db-8611-4ac4-8162-c17a1eafda58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116765
+        "gn:id":116765,
+        "ovtr:id":"5df911db-8611-4ac4-8162-c17a1eafda58"
     },
     "wof:country":"IR",
     "wof:geomhash":"98d16c36dd32c768ceb9f697e0d4ed9d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310161735,
-    "wof:lastmodified":1566718825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Tappeh",
     "wof:parent_id":1108719905,
     "wof:placetype":"locality",

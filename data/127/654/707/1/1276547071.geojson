@@ -26,6 +26,12 @@
     "lbl:bbox":"60.94578,26.92886,60.98578,26.96886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134596282792: \"1d3a573b-8ceb-4b7b-89fd-90a51da58e7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7027296
+        "gn:id":7027296,
+        "ovtr:id":"1d3a573b-8ceb-4b7b-89fd-90a51da58e7a"
     },
     "wof:country":"IR",
     "wof:geomhash":"33744c7320bfdf945c5906d19aa0fb61",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276547071,
-    "wof:lastmodified":1566717580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandaman",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

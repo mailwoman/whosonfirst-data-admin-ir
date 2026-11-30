@@ -26,6 +26,12 @@
     "lbl:bbox":"60.06188,35.52394,60.10188,35.56394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763883971198: \"2bfa549d-cb4f-423d-9740-273920b6cf3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1112577
+        "gn:id":1112577,
+        "ovtr:id":"2bfa549d-cb4f-423d-9740-273920b6cf3d"
     },
     "wof:country":"IR",
     "wof:geomhash":"41a793248e90305d73625d8be680a978",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226570583,
-    "wof:lastmodified":1566720231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad-e Rekhneh",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.1356,28.6608,61.1756,28.7008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600556866268: \"05cc4b51-0702-4bd3-b8e6-7aa31a25c52f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7010079
+        "gn:id":7010079,
+        "ovtr:id":"05cc4b51-0702-4bd3-b8e6-7aa31a25c52f"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209129505,
-    "wof:lastmodified":1706239874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Deh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

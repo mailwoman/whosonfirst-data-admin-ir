@@ -26,6 +26,12 @@
     "lbl:bbox":"48.6303,33.3912,48.6703,33.4312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274307184437: \"a196cfc0-62d3-42b2-8b97-6129af040fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120118
+        "gn:id":120118,
+        "ovtr:id":"a196cfc0-62d3-42b2-8b97-6129af040fea"
     },
     "wof:country":"IR",
     "wof:geomhash":"0fdf3e3e2987630c6e1fdf74940f3d3f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293346419,
-    "wof:lastmodified":1566716952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh-ye Sheykh",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

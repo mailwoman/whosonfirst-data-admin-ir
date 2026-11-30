@@ -26,6 +26,12 @@
     "lbl:bbox":"48.37109,32.1249,48.41109,32.1649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234444580246: \"6ee2c2f0-694d-467a-8e17-405f996fe08f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131703
+        "gn:id":131703,
+        "ovtr:id":"6ee2c2f0-694d-467a-8e17-405f996fe08f"
     },
     "wof:country":"IR",
     "wof:geomhash":"e6eace345805e5c16876355afc2bc094",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1343744819,
-    "wof:lastmodified":1566716533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ben Khalaf",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

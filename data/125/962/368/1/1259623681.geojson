@@ -26,6 +26,12 @@
     "lbl:bbox":"52.93143,36.4814,52.97143,36.5214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654562520627: \"074e7e05-f95c-44df-9d2f-216c253cbcc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11570
+        "gn:id":11570,
+        "ovtr:id":"074e7e05-f95c-44df-9d2f-216c253cbcc7"
     },
     "wof:country":"IR",
     "wof:geomhash":"4d560002d9e4ea395c8c34317a5dbfe4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259623681,
-    "wof:lastmodified":1566719837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kafshgar Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

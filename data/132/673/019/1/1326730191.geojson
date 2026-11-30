@@ -26,6 +26,12 @@
     "lbl:bbox":"61.75157,31.07691,61.79157,31.11691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187353853472: \"3a519558-d23d-408d-96de-a27db89ea899\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113145
+        "gn:id":1113145,
+        "ovtr:id":"3a519558-d23d-408d-96de-a27db89ea899"
     },
     "wof:country":"IR",
     "wof:geomhash":"7b191c26c3f159bf966a17f30b84befd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326730191,
-    "wof:lastmodified":1566715573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Jangi Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

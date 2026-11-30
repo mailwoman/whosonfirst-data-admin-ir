@@ -26,6 +26,12 @@
     "lbl:bbox":"49.55988,31.12891,49.59988,31.16891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491562289169: \"30d3dd6b-5dfe-4f33-8460-fe751dc2fbbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14682
+        "gn:id":14682,
+        "ovtr:id":"30d3dd6b-5dfe-4f33-8460-fe751dc2fbbb"
     },
     "wof:country":"IR",
     "wof:geomhash":"07b21f5b09e19de0b8265cdcd9088e2d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1309788443,
-    "wof:lastmodified":1566719195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zobeydi",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

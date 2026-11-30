@@ -26,6 +26,12 @@
     "lbl:bbox":"57.7452,28.2676,57.7852,28.3076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883296571439: \"f02cf585-e0fc-4c8a-bb5e-961437a6eb86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131196
+        "gn:id":131196,
+        "ovtr:id":"f02cf585-e0fc-4c8a-bb5e-961437a6eb86"
     },
     "wof:country":"IR",
     "wof:geomhash":"2a4f6e1a156af95c1f5bc19370e76961",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1326590943,
-    "wof:lastmodified":1566715631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

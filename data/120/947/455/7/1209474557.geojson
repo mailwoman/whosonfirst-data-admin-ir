@@ -26,6 +26,12 @@
     "lbl:bbox":"48.24824,37.34386,48.28824,37.38386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476227984628: \"2f1d90ee-3136-4834-b48e-75ae9413605a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":68626,
+        "ovtr:id":"2f1d90ee-3136-4834-b48e-75ae9413605a",
         "wk:page":"Dayu_Kandi"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209474557,
-    "wof:lastmodified":1566717835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daykandi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

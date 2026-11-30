@@ -26,6 +26,12 @@
     "lbl:bbox":"54.22582,36.78357,54.26582,36.82357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263235834188: \"91bc5e80-5137-4d21-9e06-f8d89adb88c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5278
+        "gn:id":5278,
+        "ovtr:id":"91bc5e80-5137-4d21-9e06-f8d89adb88c6"
     },
     "wof:country":"IR",
     "wof:geomhash":"415ee20bd7388bf12115d662d7c9b77e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343504075,
-    "wof:lastmodified":1566716354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahdeh",
     "wof:parent_id":1108720165,
     "wof:placetype":"locality",

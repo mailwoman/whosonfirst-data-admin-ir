@@ -26,6 +26,12 @@
     "lbl:bbox":"54.278,27.6423,54.318,27.6823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557437776132: \"f2e7118d-baab-4c52-8c15-d48ef82fc164\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142256
+        "gn:id":142256,
+        "ovtr:id":"f2e7118d-baab-4c52-8c15-d48ef82fc164"
     },
     "wof:country":"IR",
     "wof:geomhash":"8a620136605e29646ba2d1a69526fdbc",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242993427,
-    "wof:lastmodified":1566719746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ba'en",
     "wof:parent_id":1108720185,
     "wof:placetype":"locality",

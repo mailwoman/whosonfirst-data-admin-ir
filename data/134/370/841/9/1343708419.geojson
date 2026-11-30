@@ -26,6 +26,12 @@
     "lbl:bbox":"58.60731,28.96022,58.64731,29.00022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155293037493: \"34ba6c32-3d3f-40c8-8e4d-166a9ed08a23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136646
+        "gn:id":136646,
+        "ovtr:id":"34ba6c32-3d3f-40c8-8e4d-166a9ed08a23"
     },
     "wof:country":"IR",
     "wof:geomhash":"7c9bd5213e1f270e2f3ec6af6bf31ec3",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343708419,
-    "wof:lastmodified":1566716255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehnow-e Vakilabad",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

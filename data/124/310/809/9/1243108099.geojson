@@ -26,6 +26,12 @@
     "lbl:bbox":"50.13744,33.78301,50.17744,33.82301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771937725296: \"9fa1a4c8-5629-4974-be6c-e0c41481f0b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":127178,
+        "ovtr:id":"9fa1a4c8-5629-4974-be6c-e0c41481f0b8",
         "wk:page":"Khugan"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1243108099,
-    "wof:lastmodified":1566719783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khugan",
     "wof:parent_id":1108720137,
     "wof:placetype":"locality",

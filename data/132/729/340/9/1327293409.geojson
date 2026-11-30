@@ -26,6 +26,12 @@
     "lbl:bbox":"47.74667,39.51333,47.78667,39.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186925271630: \"313f57c3-6b78-48d8-9a90-72ca13c47093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17506,
+        "ovtr:id":"313f57c3-6b78-48d8-9a90-72ca13c47093",
         "wk:page":"Oruj_Qeshlaq-e_Hajj_Almas_Khan"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1327293409,
-    "wof:lastmodified":1566716009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oruj Qeshlaq-e Hajj Almas Khan",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

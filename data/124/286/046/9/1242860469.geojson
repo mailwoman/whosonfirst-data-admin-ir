@@ -26,6 +26,12 @@
     "lbl:bbox":"46.665,34.552,46.705,34.592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601430770972: \"6f480bc7-1d66-4890-b9bb-cb7ec7444d16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23672
+        "gn:id":23672,
+        "ovtr:id":"6f480bc7-1d66-4890-b9bb-cb7ec7444d16"
     },
     "wof:country":"IR",
     "wof:geomhash":"4270c6ae1b6eac8bb091bf9a4a31e31a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242860469,
-    "wof:lastmodified":1566719447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir `Azizi",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

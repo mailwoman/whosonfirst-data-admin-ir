@@ -26,6 +26,12 @@
     "lbl:bbox":"49.9835,35.4244,50.0235,35.4644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967919931408: \"a761f563-3c60-4ca2-9e88-e7efd358bd7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -95,7 +101,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41868
+        "gn:id":41868,
+        "ovtr:id":"a761f563-3c60-4ca2-9e88-e7efd358bd7a"
     },
     "wof:country":"IR",
     "wof:geomhash":"2f6f88696a6eff4f6894a7b8b5c7d3f9",
@@ -109,7 +116,7 @@
         }
     ],
     "wof:id":1326870815,
-    "wof:lastmodified":1566715582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mil",
     "wof:parent_id":1108720525,
     "wof:placetype":"locality",

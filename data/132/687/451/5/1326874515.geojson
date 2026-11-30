@@ -26,6 +26,12 @@
     "lbl:bbox":"52.64332,36.49594,52.68332,36.53594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490963268110: \"b3582e0c-4b14-43b9-a3ec-da988a0b8474\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642239
+        "gn:id":7642239,
+        "ovtr:id":"b3582e0c-4b14-43b9-a3ec-da988a0b8474"
     },
     "wof:country":"IR",
     "wof:geomhash":"eb4fb66d4ee031fb45de39d1c1f93a37",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326874515,
-    "wof:lastmodified":1566715583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darzikola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

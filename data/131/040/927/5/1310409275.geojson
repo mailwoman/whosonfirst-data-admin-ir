@@ -26,6 +26,12 @@
     "lbl:bbox":"46.2326,36.9297,46.2726,36.9697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477885637654: \"390532a8-970f-495d-9ed7-d1730020287b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3576,
+        "ovtr:id":"390532a8-970f-495d-9ed7-d1730020287b",
         "wk:page":"Gol_Soleymanabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310409275,
-    "wof:lastmodified":1566718687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol Soleymanabad",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

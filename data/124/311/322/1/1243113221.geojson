@@ -26,6 +26,12 @@
     "lbl:bbox":"47.3862,39.283,47.4262,39.323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585032798372: \"7560637e-0729-4c27-9d87-7aad54f06d99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689699
+        "gn:id":6689699,
+        "ovtr:id":"7560637e-0729-4c27-9d87-7aad54f06d99"
     },
     "wof:country":"IR",
     "wof:geomhash":"3fd3810328b054ea7e4fa1e34075ed68",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243113221,
-    "wof:lastmodified":1566719757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Moqaddam",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

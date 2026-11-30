@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8389,35.39567,47.8789,35.43567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451779964015: \"2b188df4-41cf-4c4a-88de-882c5d90a96e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":119971,
+        "ovtr:id":"2b188df4-41cf-4c4a-88de-882c5d90a96e",
         "wk:page":"Qaraghol"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1292972721,
-    "wof:lastmodified":1566716994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaraghel",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

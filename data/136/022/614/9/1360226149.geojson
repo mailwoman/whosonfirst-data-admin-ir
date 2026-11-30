@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9338,39.0494,47.9738,39.0894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185926026346: \"1bb3f34c-6697-42df-b99f-26b0de425d03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388857
+        "gn:id":388857,
+        "ovtr:id":"1bb3f34c-6697-42df-b99f-26b0de425d03"
     },
     "wof:country":"IR",
     "wof:geomhash":"acf86f23bebb74da0e502259da7ebd7c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360226149,
-    "wof:lastmodified":1566719005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aq Dash",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

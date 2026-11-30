@@ -26,6 +26,12 @@
     "lbl:bbox":"49.88004,34.8505,49.92004,34.8905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468883856263: \"3f514a3f-3e06-4981-9aa2-847371f88191\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142484
+        "gn:id":142484,
+        "ovtr:id":"3f514a3f-3e06-4981-9aa2-847371f88191"
     },
     "wof:country":"IR",
     "wof:geomhash":"550297571e034be15f7e06eb2bc75a82",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1225989275,
-    "wof:lastmodified":1566720282,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ezz od Din",
     "wof:parent_id":1108720473,
     "wof:placetype":"locality",

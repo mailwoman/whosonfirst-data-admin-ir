@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7738,38.8487,46.8138,38.8887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160220601813: \"ddc38c6e-9cf4-49fd-8792-651bea43fa26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13666,
+        "ovtr:id":"ddc38c6e-9cf4-49fd-8792-651bea43fa26",
         "wk:page":"Behruz,_Iran"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209656381,
-    "wof:lastmodified":1566717671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Behruz",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

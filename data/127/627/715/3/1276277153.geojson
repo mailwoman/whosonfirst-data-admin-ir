@@ -26,6 +26,12 @@
     "lbl:bbox":"58.3951,27.15485,58.4351,27.19485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700946514580: \"9862dcd5-94b5-455d-abfd-101c0c6fc339\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7060727
+        "gn:id":7060727,
+        "ovtr:id":"9862dcd5-94b5-455d-abfd-101c0c6fc339"
     },
     "wof:country":"IR",
     "wof:geomhash":"82de15bb212e79cd46d59edfcf1211cb",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276277153,
-    "wof:lastmodified":1566717235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rusta-ye Chadorneshin-e Avertin",
     "wof:parent_id":1108720029,
     "wof:placetype":"locality",

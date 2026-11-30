@@ -26,6 +26,12 @@
     "lbl:bbox":"52.37838,36.59782,52.41838,36.63782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071862584492: \"5bed0cdb-9345-403e-81f6-db17b47f2ee7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8898
+        "gn:id":8898,
+        "ovtr:id":"5bed0cdb-9345-403e-81f6-db17b47f2ee7"
     },
     "wof:country":"IR",
     "wof:geomhash":"0bd03397f31d6c16cb509559bb51b340",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344096889,
-    "wof:lastmodified":1566716202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu ol Hasanabad",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

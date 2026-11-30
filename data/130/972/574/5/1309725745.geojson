@@ -27,6 +27,12 @@
     "lbl:bbox":"45.8166,36.4056,45.8566,36.4456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186455640259: \"126f6a41-f2da-4dbe-a63a-cad5334d59e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3432
+        "gn:id":3432,
+        "ovtr:id":"126f6a41-f2da-4dbe-a63a-cad5334d59e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b09bcad8484367010dcf8a2161cd476",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309725745,
-    "wof:lastmodified":1566719300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalu Zendan",
     "wof:parent_id":1108720193,
     "wof:placetype":"locality",

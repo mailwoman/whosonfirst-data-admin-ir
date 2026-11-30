@@ -26,6 +26,12 @@
     "lbl:bbox":"57.02754,27.15392,57.06754,27.19392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991205791997: \"e867db1d-1470-479e-bff0-73f7886f78c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48343
+        "gn:id":48343,
+        "ovtr:id":"e867db1d-1470-479e-bff0-73f7886f78c7"
     },
     "wof:country":"IR",
     "wof:geomhash":"d2f978dd714800681b66c54404d10504",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242755467,
-    "wof:lastmodified":1566719464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lerd-e Manjali",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

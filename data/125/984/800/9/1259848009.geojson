@@ -26,6 +26,12 @@
     "lbl:bbox":"48.47004,33.43433,48.51004,33.47433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562732557716: \"68dec9d0-7fb3-4d2d-ae5e-831af7417395\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10194172
+        "gn:id":10194172,
+        "ovtr:id":"68dec9d0-7fb3-4d2d-ae5e-831af7417395"
     },
     "wof:country":"IR",
     "wof:geomhash":"88a6ded055c9e4964214a17f07c21ee2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259848009,
-    "wof:lastmodified":1566719890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorab Pardeh-ye Do",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

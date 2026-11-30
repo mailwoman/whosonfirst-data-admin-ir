@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0646,39.248,48.1046,39.288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239812493968: \"e8d8eedb-c9f4-408d-b1a0-2ad672185f26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689416
+        "gn:id":6689416,
+        "ovtr:id":"e8d8eedb-c9f4-408d-b1a0-2ad672185f26"
     },
     "wof:country":"IR",
     "wof:geomhash":"f23fdb0bf089e6d40cade4e3f78b2a35",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327482493,
-    "wof:lastmodified":1566715729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajji Baba",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

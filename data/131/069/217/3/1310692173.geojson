@@ -26,6 +26,12 @@
     "lbl:bbox":"53.87516,28.69597,53.91516,28.73597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756232007484: \"eb09c15c-c6a5-4eed-996a-6342d83812be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48825
+        "gn:id":48825,
+        "ovtr:id":"eb09c15c-c6a5-4eed-996a-6342d83812be"
     },
     "wof:country":"IR",
     "wof:geomhash":"057eaed1a19675cd495abc309e21fd57",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310692173,
-    "wof:lastmodified":1566718942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seh Deh",
     "wof:parent_id":1108720003,
     "wof:placetype":"locality",

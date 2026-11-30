@@ -26,6 +26,12 @@
     "lbl:bbox":"50.10611,33.62584,50.14611,33.66584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806169799024: \"a427641f-3206-4572-925f-1d560bb83c54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118766
+        "gn:id":118766,
+        "ovtr:id":"a427641f-3206-4572-925f-1d560bb83c54"
     },
     "wof:country":"IR",
     "wof:geomhash":"75f25f98e36f1cb40a71bae4d4fc7b2c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360138507,
-    "wof:lastmodified":1566718991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rashidabad-e `Olya",
     "wof:parent_id":1108720137,
     "wof:placetype":"locality",

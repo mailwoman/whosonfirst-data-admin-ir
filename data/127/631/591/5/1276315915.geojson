@@ -26,6 +26,12 @@
     "lbl:bbox":"48.517,32.6055,48.557,32.6455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824148418956: \"2acc23a3-e839-49d1-85fe-61b321e7d569\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":36367
+        "gn:id":36367,
+        "ovtr:id":"2acc23a3-e839-49d1-85fe-61b321e7d569"
     },
     "wof:country":"IR",
     "wof:geomhash":"09663ab6cfcd40f39a942cef93491e89",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276315915,
-    "wof:lastmodified":1566717594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zargah",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

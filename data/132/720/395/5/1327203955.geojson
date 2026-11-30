@@ -26,6 +26,12 @@
     "lbl:bbox":"48.5515,31.6172,48.5915,31.6572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980494844719: \"ad680006-1716-475b-add8-ef03196b26d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6649412,
+        "ovtr:id":"ad680006-1716-475b-add8-ef03196b26d2",
         "wk:page":"Khasraj-e_Khalaf"
     },
     "wof:concordances_alt":{
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1327203955,
-    "wof:lastmodified":1706239908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Fallahi",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

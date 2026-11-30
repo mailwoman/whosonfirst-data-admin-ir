@@ -26,6 +26,12 @@
     "lbl:bbox":"52.25182,36.44059,52.29182,36.48059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704326988045: \"3293c50c-5317-406c-9b08-af6847185445\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":112056,
+        "ovtr:id":"3293c50c-5317-406c-9b08-af6847185445",
         "wk:page":"Valisdeh"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1327074459,
-    "wof:lastmodified":1566715519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valisdeh",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

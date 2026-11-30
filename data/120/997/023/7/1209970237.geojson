@@ -26,6 +26,12 @@
     "lbl:bbox":"52.6068,36.39837,52.6468,36.43837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191419552852: \"6f51f7a3-400b-4e88-86ae-5349d7ce7186\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11523
+        "gn:id":11523,
+        "ovtr:id":"6f51f7a3-400b-4e88-86ae-5349d7ce7186"
     },
     "wof:country":"IR",
     "wof:geomhash":"37ff4befe6664e8e9c105bd61f6eaf27",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209970237,
-    "wof:lastmodified":1566717724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharrat Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

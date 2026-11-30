@@ -26,6 +26,12 @@
     "lbl:bbox":"56.3112,27.7441,56.3512,27.7841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210921042364: \"287c1e45-3651-495e-804e-559ca15ba4d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6984201
+        "gn:id":6984201,
+        "ovtr:id":"287c1e45-3651-495e-804e-559ca15ba4d6"
     },
     "wof:country":"IR",
     "wof:geomhash":"d97a8f6ebb96d0264080cedeae0eda32",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310093399,
-    "wof:lastmodified":1566718735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakhrabad-e Siahu",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

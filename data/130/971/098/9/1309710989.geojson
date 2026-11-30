@@ -26,6 +26,12 @@
     "lbl:bbox":"50.44501,31.22133,50.48501,31.26133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016608643018: \"92577500-c1ba-49b9-be92-0cbaca32f433\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7860952
+        "gn:id":7860952,
+        "ovtr:id":"92577500-c1ba-49b9-be92-0cbaca32f433"
     },
     "wof:country":"IR",
     "wof:geomhash":"688a920f408e243c5d30278a35ba172e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309710989,
-    "wof:lastmodified":1566719197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruchak",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

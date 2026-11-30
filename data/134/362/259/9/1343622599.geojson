@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0471,30.3852,56.0871,30.4252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319659645899: \"4689c375-07e8-4604-9e1a-6f9c1f501674\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131570
+        "gn:id":131570,
+        "ovtr:id":"4689c375-07e8-4604-9e1a-6f9c1f501674"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe745af43a468b706c182c258b1efeeb",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1343622599,
-    "wof:lastmodified":1566716064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hemmatabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

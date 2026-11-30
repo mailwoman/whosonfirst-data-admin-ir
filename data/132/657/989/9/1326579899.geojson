@@ -27,6 +27,12 @@
     "lbl:bbox":"55.98306,30.47417,56.02306,30.51417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883301035938: \"bba4acc4-8d5e-4419-8e1c-2e17a396dd6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":407146
+        "gn:id":407146,
+        "ovtr:id":"bba4acc4-8d5e-4419-8e1c-2e17a396dd6d"
     },
     "wof:country":"IR",
     "wof:geomhash":"d393f7c88f8289341e8c42782cf06e4a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326579899,
-    "wof:lastmodified":1566715668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mansurabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

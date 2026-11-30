@@ -26,6 +26,12 @@
     "lbl:bbox":"46.0587,37.4393,46.0987,37.4793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857294680142: \"d0a5b83f-87a3-4273-938e-344085efe01e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17715,
+        "ovtr:id":"d0a5b83f-87a3-4273-938e-344085efe01e",
         "wk:page":"Qeymas_Khan"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226691199,
-    "wof:lastmodified":1566720179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeymas Khan",
     "wof:parent_id":1108719899,
     "wof:placetype":"locality",

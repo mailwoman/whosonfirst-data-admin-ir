@@ -26,6 +26,12 @@
     "lbl:bbox":"53.2367,27.2938,53.2767,27.3338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058615751125: \"08526def-a099-4f29-90d9-8d3dc46a82a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48738
+        "gn:id":48738,
+        "ovtr:id":"08526def-a099-4f29-90d9-8d3dc46a82a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"56b90f0c62f7bcb5f894b43bde74a711",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327428223,
-    "wof:lastmodified":1566715990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalu Mohammad",
     "wof:parent_id":1108720181,
     "wof:placetype":"locality",

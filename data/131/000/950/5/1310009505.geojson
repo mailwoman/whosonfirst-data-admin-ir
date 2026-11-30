@@ -26,6 +26,12 @@
     "lbl:bbox":"47.02968,36.42758,47.06968,36.46758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270027682305: \"c5221b98-3f96-44e6-9ff7-6d6b56e5a8d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26970
+        "gn:id":26970,
+        "ovtr:id":"c5221b98-3f96-44e6-9ff7-6d6b56e5a8d2"
     },
     "wof:country":"IR",
     "wof:geomhash":"99877d163d8395b2aa8ea1ce05649415",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310009505,
-    "wof:lastmodified":1566718733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahar Qal`eh",
     "wof:parent_id":1108720477,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1853,34.8669,47.2253,34.9069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485834328430: \"d4162681-ff62-4094-9a78-4c1c9416152a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141496
+        "gn:id":141496,
+        "ovtr:id":"d4162681-ff62-4094-9a78-4c1c9416152a"
     },
     "wof:country":"IR",
     "wof:geomhash":"bbe36bec00346872ec6cae26db4383dd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293271257,
-    "wof:lastmodified":1566717018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baqerabad",
     "wof:parent_id":1108720463,
     "wof:placetype":"locality",

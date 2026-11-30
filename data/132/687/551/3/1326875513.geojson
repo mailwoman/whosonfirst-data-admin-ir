@@ -26,6 +26,12 @@
     "lbl:bbox":"46.888,37.6718,46.928,37.7118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942223283247: \"45ac84e9-6f86-4e6e-9a13-b46bcf71b5cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22470,
+        "ovtr:id":"45ac84e9-6f86-4e6e-9a13-b46bcf71b5cf",
         "wk:page":"Qarah_Chay-e_Naqshi"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1326875513,
-    "wof:lastmodified":1566715576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qareh Chay-e Naqshineh",
     "wof:parent_id":1108719907,
     "wof:placetype":"locality",

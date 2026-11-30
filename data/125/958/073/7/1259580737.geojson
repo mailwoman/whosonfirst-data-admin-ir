@@ -26,6 +26,12 @@
     "lbl:bbox":"48.96012,37.71889,49.00012,37.75889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141526189553: \"0bcaac55-52d4-4419-9b38-f31b0a627bfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":416954
+        "gn:id":416954,
+        "ovtr:id":"0bcaac55-52d4-4419-9b38-f31b0a627bfc"
     },
     "wof:country":"IR",
     "wof:geomhash":"9e9a60252cac4d8ff03b05b56fcdea35",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259580737,
-    "wof:lastmodified":1566719974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamani Mahalleh",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

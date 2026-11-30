@@ -26,6 +26,12 @@
     "lbl:bbox":"50.22632,36.73272,50.26632,36.77272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692192202731: \"3fb0d28c-67e4-4fc6-a151-1a5b568cb254\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123372,
+        "ovtr:id":"3fb0d28c-67e4-4fc6-a151-1a5b568cb254",
         "wk:page":"Mowmen_Zamin"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226239147,
-    "wof:lastmodified":1566720327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mow'men Zamin",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

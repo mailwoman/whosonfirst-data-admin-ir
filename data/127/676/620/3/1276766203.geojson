@@ -26,6 +26,12 @@
     "lbl:bbox":"44.2472,39.0787,44.2872,39.1187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450967323506: \"518c6ea3-9a51-42ed-8769-2daefca9cd2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14109
+        "gn:id":14109,
+        "ovtr:id":"518c6ea3-9a51-42ed-8769-2daefca9cd2c"
     },
     "wof:country":"IR",
     "wof:geomhash":"82c08945ebe507a7c57ad4c7f0f10991",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276766203,
-    "wof:lastmodified":1566717414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chokhur Kandi",
     "wof:parent_id":1108719923,
     "wof:placetype":"locality",

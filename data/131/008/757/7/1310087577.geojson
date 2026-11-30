@@ -26,6 +26,12 @@
     "lbl:bbox":"47.60155,36.09248,47.64155,36.13248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947032083087: \"bf63aae6-4052-4c73-a692-3a133324b475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":119315
+        "gn:id":119315,
+        "ovtr:id":"bf63aae6-4052-4c73-a692-3a133324b475"
     },
     "wof:country":"IR",
     "wof:geomhash":"4bcb538979d45e668c9d9ec61f1629bf",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310087577,
-    "wof:lastmodified":1566718775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qezel Kand-e Bala",
     "wof:parent_id":1108719889,
     "wof:placetype":"locality",

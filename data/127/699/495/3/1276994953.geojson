@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1027,37.3049,45.1427,37.3449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8419144294997: \"c4d7a784-057b-41b1-bec4-f9f733e35582\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18069
+        "gn:id":18069,
+        "ovtr:id":"c4d7a784-057b-41b1-bec4-f9f733e35582"
     },
     "wof:country":"IR",
     "wof:geomhash":"2f55179ed16899be3f8a0be8038cdb00",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276994953,
-    "wof:lastmodified":1566717512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darin Qal`eh",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

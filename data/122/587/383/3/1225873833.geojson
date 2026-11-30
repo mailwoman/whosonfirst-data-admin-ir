@@ -26,6 +26,12 @@
     "lbl:bbox":"59.91374,35.76716,59.95374,35.80716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703372399770: \"bcf01138-a133-4c66-bc70-e527802eca00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143278,
+        "ovtr:id":"bcf01138-a133-4c66-bc70-e527802eca00",
         "wk:page":"Aqar-e_Olya"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1225873833,
-    "wof:lastmodified":1566720259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqar-e `Olya",
     "wof:parent_id":1108719995,
     "wof:placetype":"locality",

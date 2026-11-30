@@ -26,6 +26,12 @@
     "lbl:bbox":"48.4929,38.3093,48.5329,38.3493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667371611882: \"f41c03dd-0bb2-4e34-9878-b3365ce12f6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37905,
+        "ovtr:id":"f41c03dd-0bb2-4e34-9878-b3365ce12f6d",
         "wk:page":"Gollu"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1327375367,
-    "wof:lastmodified":1566715481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolalu",
     "wof:parent_id":1108720263,
     "wof:placetype":"locality",

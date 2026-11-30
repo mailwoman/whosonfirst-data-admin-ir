@@ -26,6 +26,12 @@
     "lbl:bbox":"59.79764,35.33031,59.83764,35.37031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066034279579: \"9d733b49-92ce-416a-bf5e-e0547c0edfe4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115709
+        "gn:id":115709,
+        "ovtr:id":"9d733b49-92ce-416a-bf5e-e0547c0edfe4"
     },
     "wof:country":"IR",
     "wof:geomhash":"f0c8f7e852559b9b81bb1688d22a4f25",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226569913,
-    "wof:lastmodified":1566720182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Pasand",
     "wof:parent_id":1108720497,
     "wof:placetype":"locality",

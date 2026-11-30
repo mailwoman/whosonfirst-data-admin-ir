@@ -26,6 +26,12 @@
     "lbl:bbox":"56.7039,27.3379,56.7439,27.3779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260950482890: \"7728ae2a-8796-4b7b-9f39-c0c980583ff0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120849
+        "gn:id":120849,
+        "ovtr:id":"7728ae2a-8796-4b7b-9f39-c0c980583ff0"
     },
     "wof:country":"IR",
     "wof:geomhash":"b9b7684784e001e4c8cbe11695d661c5",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259957417,
-    "wof:lastmodified":1566719944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poshtkuh",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

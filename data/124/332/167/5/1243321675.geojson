@@ -26,6 +26,12 @@
     "lbl:bbox":"47.61479,33.10715,47.65479,33.14715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058393360700: \"b718d1ca-1249-4e29-bd97-c5d339a8b048\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":142234
+        "gn:id":142234,
+        "ovtr:id":"b718d1ca-1249-4e29-bd97-c5d339a8b048"
     },
     "wof:country":"IR",
     "wof:geomhash":"192d34a7abc6669934e4810da58d967e",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1243321675,
-    "wof:lastmodified":1566719630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh-e Chaydar",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

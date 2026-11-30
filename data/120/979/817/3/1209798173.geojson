@@ -26,6 +26,12 @@
     "lbl:bbox":"48.431,30.2391,48.471,30.2791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982171965416: \"215b8162-b91a-4427-9bba-68e73b5e350d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,6 +83,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":121450,
+        "ovtr:id":"215b8162-b91a-4427-9bba-68e73b5e350d",
         "wk:page":"Pardis"
     },
     "wof:country":"IR",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1209798173,
-    "wof:lastmodified":1566717785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parpis",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.96191,30.50048,56.00191,30.54048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458663652481: \"38455af3-51c1-48c8-9747-f21720862bf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35323,
+        "ovtr:id":"38455af3-51c1-48c8-9747-f21720862bf8",
         "wk:page":"Akbarabad-e_Barkhvordar"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326590939,
-    "wof:lastmodified":1566715631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akbarabad-e Barkhvordar",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.037,39.3244,48.077,39.3644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952164997848: \"8b6393b4-36ef-48dd-a59f-3e3242c5b3a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689412
+        "gn:id":6689412,
+        "ovtr:id":"8b6393b4-36ef-48dd-a59f-3e3242c5b3a6"
     },
     "wof:country":"IR",
     "wof:geomhash":"acc35b9630f01a1c8f6f90bdd6fe23cd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344017729,
-    "wof:lastmodified":1566716189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owdlu Qeshlaq",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

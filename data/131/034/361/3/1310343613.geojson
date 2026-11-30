@@ -26,6 +26,12 @@
     "lbl:bbox":"53.8351,31.3938,53.8751,31.4338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139518472001: \"eac7ebfc-e068-4a37-91ad-4db03fa1adee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":403772
+        "gn:id":403772,
+        "ovtr:id":"eac7ebfc-e068-4a37-91ad-4db03fa1adee"
     },
     "wof:country":"IR",
     "wof:geomhash":"e3d864331edc1814195719f4350be9c4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310343613,
-    "wof:lastmodified":1566718915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazra`eh-ye Mirza Mohammad `Ali",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

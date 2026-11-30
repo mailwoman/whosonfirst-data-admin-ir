@@ -26,6 +26,12 @@
     "lbl:bbox":"52.4423,36.39851,52.4823,36.43851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111218602335: \"473c2060-3d1e-407f-9b64-9998244b019c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7801
+        "gn:id":7801,
+        "ovtr:id":"473c2060-3d1e-407f-9b64-9998244b019c"
     },
     "wof:country":"IR",
     "wof:geomhash":"4a004a3cab32078a6a2168dfcdb11935",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260133319,
-    "wof:lastmodified":1566718405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tir Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.92119,37.29567,57.96119,37.33567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922688312476: \"57758042-9e67-4eae-8599-5b11fa369b3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":401215
+        "gn:id":401215,
+        "ovtr:id":"57758042-9e67-4eae-8599-5b11fa369b3d"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c9ca8a7681dcb75c9b94b99cb3d4908",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242903305,
-    "wof:lastmodified":1566719731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varak",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0079,28.1501,56.0479,28.1901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256085761131: \"54582493-db5b-4148-b543-9bc45758f2da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130529
+        "gn:id":130529,
+        "ovtr:id":"54582493-db5b-4148-b543-9bc45758f2da"
     },
     "wof:country":"IR",
     "wof:geomhash":"f2d71259fca5ee855f5843e353235789",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242565505,
-    "wof:lastmodified":1566719533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ja'in",
     "wof:parent_id":1108720045,
     "wof:placetype":"locality",

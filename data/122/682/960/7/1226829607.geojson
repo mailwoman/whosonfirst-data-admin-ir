@@ -26,6 +26,12 @@
     "lbl:bbox":"57.43443,27.12735,57.47443,27.16735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136028172127: \"81ec5003-f29d-4138-9a3c-dd8324477455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6654787,
+        "ovtr:id":"81ec5003-f29d-4138-9a3c-dd8324477455",
         "wk:page":"Hasht_Bandi-ye_Do"
     },
     "wof:country":"IR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226829607,
-    "wof:lastmodified":1566720299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasht Bandi-ye Do",
     "wof:parent_id":1108720243,
     "wof:placetype":"locality",

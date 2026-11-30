@@ -26,6 +26,12 @@
     "lbl:bbox":"53.6414,31.6901,53.6814,31.7301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657683963202: \"761bd7d1-4d56-45b1-aaef-1f242a3c9aed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":141646
+        "gn:id":141646,
+        "ovtr:id":"761bd7d1-4d56-45b1-aaef-1f242a3c9aed"
     },
     "wof:country":"IR",
     "wof:geomhash":"24e1462d2b314f47c56527267a36c251",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193194095,
-    "wof:lastmodified":1566718362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandazan",
     "wof:parent_id":1108720475,
     "wof:placetype":"locality",

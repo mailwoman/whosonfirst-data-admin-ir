@@ -26,6 +26,12 @@
     "lbl:bbox":"48.98513,31.23287,49.02513,31.27287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160503555901: \"133c5f8f-fc96-4770-85c9-c1b88d2d5bbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42261
+        "gn:id":42261,
+        "ovtr:id":"133c5f8f-fc96-4770-85c9-c1b88d2d5bbc"
     },
     "wof:country":"IR",
     "wof:geomhash":"2920865f2479715d22273e5682e7b18d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360157547,
-    "wof:lastmodified":1566718978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahmaniyeh",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

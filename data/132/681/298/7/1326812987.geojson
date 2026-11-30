@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3694,30.2796,48.4094,30.3196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033008101536: \"ae39bc7d-2747-49b9-b367-8ca5744a1897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":140742,
+        "ovtr:id":"ae39bc7d-2747-49b9-b367-8ca5744a1897",
         "wk:page":"Radeh-ye_Seyhan"
     },
     "wof:country":"IR",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1326812987,
-    "wof:lastmodified":1566715545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radeh-ye Seyhan",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

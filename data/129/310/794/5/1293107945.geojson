@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2201,37.5372,45.2601,37.5772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735943915219: \"e8a2c9e4-9b76-4c25-9572-7980efdf6cf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":128187,
+        "ovtr:id":"e8a2c9e4-9b76-4c25-9572-7980efdf6cf6",
         "wk:page":"Kashtiban"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1293107945,
-    "wof:lastmodified":1566717067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kashtiban",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

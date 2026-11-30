@@ -26,6 +26,12 @@
     "lbl:bbox":"51.68275,30.30155,51.72275,30.34155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436505231203: \"0d7d6f58-84ee-4d7a-a77b-78e7458c2d40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7454043
+        "gn:id":7454043,
+        "ovtr:id":"0d7d6f58-84ee-4d7a-a77b-78e7458c2d40"
     },
     "wof:country":"IR",
     "wof:geomhash":"310e18edd6ae90422516f1b434cafc79",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226744153,
-    "wof:lastmodified":1566720125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deym-e Baghan",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

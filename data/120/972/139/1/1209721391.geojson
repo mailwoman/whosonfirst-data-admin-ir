@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5573,27.5876,61.5973,27.6276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336219014540: \"508ccd1a-fb54-4164-960f-34868f01ce1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159494
+        "gn:id":1159494,
+        "ovtr:id":"508ccd1a-fb54-4164-960f-34868f01ce1d"
     },
     "wof:country":"IR",
     "wof:geomhash":"81815a5b1a16b2d8aa240d23b468a837",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209721391,
-    "wof:lastmodified":1566718148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siahdak",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

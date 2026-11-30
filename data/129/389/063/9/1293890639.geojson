@@ -26,6 +26,12 @@
     "lbl:bbox":"50.43654,31.7221,50.47654,31.7621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050230022317: \"6eee669b-8d16-45e1-b8b3-15aa6f1ae7db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":115585
+        "gn:id":115585,
+        "ovtr:id":"6eee669b-8d16-45e1-b8b3-15aa6f1ae7db"
     },
     "wof:country":"IR",
     "wof:geomhash":"d94c9e941bca0c58cbd5cab7b27d7f0e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293890639,
-    "wof:lastmodified":1566717032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shalil-e Bala",
     "wof:parent_id":1108719821,
     "wof:placetype":"locality",

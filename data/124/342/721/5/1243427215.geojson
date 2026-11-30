@@ -26,6 +26,12 @@
     "lbl:bbox":"49.71164,32.0204,49.75164,32.0604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799696320246: \"b12a85c3-ecad-487f-b002-f600172d897e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116779
+        "gn:id":116779,
+        "ovtr:id":"b12a85c3-ecad-487f-b002-f600172d897e"
     },
     "wof:country":"IR",
     "wof:geomhash":"c5513648bca63d119bd869277a483311",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243427215,
-    "wof:lastmodified":1566719773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sartang-e Davudi",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.95145,27.10971,60.99145,27.14971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589195691582: \"c2591d57-2c83-4bc1-bd92-cb9aab9e0a04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7028270
+        "gn:id":7028270,
+        "ovtr:id":"c2591d57-2c83-4bc1-bd92-cb9aab9e0a04"
     },
     "wof:country":"IR",
     "wof:geomhash":"fe6194992238ac27258e0e82dfaff9f8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260182035,
-    "wof:lastmodified":1566718491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nurabad-e Kaliri",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

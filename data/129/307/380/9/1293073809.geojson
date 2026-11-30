@@ -26,6 +26,12 @@
     "lbl:bbox":"50.18914,31.60754,50.22914,31.64754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869734075524: \"ddbef85f-4cdf-4ef3-a665-f0fd3755afbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7565844
+        "gn:id":7565844,
+        "ovtr:id":"ddbef85f-4cdf-4ef3-a665-f0fd3755afbc"
     },
     "wof:country":"IR",
     "wof:geomhash":"e26683169568f3c8d8c8c98a685c5ec8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293073809,
-    "wof:lastmodified":1566716606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shivand",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

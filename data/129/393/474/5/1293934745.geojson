@@ -26,6 +26,12 @@
     "lbl:bbox":"56.90503,34.35324,56.94503,34.39324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543820855004: \"824a16f4-f6bd-43a9-94c7-877d6b34760d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30875
+        "gn:id":30875,
+        "ovtr:id":"824a16f4-f6bd-43a9-94c7-877d6b34760d"
     },
     "wof:country":"IR",
     "wof:geomhash":"9df5ce5d8afbc3025a7a4105164cca1d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293934745,
-    "wof:lastmodified":1566716939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zirakabad",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

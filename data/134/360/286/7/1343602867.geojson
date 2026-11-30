@@ -26,6 +26,12 @@
     "lbl:bbox":"47.61333,39.48,47.65333,39.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975042124249: \"516d276b-bc24-4e8f-b524-7f7c77bfb099\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17022
+        "gn:id":17022,
+        "ovtr:id":"516d276b-bc24-4e8f-b524-7f7c77bfb099"
     },
     "wof:country":"IR",
     "wof:geomhash":"c4194b285e6d6465dd5beda3bdb1045a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343602867,
-    "wof:lastmodified":1566716415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Hajj Fath`ali",
     "wof:parent_id":1108720297,
     "wof:placetype":"locality",

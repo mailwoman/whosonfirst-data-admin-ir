@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1654,39.003,47.2054,39.043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904389007854: \"53c146bf-9abb-4cdc-8d81-3fc325457d5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17385
+        "gn:id":17385,
+        "ovtr:id":"53c146bf-9abb-4cdc-8d81-3fc325457d5d"
     },
     "wof:country":"IR",
     "wof:geomhash":"d43382a885ed13002e01c940ed07aa4b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343812163,
-    "wof:lastmodified":1566716549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Kandi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

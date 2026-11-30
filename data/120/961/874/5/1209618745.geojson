@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3457,36.5605,46.3857,36.6005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497082890965: \"a9c404f5-3ed0-451d-8305-8bf20a725cbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3590,
+        "ovtr:id":"a9c404f5-3ed0-451d-8305-8bf20a725cbc",
         "wk:page":"Uynehchi"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1209618745,
-    "wof:lastmodified":1566717907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eynehchi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1292,39.1097,47.1692,39.1497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463796991774: \"2b20d8f1-f680-442b-a7a5-9fe6ce9c7d53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17442
+        "gn:id":17442,
+        "ovtr:id":"2b20d8f1-f680-442b-a7a5-9fe6ce9c7d53"
     },
     "wof:country":"IR",
     "wof:geomhash":"156d24e61a5e9fe812fc425ee14d198b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242719197,
-    "wof:lastmodified":1566719709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pel Dersi",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.622,38.7877,46.662,38.8277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331229160609: \"906de106-3825-4cd9-a959-c4af588b534d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136183
+        "gn:id":136183,
+        "ovtr:id":"906de106-3825-4cd9-a959-c4af588b534d"
     },
     "wof:country":"IR",
     "wof:geomhash":"b2bae9ce5b684fb80b292d507f7473d2",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209360021,
-    "wof:lastmodified":1566717633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dinavar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

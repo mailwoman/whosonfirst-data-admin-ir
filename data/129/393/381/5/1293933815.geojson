@@ -26,6 +26,12 @@
     "lbl:bbox":"58.31815,27.80408,58.35815,27.84408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109860025845: \"6cb58b8a-e947-4a7c-9e6f-6d1b552dc271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7088031
+        "gn:id":7088031,
+        "ovtr:id":"6cb58b8a-e947-4a7c-9e6f-6d1b552dc271"
     },
     "wof:country":"IR",
     "wof:geomhash":"c6b3d2ae16b68289bcf44fd8163480de",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293933815,
-    "wof:lastmodified":1566716942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ziarat Mir Meghdad",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

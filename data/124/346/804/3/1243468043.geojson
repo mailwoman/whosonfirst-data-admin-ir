@@ -26,6 +26,12 @@
     "lbl:bbox":"44.5406,37.9321,44.5806,37.9721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024730978456: \"9f43c7a0-4a1b-49a5-8ac9-b0225ec79ae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":21023
+        "gn:id":21023,
+        "ovtr:id":"9f43c7a0-4a1b-49a5-8ac9-b0225ec79ae3"
     },
     "wof:country":"IR",
     "wof:geomhash":"9854e5e7be6abc8a7b30ebdd333a8860",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243468043,
-    "wof:lastmodified":1566719540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kururan",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

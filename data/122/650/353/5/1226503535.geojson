@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9749,29.1672,57.0149,29.2072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352384072554: \"876f4a86-3bc5-4d97-a98f-d634bc8656f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43423
+        "gn:id":43423,
+        "ovtr:id":"876f4a86-3bc5-4d97-a98f-d634bc8656f7"
     },
     "wof:country":"IR",
     "wof:geomhash":"f011383e684467f7a558ce8f10cf7f2a",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1226503535,
-    "wof:lastmodified":1566720231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godak",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

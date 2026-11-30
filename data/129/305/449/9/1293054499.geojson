@@ -26,6 +26,12 @@
     "lbl:bbox":"52.73,36.41333,52.77,36.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089246852507: \"47836d1e-70a6-4bc6-be96-ba38665eb89f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11757
+        "gn:id":11757,
+        "ovtr:id":"47836d1e-70a6-4bc6-be96-ba38665eb89f"
     },
     "wof:country":"IR",
     "wof:geomhash":"aba94055440f7aba4fa1e5ccb749d154",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293054499,
-    "wof:lastmodified":1566716964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagh Dasht",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

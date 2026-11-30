@@ -26,6 +26,12 @@
     "lbl:bbox":"58.63,37.59667,58.67,37.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787782567971: \"f87b51dd-2d4a-4bff-901e-365d400236be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26166
+        "gn:id":26166,
+        "ovtr:id":"f87b51dd-2d4a-4bff-901e-365d400236be"
     },
     "wof:country":"IR",
     "wof:geomhash":"5cb25b6758487a12d989d382dbbb69a8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327163245,
-    "wof:lastmodified":1566716003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajj Qelich Khan",
     "wof:parent_id":1108719941,
     "wof:placetype":"locality",

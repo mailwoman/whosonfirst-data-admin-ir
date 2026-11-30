@@ -26,6 +26,12 @@
     "lbl:bbox":"50.83838,32.79864,50.87838,32.83864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492081949331: \"983c9e0e-13b9-42ed-968d-961e1c19670a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131868,
+        "ovtr:id":"983c9e0e-13b9-42ed-968d-961e1c19670a",
         "wk:page":"Hasanabad-e_Olya,_Isfahan"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259433669,
-    "wof:lastmodified":1566720030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad-e Bala",
     "wof:parent_id":1108720493,
     "wof:placetype":"locality",

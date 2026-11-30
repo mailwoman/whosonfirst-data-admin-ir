@@ -26,6 +26,12 @@
     "lbl:bbox":"56.8965,37.29135,56.9365,37.33135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813599620586: \"fd013d6f-3874-4c57-a2f1-4c0865193f74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":123562,
+        "ovtr:id":"fd013d6f-3874-4c57-a2f1-4c0865193f74",
         "wk:page":"Mohammadabad-e_Tabar"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293715969,
-    "wof:lastmodified":1566716799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad",
     "wof:parent_id":1108720073,
     "wof:placetype":"locality",

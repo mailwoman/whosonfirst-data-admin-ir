@@ -26,6 +26,12 @@
     "lbl:bbox":"48.60368,30.65662,48.64368,30.69662",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328884101012: \"7d75204f-a5bd-4a65-a466-51c6c7dbcc78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11242759
+        "gn:id":11242759,
+        "ovtr:id":"7d75204f-a5bd-4a65-a466-51c6c7dbcc78"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ad3c80b45e3541bc506d9a3bf696a8b",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327303957,
-    "wof:lastmodified":1566715461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beyt-e Davud",
     "wof:parent_id":1108720425,
     "wof:placetype":"locality",

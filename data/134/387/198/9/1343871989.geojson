@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3826,36.5024,45.4226,36.5424",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107691852649: \"afa37ed1-be2d-4aa2-8fa5-bb38cb56b1a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677129
+        "gn:id":6677129,
+        "ovtr:id":"afa37ed1-be2d-4aa2-8fa5-bb38cb56b1a3"
     },
     "wof:country":"IR",
     "wof:geomhash":"01d36fdd190e852eae49bd32d7ab18de",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343871989,
-    "wof:lastmodified":1566716518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kohneh Kaj",
     "wof:parent_id":1108720303,
     "wof:placetype":"locality",

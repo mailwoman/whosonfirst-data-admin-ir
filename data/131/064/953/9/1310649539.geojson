@@ -26,6 +26,12 @@
     "lbl:bbox":"47.7657,38.7674,47.8057,38.8074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914981941570: \"5ae30c43-45b9-452d-84d6-7982893b08c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13398
+        "gn:id":13398,
+        "ovtr:id":"5ae30c43-45b9-452d-84d6-7982893b08c1"
     },
     "wof:country":"IR",
     "wof:geomhash":"bf790fad0a03f3889bb62b91f7f6a412",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310649539,
-    "wof:lastmodified":1566718761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tak Bolagh",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

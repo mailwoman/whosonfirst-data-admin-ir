@@ -26,6 +26,12 @@
     "lbl:bbox":"52.16491,36.44163,52.20491,36.48163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862096312218: \"8b575324-c2d8-40b2-9b35-eaa9c56575e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8641
+        "gn:id":8641,
+        "ovtr:id":"8b575324-c2d8-40b2-9b35-eaa9c56575e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"fec2749529a634f4e5ca820f780dcfe1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209167725,
-    "wof:lastmodified":1566718027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qala Koti",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

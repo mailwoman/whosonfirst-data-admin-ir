@@ -26,6 +26,12 @@
     "lbl:bbox":"52.69303,36.35978,52.73303,36.39978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692105452294: \"742e2bdc-0d6a-434c-b03b-f9c7a17d2266\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11609
+        "gn:id":11609,
+        "ovtr:id":"742e2bdc-0d6a-434c-b03b-f9c7a17d2266"
     },
     "wof:country":"IR",
     "wof:geomhash":"adb8c540255b1ca330987fc76f4e1934",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243217167,
-    "wof:lastmodified":1566719796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gavzan Kola",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

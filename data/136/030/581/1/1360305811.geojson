@@ -26,6 +26,12 @@
     "lbl:bbox":"51.31728,30.34388,51.35728,30.38388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262863344359: \"29a0286d-da78-4bdf-9647-10c98d36b8a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8718001
+        "gn:id":8718001,
+        "ovtr:id":"29a0286d-da78-4bdf-9647-10c98d36b8a0"
     },
     "wof:country":"IR",
     "wof:geomhash":"39b83acbbe9bffbfb2c9f607a7b0548f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360305811,
-    "wof:lastmodified":1566719031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timurabad",
     "wof:parent_id":1108720209,
     "wof:placetype":"locality",

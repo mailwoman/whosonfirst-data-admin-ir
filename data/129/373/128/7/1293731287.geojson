@@ -26,6 +26,12 @@
     "lbl:bbox":"50.29391,32.58365,50.33391,32.62365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300752243025: \"ab91f193-4692-4bd1-9acb-327f90b0bd8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":33263,
+        "ovtr:id":"ab91f193-4692-4bd1-9acb-327f90b0bd8f",
         "wk:page":"Gol_Sefid-e_Dowlatabad"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293731287,
-    "wof:lastmodified":1566717042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dowlatabad-e Gol Sefid",
     "wof:parent_id":1108719921,
     "wof:placetype":"locality",

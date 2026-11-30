@@ -26,6 +26,12 @@
     "lbl:bbox":"52.72797,36.31536,52.76797,36.35536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762986081972: \"955daf5d-6d94-4be0-872b-75556070dfb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11723,
+        "ovtr:id":"955daf5d-6d94-4be0-872b-75556070dfb1",
         "wk:page":"Balef_Kola-ye_Gharbi"
     },
     "wof:country":"IR",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1209768931,
-    "wof:lastmodified":1566717861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balef Kola-ye Gharbi",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

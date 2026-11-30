@@ -26,6 +26,12 @@
     "lbl:bbox":"61.12198,25.44513,61.16198,25.48513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733902611832: \"645738d3-01b9-46ad-a4d8-1d820b8569b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8356002
+        "gn:id":8356002,
+        "ovtr:id":"645738d3-01b9-46ad-a4d8-1d820b8569b4"
     },
     "wof:country":"IR",
     "wof:geomhash":"8aac405009462e91be4651093db840cb",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276340811,
-    "wof:lastmodified":1566717260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karag",
     "wof:parent_id":1108719919,
     "wof:placetype":"locality",

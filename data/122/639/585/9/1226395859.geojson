@@ -26,6 +26,12 @@
     "lbl:bbox":"52.53922,36.55577,52.57922,36.59577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687830294533: \"ce921b76-353a-47e6-b573-dd32b625cc08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11219
+        "gn:id":11219,
+        "ovtr:id":"ce921b76-353a-47e6-b573-dd32b625cc08"
     },
     "wof:country":"IR",
     "wof:geomhash":"fabcb831851514d596ae94c63d93ac99",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226395859,
-    "wof:lastmodified":1566720403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tavakkol",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

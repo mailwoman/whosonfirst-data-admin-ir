@@ -26,6 +26,12 @@
     "lbl:bbox":"56.87614,37.55188,56.91614,37.59188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338638326568: \"32b48d87-6b62-4a7a-aaf3-507bfbe8b734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -232,7 +238,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":122829
+        "gn:id":122829,
+        "ovtr:id":"32b48d87-6b62-4a7a-aaf3-507bfbe8b734"
     },
     "wof:country":"IR",
     "wof:geomhash":"04138b3def1305767c100e20f51f5941",
@@ -246,7 +253,7 @@
         }
     ],
     "wof:id":1293913057,
-    "wof:lastmodified":1566716632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Najaf",
     "wof:parent_id":1108720211,
     "wof:placetype":"locality",

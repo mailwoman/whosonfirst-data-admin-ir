@@ -26,6 +26,12 @@
     "lbl:bbox":"50.01545,37.31969,50.05545,37.35969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263836881643: \"6c567153-437f-4c05-9eee-6a83867d5307\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":29026
+        "gn:id":29026,
+        "ovtr:id":"6c567153-437f-4c05-9eee-6a83867d5307"
     },
     "wof:country":"IR",
     "wof:geomhash":"f88418e0bfd6f24867b4fa12cbc86589",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293868643,
-    "wof:lastmodified":1566717092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rowshandeh",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.531,34.6987,46.571,34.7387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099858823218: \"36dc7572-5426-4fc6-ad58-1500144cf556\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23917
+        "gn:id":23917,
+        "ovtr:id":"36dc7572-5426-4fc6-ad58-1500144cf556"
     },
     "wof:country":"IR",
     "wof:geomhash":"e6646aa7ae3bc8f16fb14b705db7d252",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327313045,
-    "wof:lastmodified":1566715499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garrab-e `Olya",
     "wof:parent_id":1108720345,
     "wof:placetype":"locality",

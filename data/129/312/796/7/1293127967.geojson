@@ -26,6 +26,12 @@
     "lbl:bbox":"50.14136,34.46601,50.18136,34.50601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996254453124: \"4e6dce2e-b634-4a1f-b34f-474aadf86f35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22066,
+        "ovtr:id":"4e6dce2e-b634-4a1f-b34f-474aadf86f35",
         "wk:page":"Jerik_Aghaj"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293127967,
-    "wof:lastmodified":1566716787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jerik Aghaj",
     "wof:parent_id":1108720321,
     "wof:placetype":"locality",

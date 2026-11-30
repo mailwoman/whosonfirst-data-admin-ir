@@ -26,6 +26,12 @@
     "lbl:bbox":"48.92123,33.90807,48.96123,33.94807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078336856743: \"44174593-a670-44b1-9c85-9057833fcb91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136034
+        "gn:id":136034,
+        "ovtr:id":"44174593-a670-44b1-9c85-9057833fcb91"
     },
     "wof:country":"IR",
     "wof:geomhash":"e9e3215552d50a151ad7d6afc1cc8b05",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209673577,
-    "wof:lastmodified":1566717953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Do Dangeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

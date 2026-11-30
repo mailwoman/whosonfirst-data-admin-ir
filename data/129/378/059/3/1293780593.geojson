@@ -26,6 +26,12 @@
     "lbl:bbox":"54.958,27.5104,54.998,27.5504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929776788447: \"330a36c4-a9ba-4bbd-af7e-397876c025b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":131218
+        "gn:id":131218,
+        "ovtr:id":"330a36c4-a9ba-4bbd-af7e-397876c025b4"
     },
     "wof:country":"IR",
     "wof:geomhash":"44a55a0ede0d84de751be0e2992b2c16",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293780593,
-    "wof:lastmodified":1566716830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hormud-e Mir Khu",
     "wof:parent_id":1108720185,
     "wof:placetype":"locality",

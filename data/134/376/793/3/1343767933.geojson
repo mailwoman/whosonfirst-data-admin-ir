@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5632,30.9125,61.6032,30.9525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800422147596: \"d7f4c3d1-0f84-45d4-a762-44fa6d117dc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114269
+        "gn:id":1114269,
+        "ovtr:id":"d7f4c3d1-0f84-45d4-a762-44fa6d117dc4"
     },
     "wof:country":"IR",
     "wof:geomhash":"04d6a35142730fd3658da9780d84184d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343767933,
-    "wof:lastmodified":1566716296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e `Ali Ja`far-e Sofla",
     "wof:parent_id":1108720515,
     "wof:placetype":"locality",

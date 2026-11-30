@@ -26,6 +26,12 @@
     "lbl:bbox":"50.66521,35.85458,50.70521,35.89458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927418727039: \"38fa3bf2-60d8-4279-8e9d-4a58f4ad7314\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":41784
+        "gn:id":41784,
+        "ovtr:id":"38fa3bf2-60d8-4279-8e9d-4a58f4ad7314"
     },
     "wof:country":"IR",
     "wof:geomhash":"5134f4fdba20b4a12a96dbecf699330f",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260008167,
-    "wof:lastmodified":1566718443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad-e Shahi",
     "wof:parent_id":1108720409,
     "wof:placetype":"locality",

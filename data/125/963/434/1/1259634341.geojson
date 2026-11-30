@@ -26,6 +26,12 @@
     "lbl:bbox":"51.6665,30.90675,51.7065,30.94675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741058953721: \"634c234e-d464-4411-9a72-753ea4940b64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125604,
+        "ovtr:id":"634c234e-d464-4411-9a72-753ea4940b64",
         "wk:page":"Lor_Kosh"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259634341,
-    "wof:lastmodified":1566719850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lor Kosh",
     "wof:parent_id":1108720415,
     "wof:placetype":"locality",

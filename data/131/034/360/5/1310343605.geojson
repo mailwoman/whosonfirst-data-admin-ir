@@ -26,6 +26,12 @@
     "lbl:bbox":"56.87801,34.28006,56.91801,34.32006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640311536893: \"7e580d4b-96d7-4181-b8f9-78a437f4f932\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,7 +73,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":30817
+        "gn:id":30817,
+        "ovtr:id":"7e580d4b-96d7-4181-b8f9-78a437f4f932"
     },
     "wof:country":"IR",
     "wof:geomhash":"a1046b3b70a32a5f4f647b2ad74fd971",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1310343605,
-    "wof:lastmodified":1566718916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.47106,31.46568,50.51106,31.50568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963531690495: \"c8ea6a60-07b7-4b0f-bc55-a1dd8f0e69c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":118834
+        "gn:id":118834,
+        "ovtr:id":"c8ea6a60-07b7-4b0f-bc55-a1dd8f0e69c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"fdb0542787ad53763042f0ce1f305abd",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344264025,
-    "wof:lastmodified":1566716436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rameh Run",
     "wof:parent_id":1108720189,
     "wof:placetype":"locality",

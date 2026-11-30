@@ -26,6 +26,12 @@
     "lbl:bbox":"49.63843,33.1785,49.67843,33.2185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863053815484: \"cc45744b-711e-41b3-8848-2b9bf4d49385\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135947,
+        "ovtr:id":"cc45744b-711e-41b3-8848-2b9bf4d49385",
         "wk:page":"Dom_Kamar"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1360043429,
-    "wof:lastmodified":1566719117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dom Kamar",
     "wof:parent_id":1108719803,
     "wof:placetype":"locality",

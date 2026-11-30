@@ -26,6 +26,12 @@
     "lbl:bbox":"52.77711,36.21512,52.81711,36.25512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454447433652: \"b6e21c3b-acea-423f-84b6-f1e2ae3c2b49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357
+        "gn:id":11357,
+        "ovtr:id":"b6e21c3b-acea-423f-84b6-f1e2ae3c2b49"
     },
     "wof:country":"IR",
     "wof:geomhash":"84449df3b31f3494b4bd3bdf52fe447d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276177591,
-    "wof:lastmodified":1566717186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasha Kola",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

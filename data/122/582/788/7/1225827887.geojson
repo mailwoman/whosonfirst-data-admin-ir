@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3878,30.2631,48.4278,30.3031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592429307572: \"562dcf5c-30e2-4d69-816d-ceae7b81db5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":44918,
+        "ovtr:id":"562dcf5c-30e2-4d69-816d-ceae7b81db5d",
         "wk:page":"Tarreh-e_Khezr"
     },
     "wof:country":"IR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1225827887,
-    "wof:lastmodified":1566720450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samand",
     "wof:parent_id":1108719777,
     "wof:placetype":"locality",

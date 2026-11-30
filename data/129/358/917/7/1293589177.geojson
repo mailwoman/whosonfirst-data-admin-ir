@@ -26,6 +26,12 @@
     "lbl:bbox":"62.00165,27.69909,62.04165,27.73909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976781695109: \"fdeeb987-e81b-4452-bc64-7ca23a688cb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11041005
+        "gn:id":11041005,
+        "ovtr:id":"fdeeb987-e81b-4452-bc64-7ca23a688cb6"
     },
     "wof:country":"IR",
     "wof:geomhash":"dcf115dc1a2644af5978773a898f8220",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293589177,
-    "wof:lastmodified":1566716926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab-e Anar",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

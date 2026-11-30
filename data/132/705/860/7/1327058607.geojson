@@ -26,6 +26,12 @@
     "lbl:bbox":"57.14483,38.2044,57.18483,38.2444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671689042974: \"09db3c66-08c0-4c80-9cf5-465bed351f15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11408781
+        "gn:id":11408781,
+        "ovtr:id":"09db3c66-08c0-4c80-9cf5-465bed351f15"
     },
     "wof:country":"IR",
     "wof:geomhash":"adc04c638dc7ac17dc552dec81a0ec32",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327058607,
-    "wof:lastmodified":1566715751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Atali",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.2352,32.7237,60.2752,32.7637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113350722423: \"cae53a5d-e4d6-45a0-8c96-ccca320a94c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160752
+        "gn:id":1160752,
+        "ovtr:id":"cae53a5d-e4d6-45a0-8c96-ccca320a94c8"
     },
     "wof:country":"IR",
     "wof:geomhash":"2ff71b656d689e70294d7a25ff619070",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243095965,
-    "wof:lastmodified":1566719351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e `Ali",
     "wof:parent_id":1108719943,
     "wof:placetype":"locality",

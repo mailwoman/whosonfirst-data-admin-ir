@@ -26,6 +26,12 @@
     "lbl:bbox":"57.83512,37.2504,57.87512,37.2904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388755585248: \"1c317819-346f-49bb-b222-75b1a7b6da32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7367532
+        "gn:id":7367532,
+        "ovtr:id":"1c317819-346f-49bb-b222-75b1a7b6da32"
     },
     "wof:country":"IR",
     "wof:geomhash":"a41f16806734644855f86852f78b6643",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193045955,
-    "wof:lastmodified":1566718274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qunianlu Sang Chin",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

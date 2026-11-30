@@ -26,6 +26,12 @@
     "lbl:bbox":"52.54893,36.54584,52.58893,36.58584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047411256510: \"808b5151-ea9e-4337-9556-2e5c34f69435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11372
+        "gn:id":11372,
+        "ovtr:id":"808b5151-ea9e-4337-9556-2e5c34f69435"
     },
     "wof:country":"IR",
     "wof:geomhash":"d12bb60d8b7d6d470e65a18151b8c624",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327287451,
-    "wof:lastmodified":1566715981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Kolangah",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

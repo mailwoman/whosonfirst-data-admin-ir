@@ -26,6 +26,12 @@
     "lbl:bbox":"52.80966,36.35718,52.84966,36.39718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705858010647: \"e0d35d75-5a6e-4b50-b21a-895328823161\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11188
+        "gn:id":11188,
+        "ovtr:id":"e0d35d75-5a6e-4b50-b21a-895328823161"
     },
     "wof:country":"IR",
     "wof:geomhash":"c55c65c881c23bfa26da38f0fe1e712d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310644963,
-    "wof:lastmodified":1566718764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Divek",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

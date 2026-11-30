@@ -26,6 +26,12 @@
     "lbl:bbox":"60.82922,35.37087,60.86922,35.41087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002201032163: \"7495535e-cf79-4bfb-bc10-7e0ebb391a22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1159725,
+        "ovtr:id":"7495535e-cf79-4bfb-bc10-7e0ebb391a22",
         "wk:page":"Sang-e_Atash,_Mashhad"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243200823,
-    "wof:lastmodified":1566719748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sang-e Atash",
     "wof:parent_id":1108720499,
     "wof:placetype":"locality",

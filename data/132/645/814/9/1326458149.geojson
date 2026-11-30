@@ -26,6 +26,12 @@
     "lbl:bbox":"57.0797,37.53719,57.1197,37.57719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040137422336: \"fe1ba926-9857-4998-bc42-84bb83c2acbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7381081
+        "gn:id":7381081,
+        "ovtr:id":"fe1ba926-9857-4998-bc42-84bb83c2acbe"
     },
     "wof:country":"IR",
     "wof:geomhash":"8db459b22be0f41777804bc0d08ef939",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326458149,
-    "wof:lastmodified":1566715560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaracheh",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

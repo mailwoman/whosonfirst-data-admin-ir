@@ -26,6 +26,12 @@
     "lbl:bbox":"49.59328,37.32118,49.63328,37.36118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809685452708: \"d4edf4bd-3556-4c99-a6ec-1d0d0f71a589\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":124837,
+        "ovtr:id":"d4edf4bd-3556-4c99-a6ec-1d0d0f71a589",
         "wk:page":"Do_Ab_Mardakh"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1260165939,
-    "wof:lastmodified":1566718496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Do Ab",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

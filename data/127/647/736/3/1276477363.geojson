@@ -26,6 +26,12 @@
     "lbl:bbox":"62.35415,27.02237,62.39415,27.06237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773600159282: \"b8475a7f-40c1-4f9d-b4a5-d135d2fec186\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114039
+        "gn:id":1114039,
+        "ovtr:id":"b8475a7f-40c1-4f9d-b4a5-d135d2fec186"
     },
     "wof:country":"IR",
     "wof:geomhash":"51187b66a43c119cc2cb76fb586408d6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276477363,
-    "wof:lastmodified":1566717444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manukak",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",

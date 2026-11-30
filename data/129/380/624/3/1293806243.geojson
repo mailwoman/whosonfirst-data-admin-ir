@@ -26,6 +26,12 @@
     "lbl:bbox":"50.30899,31.25983,50.34899,31.29983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421528359854: \"b934c986-8bbb-4a1c-9060-28f6314d39e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7380772
+        "gn:id":7380772,
+        "ovtr:id":"b934c986-8bbb-4a1c-9060-28f6314d39e3"
     },
     "wof:country":"IR",
     "wof:geomhash":"25b33dd1fe2468255b68a429161efc52",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293806243,
-    "wof:lastmodified":1566717053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Deleh",
     "wof:parent_id":1108720157,
     "wof:placetype":"locality",

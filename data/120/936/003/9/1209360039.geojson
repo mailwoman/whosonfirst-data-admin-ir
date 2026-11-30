@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8338,38.1831,45.8738,38.2231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755090201445: \"90235955-c738-4e61-9b77-7d590c400fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143544,
+        "ovtr:id":"90235955-c738-4e61-9b77-7d590c400fbf",
         "wk:page":"Amir_Zakaria"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1209360039,
-    "wof:lastmodified":1566717632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amir Zakaria",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

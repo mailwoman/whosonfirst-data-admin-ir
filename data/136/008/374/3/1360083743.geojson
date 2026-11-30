@@ -26,6 +26,12 @@
     "lbl:bbox":"51.20384,30.83767,51.24384,30.87767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026147435542: \"e353390a-8fcf-4a2e-820d-b0c69760dcef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":47168
+        "gn:id":47168,
+        "ovtr:id":"e353390a-8fcf-4a2e-820d-b0c69760dcef"
     },
     "wof:country":"IR",
     "wof:geomhash":"44148f2bc7773375f91a56cd6b2cdeea",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360083743,
-    "wof:lastmodified":1566719039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Dozdak-e Bala",
     "wof:parent_id":1108719965,
     "wof:placetype":"locality",

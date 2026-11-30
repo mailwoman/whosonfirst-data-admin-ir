@@ -26,6 +26,12 @@
     "lbl:bbox":"50.51473,32.64267,50.55473,32.68267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709162757966: \"b7d6d0ce-1c41-4bfe-8a19-6abc6bebdc79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130412
+        "gn:id":130412,
+        "ovtr:id":"b7d6d0ce-1c41-4bfe-8a19-6abc6bebdc79"
     },
     "wof:country":"IR",
     "wof:geomhash":"dfed80bceb0ca2227d9234562839805a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343712705,
-    "wof:lastmodified":1566716289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamalu-ye Now",
     "wof:parent_id":1108720435,
     "wof:placetype":"locality",

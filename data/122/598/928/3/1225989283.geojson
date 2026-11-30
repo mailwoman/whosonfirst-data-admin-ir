@@ -26,6 +26,12 @@
     "lbl:bbox":"48.98681,33.80741,49.02681,33.84741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346436617382: \"85674d67-0b96-4e54-8b6b-628cd140dc7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132994
+        "gn:id":132994,
+        "ovtr:id":"85674d67-0b96-4e54-8b6b-628cd140dc7f"
     },
     "wof:country":"IR",
     "wof:geomhash":"17dc969f8069b4334aac89b9d9e76e70",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1225989283,
-    "wof:lastmodified":1566720282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol-e Zard-e `Abdi",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

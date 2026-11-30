@@ -26,6 +26,12 @@
     "lbl:bbox":"56.4326,28.3712,56.4726,28.4112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534456481688: \"a3c2bdf3-b820-4a7d-9ff0-89fe14a5eb2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":389978,
+        "ovtr:id":"a3c2bdf3-b820-4a7d-9ff0-89fe14a5eb2e",
         "wk:page":"Aliabad-e_Takht-e_Khvajeh"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276711139,
-    "wof:lastmodified":1566717442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allahabad-e Takht-e Khvajeh",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

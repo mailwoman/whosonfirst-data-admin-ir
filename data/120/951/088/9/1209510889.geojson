@@ -26,6 +26,12 @@
     "lbl:bbox":"49.06576,35.32206,49.10576,35.36206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944470007080: \"1f8aa90c-248a-46dc-81a7-49c134d997fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35953,
+        "ovtr:id":"1f8aa90c-248a-46dc-81a7-49c134d997fc",
         "wk:page":"Nezamabad,_Hamadan"
     },
     "wof:country":"IR",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209510889,
-    "wof:lastmodified":1566717996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nezamabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

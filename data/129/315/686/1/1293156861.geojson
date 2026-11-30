@@ -26,6 +26,12 @@
     "lbl:bbox":"47.81333,34.23,47.85333,34.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081107929706: \"29b97967-2ae8-48f3-a493-32de59fb5809\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":23635
+        "gn:id":23635,
+        "ovtr:id":"29b97967-2ae8-48f3-a493-32de59fb5809"
     },
     "wof:country":"IR",
     "wof:geomhash":"27a0e292e5dd741681d541ca5ce6ec22",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293156861,
-    "wof:lastmodified":1566716778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Choqa",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

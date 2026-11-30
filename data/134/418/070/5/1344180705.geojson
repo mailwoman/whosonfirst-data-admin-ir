@@ -26,6 +26,12 @@
     "lbl:bbox":"61.62201,28.77287,61.66201,28.81287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622904888478: \"a77a31b3-3079-4cb6-b43f-1145b3ecc874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113642
+        "gn:id":1113642,
+        "ovtr:id":"a77a31b3-3079-4cb6-b43f-1145b3ecc874"
     },
     "wof:country":"IR",
     "wof:geomhash":"463cdeb26345fbebe66f6f24342447eb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344180705,
-    "wof:lastmodified":1566716470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mowtowr-e Tusi",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

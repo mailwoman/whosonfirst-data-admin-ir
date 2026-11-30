@@ -26,6 +26,12 @@
     "lbl:bbox":"58.07358,35.26588,58.11358,35.30588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735186546096: \"5a1579ec-704c-49da-a7f7-6304aad0e6c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":144059,
+        "ovtr:id":"5a1579ec-704c-49da-a7f7-6304aad0e6c3",
         "wk:page":"Aliabad,_Bardaskan"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1243000307,
-    "wof:lastmodified":1566719337,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad",
     "wof:parent_id":1108720121,
     "wof:placetype":"locality",

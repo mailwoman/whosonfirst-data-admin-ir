@@ -26,6 +26,12 @@
     "lbl:bbox":"61.44454,26.53159,61.48454,26.57159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742252519298: \"8e49e193-094e-43bf-8ad7-a87eebedb39c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114712
+        "gn:id":1114712,
+        "ovtr:id":"8e49e193-094e-43bf-8ad7-a87eebedb39c"
     },
     "wof:country":"IR",
     "wof:geomhash":"d230c8bcf80519114be57a2c61591c53",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259507003,
-    "wof:lastmodified":1566719933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gatan-e Vasat",
     "wof:parent_id":1108720393,
     "wof:placetype":"locality",

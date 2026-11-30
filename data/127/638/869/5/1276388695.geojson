@@ -26,6 +26,12 @@
     "lbl:bbox":"56.70013,30.95099,56.74013,30.99099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241731655506: \"0d9c83bf-5adf-4bd8-b2c9-60e3bf17407a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":127677
+        "gn:id":127677,
+        "ovtr:id":"0d9c83bf-5adf-4bd8-b2c9-60e3bf17407a"
     },
     "wof:country":"IR",
     "wof:geomhash":"4efe10d2be4e74912b5f888f7abb26fc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276388695,
-    "wof:lastmodified":1566717586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatem Sarbonan",
     "wof:parent_id":1108720523,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"60.78507,27.34946,60.82507,27.38946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444254584416: \"342cf2fa-7b2a-4d07-b755-ab41a909caa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1341642,
+        "ovtr:id":"342cf2fa-7b2a-4d07-b755-ab41a909caa5",
         "wk:page":"Kuhigan-e_Pain"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343858187,
-    "wof:lastmodified":1566716278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuhigan-e Pa'in",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

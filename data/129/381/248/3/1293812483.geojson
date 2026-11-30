@@ -26,6 +26,12 @@
     "lbl:bbox":"59.05637,36.6486,59.09637,36.6886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501787754608: \"426c0176-8775-44df-aad0-4a2e1865a6d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":31085
+        "gn:id":31085,
+        "ovtr:id":"426c0176-8775-44df-aad0-4a2e1865a6d1"
     },
     "wof:country":"IR",
     "wof:geomhash":"c0fe68ebb477fbaaa99e886749f142b3",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293812483,
-    "wof:lastmodified":1566717087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurd-e Chupan Avval",
     "wof:parent_id":1108719931,
     "wof:placetype":"locality",

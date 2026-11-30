@@ -26,6 +26,12 @@
     "lbl:bbox":"49.78418,33.89811,49.82418,33.93811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945425349987: \"30b39b4e-582a-427d-8546-913975e12ce2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121898
+        "gn:id":121898,
+        "ovtr:id":"30b39b4e-582a-427d-8546-913975e12ce2"
     },
     "wof:country":"IR",
     "wof:geomhash":"2ba9e7b96e2f2a6aabf28dd5585b4f03",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1225989289,
-    "wof:lastmodified":1566720282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nur `Eyn",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

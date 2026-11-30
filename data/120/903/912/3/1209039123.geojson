@@ -26,6 +26,12 @@
     "lbl:bbox":"61.16351,28.37782,61.20351,28.41782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575867667735: \"b54dc38a-dc50-4ba0-8826-04a84deec286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7094541
+        "gn:id":7094541,
+        "ovtr:id":"b54dc38a-dc50-4ba0-8826-04a84deec286"
     },
     "wof:country":"IR",
     "wof:geomhash":"667a9ce5f2206ec397846a58714a934b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209039123,
-    "wof:lastmodified":1566717938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajjiabad-e Chah Zar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

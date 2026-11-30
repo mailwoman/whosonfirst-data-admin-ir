@@ -26,6 +26,12 @@
     "lbl:bbox":"50.06311,36.71127,50.10311,36.75127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363374101263: \"c7d4166c-71a2-46e3-b863-addc52bc2985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10390
+        "gn:id":10390,
+        "ovtr:id":"c7d4166c-71a2-46e3-b863-addc52bc2985"
     },
     "wof:country":"IR",
     "wof:geomhash":"a8bb407683d867a1136831281cfa5101",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209102665,
-    "wof:lastmodified":1566718115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gilar Kash",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

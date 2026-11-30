@@ -26,6 +26,12 @@
     "lbl:bbox":"60.5213,29.3832,60.5613,29.4232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856353271395: \"40a3d864-6222-4cc7-b106-4d29839cd4cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1159764
+        "gn:id":1159764,
+        "ovtr:id":"40a3d864-6222-4cc7-b106-4d29839cd4cc"
     },
     "wof:country":"IR",
     "wof:geomhash":"5554b094a931a716bfb5e333c4fb95d3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326835993,
-    "wof:lastmodified":1566715846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Safarabad",
     "wof:parent_id":1108720517,
     "wof:placetype":"locality",

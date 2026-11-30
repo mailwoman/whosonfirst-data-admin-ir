@@ -26,6 +26,12 @@
     "lbl:bbox":"45.87422,34.51065,45.91422,34.55065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909500032891: \"2e9319dd-d0e0-496e-8908-0691420cf48b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25443
+        "gn:id":25443,
+        "ovtr:id":"2e9319dd-d0e0-496e-8908-0691420cf48b"
     },
     "wof:country":"IR",
     "wof:geomhash":"21e496a1d79623e033e9debb3874976c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226121673,
-    "wof:lastmodified":1566720332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molla Kabu",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

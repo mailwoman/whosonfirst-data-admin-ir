@@ -26,6 +26,12 @@
     "lbl:bbox":"51.3207,30.68645,51.3607,30.72645",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077545369101: \"f62f0a32-8d03-49f3-9e75-ba94358d78ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490709
+        "gn:id":7490709,
+        "ovtr:id":"f62f0a32-8d03-49f3-9e75-ba94358d78ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"ffd17a69a3926f71f4e438953afb62dd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293720855,
-    "wof:lastmodified":1566717094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshmeh Qanat",
     "wof:parent_id":1108719965,
     "wof:placetype":"locality",

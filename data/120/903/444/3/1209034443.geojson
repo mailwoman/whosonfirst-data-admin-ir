@@ -26,6 +26,12 @@
     "lbl:bbox":"57.23698,36.15221,57.27698,36.19221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786975268309: \"826fbb56-20e9-4a60-a674-6576ec36db1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7136,
+        "ovtr:id":"826fbb56-20e9-4a60-a674-6576ec36db1f",
         "wk:page":"Shahr-e_Ain"
     },
     "wof:country":"IR",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209034443,
-    "wof:lastmodified":1566717939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahr-e A'in",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

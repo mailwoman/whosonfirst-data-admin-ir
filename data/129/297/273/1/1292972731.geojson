@@ -26,6 +26,12 @@
     "lbl:bbox":"47.39512,35.30903,47.43512,35.34903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063382571105: \"5599fef9-0746-4229-a981-cc50a3a6d83b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136854
+        "gn:id":136854,
+        "ovtr:id":"5599fef9-0746-4229-a981-cc50a3a6d83b"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e6e9894ccd87841ef4a6bcff9898987",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292972731,
-    "wof:lastmodified":1566716993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Rashid",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.50859,36.37714,51.54859,36.41714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785501283300: \"d2e3f057-58a5-4830-927a-54aafb21bdc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126930
+        "gn:id":126930,
+        "ovtr:id":"d2e3f057-58a5-4830-927a-54aafb21bdc2"
     },
     "wof:country":"IR",
     "wof:geomhash":"314752fdb5f4fe7e05e44b3d143ccda6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310644973,
-    "wof:lastmodified":1566718764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kinj",
     "wof:parent_id":1108720281,
     "wof:placetype":"locality",

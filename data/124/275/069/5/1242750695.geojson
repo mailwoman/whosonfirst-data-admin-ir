@@ -26,6 +26,12 @@
     "lbl:bbox":"49.63225,31.16812,49.67225,31.20812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492851241766: \"6a1bcb8b-be4f-445b-a28f-41746cfda4d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":130610
+        "gn:id":130610,
+        "ovtr:id":"6a1bcb8b-be4f-445b-a28f-41746cfda4d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"54dec06b606a5869c12e7b7491440b9d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242750695,
-    "wof:lastmodified":1566719463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ja`far-e Sadeq",
     "wof:parent_id":1108720331,
     "wof:placetype":"locality",

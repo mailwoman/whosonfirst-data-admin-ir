@@ -26,6 +26,12 @@
     "lbl:bbox":"49.32433,33.50695,49.36433,33.54695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806371293208: \"d1fc2112-b739-43ad-9382-a6e8bffa974a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124593
+        "gn:id":124593,
+        "ovtr:id":"d1fc2112-b739-43ad-9382-a6e8bffa974a"
     },
     "wof:country":"IR",
     "wof:geomhash":"29d2d2bc4e9b0066769f1fab8dafc7ab",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343617653,
-    "wof:lastmodified":1566716325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mas`udabad",
     "wof:parent_id":1108719843,
     "wof:placetype":"locality",

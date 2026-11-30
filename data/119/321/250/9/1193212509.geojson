@@ -26,6 +26,12 @@
     "lbl:bbox":"52.40542,36.47732,52.44542,36.51732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850937372675: \"9bf2e91f-db15-42b1-9a52-347cd3272d43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8795
+        "gn:id":8795,
+        "ovtr:id":"9bf2e91f-db15-42b1-9a52-347cd3272d43"
     },
     "wof:country":"IR",
     "wof:geomhash":"04419b2fdfd7c2bf879866191051304e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193212509,
-    "wof:lastmodified":1566718376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hashtal",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

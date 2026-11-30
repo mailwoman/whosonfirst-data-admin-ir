@@ -26,6 +26,12 @@
     "lbl:bbox":"54.81941,37.16593,54.85941,37.20593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980679331373: \"54c46d65-ae84-47d2-9ae6-2ddeb0f40f1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40083
+        "gn:id":40083,
+        "ovtr:id":"54c46d65-ae84-47d2-9ae6-2ddeb0f40f1c"
     },
     "wof:country":"IR",
     "wof:geomhash":"5287dee348c04e236c422a41a83172e5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276497777,
-    "wof:lastmodified":1566717426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shur ol Lang",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

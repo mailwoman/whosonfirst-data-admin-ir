@@ -26,6 +26,12 @@
     "lbl:bbox":"52.4217,32.4251,52.4617,32.4651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264810009133: \"de140959-6339-47a2-9d58-f728a1bc9728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":418525,
+        "ovtr:id":"de140959-6339-47a2-9d58-f728a1bc9728",
         "wk:page":"Rangi_Deh"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242728891,
-    "wof:lastmodified":1566719453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangi Deh",
     "wof:parent_id":1108719977,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0031,38.317,48.0431,38.357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199865259314: \"2866ebb6-4f9e-430c-8f6c-f11bf5f292a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689327
+        "gn:id":6689327,
+        "ovtr:id":"2866ebb6-4f9e-430c-8f6c-f11bf5f292a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"b79ae8d63fec8e6affeec1035720af31",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343999537,
-    "wof:lastmodified":1566716105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jinqir Binehsi",
     "wof:parent_id":1108719823,
     "wof:placetype":"locality",

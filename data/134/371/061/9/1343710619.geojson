@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1007,38.6369,48.1407,38.6769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295890931829: \"70602b69-2818-4aad-87c7-846ae0143c67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37719
+        "gn:id":37719,
+        "ovtr:id":"70602b69-2818-4aad-87c7-846ae0143c67"
     },
     "wof:country":"IR",
     "wof:geomhash":"86a2dbef6ff619ebcab87dde648d6336",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343710619,
-    "wof:lastmodified":1566716290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahim Beyglu-ye Bala",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

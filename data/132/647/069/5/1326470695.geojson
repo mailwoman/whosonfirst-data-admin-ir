@@ -26,6 +26,12 @@
     "lbl:bbox":"50.48539,36.83592,50.52539,36.87592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044060401806: \"f0ff5ec6-15e6-4b71-9d8c-bd54336382a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625376
+        "gn:id":7625376,
+        "ovtr:id":"f0ff5ec6-15e6-4b71-9d8c-bd54336382a8"
     },
     "wof:country":"IR",
     "wof:geomhash":"9af8c87f3f3aabdbb24c50b2689adf1c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326470695,
-    "wof:lastmodified":1566715820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zurik",
     "wof:parent_id":1108720333,
     "wof:placetype":"locality",

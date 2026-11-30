@@ -26,6 +26,12 @@
     "lbl:bbox":"59.12965,36.35935,59.16965,36.39935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190932110558: \"34fdcc90-f514-4aa6-913f-9b0d7a595be8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125430,
+        "ovtr:id":"34fdcc90-f514-4aa6-913f-9b0d7a595be8",
         "wk:page":"Mahalleh-ye_Zoshk-e_Sofla"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343886715,
-    "wof:lastmodified":1566716579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Zoshk-e Sofla",
     "wof:parent_id":1108720227,
     "wof:placetype":"locality",

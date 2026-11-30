@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8238,38.782,47.8638,38.822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301872880992: \"fff8d0ba-5bf1-4b91-a484-35e8725be885\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13370
+        "gn:id":13370,
+        "ovtr:id":"fff8d0ba-5bf1-4b91-a484-35e8725be885"
     },
     "wof:country":"IR",
     "wof:geomhash":"d58ededbf3a9b986411b478b489f4372",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360034135,
-    "wof:lastmodified":1566719107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zargar-e Goli Bolagh",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

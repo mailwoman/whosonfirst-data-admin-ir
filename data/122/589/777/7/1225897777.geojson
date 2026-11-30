@@ -26,6 +26,12 @@
     "lbl:bbox":"52.60084,36.50506,52.64084,36.54506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448769623751: \"4d62bb29-1472-439d-aec0-6cfb3f9a49e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385165
+        "gn:id":385165,
+        "ovtr:id":"4d62bb29-1472-439d-aec0-6cfb3f9a49e1"
     },
     "wof:country":"IR",
     "wof:geomhash":"ad92a2d4454bf9aa5960bd2b90be6189",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225897777,
-    "wof:lastmodified":1566720249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dehak",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

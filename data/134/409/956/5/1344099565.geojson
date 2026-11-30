@@ -26,6 +26,12 @@
     "lbl:bbox":"54.9872,37.12949,55.0272,37.16949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066540200172: \"c358739f-0bde-4e66-8a25-8fcd0a5a1dd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11139982
+        "gn:id":11139982,
+        "ovtr:id":"c358739f-0bde-4e66-8a25-8fcd0a5a1dd3"
     },
     "wof:country":"IR",
     "wof:geomhash":"24275b7d69d40d3ff5df6a0e28eb991e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344099565,
-    "wof:lastmodified":1566716204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doktor Davudi-ye Dadgar",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.2166,36.9051,46.2566,36.9451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782218723850: \"93b48eaa-f8fc-42b6-8900-186a831f4110\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710185
+        "gn:id":6710185,
+        "ovtr:id":"93b48eaa-f8fc-42b6-8900-186a831f4110"
     },
     "wof:country":"IR",
     "wof:geomhash":"717b7aa0a08d4e52a306f4006af86b99",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343574907,
-    "wof:lastmodified":1566716363,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Oliar Kandi",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

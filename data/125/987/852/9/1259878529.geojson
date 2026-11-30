@@ -26,6 +26,12 @@
     "lbl:bbox":"50.67104,31.3398,50.71104,31.3798",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811315182168: \"0f92986d-2748-4a59-baf0-c10c2fdca68e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":124670
+        "gn:id":124670,
+        "ovtr:id":"0f92986d-2748-4a59-baf0-c10c2fdca68e"
     },
     "wof:country":"IR",
     "wof:geomhash":"fbbd86d354c113550dd5e578a3742391",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259878529,
-    "wof:lastmodified":1566719997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mashemi",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

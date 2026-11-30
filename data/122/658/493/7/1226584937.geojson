@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4401,37.1317,46.4801,37.1717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470973780433: \"64d21d4b-1bf4-4a96-b866-9b2da50d1b07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":18121
+        "gn:id":18121,
+        "ovtr:id":"64d21d4b-1bf4-4a96-b866-9b2da50d1b07"
     },
     "wof:country":"IR",
     "wof:geomhash":"e64d296e9a932a5f43d25e778e0aca56",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226584937,
-    "wof:lastmodified":1566720195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalelu Barlanlu",
     "wof:parent_id":1108720217,
     "wof:placetype":"locality",

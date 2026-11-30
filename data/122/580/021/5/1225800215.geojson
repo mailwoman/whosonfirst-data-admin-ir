@@ -26,6 +26,12 @@
     "lbl:bbox":"54.37389,36.10102,54.41389,36.14102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502682209203: \"522a26dd-8843-4fd7-85ec-7ec1a744332e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39208
+        "gn:id":39208,
+        "ovtr:id":"522a26dd-8843-4fd7-85ec-7ec1a744332e"
     },
     "wof:country":"IR",
     "wof:geomhash":"89dc1fdf1cc4129361d0ac073cb74b9c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225800215,
-    "wof:lastmodified":1566720255,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abirabad",
     "wof:parent_id":1108719937,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.7794,32.8334,52.8194,32.8734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413374757269: \"12272c2b-9381-4680-9210-9532dfe1d2be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2842
+        "gn:id":2842,
+        "ovtr:id":"12272c2b-9381-4680-9210-9532dfe1d2be"
     },
     "wof:country":"IR",
     "wof:geomhash":"df6581a8f79dfa51dfcc700542573451",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343905273,
-    "wof:lastmodified":1566716136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ebrahim `Ali-ye Pa'in",
     "wof:parent_id":1108720255,
     "wof:placetype":"locality",

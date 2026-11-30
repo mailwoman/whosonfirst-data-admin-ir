@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7898,37.1267,46.8298,37.1667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781693057223: \"df59e90d-145c-47ed-919d-239bbd67f089\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114103
+        "gn:id":114103,
+        "ovtr:id":"df59e90d-145c-47ed-919d-239bbd67f089"
     },
     "wof:country":"IR",
     "wof:geomhash":"e118ef6b78eeb542bd110003d26c8a0d",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1193232359,
-    "wof:lastmodified":1566718236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soltanabad-e Aqziarat",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.4732,33.4963,47.5132,33.5363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234990156580: \"8e661268-a1e2-4ac0-8ce6-31c8821432b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28303
+        "gn:id":28303,
+        "ovtr:id":"8e661268-a1e2-4ac0-8ce6-31c8821432b2"
     },
     "wof:country":"IR",
     "wof:geomhash":"8e6f18f1fd608cf90cf0eb0bc0b12ed9",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293158839,
-    "wof:lastmodified":1566716781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandabeh Shiravand",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

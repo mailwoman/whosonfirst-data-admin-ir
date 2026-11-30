@@ -26,6 +26,12 @@
     "lbl:bbox":"48.69804,31.61131,48.73804,31.65131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850015492388: \"93e3363d-2d90-4f32-afcc-a9f99a828453\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140160
+        "gn:id":140160,
+        "ovtr:id":"93e3363d-2d90-4f32-afcc-a9f99a828453"
     },
     "wof:country":"IR",
     "wof:geomhash":"cbfeaa2329805bfb38cfa70e786b3b65",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293753637,
-    "wof:lastmodified":1566717080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Bonis",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

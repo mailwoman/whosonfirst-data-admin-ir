@@ -26,6 +26,12 @@
     "lbl:bbox":"46.3721,34.5093,46.4121,34.5493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494215438656: \"d796d126-4261-441b-911a-ad6f3e818907\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25191
+        "gn:id":25191,
+        "ovtr:id":"d796d126-4261-441b-911a-ad6f3e818907"
     },
     "wof:country":"IR",
     "wof:geomhash":"05177b932ef7be9b3c2b1d4fa1d0211c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226617289,
-    "wof:lastmodified":1566720225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamran-e `Olya",
     "wof:parent_id":1108719933,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.80785,28.97924,58.84785,29.01924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686717635093: \"a21c7991-db2d-4d02-b94d-6ee10232e919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114702,
+        "ovtr:id":"a21c7991-db2d-4d02-b94d-6ee10232e919",
         "wk:page":"Shurabad-e_Nur_Mohammad"
     },
     "wof:country":"IR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242835541,
-    "wof:lastmodified":1566719680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shurabad-e Nur Mohammad",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

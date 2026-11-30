@@ -26,6 +26,12 @@
     "lbl:bbox":"46.95755,36.82928,46.99755,36.86928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323018969727: \"9095d604-92cf-44b2-accc-ec6609d60eaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26466
+        "gn:id":26466,
+        "ovtr:id":"9095d604-92cf-44b2-accc-ec6609d60eaa"
     },
     "wof:country":"IR",
     "wof:geomhash":"dabdf3fad2414fbc73c1af395d37ddc9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310542283,
-    "wof:lastmodified":1566718711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qezel Qal`eh",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

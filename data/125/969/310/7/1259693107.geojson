@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4023,36.1541,45.4423,36.1941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324490927074: \"c1228bc1-7c3a-43e9-9cb5-6b49cea3ef66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676982
+        "gn:id":6676982,
+        "ovtr:id":"c1228bc1-7c3a-43e9-9cb5-6b49cea3ef66"
     },
     "wof:country":"IR",
     "wof:geomhash":"a1c1e417d4db612fd61b0cbd979ab31d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259693107,
-    "wof:lastmodified":1566719987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kur Bonab",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

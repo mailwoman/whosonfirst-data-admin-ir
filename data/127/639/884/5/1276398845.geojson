@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9483,37.93,47.9883,37.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596383482754: \"a5063281-3676-4e6f-affa-1ddaad559c62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22820,
+        "ovtr:id":"a5063281-3676-4e6f-affa-1ddaad559c62",
         "wk:page":"Belqeysabad"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276398845,
-    "wof:lastmodified":1566717546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belqesabad",
     "wof:parent_id":1108720273,
     "wof:placetype":"locality",

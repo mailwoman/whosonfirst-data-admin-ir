@@ -26,6 +26,12 @@
     "lbl:bbox":"54.32736,36.79301,54.36736,36.83301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567858658647: \"4d2367e9-2b8b-45db-8dcd-57f38ffa81bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39512
+        "gn:id":39512,
+        "ovtr:id":"4d2367e9-2b8b-45db-8dcd-57f38ffa81bd"
     },
     "wof:country":"IR",
     "wof:geomhash":"c9e7841724d7da6a7a84574b5578e799",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1276913937,
-    "wof:lastmodified":1566717563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalu",
     "wof:parent_id":1108720041,
     "wof:placetype":"locality",

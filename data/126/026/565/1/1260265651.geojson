@@ -26,6 +26,12 @@
     "lbl:bbox":"48.1997,30.3186,48.2397,30.3586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660550760672: \"60fc37e9-9eac-4e05-a83f-7328c4310f30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6687695
+        "gn:id":6687695,
+        "ovtr:id":"60fc37e9-9eac-4e05-a83f-7328c4310f30"
     },
     "wof:country":"IR",
     "wof:geomhash":"957d77423a8af8b9e62de5c3f6131b6b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260265651,
-    "wof:lastmodified":1566718522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oveys-e Ta`meh",
     "wof:parent_id":1108720151,
     "wof:placetype":"locality",

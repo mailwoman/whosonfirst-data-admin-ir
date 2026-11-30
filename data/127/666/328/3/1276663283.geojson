@@ -26,6 +26,12 @@
     "lbl:bbox":"60.38602,26.32068,60.42602,26.36068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742649980432: \"be0e609c-dc13-4592-ad3e-9b5928c76cd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7319396
+        "gn:id":7319396,
+        "ovtr:id":"be0e609c-dc13-4592-ad3e-9b5928c76cd0"
     },
     "wof:country":"IR",
     "wof:geomhash":"dca4d1c1de8cb9da56d85e86c9d91455",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276663283,
-    "wof:lastmodified":1566717319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranag",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

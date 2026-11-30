@@ -26,6 +26,12 @@
     "lbl:bbox":"59.19905,32.78932,59.23905,32.82932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228584871049: \"225c98fb-d267-42c7-92f7-509710e0cdb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -76,7 +82,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116850
+        "gn:id":116850,
+        "ovtr:id":"225c98fb-d267-42c7-92f7-509710e0cdb3"
     },
     "wof:country":"IR",
     "wof:geomhash":"c44317f301f73d95296df80324282979",
@@ -90,7 +97,7 @@
         }
     ],
     "wof:id":1226271625,
-    "wof:lastmodified":1566720140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar-e Pol",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

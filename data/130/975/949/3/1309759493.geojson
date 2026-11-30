@@ -26,6 +26,12 @@
     "lbl:bbox":"50.65575,36.8465,50.69575,36.8865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010728054158: \"2880cfe9-64ad-47be-8495-e2b74d0d93fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625490
+        "gn:id":7625490,
+        "ovtr:id":"2880cfe9-64ad-47be-8495-e2b74d0d93fa"
     },
     "wof:country":"IR",
     "wof:geomhash":"2091c15569558e6052b5013a47266917",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309759493,
-    "wof:lastmodified":1566719294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arabeh Kalleh",
     "wof:parent_id":1108720333,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"52.42581,36.37718,52.46581,36.41718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958842009253: \"d0389325-5ac6-432e-b5b0-3e698607b548\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7817
+        "gn:id":7817,
+        "ovtr:id":"d0389325-5ac6-432e-b5b0-3e698607b548"
     },
     "wof:country":"IR",
     "wof:geomhash":"2b3d99c7790d67c31702e10397a4ffd5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343401319,
-    "wof:lastmodified":1566716311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahneh Kola",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

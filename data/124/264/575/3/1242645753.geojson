@@ -26,6 +26,12 @@
     "lbl:bbox":"48.10289,34.03776,48.14289,34.07776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677471821958: \"72db5bb8-7bba-414c-9261-97a331b3581a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134170
+        "gn:id":134170,
+        "ovtr:id":"72db5bb8-7bba-414c-9261-97a331b3581a"
     },
     "wof:country":"IR",
     "wof:geomhash":"82004549f9dfba2efc4b6cb752f88cce",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242645753,
-    "wof:lastmodified":1566719728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandom Ban-e Habibvand",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

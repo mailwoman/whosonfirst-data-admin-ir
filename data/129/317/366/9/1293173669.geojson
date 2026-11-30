@@ -26,6 +26,12 @@
     "lbl:bbox":"50.199,30.3077,50.239,30.3477",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955336727185: \"52bd5702-c076-4d62-bee0-e4b5555f6351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":117115
+        "gn:id":117115,
+        "ovtr:id":"52bd5702-c076-4d62-bee0-e4b5555f6351"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ad51ec02937b9763b7d3adcde772147",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293173669,
-    "wof:lastmodified":1566717063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sardasht-e Zeydun",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

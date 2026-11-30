@@ -26,6 +26,12 @@
     "lbl:bbox":"55.6329,37.89991,55.6729,37.93991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074409733210: \"73ae76c7-1f60-4573-a49d-6f14a600a5fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7111088,
+        "ovtr:id":"73ae76c7-1f60-4573-a49d-6f14a600a5fc",
         "wk:page":"Qarah_Gol-e_Kalleh"
     },
     "wof:concordances_alt":{
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1209453713,
-    "wof:lastmodified":1706239877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Gol",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

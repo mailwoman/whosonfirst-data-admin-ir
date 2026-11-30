@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2643,28.1131,57.3043,28.1531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301009004937: \"b136a33d-1452-423c-bdb4-524279de0538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6988403
+        "gn:id":6988403,
+        "ovtr:id":"b136a33d-1452-423c-bdb4-524279de0538"
     },
     "wof:country":"IR",
     "wof:geomhash":"9fe485a29d43de0549920e2e0d5fc7cd",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310647315,
-    "wof:lastmodified":1566718763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoseynabad-e Sohrabi",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.5697,36.4468,45.6097,36.4868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977732724177: \"42dd5c34-e767-4750-aaaf-82141d1cc427\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686614
+        "gn:id":6686614,
+        "ovtr:id":"42dd5c34-e767-4750-aaaf-82141d1cc427"
     },
     "wof:country":"IR",
     "wof:geomhash":"b3fc04bac162353bf05b98080c820226",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1226649683,
-    "wof:lastmodified":1566720377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahmudabad",
     "wof:parent_id":1108720193,
     "wof:placetype":"locality",

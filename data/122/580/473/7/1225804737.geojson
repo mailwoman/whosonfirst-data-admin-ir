@@ -26,6 +26,12 @@
     "lbl:bbox":"48.48979,37.23892,48.52979,37.27892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778555795561: \"05de5b05-ce1c-4c82-aa74-a14efc7134be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742152
+        "gn:id":6742152,
+        "ovtr:id":"05de5b05-ce1c-4c82-aa74-a14efc7134be"
     },
     "wof:country":"IR",
     "wof:geomhash":"f0d725717a184240def6de904108a356",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225804737,
-    "wof:lastmodified":1566720255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peshgaman",
     "wof:parent_id":1108720123,
     "wof:placetype":"locality",

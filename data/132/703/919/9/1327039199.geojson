@@ -26,6 +26,12 @@
     "lbl:bbox":"45.26861,36.98639,45.30861,37.02639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500296856036: \"5f713204-f041-4fde-917d-ca92810424b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17764
+        "gn:id":17764,
+        "ovtr:id":"5f713204-f041-4fde-917d-ca92810424b0"
     },
     "wof:country":"IR",
     "wof:geomhash":"d2b4be37ea712a8549523896dcbe06fd",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327039199,
-    "wof:lastmodified":1566715785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`eh Lar",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

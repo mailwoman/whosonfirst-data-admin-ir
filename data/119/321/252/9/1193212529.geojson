@@ -26,6 +26,12 @@
     "lbl:bbox":"52.84064,36.32055,52.88064,36.36055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027445631604: \"fed0dcb1-40f1-4808-9a55-8a5b0e8b2707\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1479
+        "gn:id":1479,
+        "ovtr:id":"fed0dcb1-40f1-4808-9a55-8a5b0e8b2707"
     },
     "wof:country":"IR",
     "wof:geomhash":"86e0afabf49fe9516e8aa90b83bb3d5f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193212529,
-    "wof:lastmodified":1566718381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cha'i Bagh",
     "wof:parent_id":1108720405,
     "wof:placetype":"locality",

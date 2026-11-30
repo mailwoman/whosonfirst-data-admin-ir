@@ -26,6 +26,12 @@
     "lbl:bbox":"47.05449,36.83244,47.09449,36.87244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887004022562: \"869f9fc9-82e6-4c47-893f-da444fb8a34a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":26709
+        "gn:id":26709,
+        "ovtr:id":"869f9fc9-82e6-4c47-893f-da444fb8a34a"
     },
     "wof:country":"IR",
     "wof:geomhash":"70d3d38780cc5a049c747825abdd8293",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226751171,
-    "wof:lastmodified":1566720075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khazar Guran-e `Olya",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

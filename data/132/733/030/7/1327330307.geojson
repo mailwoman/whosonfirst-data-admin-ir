@@ -26,6 +26,12 @@
     "lbl:bbox":"54.01907,29.61459,54.05907,29.65459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169665739316: \"9130f8e6-878a-4824-a2ba-423cb420b5b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45359
+        "gn:id":45359,
+        "ovtr:id":"9130f8e6-878a-4824-a2ba-423cb420b5b1"
     },
     "wof:country":"IR",
     "wof:geomhash":"f280f8ab5545832df94fffbfc6c4f897",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327330307,
-    "wof:lastmodified":1566715767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Sorkh",
     "wof:parent_id":1108720277,
     "wof:placetype":"locality",

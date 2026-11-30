@@ -13,6 +13,12 @@
     "lbl:bbox":"47.9453,34.4843,47.9853,34.5243",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559651024714: \"8edd3d48-96d9-4edc-ba61-365148705e61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":8.0,
@@ -161,6 +167,7 @@
     "wof:concordances":{
         "gn:id":128831,
         "gp:id":2254775,
+        "ovtr:id":"8edd3d48-96d9-4edc-ba61-365148705e61",
         "qs_pg:id":1093674,
         "wd:id":"Q720604",
         "wk:page":"Kangavar"
@@ -178,7 +185,7 @@
         }
     ],
     "wof:id":421177035,
-    "wof:lastmodified":1690934594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangavar",
     "wof:parent_id":1108720103,
     "wof:placetype":"locality",

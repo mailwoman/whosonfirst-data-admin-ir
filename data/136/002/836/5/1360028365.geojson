@@ -26,6 +26,12 @@
     "lbl:bbox":"54.88181,37.73121,54.92181,37.77121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912200563662: \"a569368e-9c25-4a7a-81e0-2094c11aab28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,6 +76,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40054,
+        "ovtr:id":"a569368e-9c25-4a7a-81e0-2094c11aab28",
         "wk:page":"Kheyr_Khujeh-ye_Najaf"
     },
     "wof:country":"IR",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1360028365,
-    "wof:lastmodified":1566719129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kheyr Khvajeh-ye Sofla",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

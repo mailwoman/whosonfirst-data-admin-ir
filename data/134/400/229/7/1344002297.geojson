@@ -26,6 +26,12 @@
     "lbl:bbox":"52.32105,36.55352,52.36105,36.59352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248642857808: \"57ad868c-f689-457c-92dd-c8035bffa137\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8538,
+        "ovtr:id":"57ad868c-f689-457c-92dd-c8035bffa137",
         "wk:page":"Zangi_Kola"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344002297,
-    "wof:lastmodified":1566716209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangi Kola",
     "wof:parent_id":1108720199,
     "wof:placetype":"locality",

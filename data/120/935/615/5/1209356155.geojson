@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8054,39.1837,47.8454,39.2237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378081415664: \"407b14c8-e06f-4771-ba8f-c7e5eaa94428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17280,
+        "ovtr:id":"407b14c8-e06f-4771-ba8f-c7e5eaa94428",
         "wk:page":"Qobad_Kandi"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209356155,
-    "wof:lastmodified":1566717934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qobad Kandi",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

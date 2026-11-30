@@ -26,6 +26,12 @@
     "lbl:bbox":"52.54098,36.532,52.58098,36.572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306092552961: \"c7fc6425-2235-4133-92e4-513f845ad32b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11375
+        "gn:id":11375,
+        "ovtr:id":"c7fc6425-2235-4133-92e4-513f845ad32b"
     },
     "wof:country":"IR",
     "wof:geomhash":"5b8bb91af1d10a7ecc39709b52356cbd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242926915,
-    "wof:lastmodified":1566719486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa'in Gardan Bori",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.71238,36.28554,51.75238,36.32554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324982274615: \"755a75b2-8e80-4f16-8c4a-febb356c2e45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -134,7 +140,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7970
+        "gn:id":7970,
+        "ovtr:id":"755a75b2-8e80-4f16-8c4a-febb356c2e45"
     },
     "wof:country":"IR",
     "wof:geomhash":"90035eec8a9e49fe500a2ff1b082cadb",
@@ -148,7 +155,7 @@
         }
     ],
     "wof:id":1293154211,
-    "wof:lastmodified":1636495391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangar",
     "wof:parent_id":1108720281,
     "wof:placetype":"locality",

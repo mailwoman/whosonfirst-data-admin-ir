@@ -27,6 +27,12 @@
     "lbl:bbox":"47.1416,38.417,47.1816,38.457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929665548518: \"12a0baaa-9091-477c-b967-55ebce5e8d77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":13701,
+        "ovtr:id":"12a0baaa-9091-477c-b967-55ebce5e8d77",
         "wk:page":"Alpavit"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1326875475,
-    "wof:lastmodified":1566715585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alpavet",
     "wof:parent_id":1108719791,
     "wof:placetype":"locality",

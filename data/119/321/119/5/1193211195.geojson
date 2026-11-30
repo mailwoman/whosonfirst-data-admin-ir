@@ -26,6 +26,12 @@
     "lbl:bbox":"47.76332,36.61664,47.80332,36.65664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620282733565: \"c63079ea-9aca-4f37-9fce-b5b2d7954769\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":27039,
+        "ovtr:id":"c63079ea-9aca-4f37-9fce-b5b2d7954769",
         "wk:page":"Borun_Qeshlaq"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1193211195,
-    "wof:lastmodified":1566718380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borun Qeshlaq",
     "wof:parent_id":1108720201,
     "wof:placetype":"locality",

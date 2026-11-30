@@ -26,6 +26,12 @@
     "lbl:bbox":"46.1166,35.0006,46.1566,35.0406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554156040141: \"3a9db7e2-5396-40d4-b33a-b6edf616db7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2976
+        "gn:id":2976,
+        "ovtr:id":"3a9db7e2-5396-40d4-b33a-b6edf616db7a"
     },
     "wof:country":"IR",
     "wof:geomhash":"a619494782e62e6aa8aa578758208dd7",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327113697,
-    "wof:lastmodified":1566716000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lashgargah",
     "wof:parent_id":1108720301,
     "wof:placetype":"locality",

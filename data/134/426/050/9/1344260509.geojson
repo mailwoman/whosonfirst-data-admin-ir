@@ -26,6 +26,12 @@
     "lbl:bbox":"45.2541,36.9752,45.2941,37.0152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068687506176: \"2d0e153d-f705-4d56-8e07-895e6f04e289\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677050
+        "gn:id":6677050,
+        "ovtr:id":"2d0e153d-f705-4d56-8e07-895e6f04e289"
     },
     "wof:country":"IR",
     "wof:geomhash":"083ee1e02b95b256bd5c08e8d39ffad7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344260509,
-    "wof:lastmodified":1566716436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelian",
     "wof:parent_id":1108720265,
     "wof:placetype":"locality",

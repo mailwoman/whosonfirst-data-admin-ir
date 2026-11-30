@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5519,37.52534,57.5919,37.56534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861952181627: \"57219759-1914-4352-967d-ce3ba48916d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7367574
+        "gn:id":7367574,
+        "ovtr:id":"57219759-1914-4352-967d-ce3ba48916d0"
     },
     "wof:country":"IR",
     "wof:geomhash":"6da7d975fd3d17edaa57fd7124c86832",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209744461,
-    "wof:lastmodified":1566718060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Qa'em",
     "wof:parent_id":1108719897,
     "wof:placetype":"locality",

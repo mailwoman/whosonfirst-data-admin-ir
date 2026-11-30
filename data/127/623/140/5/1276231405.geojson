@@ -26,6 +26,12 @@
     "lbl:bbox":"45.1157,38.7871,45.1557,38.8271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834893548912: \"4ae51e5a-03ae-41f4-af81-b1b7d662f37b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":34996,
+        "ovtr:id":"4ae51e5a-03ae-41f4-af81-b1b7d662f37b",
         "wk:page":"Qarni_Yarikh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276231405,
-    "wof:lastmodified":1566717459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarni Yareq",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

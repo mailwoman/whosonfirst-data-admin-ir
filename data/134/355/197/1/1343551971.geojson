@@ -26,6 +26,12 @@
     "lbl:bbox":"53.78216,28.73001,53.82216,28.77001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056207023221: \"6bfdbe2f-63d0-473c-a90b-584ab73fbe2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111613
+        "gn:id":111613,
+        "ovtr:id":"6bfdbe2f-63d0-473c-a90b-584ab73fbe2b"
     },
     "wof:country":"IR",
     "wof:geomhash":"3af281ad9f4bf203d178f506fc1dfe8a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343551971,
-    "wof:lastmodified":1566716117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zahed Shahr",
     "wof:parent_id":1108720003,
     "wof:placetype":"locality",

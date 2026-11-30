@@ -26,6 +26,12 @@
     "lbl:bbox":"44.855,37.1583,44.895,37.1983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305494698036: \"7bc54766-b9a4-454c-b389-2afac16c08f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":20815
+        "gn:id":20815,
+        "ovtr:id":"7bc54766-b9a4-454c-b389-2afac16c08f6"
     },
     "wof:country":"IR",
     "wof:geomhash":"719cd8b3e72c5506db48b663f85e5b8c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310515171,
-    "wof:lastmodified":1566718948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sureh Dukal",
     "wof:parent_id":1108720289,
     "wof:placetype":"locality",

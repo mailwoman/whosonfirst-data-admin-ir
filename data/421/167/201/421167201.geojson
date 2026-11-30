@@ -13,6 +13,12 @@
     "lbl:bbox":"60.66476,27.18245,60.70476,27.22245",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236204451687: \"c7844847-f543-4e98-9b88-3cbefa5fd406\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":7.0,
@@ -208,6 +214,7 @@
     "wof:concordances":{
         "gn:id":1160939,
         "gp:id":2226748,
+        "ovtr:id":"c7844847-f543-4e98-9b88-3cbefa5fd406",
         "qs_pg:id":130629,
         "wd:id":"Q643687",
         "wk:page":"Iranshahr (city)"
@@ -225,7 +232,7 @@
         }
     ],
     "wof:id":421167201,
-    "wof:lastmodified":1690934560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fahrej",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

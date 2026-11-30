@@ -26,6 +26,12 @@
     "lbl:bbox":"51.21698,30.65614,51.25698,30.69614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248695313484: \"40477ef6-60e3-4931-bd7b-453ebbf47ae7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7490794
+        "gn:id":7490794,
+        "ovtr:id":"40477ef6-60e3-4931-bd7b-453ebbf47ae7"
     },
     "wof:country":"IR",
     "wof:geomhash":"650773967d7118ce248b0ffdbc8697fa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243194683,
-    "wof:lastmodified":1566719785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darreh Mari",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

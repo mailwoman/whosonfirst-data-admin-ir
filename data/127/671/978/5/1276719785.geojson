@@ -26,6 +26,12 @@
     "lbl:bbox":"47.89997,33.17439,47.93997,33.21439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610620272420: \"a8f79603-22d4-458d-8194-698738597f0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28196
+        "gn:id":28196,
+        "ovtr:id":"a8f79603-22d4-458d-8194-698738597f0a"
     },
     "wof:country":"IR",
     "wof:geomhash":"f82fafe38b8b978e3bc814b2897ff342",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276719785,
-    "wof:lastmodified":1566717437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalak Bisheh-ye `Olya",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

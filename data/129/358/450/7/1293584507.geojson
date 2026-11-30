@@ -26,6 +26,12 @@
     "lbl:bbox":"49.2379,37.2267,49.2779,37.2667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289126988605: \"c8accacc-79cc-49f1-b6a0-463819b3ba32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":416921,
+        "ovtr:id":"c8accacc-79cc-49f1-b6a0-463819b3ba32",
         "wk:page":"Nasrollahabad,_Fuman"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293584507,
-    "wof:lastmodified":1566716924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasrollahabad",
     "wof:parent_id":1108720013,
     "wof:placetype":"locality",

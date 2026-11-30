@@ -26,6 +26,12 @@
     "lbl:bbox":"50.44013,30.43388,50.48013,30.47388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541466573077: \"e4cf966a-c1c0-448c-81df-553692832ab6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45924
+        "gn:id":45924,
+        "ovtr:id":"e4cf966a-c1c0-448c-81df-553692832ab6"
     },
     "wof:country":"IR",
     "wof:geomhash":"8b37f512a57952bcc975cd6ecdef0333",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344079217,
-    "wof:lastmodified":1566716208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Anjir-e Sofla",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

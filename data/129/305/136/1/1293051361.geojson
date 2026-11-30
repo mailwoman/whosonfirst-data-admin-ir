@@ -26,6 +26,12 @@
     "lbl:bbox":"57.36763,28.15388,57.40763,28.19388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300127233709: \"94292e97-d32f-4a7f-9144-1679bafabb3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131419,
+        "ovtr:id":"94292e97-d32f-4a7f-9144-1679bafabb3a",
         "wk:page":"Heydarabad-e_Chah_Narenj"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293051361,
-    "wof:lastmodified":1566716965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heydarabad",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

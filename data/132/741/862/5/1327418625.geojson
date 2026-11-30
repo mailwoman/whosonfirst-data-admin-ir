@@ -26,6 +26,12 @@
     "lbl:bbox":"50.07998,37.32906,50.11998,37.36906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972827989834: \"6f550192-4191-4ac4-a950-f3748477cf97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":29270,
+        "ovtr:id":"6f550192-4191-4ac4-a950-f3748477cf97",
         "wk:page":"Bala_Mahalleh-ye_Gildeh"
     },
     "wof:country":"IR",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1327418625,
-    "wof:lastmodified":1566715745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala Mahalleh-ye Gildeh",
     "wof:parent_id":1108719833,
     "wof:placetype":"locality",

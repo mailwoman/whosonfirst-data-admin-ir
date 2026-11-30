@@ -26,6 +26,12 @@
     "lbl:bbox":"52.47257,36.48777,52.51257,36.52777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684150842626: \"e8d2d292-4fed-4a55-9934-1397504d5baa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8658,
+        "ovtr:id":"e8d2d292-4fed-4a55-9934-1397504d5baa",
         "wk:page":"Palham_Koti"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1327478001,
-    "wof:lastmodified":1566715701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palham Koti",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

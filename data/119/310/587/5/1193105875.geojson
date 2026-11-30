@@ -26,6 +26,12 @@
     "lbl:bbox":"51.73815,27.99114,51.77815,28.03114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176318290361: \"abb9e10a-0e6e-454f-aa6d-63fe0ece598f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":121997
+        "gn:id":121997,
+        "ovtr:id":"abb9e10a-0e6e-454f-aa6d-63fe0ece598f"
     },
     "wof:country":"IR",
     "wof:geomhash":"80893a8c762c4e0e2a9e40047abecd8f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193105875,
-    "wof:lastmodified":1566718358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Now Kan",
     "wof:parent_id":1108719955,
     "wof:placetype":"locality",

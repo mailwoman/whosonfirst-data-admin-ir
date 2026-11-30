@@ -26,6 +26,12 @@
     "lbl:bbox":"50.54667,33.98,50.58667,34.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289730979927: \"b294143b-0a5a-46ea-9950-e0afaa513c35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145049
+        "gn:id":145049,
+        "ovtr:id":"b294143b-0a5a-46ea-9950-e0afaa513c35"
     },
     "wof:country":"IR",
     "wof:geomhash":"94e095ef757b43144ac9393318ece148",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226482899,
-    "wof:lastmodified":1566720366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Garm-e Pa'in",
     "wof:parent_id":1108720195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.64722,30.81017,50.68722,30.85017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398396382190: \"c4903c07-2a8b-49ae-bc49-4cdb149e655c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":129239
+        "gn:id":129239,
+        "ovtr:id":"c4903c07-2a8b-49ae-bc49-4cdb149e655c"
     },
     "wof:country":"IR",
     "wof:geomhash":"80b60cba3b0938abe1694d0491bae0b1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209520103,
-    "wof:lastmodified":1566717746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalayeh",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

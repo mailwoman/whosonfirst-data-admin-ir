@@ -26,6 +26,12 @@
     "lbl:bbox":"47.15139,33.35933,47.19139,33.39933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787150474047: \"cb5d094d-2d80-456c-9328-c7ae4b30f313\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":27362
+        "gn:id":27362,
+        "ovtr:id":"cb5d094d-2d80-456c-9328-c7ae4b30f313"
     },
     "wof:country":"IR",
     "wof:geomhash":"696bfc6360546f207d5e1d560e79c1b5",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293248515,
-    "wof:lastmodified":1566716768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Owlad-e Darband Kabud",
     "wof:parent_id":1108720169,
     "wof:placetype":"locality",

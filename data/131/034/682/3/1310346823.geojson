@@ -26,6 +26,12 @@
     "lbl:bbox":"47.92306,39.30028,47.96306,39.34028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511220128598: \"4f963b42-eafb-4e7d-9fc9-aa3ebbc6f99f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":17002,
+        "ovtr:id":"4f963b42-eafb-4e7d-9fc9-aa3ebbc6f99f",
         "wk:page":"Hajj_Iman_Khan"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310346823,
-    "wof:lastmodified":1566718916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajj Iman Khan",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

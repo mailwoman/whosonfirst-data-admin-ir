@@ -26,6 +26,12 @@
     "lbl:bbox":"53.91517,28.68219,53.95517,28.72219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201279679520: \"e01ab1dc-5487-4c2f-9aba-5dde59bae1de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48912
+        "gn:id":48912,
+        "ovtr:id":"e01ab1dc-5487-4c2f-9aba-5dde59bae1de"
     },
     "wof:country":"IR",
     "wof:geomhash":"dbab438fdeb6446ca485da618df04d93",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209536155,
-    "wof:lastmodified":1566717658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bid-e Zard",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

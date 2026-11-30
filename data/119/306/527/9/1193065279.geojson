@@ -26,6 +26,12 @@
     "lbl:bbox":"47.81333,39.23,47.85333,39.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857405552073: \"17be68ec-1cbe-445c-9862-a42df0b18d25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":17235
+        "gn:id":17235,
+        "ovtr:id":"17be68ec-1cbe-445c-9862-a42df0b18d25"
     },
     "wof:country":"IR",
     "wof:geomhash":"76c170fb83ab984c5907692daa50f040",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193065279,
-    "wof:lastmodified":1566718221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qeshlaq-e Hajj `Ali Barat",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

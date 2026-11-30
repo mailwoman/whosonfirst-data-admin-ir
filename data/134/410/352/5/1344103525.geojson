@@ -26,6 +26,12 @@
     "lbl:bbox":"57.2757,28.107,57.3157,28.147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137015120845: \"bcd077ba-3037-4fe2-86c8-dfd774b18bd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6988404
+        "gn:id":6988404,
+        "ovtr:id":"bcd077ba-3037-4fe2-86c8-dfd774b18bd2"
     },
     "wof:country":"IR",
     "wof:geomhash":"5aae190befe302d89472b932c5eb18ff",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344103525,
-    "wof:lastmodified":1566716446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soleymanabad-e Howr",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

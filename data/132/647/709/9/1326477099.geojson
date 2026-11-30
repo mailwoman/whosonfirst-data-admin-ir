@@ -26,6 +26,12 @@
     "lbl:bbox":"58.04081,27.74531,58.08081,27.78531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714678573069: \"274fe899-f22f-4d7d-aa9a-50e7f1541a01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":48340
+        "gn:id":48340,
+        "ovtr:id":"274fe899-f22f-4d7d-aa9a-50e7f1541a01"
     },
     "wof:country":"IR",
     "wof:geomhash":"1c265911e0a451a30e70371d223f1ea8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326477099,
-    "wof:lastmodified":1566715815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miri Khani",
     "wof:parent_id":1108720363,
     "wof:placetype":"locality",

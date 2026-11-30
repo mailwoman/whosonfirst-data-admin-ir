@@ -26,6 +26,12 @@
     "lbl:bbox":"48.51245,31.57356,48.55245,31.61356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984460986470: \"512b68c3-4ef2-470b-818f-e66ef7fbf39c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6649415
+        "gn:id":6649415,
+        "ovtr:id":"512b68c3-4ef2-470b-818f-e66ef7fbf39c"
     },
     "wof:country":"IR",
     "wof:geomhash":"7a7b3e3f49e5d8dd0e87d9c0cdd8faef",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343840597,
-    "wof:lastmodified":1566716266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Bu`id-e Yek",
     "wof:parent_id":1108719793,
     "wof:placetype":"locality",

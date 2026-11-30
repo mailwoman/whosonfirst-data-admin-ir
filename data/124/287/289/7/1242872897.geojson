@@ -26,6 +26,12 @@
     "lbl:bbox":"51.43507,30.58909,51.47507,30.62909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340014444848: \"c7fe7f84-3ca3-44d5-a6b8-2fd4b85eca91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143589
+        "gn:id":143589,
+        "ovtr:id":"c7fe7f84-3ca3-44d5-a6b8-2fd4b85eca91"
     },
     "wof:country":"IR",
     "wof:geomhash":"d93e97050bb211dfa01ec5042a639da7",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242872897,
-    "wof:lastmodified":1566719437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amirabad-e Vosta",
     "wof:parent_id":1108719911,
     "wof:placetype":"locality",

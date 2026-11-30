@@ -26,6 +26,12 @@
     "lbl:bbox":"45.3627,36.1749,45.4027,36.2149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909686100189: \"78db1435-88ab-4a3a-87ef-ce71422e7318\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6676961,
+        "ovtr:id":"78db1435-88ab-4a3a-87ef-ce71422e7318",
         "wk:page":"Kaneh_Mashkeh"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1326933967,
-    "wof:lastmodified":1566715623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaneh Mashkeh",
     "wof:parent_id":1108720399,
     "wof:placetype":"locality",

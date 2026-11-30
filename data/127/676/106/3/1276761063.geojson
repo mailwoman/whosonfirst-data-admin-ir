@@ -26,6 +26,12 @@
     "lbl:bbox":"50.15834,30.9958,50.19834,31.0358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462683170683: \"11a697a3-9103-4ff5-9913-50d8bd5aa23c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":125027,
+        "ovtr:id":"11a697a3-9103-4ff5-9913-50d8bd5aa23c",
         "wk:page":"Mama_Zeynab"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276761063,
-    "wof:lastmodified":1566717416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mama Zeynab",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

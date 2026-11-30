@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0739,39.4146,48.1139,39.4546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563092771907: \"bcae119a-8bef-4d5c-a278-1770a4aa68f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116028
+        "gn:id":116028,
+        "ovtr:id":"bcae119a-8bef-4d5c-a278-1770a4aa68f5"
     },
     "wof:country":"IR",
     "wof:geomhash":"950f82c84cd174b8b2d3627aecec98f9",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1259939681,
-    "wof:lastmodified":1566719966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahabad",
     "wof:parent_id":1108719893,
     "wof:placetype":"locality",

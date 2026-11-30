@@ -47,6 +47,10 @@
             "citation":"GeoNames row 418444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/418444"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8772622003481: \"26f2c341-1dc7-4ae5-ae5e-578965d2f324\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":418444
+        "gn:id":418444,
+        "ovtr:id":"26f2c341-1dc7-4ae5-ae5e-578965d2f324"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a118e7ef8b06edfe63d1dc841f8ccc9",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895093014,
-    "wof:lastmodified":1795932633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varn\u0101mkhv\u0101st",
     "wof:parent_id":1108720187,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"59.2571,33.73935,59.2971,33.77935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422443160005: \"824aad11-a2cd-4d1a-b01d-ff972a88e5a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":135296,
+        "ovtr:id":"824aad11-a2cd-4d1a-b01d-ff972a88e5a0",
         "wk:page":"Esfeshad"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292933631,
-    "wof:lastmodified":1566716721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esfeshad",
     "wof:parent_id":1108720313,
     "wof:placetype":"locality",

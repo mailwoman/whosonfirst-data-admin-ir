@@ -26,6 +26,12 @@
     "lbl:bbox":"57.36467,29.18882,57.40467,29.22882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034521111441: \"1f0a68c1-31a5-4c4d-b41d-8b8f6444852f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42626
+        "gn:id":42626,
+        "ovtr:id":"1f0a68c1-31a5-4c4d-b41d-8b8f6444852f"
     },
     "wof:country":"IR",
     "wof:geomhash":"874bee24760cf07e2e221edfc8782b93",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276818709,
-    "wof:lastmodified":1566717159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shob Naseri",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

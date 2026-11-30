@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9711,29.0866,57.0111,29.1266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598508909482: \"4f90a13d-cb0a-4668-85d8-4e40327da209\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":43329
+        "gn:id":43329,
+        "ovtr:id":"4f90a13d-cb0a-4668-85d8-4e40327da209"
     },
     "wof:country":"IR",
     "wof:geomhash":"bfa8442c409d3a3b019cbdc8ad57e6c7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293844947,
-    "wof:lastmodified":1566716764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirinu'iyeh",
     "wof:parent_id":1108719851,
     "wof:placetype":"locality",

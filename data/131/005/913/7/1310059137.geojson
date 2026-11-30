@@ -26,6 +26,12 @@
     "lbl:bbox":"52.08682,36.48649,52.12682,36.52649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935603426037: \"adc712f3-3da9-46b2-9069-983384a352b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8590
+        "gn:id":8590,
+        "ovtr:id":"adc712f3-3da9-46b2-9069-983384a352b9"
     },
     "wof:country":"IR",
     "wof:geomhash":"067f948c15a3f83804293835071ed087",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310059137,
-    "wof:lastmodified":1566718931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykh `Ali Kola",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

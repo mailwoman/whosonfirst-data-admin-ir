@@ -26,6 +26,12 @@
     "lbl:bbox":"57.46221,35.50318,57.50221,35.54318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096594771603: \"31eb99c6-b4b2-41f2-8704-aa4f456feb6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8300418,
+        "ovtr:id":"31eb99c6-b4b2-41f2-8704-aa4f456feb6d",
         "wk:page":"Kalateh-ye_Gazbalaki"
     },
     "wof:country":"IR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226471019,
-    "wof:lastmodified":1566720313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gazbalaki",
     "wof:parent_id":1108719877,
     "wof:placetype":"locality",

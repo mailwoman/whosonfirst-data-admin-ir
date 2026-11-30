@@ -26,6 +26,12 @@
     "lbl:bbox":"47.8165,34.0939,47.8565,34.1339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033254749023: \"fa71f95e-9c36-45c2-9c24-1d6017c76989\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":23726,
+        "ovtr:id":"fa71f95e-9c36-45c2-9c24-1d6017c76989",
         "wk:page":"Khatunabad%2C_Lorestan"
     },
     "wof:country":"IR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293447963,
-    "wof:lastmodified":1566717098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatunabad",
     "wof:parent_id":1108719959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.32409,34.93758,50.36409,34.97758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156067074329: \"b2278d65-9388-4024-bb0c-5e6bd7e41283\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143755,
+        "ovtr:id":"b2278d65-9388-4024-bb0c-5e6bd7e41283",
         "wk:page":"Olusjerd"
     },
     "wof:concordances_alt":{
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1293041513,
-    "wof:lastmodified":1706239902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olusjerd",
     "wof:parent_id":1108720407,
     "wof:placetype":"locality",

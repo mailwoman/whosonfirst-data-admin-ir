@@ -26,6 +26,12 @@
     "lbl:bbox":"51.7496,29.44001,51.7896,29.48001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763301743671: \"1ee7a8c5-5131-47b2-81c6-c0cb2480790f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131922,
+        "ovtr:id":"1ee7a8c5-5131-47b2-81c6-c0cb2480790f",
         "wk:page":"Hasanabad,_Now_Bandegan"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360305789,
-    "wof:lastmodified":1566719033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanabad",
     "wof:parent_id":1108720113,
     "wof:placetype":"locality",

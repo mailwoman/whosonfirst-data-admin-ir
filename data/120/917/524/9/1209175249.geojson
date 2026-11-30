@@ -26,6 +26,12 @@
     "lbl:bbox":"56.9557,28.1806,56.9957,28.2206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149228241232: \"ff7c11bf-20a5-40e9-862c-23c1406b6088\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":384745,
+        "ovtr:id":"ff7c11bf-20a5-40e9-862c-23c1406b6088",
         "wk:page":"Ab_Bid-e_Kusha"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209175249,
-    "wof:lastmodified":1566718109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Bid-e Sofla",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

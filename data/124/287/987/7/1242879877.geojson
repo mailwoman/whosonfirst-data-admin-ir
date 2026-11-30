@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5344,30.9502,61.5744,30.9902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937090215442: \"09455f2e-3821-41d6-be9a-1227f2847756\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677818
+        "gn:id":6677818,
+        "ovtr:id":"09455f2e-3821-41d6-be9a-1227f2847756"
     },
     "wof:country":"IR",
     "wof:geomhash":"bdf5d452b69c6465ee12812ecbb569c4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242879877,
-    "wof:lastmodified":1566719441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piri Bonyad",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

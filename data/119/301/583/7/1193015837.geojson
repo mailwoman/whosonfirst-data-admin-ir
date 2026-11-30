@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5085,30.9774,61.5485,31.0174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375076477452: \"a6ff1637-0452-4e28-b146-38310d4e3d75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1463486
+        "gn:id":1463486,
+        "ovtr:id":"a6ff1637-0452-4e28-b146-38310d4e3d75"
     },
     "wof:country":"IR",
     "wof:geomhash":"5cc8badf3ec1b71947aef2256d4b6981",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193015837,
-    "wof:lastmodified":1566718217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jahan Tigh",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.36333,36.73,53.40333,36.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039241904532: \"a729cdda-2b6b-47f5-a1a6-5e889e64447c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11013
+        "gn:id":11013,
+        "ovtr:id":"a729cdda-2b6b-47f5-a1a6-5e889e64447c"
     },
     "wof:country":"IR",
     "wof:geomhash":"63cc730a4f2228cee87c5e1c4f5b6ad2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259427101,
-    "wof:lastmodified":1566720014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laleh Marz",
     "wof:parent_id":1108719887,
     "wof:placetype":"locality",

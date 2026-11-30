@@ -26,6 +26,12 @@
     "lbl:bbox":"51.5906,35.3826,51.6306,35.4226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252283112949: \"9a3bb6de-d977-4605-9a8f-f55bfa7e63e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":32771
+        "gn:id":32771,
+        "ovtr:id":"9a3bb6de-d977-4605-9a8f-f55bfa7e63e6"
     },
     "wof:country":"IR",
     "wof:geomhash":"b6f91c864733c4afb4ba9407c4b0bfc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209369307,
-    "wof:lastmodified":1566717627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pu'inak",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

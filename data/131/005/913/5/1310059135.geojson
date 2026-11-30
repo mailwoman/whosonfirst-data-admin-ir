@@ -26,6 +26,12 @@
     "lbl:bbox":"52.42711,36.43837,52.46711,36.47837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946042411713: \"4ecccabc-3833-4a0e-b667-bfe8ff56f8a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8796
+        "gn:id":8796,
+        "ovtr:id":"4ecccabc-3833-4a0e-b667-bfe8ff56f8a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"936870f62295e49e7164edb3588c7cf3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310059135,
-    "wof:lastmodified":1566718931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harun Kola-ye Pa'in",
     "wof:parent_id":1108719807,
     "wof:placetype":"locality",

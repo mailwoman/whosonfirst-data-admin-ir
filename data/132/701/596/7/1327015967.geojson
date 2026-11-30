@@ -26,6 +26,12 @@
     "lbl:bbox":"45.78929,34.61374,45.82929,34.65374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621198526293: \"b0f66cdb-c89e-415e-b648-107c36bb7c46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25393
+        "gn:id":25393,
+        "ovtr:id":"b0f66cdb-c89e-415e-b648-107c36bb7c46"
     },
     "wof:country":"IR",
     "wof:geomhash":"bcf971ee038bc53e4a134b3b2d4e057c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327015967,
-    "wof:lastmodified":1566715451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Falkhanjak-e `Olya",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.7483,30.9686,61.7883,31.0086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119487619596: \"f18f7405-3684-4e4c-a18c-71393f5aa8e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114147
+        "gn:id":1114147,
+        "ovtr:id":"f18f7405-3684-4e4c-a18c-71393f5aa8e0"
     },
     "wof:country":"IR",
     "wof:geomhash":"5984e2ac2d4c8af1beab453f5146a0a1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226142821,
-    "wof:lastmodified":1566720285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Mir Ja`far Khan",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

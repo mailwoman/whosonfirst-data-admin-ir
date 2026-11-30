@@ -26,6 +26,12 @@
     "lbl:bbox":"49.67271,37.39639,49.71271,37.43639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378595385675: \"b980b312-ac7f-47ca-8c48-781e4848940f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":28847
+        "gn:id":28847,
+        "ovtr:id":"b980b312-ac7f-47ca-8c48-781e4848940f"
     },
     "wof:country":"IR",
     "wof:geomhash":"a3fe229725af84b9ada79d1bdfad7b8b",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310591243,
-    "wof:lastmodified":1566718897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavisha'",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

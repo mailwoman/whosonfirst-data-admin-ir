@@ -26,6 +26,12 @@
     "lbl:bbox":"60.04049,32.53449,60.08049,32.57449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687831850504: \"82b8b3b7-ae11-4aa2-a841-b3815e408cae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6967831
+        "gn:id":6967831,
+        "ovtr:id":"82b8b3b7-ae11-4aa2-a841-b3815e408cae"
     },
     "wof:country":"IR",
     "wof:geomhash":"4c31052aacf3ff29d77616dea7a69b2e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343887779,
-    "wof:lastmodified":1566716578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Shomareh-e Yek Jannatabad",
     "wof:parent_id":1108720397,
     "wof:placetype":"locality",

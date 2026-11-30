@@ -26,6 +26,12 @@
     "lbl:bbox":"50.2297,37.15281,50.2697,37.19281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746500718470: \"a88d6096-5265-4deb-8d86-fe4589762a87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":137344,
+        "ovtr:id":"a88d6096-5265-4deb-8d86-fe4589762a87",
         "wk:page":"Darya_Kenar"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209404809,
-    "wof:lastmodified":1566717826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darya Kenar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

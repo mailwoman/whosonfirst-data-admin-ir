@@ -26,6 +26,12 @@
     "lbl:bbox":"48.00595,37.22024,48.04595,37.26024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176110035214: \"a8b2d9d7-1b95-4c5c-bbae-cc255a2e463f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":114138,
+        "ovtr:id":"a8b2d9d7-1b95-4c5c-bbae-cc255a2e463f",
         "wk:page":"Soleyman_Qeshlaq"
     },
     "wof:country":"IR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209051853,
-    "wof:lastmodified":1566718006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soleyman Qeshlaq",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

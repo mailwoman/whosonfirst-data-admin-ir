@@ -27,6 +27,12 @@
     "lbl:bbox":"51.60898,32.14769,51.64898,32.18769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622762134489: \"7e6b004a-2b67-4bfc-a2e3-f5def2b59b08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":418751
+        "gn:id":418751,
+        "ovtr:id":"7e6b004a-2b67-4bfc-a2e3-f5def2b59b08"
     },
     "wof:country":"IR",
     "wof:geomhash":"0c7eb4f2c3dcd2011fa1e427456c6367",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327381325,
-    "wof:lastmodified":1566715504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jonbozeh",
     "wof:parent_id":1108720417,
     "wof:placetype":"locality",

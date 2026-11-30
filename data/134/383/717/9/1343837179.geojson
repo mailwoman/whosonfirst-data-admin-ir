@@ -26,6 +26,12 @@
     "lbl:bbox":"46.67778,34.49222,46.71778,34.53222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783210865944: \"6e8991a0-6b8d-4682-a9d4-21a42c7e2e4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":138655
+        "gn:id":138655,
+        "ovtr:id":"6e8991a0-6b8d-4682-a9d4-21a42c7e2e4f"
     },
     "wof:country":"IR",
     "wof:geomhash":"4b786771f73a1524fcd6041bbf1bf4f5",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343837179,
-    "wof:lastmodified":1566716241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choqa Kabud-e `Olya",
     "wof:parent_id":1108720117,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"58.90022,32.80301,58.94022,32.84301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887682374265: \"25b2aeb6-e780-4846-8b0d-a10cc54a4140\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132547
+        "gn:id":132547,
+        "ovtr:id":"25b2aeb6-e780-4846-8b0d-a10cc54a4140"
     },
     "wof:country":"IR",
     "wof:geomhash":"9d979440550b2fbfcad78dec8b3e9dec",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293229609,
-    "wof:lastmodified":1566716845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kusheh-ye `Olya",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

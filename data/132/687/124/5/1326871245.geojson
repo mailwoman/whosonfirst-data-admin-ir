@@ -26,6 +26,12 @@
     "lbl:bbox":"47.119,39.0446,47.159,39.0846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667192981817: \"0d273101-bbcf-4f85-8cfa-f87b8278e17c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6689750
+        "gn:id":6689750,
+        "ovtr:id":"0d273101-bbcf-4f85-8cfa-f87b8278e17c"
     },
     "wof:country":"IR",
     "wof:geomhash":"53e706c98b62203c91d668a51b3cf3ba",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326871245,
-    "wof:lastmodified":1566715585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumhuni",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

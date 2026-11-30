@@ -26,6 +26,12 @@
     "lbl:bbox":"47.35223,35.12675,47.39223,35.16675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095553215798: \"124c645f-f7c9-4fe2-91f6-180dfd2785e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120713
+        "gn:id":120713,
+        "ovtr:id":"124c645f-f7c9-4fe2-91f6-180dfd2785e6"
     },
     "wof:country":"IR",
     "wof:geomhash":"2ab5648bb77f89b0f86f956dc496d897",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243426289,
-    "wof:lastmodified":1566719770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qader Maz",
     "wof:parent_id":1108720325,
     "wof:placetype":"locality",

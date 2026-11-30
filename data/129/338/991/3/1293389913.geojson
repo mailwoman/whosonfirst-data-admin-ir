@@ -26,6 +26,12 @@
     "lbl:bbox":"61.45179,30.9785,61.49179,31.0185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316480090536: \"df4e86ed-8037-440f-a6b2-817b8aee1dbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1113290
+        "gn:id":1113290,
+        "ovtr:id":"df4e86ed-8037-440f-a6b2-817b8aee1dbd"
     },
     "wof:country":"IR",
     "wof:geomhash":"04b14db12fe4dd6cfb36bcace7e6af28",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293389913,
-    "wof:lastmodified":1566716607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e `Abbasabad",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

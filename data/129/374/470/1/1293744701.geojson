@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8919,28.3188,57.9319,28.3588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671058009610: \"c4d7bcef-0ba6-4a2b-bcf0-1052a624e948\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6963667
+        "gn:id":6963667,
+        "ovtr:id":"c4d7bcef-0ba6-4a2b-bcf0-1052a624e948"
     },
     "wof:country":"IR",
     "wof:geomhash":"c175eca56c7745916dc9795673520231",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293744701,
-    "wof:lastmodified":1566717054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Shahid Salari",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

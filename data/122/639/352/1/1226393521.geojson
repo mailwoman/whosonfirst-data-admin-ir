@@ -26,6 +26,12 @@
     "lbl:bbox":"56.81237,33.68694,56.85237,33.72694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244128602664: \"3c129a44-b1f3-4541-87de-688af06e9e90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":112642
+        "gn:id":112642,
+        "ovtr:id":"3c129a44-b1f3-4541-87de-688af06e9e90"
     },
     "wof:country":"IR",
     "wof:geomhash":"3ecc5322ca7f8a4eb874f933b5fd17fa",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226393521,
-    "wof:lastmodified":1566720397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torghinan",
     "wof:parent_id":1108720469,
     "wof:placetype":"locality",

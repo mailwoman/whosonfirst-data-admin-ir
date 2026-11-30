@@ -27,6 +27,12 @@
     "lbl:bbox":"50.4392,36.0824,50.4792,36.1224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039621637868: \"d8dc4e87-d81c-4836-92e3-469280ddbf53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10451
+        "gn:id":10451,
+        "ovtr:id":"d8dc4e87-d81c-4836-92e3-469280ddbf53"
     },
     "wof:country":"IR",
     "wof:geomhash":"bf4ca58b212a834ed8c890af3ea18727",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209353117,
-    "wof:lastmodified":1566717935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dara Sarvar",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

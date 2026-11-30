@@ -26,6 +26,12 @@
     "lbl:bbox":"51.92535,36.51691,51.96535,36.55691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571457185485: \"aed317ce-5114-408a-bb8d-1f07b5765c6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":128486
+        "gn:id":128486,
+        "ovtr:id":"aed317ce-5114-408a-bb8d-1f07b5765c6a"
     },
     "wof:country":"IR",
     "wof:geomhash":"711a9d41c1468442cbcfcbc37f4f5c97",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293533845,
-    "wof:lastmodified":1566716652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasegar Mahalleh",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

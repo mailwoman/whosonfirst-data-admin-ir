@@ -26,6 +26,12 @@
     "lbl:bbox":"48.71981,37.70736,48.75981,37.74736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883190665776: \"20f2df2b-c060-44a3-9c97-217c31ed4ab4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11596319
+        "gn:id":11596319,
+        "ovtr:id":"20f2df2b-c060-44a3-9c97-217c31ed4ab4"
     },
     "wof:country":"IR",
     "wof:geomhash":"5a177f2953dd9b91461f309334e56cb0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343942641,
-    "wof:lastmodified":1566716411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Safi Barneh",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

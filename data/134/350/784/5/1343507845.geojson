@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6884,28.5632,57.7284,28.6032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868415119729: \"90a8667a-49c3-4d74-84cb-ce06bc679668\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":111470
+        "gn:id":111470,
+        "ovtr:id":"90a8667a-49c3-4d74-84cb-ce06bc679668"
     },
     "wof:country":"IR",
     "wof:geomhash":"fdcd90c4a242dc9ed21fdae7d8c534f4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343507845,
-    "wof:lastmodified":1566716356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangian",
     "wof:parent_id":1108720081,
     "wof:placetype":"locality",

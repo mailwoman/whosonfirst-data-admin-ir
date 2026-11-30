@@ -26,6 +26,12 @@
     "lbl:bbox":"61.5464,30.937,61.5864,30.977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824081078783: \"3f2efdd9-929d-4f44-9f76-d1281a5830be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114199
+        "gn:id":1114199,
+        "ovtr:id":"3f2efdd9-929d-4f44-9f76-d1281a5830be"
     },
     "wof:country":"IR",
     "wof:geomhash":"10962dae8dc980e08dc947476add07f7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242879893,
-    "wof:lastmodified":1566719441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deh-e Nuri",
     "wof:parent_id":1108720513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.01346,30.99983,50.05346,31.03983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627097347659: \"0511bdaf-0fa9-4c20-80a6-97e0c722b946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7380868
+        "gn:id":7380868,
+        "ovtr:id":"0511bdaf-0fa9-4c20-80a6-97e0c722b946"
     },
     "wof:country":"IR",
     "wof:geomhash":"79ffc5664c8abb92b7a17c93fca0f70e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310506067,
-    "wof:lastmodified":1566718902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Garj",
     "wof:parent_id":1108719859,
     "wof:placetype":"locality",

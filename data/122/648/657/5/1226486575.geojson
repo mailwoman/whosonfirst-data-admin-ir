@@ -26,6 +26,12 @@
     "lbl:bbox":"52.47335,36.59172,52.51335,36.63172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765179570033: \"7ef736f1-cd90-404b-9b7f-3a64333b22a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8873
+        "gn:id":8873,
+        "ovtr:id":"7ef736f1-cd90-404b-9b7f-3a64333b22a9"
     },
     "wof:country":"IR",
     "wof:geomhash":"ec2f5171fc632a56645bb253fe4995cf",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226486575,
-    "wof:lastmodified":1566720367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuchek Bisheh Mahalleh",
     "wof:parent_id":1108719847,
     "wof:placetype":"locality",

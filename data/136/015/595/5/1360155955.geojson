@@ -26,6 +26,12 @@
     "lbl:bbox":"45.7443,34.568,45.7843,34.608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431167005611: \"9ae9d614-a133-4831-bb4b-7a5a9da1176a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":25631
+        "gn:id":25631,
+        "ovtr:id":"9ae9d614-a133-4831-bb4b-7a5a9da1176a"
     },
     "wof:country":"IR",
     "wof:geomhash":"1739f065995442bf739a01cbc6fc196c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360155955,
-    "wof:lastmodified":1566718978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barq va Yaran",
     "wof:parent_id":1108720383,
     "wof:placetype":"locality",

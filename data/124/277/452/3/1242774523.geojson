@@ -26,6 +26,12 @@
     "lbl:bbox":"49.08476,37.40684,49.12476,37.44684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279166667527: \"6ca271fa-8d74-47a9-b99a-ae355fb91ee6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37267,
+        "ovtr:id":"6ca271fa-8d74-47a9-b99a-ae355fb91ee6",
         "wk:page":"Chapeh_Zad"
     },
     "wof:country":"IR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1242774523,
-    "wof:lastmodified":1566719682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chapzad",
     "wof:parent_id":1108720225,
     "wof:placetype":"locality",

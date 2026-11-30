@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8099,38.3104,46.8499,38.3504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733741382353: \"22f621d4-2764-4542-b640-809da06e5e2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":143308,
+        "ovtr:id":"22f621d4-2764-4542-b640-809da06e5e2e",
         "wk:page":"Aqa_Alilu"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1277121947,
-    "wof:lastmodified":1566717366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aglu",
     "wof:parent_id":1108720049,
     "wof:placetype":"locality",

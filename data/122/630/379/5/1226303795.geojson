@@ -26,6 +26,12 @@
     "lbl:bbox":"57.8542,28.3215,57.8942,28.3615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002654428497: \"f6917505-b500-4ff0-9c4e-59083e542c9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":46149,
+        "ovtr:id":"f6917505-b500-4ff0-9c4e-59083e542c9c",
         "wk:page":"Nazmabad,_Anbarabad"
     },
     "wof:country":"IR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226303795,
-    "wof:lastmodified":1566720393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazmabad",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

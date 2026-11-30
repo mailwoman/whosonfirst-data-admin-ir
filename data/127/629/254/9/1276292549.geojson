@@ -26,6 +26,12 @@
     "lbl:bbox":"57.01448,28.2849,57.05448,28.3249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479925855006: \"1346e9d9-d29c-4195-b49d-be09c2f22767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6988886
+        "gn:id":6988886,
+        "ovtr:id":"1346e9d9-d29c-4195-b49d-be09c2f22767"
     },
     "wof:country":"IR",
     "wof:geomhash":"6823ef8bf3f4af884231544127a7d5e7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276292549,
-    "wof:lastmodified":1566717244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dahaneh Abshu'iyeh",
     "wof:parent_id":1108720091,
     "wof:placetype":"locality",

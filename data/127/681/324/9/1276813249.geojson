@@ -26,6 +26,12 @@
     "lbl:bbox":"47.5357,37.1918,47.5757,37.2318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174815827556: \"0eaef29c-8e86-41ab-b396-ada7ffaaac48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22236,
+        "ovtr:id":"0eaef29c-8e86-41ab-b396-ada7ffaaac48",
         "wk:page":"Yeddi_Bolagh,_Meyaneh"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276813249,
-    "wof:lastmodified":1566717157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeddeh Bolagh",
     "wof:parent_id":1108720247,
     "wof:placetype":"locality",

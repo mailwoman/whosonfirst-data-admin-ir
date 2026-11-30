@@ -26,6 +26,12 @@
     "lbl:bbox":"57.6899,28.2893,57.7299,28.3293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356350272204: \"2df53ce4-47a9-42d7-9047-f9a6077625ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123569
+        "gn:id":123569,
+        "ovtr:id":"2df53ce4-47a9-42d7-9047-f9a6077625ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"0464450a09e106fbb8b0189d4241c47b",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260040845,
-    "wof:lastmodified":1566718541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohammadabad-e Pa'in",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

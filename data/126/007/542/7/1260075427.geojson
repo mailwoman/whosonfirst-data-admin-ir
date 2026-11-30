@@ -26,6 +26,12 @@
     "lbl:bbox":"50.26889,37.1041,50.30889,37.1441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852884123307: \"5c4c1137-ce18-495e-926c-c669f52ae21f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":126544
+        "gn:id":126544,
+        "ovtr:id":"5c4c1137-ce18-495e-926c-c669f52ae21f"
     },
     "wof:country":"IR",
     "wof:geomhash":"b992995d0d3e661db97684b385f381ca",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260075427,
-    "wof:lastmodified":1566718437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorjeh Posht",
     "wof:parent_id":1108720365,
     "wof:placetype":"locality",

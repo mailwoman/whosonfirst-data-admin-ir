@@ -26,6 +26,12 @@
     "lbl:bbox":"49.82452,31.98545,49.86452,32.02545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551043415472: \"e79bfda6-d86c-43f5-93ab-0b4d2298b73a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33202
+        "gn:id":33202,
+        "ovtr:id":"e79bfda6-d86c-43f5-93ab-0b4d2298b73a"
     },
     "wof:country":"IR",
     "wof:geomhash":"d38cc4f92dae7160d2607dd4e4dc06e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309682183,
-    "wof:lastmodified":1566719221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Aftab-e Amanollah",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

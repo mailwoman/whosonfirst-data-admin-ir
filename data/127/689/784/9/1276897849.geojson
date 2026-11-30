@@ -26,6 +26,12 @@
     "lbl:bbox":"60.19234,26.66173,60.23234,26.70173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391270284237: \"96f423ce-a418-41ea-b61f-04a81d7d8195\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161607
+        "gn:id":1161607,
+        "ovtr:id":"96f423ce-a418-41ea-b61f-04a81d7d8195"
     },
     "wof:country":"IR",
     "wof:geomhash":"b8f042ae6196e05d32cbde0b928cc23c",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276897849,
-    "wof:lastmodified":1566717206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busta",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.62813,31.94039,49.66813,31.98039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142847274199: \"102e5b83-b50e-465b-94da-6352305aed87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":15076
+        "gn:id":15076,
+        "ovtr:id":"102e5b83-b50e-465b-94da-6352305aed87"
     },
     "wof:country":"IR",
     "wof:geomhash":"78966497482aaa7f42f196a4d63be687",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343830773,
-    "wof:lastmodified":1566716238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanbaku Kar",
     "wof:parent_id":1108720067,
     "wof:placetype":"locality",

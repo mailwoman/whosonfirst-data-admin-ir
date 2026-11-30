@@ -26,6 +26,12 @@
     "lbl:bbox":"59.23884,32.80467,59.27884,32.84467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066776446686: \"eac69c65-2eca-4a46-9392-e865fcddd936\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8304280
+        "gn:id":8304280,
+        "ovtr:id":"eac69c65-2eca-4a46-9392-e865fcddd936"
     },
     "wof:country":"IR",
     "wof:geomhash":"f1a5b856636640fa10ef53e31a75afd4",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310233891,
-    "wof:lastmodified":1566718627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalat-e Baba",
     "wof:parent_id":1108719895,
     "wof:placetype":"locality",

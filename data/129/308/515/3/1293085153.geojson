@@ -26,6 +26,12 @@
     "lbl:bbox":"49.02398,35.24117,49.06398,35.28117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080553696512: \"c26ad715-f73c-42b4-8acd-920df6233aab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":35966
+        "gn:id":35966,
+        "ovtr:id":"c26ad715-f73c-42b4-8acd-920df6233aab"
     },
     "wof:country":"IR",
     "wof:geomhash":"db10754d5347990c579e43770a54742f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293085153,
-    "wof:lastmodified":1566716670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giv Darreh",
     "wof:parent_id":1108720349,
     "wof:placetype":"locality",

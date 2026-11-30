@@ -26,6 +26,12 @@
     "lbl:bbox":"56.0237,30.4311,56.0637,30.4711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228798713496: \"70561687-107f-45ed-ab5c-85036832a838\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":132112
+        "gn:id":132112,
+        "ovtr:id":"70561687-107f-45ed-ab5c-85036832a838"
     },
     "wof:country":"IR",
     "wof:geomhash":"0ed68a47be140d359d37dfd6570900cd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344218171,
-    "wof:lastmodified":1566716439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamidabad",
     "wof:parent_id":1108720329,
     "wof:placetype":"locality",

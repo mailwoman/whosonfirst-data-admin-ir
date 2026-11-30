@@ -26,6 +26,12 @@
     "lbl:bbox":"52.74293,36.43146,52.78293,36.47146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494914805772: \"e9eb9bff-1612-461a-a1ba-b9cf43d8ce3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":11210,
+        "ovtr:id":"e9eb9bff-1612-461a-a1ba-b9cf43d8ce3b",
         "wk:page":"Vaki_Kola"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209760063,
-    "wof:lastmodified":1566717862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaki Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

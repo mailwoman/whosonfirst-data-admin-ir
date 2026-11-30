@@ -26,6 +26,12 @@
     "lbl:bbox":"51.27864,35.32003,51.31864,35.36003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204660399571: \"f8457763-b3a2-4b81-ab7e-9c6a8e8e61c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":402226,
+        "ovtr:id":"f8457763-b3a2-4b81-ab7e-9c6a8e8e61c2",
         "wk:page":"Koleyn,_Tehran"
     },
     "wof:country":"IR",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209269045,
-    "wof:lastmodified":1566718089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koleyn",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

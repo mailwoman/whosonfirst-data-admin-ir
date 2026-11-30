@@ -26,6 +26,12 @@
     "lbl:bbox":"56.05419,27.28399,56.09419,27.32399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450878962586: \"c70802ba-1618-4c9d-9902-3f7a958b00c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":129254,
+        "ovtr:id":"c70802ba-1618-4c9d-9902-3f7a958b00c9",
         "wk:page":"Qalat-e_Pain"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1193258865,
-    "wof:lastmodified":1566718266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalat-e Pa'in",
     "wof:parent_id":1108719863,
     "wof:placetype":"locality",

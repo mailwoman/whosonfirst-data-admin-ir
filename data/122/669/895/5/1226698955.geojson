@@ -26,6 +26,12 @@
     "lbl:bbox":"48.3454,38.5298,48.3854,38.5698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498224463947: \"394843d2-5e1c-4d28-ba60-a25e90b2cc52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":37761
+        "gn:id":37761,
+        "ovtr:id":"394843d2-5e1c-4d28-ba60-a25e90b2cc52"
     },
     "wof:country":"IR",
     "wof:geomhash":"f9d0c9b689dae75ebcf7076f7acc5fa6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226698955,
-    "wof:lastmodified":1566720178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pir Javad",
     "wof:parent_id":1108720263,
     "wof:placetype":"locality",

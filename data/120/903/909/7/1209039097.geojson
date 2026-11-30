@@ -26,6 +26,12 @@
     "lbl:bbox":"61.36561,26.62228,61.40561,26.66228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800811504032: \"e8240333-4b04-4a46-bc1f-ae686b67f56e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,7 +104,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161691
+        "gn:id":1161691,
+        "ovtr:id":"e8240333-4b04-4a46-bc1f-ae686b67f56e"
     },
     "wof:country":"IR",
     "wof:geomhash":"646bfcd22cc0b478a552922a711e04b3",
@@ -109,7 +116,7 @@
         }
     ],
     "wof:id":1209039097,
-    "wof:lastmodified":1566717935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

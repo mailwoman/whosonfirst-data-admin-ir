@@ -26,6 +26,12 @@
     "lbl:bbox":"49.23088,37.32526,49.27088,37.36526",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069040723593: \"fe8ec574-429d-497e-b4bf-2d68b09fec9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":120916
+        "gn:id":120916,
+        "ovtr:id":"fe8ec574-429d-497e-b4bf-2d68b09fec9a"
     },
     "wof:country":"IR",
     "wof:geomhash":"e4025c9c8b53e5f7bff08839595ec286",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1344141691,
-    "wof:lastmodified":1566716160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khesht Pol-e Bozorg",
     "wof:parent_id":1108720465,
     "wof:placetype":"locality",

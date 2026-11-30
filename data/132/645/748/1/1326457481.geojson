@@ -26,6 +26,12 @@
     "lbl:bbox":"58.17841,37.46394,58.21841,37.50394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788859995054: \"d58ab383-833c-4c8b-a21c-c705647e83d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":114881
+        "gn:id":114881,
+        "ovtr:id":"d58ab383-833c-4c8b-a21c-c705647e83d4"
     },
     "wof:country":"IR",
     "wof:geomhash":"1e7006d2015825e000af300f44de8afe",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326457481,
-    "wof:lastmodified":1566715557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shokranlu-ye Bala",
     "wof:parent_id":1108720451,
     "wof:placetype":"locality",

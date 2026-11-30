@@ -26,6 +26,12 @@
     "lbl:bbox":"48.28662,32.17887,48.32662,32.21887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624548364883: \"a8ecaddb-8a7b-448d-9e1f-e06070012539\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":116157
+        "gn:id":116157,
+        "ovtr:id":"a8ecaddb-8a7b-448d-9e1f-e06070012539"
     },
     "wof:country":"IR",
     "wof:geomhash":"8050dd77ac4b086adce9e24a54471369",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1225815261,
-    "wof:lastmodified":1566720237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahid Motahhari",
     "wof:parent_id":1108720455,
     "wof:placetype":"locality",

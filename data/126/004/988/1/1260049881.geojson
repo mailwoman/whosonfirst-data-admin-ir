@@ -26,6 +26,12 @@
     "lbl:bbox":"50.1974,30.4902,50.2374,30.5302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953722594978: \"26a21b0c-2be7-47ae-838f-d4b31dec010c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":136012
+        "gn:id":136012,
+        "ovtr:id":"26a21b0c-2be7-47ae-838f-d4b31dec010c"
     },
     "wof:country":"IR",
     "wof:geomhash":"cc5cb530994915ee3209026984b353b2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260049881,
-    "wof:lastmodified":1566718544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Do Gush",
     "wof:parent_id":1108719885,
     "wof:placetype":"locality",

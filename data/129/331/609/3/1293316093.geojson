@@ -26,6 +26,12 @@
     "lbl:bbox":"60.13424,27.81748,60.17424,27.85748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561708275268: \"4ee4b33c-7f7c-4249-9839-449d432d0ba5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1114777,
+        "ovtr:id":"4ee4b33c-7f7c-4249-9839-449d432d0ba5",
         "wk:page":"Bazman,_Iran"
     },
     "wof:country":"IR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1293316093,
-    "wof:lastmodified":1566716627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasht-e Bazman",
     "wof:parent_id":1108720063,
     "wof:placetype":"locality",

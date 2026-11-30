@@ -26,6 +26,12 @@
     "lbl:bbox":"48.8154,38.2106,48.8554,38.2506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064512241301: \"f4554aa2-a806-42eb-b44a-5340e69c0621\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6744324
+        "gn:id":6744324,
+        "ovtr:id":"f4554aa2-a806-42eb-b44a-5340e69c0621"
     },
     "wof:country":"IR",
     "wof:geomhash":"d1e1fa336b176d98996a1393b58de122",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326920351,
-    "wof:lastmodified":1566715636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dard Keri",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

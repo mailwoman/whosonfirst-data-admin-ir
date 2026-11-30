@@ -26,6 +26,12 @@
     "lbl:bbox":"51.6864,35.2423,51.7264,35.2823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606930805523: \"4fef1bad-89ab-4281-b921-df51661fc605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":32815,
+        "ovtr:id":"4fef1bad-89ab-4281-b921-df51661fc605",
         "wk:page":"Bu_ol_Araz"
     },
     "wof:country":"IR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259638017,
-    "wof:lastmodified":1566719851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol Arz",
     "wof:parent_id":1108720507,
     "wof:placetype":"locality",

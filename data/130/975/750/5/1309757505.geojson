@@ -27,6 +27,12 @@
     "lbl:bbox":"50.1996,36.2301,50.2396,36.2701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571553506746: \"b285cbde-a790-474a-962d-3e9f50cbc0fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":9807,
+        "ovtr:id":"b285cbde-a790-474a-962d-3e9f50cbc0fd",
         "wk:page":"Bavers"
     },
     "wof:country":"IR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309757505,
-    "wof:lastmodified":1566719296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bavaras",
     "wof:parent_id":1108719797,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"51.31525,36.67067,51.35525,36.71067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185277959645: \"18652ee2-c5e2-4610-a9bc-b06e296b12ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8700,
+        "ovtr:id":"18652ee2-c5e2-4610-a9bc-b06e296b12ac",
         "wk:page":"Mohammad_Hoseynabad"
     },
     "wof:country":"IR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1259436221,
-    "wof:lastmodified":1566720031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahalleh-ye Mohammad Hoseynabad",
     "wof:parent_id":1108719925,
     "wof:placetype":"locality",

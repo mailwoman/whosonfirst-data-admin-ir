@@ -26,6 +26,12 @@
     "lbl:bbox":"54.70922,26.49828,54.74922,26.53828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728634736095: \"2dc79213-fdc1-47f3-9572-69571aa105cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":123381
+        "gn:id":123381,
+        "ovtr:id":"2dc79213-fdc1-47f3-9572-69571aa105cc"
     },
     "wof:country":"IR",
     "wof:geomhash":"bd2a264f3a32cba82d29d2bc740ab16f",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1259460523,
-    "wof:lastmodified":1566719895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malu",
     "wof:parent_id":1108719869,
     "wof:placetype":"locality",

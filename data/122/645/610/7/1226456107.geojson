@@ -26,6 +26,12 @@
     "lbl:bbox":"44.7027,38.1256,44.7427,38.1656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593880882205: \"b27c20f9-87e1-41de-8c78-03ea8c4bdb52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":40545
+        "gn:id":40545,
+        "ovtr:id":"b27c20f9-87e1-41de-8c78-03ea8c4bdb52"
     },
     "wof:country":"IR",
     "wof:geomhash":"ca65bdcef1cf3d5012b3865360852287",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226456107,
-    "wof:lastmodified":1566720114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gol`ozan",
     "wof:parent_id":1108720375,
     "wof:placetype":"locality",

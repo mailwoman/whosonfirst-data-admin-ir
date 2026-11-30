@@ -26,6 +26,12 @@
     "lbl:bbox":"48.00861,31.47444,48.04861,31.51444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915104526857: \"1dca661f-f7ce-40b1-85ac-f566e03de086\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":42496
+        "gn:id":42496,
+        "ovtr:id":"1dca661f-f7ce-40b1-85ac-f566e03de086"
     },
     "wof:country":"IR",
     "wof:geomhash":"72cf1fda9326f8726d3861c9cf441996",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226831765,
-    "wof:lastmodified":1566720358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasasaneh-ye Pa'in",
     "wof:parent_id":1108719949,
     "wof:placetype":"locality",

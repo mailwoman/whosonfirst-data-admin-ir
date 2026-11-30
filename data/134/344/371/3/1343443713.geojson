@@ -27,6 +27,12 @@
     "lbl:bbox":"49.40697,30.8467,49.44697,30.8867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236339143770: \"1bbf3fa3-a846-474f-824e-af51dd9c3430\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12688
+        "gn:id":12688,
+        "ovtr:id":"1bbf3fa3-a846-474f-824e-af51dd9c3430"
     },
     "wof:country":"IR",
     "wof:geomhash":"6d2f13921a3433cdbbe10aced8e23502",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343443713,
-    "wof:lastmodified":1566716568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meshlashiyeh-ye `Olya",
     "wof:parent_id":1108720335,
     "wof:placetype":"locality",

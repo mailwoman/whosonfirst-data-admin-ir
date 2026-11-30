@@ -26,6 +26,12 @@
     "lbl:bbox":"49.67829,37.25748,49.71829,37.29748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545992159481: \"736ad7b5-cfc2-4474-8862-fdb15c991a14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132648,
+        "ovtr:id":"736ad7b5-cfc2-4474-8862-fdb15c991a14",
         "wk:page":"Gurab_Sar"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1293574109,
-    "wof:lastmodified":1566716884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurab Sar",
     "wof:parent_id":1108720339,
     "wof:placetype":"locality",

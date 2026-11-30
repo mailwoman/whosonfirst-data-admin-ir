@@ -26,6 +26,12 @@
     "lbl:bbox":"49.21115,33.75952,49.25115,33.79952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8419278515586: \"92cbc72d-db8f-4caf-8dff-34f29e5eaaa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,6 +79,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131551,
+        "ovtr:id":"92cbc72d-db8f-4caf-8dff-34f29e5eaaa5",
         "wk:page":"Hendudur"
     },
     "wof:country":"IR",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1343506097,
-    "wof:lastmodified":1566716359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hendudar",
     "wof:parent_id":1108720443,
     "wof:placetype":"locality",

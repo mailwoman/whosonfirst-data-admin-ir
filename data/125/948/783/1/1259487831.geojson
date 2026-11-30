@@ -26,6 +26,12 @@
     "lbl:bbox":"50.72517,30.61917,50.76517,30.65917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457352358303: \"a9b49e94-872b-4dab-9cf8-fd6a56057f67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45685
+        "gn:id":45685,
+        "ovtr:id":"a9b49e94-872b-4dab-9cf8-fd6a56057f67"
     },
     "wof:country":"IR",
     "wof:geomhash":"629779e0b6c4c141f92a5adbaed55e52",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259487831,
-    "wof:lastmodified":1566719875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazmakan",
     "wof:parent_id":1108720015,
     "wof:placetype":"locality",

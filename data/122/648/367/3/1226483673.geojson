@@ -26,6 +26,12 @@
     "lbl:bbox":"47.9243,39.1222,47.9643,39.1622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492665117273: \"fee68fee-0fc9-44e2-9350-c6dec7c1ace7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731095
+        "gn:id":6731095,
+        "ovtr:id":"fee68fee-0fc9-44e2-9350-c6dec7c1ace7"
     },
     "wof:country":"IR",
     "wof:geomhash":"40e28c9919cb86c258c38f8b624e11b3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226483673,
-    "wof:lastmodified":1566720368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Tappehsi",
     "wof:parent_id":1108720021,
     "wof:placetype":"locality",

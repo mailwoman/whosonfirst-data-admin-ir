@@ -26,6 +26,12 @@
     "lbl:bbox":"59.7845,26.2894,59.8245,26.3294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647949095415: \"8017e781-169b-487e-91bf-74563bb22d1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7009960,
+        "ovtr:id":"8017e781-169b-487e-91bf-74563bb22d1b",
         "wk:page":"Aliabad,_Dalgan"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243387083,
-    "wof:lastmodified":1566719334,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aliabad",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

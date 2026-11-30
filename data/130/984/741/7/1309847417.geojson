@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0237,38.6432,48.0637,38.6832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920112317305: \"fdebb1e6-f607-444e-ba23-7f9f2d1cb166\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":37963,
+        "ovtr:id":"fdebb1e6-f607-444e-ba23-7f9f2d1cb166",
         "wk:page":"Balut_Kandi"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309847417,
-    "wof:lastmodified":1566719178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balut Kandi",
     "wof:parent_id":1108720237,
     "wof:placetype":"locality",

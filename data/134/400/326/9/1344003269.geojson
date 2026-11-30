@@ -26,6 +26,12 @@
     "lbl:bbox":"47.0805,37.2772,47.1205,37.3172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540432591266: \"26d1ebb1-c617-429c-9869-816584427648\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":23299,
+        "ovtr:id":"26d1ebb1-c617-429c-9869-816584427648",
         "wk:page":"Alequ,_Charuymaq"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1344003269,
-    "wof:lastmodified":1566716218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alequ",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

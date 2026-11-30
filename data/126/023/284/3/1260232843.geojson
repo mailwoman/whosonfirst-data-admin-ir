@@ -26,6 +26,12 @@
     "lbl:bbox":"55.17154,37.18,55.21154,37.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736925635182: \"677db708-3c7b-4eef-bc74-5c97a25aa5ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40155,
+        "ovtr:id":"677db708-3c7b-4eef-bc74-5c97a25aa5ff",
         "wk:page":"Ertaq_Hajji"
     },
     "wof:country":"IR",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1260232843,
-    "wof:lastmodified":1566718390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Artaq Makhtum",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

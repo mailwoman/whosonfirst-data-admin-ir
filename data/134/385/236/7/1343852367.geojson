@@ -26,6 +26,12 @@
     "lbl:bbox":"52.4994,28.7371,52.5394,28.7771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568893295867: \"cceb491b-384a-4966-a9c6-059c2219e224\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6907849
+        "gn:id":6907849,
+        "ovtr:id":"cceb491b-384a-4966-a9c6-059c2219e224"
     },
     "wof:country":"IR",
     "wof:geomhash":"0f20b94e14ff937423926690f757cf03",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343852367,
-    "wof:lastmodified":1566716282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sar Tol",
     "wof:parent_id":1108720009,
     "wof:placetype":"locality",

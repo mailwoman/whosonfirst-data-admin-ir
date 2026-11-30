@@ -26,6 +26,12 @@
     "lbl:bbox":"51.94958,36.27828,51.98958,36.31828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668653790478: \"8aa16301-ee46-454a-a9b5-33903d0ded2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8321
+        "gn:id":8321,
+        "ovtr:id":"8aa16301-ee46-454a-a9b5-33903d0ded2d"
     },
     "wof:country":"IR",
     "wof:geomhash":"f1f81873c97b843d65a9b8513af58552",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193181457,
-    "wof:lastmodified":1566718329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Khamand",
     "wof:parent_id":1108720283,
     "wof:placetype":"locality",

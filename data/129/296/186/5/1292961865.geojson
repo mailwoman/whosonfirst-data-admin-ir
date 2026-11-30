@@ -26,6 +26,12 @@
     "lbl:bbox":"58.65749,28.91912,58.69749,28.95912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077983375881: \"6b9f5541-2552-4f33-964d-a7ee41e36597\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":45978
+        "gn:id":45978,
+        "ovtr:id":"6b9f5541-2552-4f33-964d-a7ee41e36597"
     },
     "wof:country":"IR",
     "wof:geomhash":"fd6c889cc36f44d6a194ca6751b59843",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292961865,
-    "wof:lastmodified":1566716982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khvajehabad",
     "wof:parent_id":1108719861,
     "wof:placetype":"locality",

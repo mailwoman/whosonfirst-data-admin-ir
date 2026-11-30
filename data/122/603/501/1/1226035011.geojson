@@ -26,6 +26,12 @@
     "lbl:bbox":"48.96271,37.71257,49.00271,37.75257",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879781239933: \"15367774-40b7-4d5a-8039-e4ed8533d62b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":416705
+        "gn:id":416705,
+        "ovtr:id":"15367774-40b7-4d5a-8039-e4ed8533d62b"
     },
     "wof:country":"IR",
     "wof:geomhash":"4866b59d3b22424a4101d1f3dafe6348",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226035011,
-    "wof:lastmodified":1566720206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahbaz Mahalleh",
     "wof:parent_id":1108720487,
     "wof:placetype":"locality",

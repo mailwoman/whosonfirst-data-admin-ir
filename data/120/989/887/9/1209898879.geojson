@@ -26,6 +26,12 @@
     "lbl:bbox":"48.40826,32.2671,48.44826,32.3071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267285911663: \"a8781c39-21ff-4c86-9785-5beade332f78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":36274,
+        "ovtr:id":"a8781c39-21ff-4c86-9785-5beade332f78",
         "wk:page":"Shahrak-e_Towhid"
     },
     "wof:country":"IR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209898879,
-    "wof:lastmodified":1566718072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahrak-e Towhid",
     "wof:parent_id":1108719969,
     "wof:placetype":"locality",

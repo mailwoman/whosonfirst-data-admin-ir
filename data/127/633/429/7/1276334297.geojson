@@ -26,6 +26,12 @@
     "lbl:bbox":"60.6392,26.4707,60.6792,26.5107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939092098921: \"1d4759ab-e540-4cd8-84e7-3348411cd431\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1161195
+        "gn:id":1161195,
+        "ovtr:id":"1d4759ab-e540-4cd8-84e7-3348411cd431"
     },
     "wof:country":"IR",
     "wof:geomhash":"3bc6756ec7dbee7e696569e601642a8f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276334297,
-    "wof:lastmodified":1566717256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gav",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

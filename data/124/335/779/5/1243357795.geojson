@@ -26,6 +26,12 @@
     "lbl:bbox":"53.1268,29.4277,53.1668,29.4677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324662564629: \"765870e7-e2d0-47fe-b648-b3cef50adac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6920642
+        "gn:id":6920642,
+        "ovtr:id":"765870e7-e2d0-47fe-b648-b3cef50adac5"
     },
     "wof:country":"IR",
     "wof:geomhash":"5792c3064398199ca9b4380847e44f6f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243357795,
-    "wof:lastmodified":1566719634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad-e Karbal",
     "wof:parent_id":1108720447,
     "wof:placetype":"locality",

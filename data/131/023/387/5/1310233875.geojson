@@ -26,6 +26,12 @@
     "lbl:bbox":"61.16333,36.23,61.20333,36.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063103092951: \"67566d04-e6a7-4d99-961f-c287c55f5058\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1112222,
+        "ovtr:id":"67566d04-e6a7-4d99-961f-c287c55f5058",
         "wk:page":"Kalateh-ye_Morrehi"
     },
     "wof:country":"IR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310233875,
-    "wof:lastmodified":1566718627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalateh-ye Morrehi",
     "wof:parent_id":1108720387,
     "wof:placetype":"locality",

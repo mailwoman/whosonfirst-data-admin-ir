@@ -26,6 +26,12 @@
     "lbl:bbox":"49.05786,34.03779,49.09786,34.07779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223930126952: \"feac43ac-e158-46ce-9bc4-6159e962c3e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":132067,
+        "ovtr:id":"feac43ac-e158-46ce-9bc4-6159e962c3e4",
         "wk:page":"Hamzehlu-ye_Sofla"
     },
     "wof:country":"IR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310189221,
-    "wof:lastmodified":1566718817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamzehlu-ye Sofla",
     "wof:parent_id":1108720205,
     "wof:placetype":"locality",

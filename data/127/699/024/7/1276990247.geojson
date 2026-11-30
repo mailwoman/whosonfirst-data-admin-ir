@@ -26,6 +26,12 @@
     "lbl:bbox":"44.9468,39.1775,44.9868,39.2175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060452163190: \"7d2ec9b9-7cd8-4927-aaa6-e20b00729f8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":14005
+        "gn:id":14005,
+        "ovtr:id":"7d2ec9b9-7cd8-4927-aaa6-e20b00729f8f"
     },
     "wof:country":"IR",
     "wof:geomhash":"6ea86ad0803788acba0e9765112ecdfd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276990247,
-    "wof:lastmodified":1566717511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Jolu",
     "wof:parent_id":1108720203,
     "wof:placetype":"locality",

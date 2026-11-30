@@ -26,6 +26,12 @@
     "lbl:bbox":"52.3824,35.25379,52.4224,35.29379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519466354065: \"9825d92f-4f20-477f-a61d-e2afb93dde93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":140261
+        "gn:id":140261,
+        "ovtr:id":"9825d92f-4f20-477f-a61d-e2afb93dde93"
     },
     "wof:country":"IR",
     "wof:geomhash":"a3467b811e77c26fbcd6b8cc19aa04f0",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343719009,
-    "wof:lastmodified":1566716283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narumeh Bon Kuh",
     "wof:parent_id":1108720023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0979,38.786,45.1379,38.826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199832953787: \"52366fae-d3c6-47ee-8143-bb795f03d22f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388497
+        "gn:id":388497,
+        "ovtr:id":"52366fae-d3c6-47ee-8143-bb795f03d22f"
     },
     "wof:country":"IR",
     "wof:geomhash":"708238a48f0c37cec439ee0b74c7c16f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226659737,
-    "wof:lastmodified":1566720411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kur Bolagh",
     "wof:parent_id":1108720153,
     "wof:placetype":"locality",

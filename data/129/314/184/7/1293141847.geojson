@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6418,38.8872,46.6818,38.9272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587367204177: \"399af59e-beb5-4a3e-82f9-cb55a0cc3fc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":138302,
+        "ovtr:id":"399af59e-beb5-4a3e-82f9-cb55a0cc3fc6",
         "wk:page":"Chubeh_Daraq"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293141847,
-    "wof:lastmodified":1566716839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chupeh Daraq",
     "wof:parent_id":1108720097,
     "wof:placetype":"locality",

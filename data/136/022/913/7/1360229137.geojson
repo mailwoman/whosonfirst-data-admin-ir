@@ -26,6 +26,12 @@
     "lbl:bbox":"50.62603,36.86616,50.66603,36.90616",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581267170930: \"a9a2645d-b358-4b14-a078-8df5e393dc1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625441
+        "gn:id":7625441,
+        "ovtr:id":"a9a2645d-b358-4b14-a078-8df5e393dc1c"
     },
     "wof:country":"IR",
     "wof:geomhash":"dc497b60a4788278bab641f1d3f8c188",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360229137,
-    "wof:lastmodified":1566719004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalijkuh",
     "wof:parent_id":1108720333,
     "wof:placetype":"locality",

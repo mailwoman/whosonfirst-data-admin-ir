@@ -26,6 +26,12 @@
     "lbl:bbox":"45.8431,37.0217,45.8831,37.0617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866369227181: \"ff4ff4e8-b9ac-4f40-97a4-fb2b0ad89263\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686812
+        "gn:id":6686812,
+        "ovtr:id":"ff4ff4e8-b9ac-4f40-97a4-fb2b0ad89263"
     },
     "wof:country":"IR",
     "wof:geomhash":"fdaba692802c5506de3cc94e8cc56b14",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309725727,
-    "wof:lastmodified":1566719300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choghanlu",
     "wof:parent_id":1108720241,
     "wof:placetype":"locality",

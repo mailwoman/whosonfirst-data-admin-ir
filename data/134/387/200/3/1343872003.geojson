@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4316,36.5652,46.4716,36.6052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391817783109: \"f32cf14d-d123-40fa-8c0e-f02b64cae960\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710041
+        "gn:id":6710041,
+        "ovtr:id":"f32cf14d-d123-40fa-8c0e-f02b64cae960"
     },
     "wof:country":"IR",
     "wof:geomhash":"c81ee94528fc2a5491c2e2b6f6d8bd6a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343872003,
-    "wof:lastmodified":1566716519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urteh Kand",
     "wof:parent_id":1108719915,
     "wof:placetype":"locality",

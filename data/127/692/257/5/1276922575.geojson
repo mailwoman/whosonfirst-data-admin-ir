@@ -26,6 +26,12 @@
     "lbl:bbox":"57.7986,28.5047,57.8386,28.5447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577051984539: \"de4d8bfd-82b4-46a0-9e92-3b78a311a8c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":388387,
+        "ovtr:id":"de4d8bfd-82b4-46a0-9e92-3b78a311a8c8",
         "wk:page":"Mahmudabad-e_Borumand"
     },
     "wof:country":"IR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276922575,
-    "wof:lastmodified":1566717307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahmudabad-e Borumand",
     "wof:parent_id":1108719809,
     "wof:placetype":"locality",

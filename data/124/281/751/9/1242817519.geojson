@@ -26,6 +26,12 @@
     "lbl:bbox":"49.3062,36.2699,49.3462,36.3099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504617280547: \"d46e66af-f906-4591-9748-a5205ac84859\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":131486,
+        "ovtr:id":"d46e66af-f906-4591-9748-a5205ac84859",
         "wk:page":"Hesar-e_Abd_ol_Karim"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242817519,
-    "wof:lastmodified":1566719466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesar-e `Abd ol Karim",
     "wof:parent_id":1108719787,
     "wof:placetype":"locality",

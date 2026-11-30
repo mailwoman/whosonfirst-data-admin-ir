@@ -26,6 +26,12 @@
     "lbl:bbox":"52.65705,36.18863,52.69705,36.22863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121468870292: \"a1a9a6d7-3d52-412a-9a11-3a93156cfa4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -86,7 +92,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":143022
+        "gn:id":143022,
+        "ovtr:id":"a1a9a6d7-3d52-412a-9a11-3a93156cfa4b"
     },
     "wof:country":"IR",
     "wof:geomhash":"17a1018c73caca5cba074b76c207f430",
@@ -100,7 +107,7 @@
         }
     ],
     "wof:id":1226583987,
-    "wof:lastmodified":1566720191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ari",
     "wof:parent_id":1108719845,
     "wof:placetype":"locality",

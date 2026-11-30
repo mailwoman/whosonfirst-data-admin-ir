@@ -26,6 +26,12 @@
     "lbl:bbox":"59.6268,32.2203,59.6668,32.2603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979878134459: \"1e1f3257-2e66-4678-9321-1b27ed96c8ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -108,7 +114,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":134606
+        "gn:id":134606,
+        "ovtr:id":"1e1f3257-2e66-4678-9321-1b27ed96c8ff"
     },
     "wof:country":"IR",
     "wof:geomhash":"12cb8b6cc226fabcc306876d4853772b",
@@ -122,7 +129,7 @@
         }
     ],
     "wof:id":1225873373,
-    "wof:lastmodified":1566720257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fereydun",
     "wof:parent_id":1108720259,
     "wof:placetype":"locality",

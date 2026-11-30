@@ -26,6 +26,12 @@
     "lbl:bbox":"55.22811,37.72041,55.26811,37.76041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325991333953: \"3b11a348-8b57-474d-a79a-2c5f239fda81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":40137,
+        "ovtr:id":"3b11a348-8b57-474d-a79a-2c5f239fda81",
         "wk:page":"Uch_Qui"
     },
     "wof:country":"IR",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293152539,
-    "wof:lastmodified":1566716783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uch Qu'i",
     "wof:parent_id":1108720039,
     "wof:placetype":"locality",

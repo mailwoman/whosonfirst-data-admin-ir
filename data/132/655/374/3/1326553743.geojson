@@ -26,6 +26,12 @@
     "lbl:bbox":"60.73859,26.23651,60.77859,26.27651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297532664697: \"81ed94df-7a14-49f4-8708-85ce1a89c8d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1160997
+        "gn:id":1160997,
+        "ovtr:id":"81ed94df-7a14-49f4-8708-85ce1a89c8d7"
     },
     "wof:country":"IR",
     "wof:geomhash":"9bd4226c655cdd4108ecc54e8d29aee1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326553743,
-    "wof:lastmodified":1566715875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holonchekan",
     "wof:parent_id":1108720271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.33259,36.82971,55.37259,36.86971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583498855118: \"416ebb70-6c1c-4d77-8bde-78021e877bf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":126974,
+        "ovtr:id":"416ebb70-6c1c-4d77-8bde-78021e877bf3",
         "wk:page":"Khvosh_Yeylaq"
     },
     "wof:country":"IR",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1343399747,
-    "wof:lastmodified":1566716104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khowsh Yeylaq",
     "wof:parent_id":1108719839,
     "wof:placetype":"locality",

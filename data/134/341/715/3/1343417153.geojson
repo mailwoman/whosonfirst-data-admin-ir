@@ -26,6 +26,12 @@
     "lbl:bbox":"47.88151,33.12017,47.92151,33.16017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147724095688: \"66016b83-68f8-4ba3-bcbb-fb8214c2a540\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8264087
+        "gn:id":8264087,
+        "ovtr:id":"66016b83-68f8-4ba3-bcbb-fb8214c2a540"
     },
     "wof:country":"IR",
     "wof:geomhash":"63f9c9595b8688c939db05323bc8d76f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343417153,
-    "wof:lastmodified":1566716232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zur Azma",
     "wof:parent_id":1108720307,
     "wof:placetype":"locality",

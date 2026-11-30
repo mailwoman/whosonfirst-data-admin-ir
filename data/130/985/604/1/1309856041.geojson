@@ -26,6 +26,12 @@
     "lbl:bbox":"56.26028,31.50445,56.30028,31.54445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833144052891: \"812bd1ae-8b48-469f-b00f-8f713c4df87b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":39088
+        "gn:id":39088,
+        "ovtr:id":"812bd1ae-8b48-469f-b00f-8f713c4df87b"
     },
     "wof:country":"IR",
     "wof:geomhash":"0e9222b3bf7f326c53be8b90eb7bae3b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309856041,
-    "wof:lastmodified":1566719205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ab Karik",
     "wof:parent_id":1108720155,
     "wof:placetype":"locality",

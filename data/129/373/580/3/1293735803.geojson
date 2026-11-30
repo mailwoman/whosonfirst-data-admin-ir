@@ -26,6 +26,12 @@
     "lbl:bbox":"55.41623,37.32929,55.45623,37.36929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268590221279: \"fa54a5ca-927d-419c-8f4f-821fc80b0522\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11133506
+        "gn:id":11133506,
+        "ovtr:id":"fa54a5ca-927d-419c-8f4f-821fc80b0522"
     },
     "wof:country":"IR",
     "wof:geomhash":"2a83b255ae51fb95f013e5841aee78a1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293735803,
-    "wof:lastmodified":1566717042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reza'i",
     "wof:parent_id":1108720093,
     "wof:placetype":"locality",

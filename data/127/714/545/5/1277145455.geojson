@@ -26,6 +26,12 @@
     "lbl:bbox":"48.90813,33.5471,48.94813,33.5871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967580408623: \"3c0ac46f-6da8-4ad2-a575-52dbd78988aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10349437
+        "gn:id":10349437,
+        "ovtr:id":"3c0ac46f-6da8-4ad2-a575-52dbd78988aa"
     },
     "wof:country":"IR",
     "wof:geomhash":"a6bcb89742120b7a891d62270f58a9fe",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277145455,
-    "wof:lastmodified":1566717359,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Asgarabad",
     "wof:parent_id":1108720145,
     "wof:placetype":"locality",

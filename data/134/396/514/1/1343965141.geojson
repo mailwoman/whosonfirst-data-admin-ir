@@ -26,6 +26,12 @@
     "lbl:bbox":"49.91349,32.28339,49.95349,32.32339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736872366891: \"a6848c0b-def2-41b4-a1ce-7f366ac92587\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":33315
+        "gn:id":33315,
+        "ovtr:id":"a6848c0b-def2-41b4-a1ce-7f366ac92587"
     },
     "wof:country":"IR",
     "wof:geomhash":"9745df98e50453ddc9172505f94d643b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343965141,
-    "wof:lastmodified":1566716071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangara",
     "wof:parent_id":1108720171,
     "wof:placetype":"locality",

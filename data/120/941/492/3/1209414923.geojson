@@ -26,6 +26,12 @@
     "lbl:bbox":"60.00028,26.88222,60.04028,26.92222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084763315656: \"58e1fd7e-9d6b-48f8-a1eb-b08b2dcac594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1114679
+        "gn:id":1114679,
+        "ovtr:id":"58e1fd7e-9d6b-48f8-a1eb-b08b2dcac594"
     },
     "wof:country":"IR",
     "wof:geomhash":"88d0bd2ff34010c2309dfcb7f0989a8b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209414923,
-    "wof:lastmodified":1566717800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahnuk-e Shirabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

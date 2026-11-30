@@ -26,6 +26,12 @@
     "lbl:bbox":"52.76332,36.54862,52.80332,36.58862",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973833893953: \"070165be-21e6-471b-b33f-c789302f30ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11421
+        "gn:id":11421,
+        "ovtr:id":"070165be-21e6-471b-b33f-c789302f30ee"
     },
     "wof:country":"IR",
     "wof:geomhash":"5c1828bb539c9ffabad4ae09b6cbaf6f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193181461,
-    "wof:lastmodified":1566718333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musa Kola",
     "wof:parent_id":1108720309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"50.82384,36.66998,50.86384,36.70998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499837411391: \"c6dc9606-1f96-4862-b4b5-54eba83fcd4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9838
+        "gn:id":9838,
+        "ovtr:id":"c6dc9606-1f96-4862-b4b5-54eba83fcd4c"
     },
     "wof:country":"IR",
     "wof:geomhash":"fd31cd952b0a6cb5a47be2c8cdf58e36",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243494425,
-    "wof:lastmodified":1566719583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tusa Kalam",
     "wof:parent_id":1108720495,
     "wof:placetype":"locality",

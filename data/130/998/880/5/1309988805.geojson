@@ -26,6 +26,12 @@
     "lbl:bbox":"49.98703,31.37025,50.02703,31.41025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294077736898: \"0413899c-c8e9-428f-ac22-854f6ece1767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7864247
+        "gn:id":7864247,
+        "ovtr:id":"0413899c-c8e9-428f-ac22-854f6ece1767"
     },
     "wof:country":"IR",
     "wof:geomhash":"f416158b80e0857ffdd958cf8f8595e0",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1309988805,
-    "wof:lastmodified":1566719131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Bisheh",
     "wof:parent_id":1108719853,
     "wof:placetype":"locality",

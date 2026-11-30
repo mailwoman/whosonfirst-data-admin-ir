@@ -26,6 +26,12 @@
     "lbl:bbox":"53.63947,36.19619,53.67947,36.23619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130682280392: \"220cdd87-59ff-42d1-8608-4cfcfe9664a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":385441
+        "gn:id":385441,
+        "ovtr:id":"220cdd87-59ff-42d1-8608-4cfcfe9664a2"
     },
     "wof:country":"IR",
     "wof:geomhash":"21e5739bf3948d3a78e7188f90433995",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209559681,
-    "wof:lastmodified":1566717753,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Alikola",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

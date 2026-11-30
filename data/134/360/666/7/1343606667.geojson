@@ -26,6 +26,12 @@
     "lbl:bbox":"46.9987,37.2376,47.0387,37.2776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866323079470: \"31b70175-be86-466b-ae1f-6645f0aeed12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":22311,
+        "ovtr:id":"31b70175-be86-466b-ae1f-6645f0aeed12",
         "wk:page":"Sughanchi_Kuh"
     },
     "wof:country":"IR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343606667,
-    "wof:lastmodified":1566716415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suhanchi Kuh",
     "wof:parent_id":1108719929,
     "wof:placetype":"locality",

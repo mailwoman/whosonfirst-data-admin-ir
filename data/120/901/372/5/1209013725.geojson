@@ -26,6 +26,12 @@
     "lbl:bbox":"45.0755,38.8574,45.1155,38.8974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015568621210: \"4fabbddc-3dc8-467a-97cb-e8da940e9f9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":35153,
+        "ovtr:id":"4fabbddc-3dc8-467a-97cb-e8da940e9f9c",
         "wk:page":"Babelabad"
     },
     "wof:country":"IR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209013725,
-    "wof:lastmodified":1566717694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babelabad",
     "wof:parent_id":85632361,
     "wof:placetype":"locality",

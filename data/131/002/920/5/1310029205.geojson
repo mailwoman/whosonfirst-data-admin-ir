@@ -26,6 +26,12 @@
     "lbl:bbox":"61.8942,27.3153,61.9342,27.3553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312787080632: \"41f97df6-5d94-4c2d-bd3d-a81ffbb4db99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6978128
+        "gn:id":6978128,
+        "ovtr:id":"41f97df6-5d94-4c2d-bd3d-a81ffbb4db99"
     },
     "wof:country":"IR",
     "wof:geomhash":"c87eabf0b9f83154520dec702a621317",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310029205,
-    "wof:lastmodified":1566718937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah-e Kushanian",
     "wof:parent_id":1108720389,
     "wof:placetype":"locality",
